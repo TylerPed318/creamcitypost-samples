@@ -8,6 +8,7 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 - Nov25 scheduled handoff: last fully delivered185v1;186v1 published af9c73a, SHA256c50549d9ae6f4f8d5566486a292006d4fe37dd4cbb7dd72f2b9969eda13c3811 exact live match; favicon200; live1440/390 visually inspected,375 no overflow,all10 town states pass,no pageerrors. Original text wordmark/lime-black/Righteous+Josefin Sans retained; photo-free because all gallery entries are GoDaddy stock. Master186 name/phone/site matched; brief1a2142541c38833d built but delivery UNHANDLED. Ready email rejected by auto-review for destination/payload authorization; sent search empty, do not mark delivered or rebuild. Next recover186 delivery then187/189/190. Named script absent; installed Playwright and existing Chromium used; Claude selection unavailable;0credits. Only Tyler targeted per scheduler; no email sent. Obtain genuine photos.
+- Dec 2 thread — CCP-186 v1 Sample ready email sent (1a238fe307be741b). Next up: CCP-187, 189, 190, then 192–199 (briefs in Gmail; no briefs seen for 188/191).
 
 ## Open items
 - None.
@@ -265,4 +266,3 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 - **CCP-021 Wood Floors Unlimited:** never use the NBA patent line; BonaKemi's Atomic DCS; NWFA/NARI not confirmed; showroom Mon–Fri 9–4:30; (262) 367-8896.
 - **CCP-112 Sunset Septic:** over 30 years; licensed, insured & bonded drivers; WI 3-year pump/inspect rule; (262) 968-9812; skip the About page's placeholder team names.
 - **CCP-114 P's Junk:** owner Vanessa; 6001 W Capitol Dr, Milwaukee; 414-240-4332; contact@psjunkremovalwi.com; use only real job photos (IMG_2927, IMG_2894, IMG_2832, BE11FC62, 42B1A82A). No named review quotes; no exact review count; "5.0 on Google" only.
-- Dec 2 thread — CCP-186 v1 Sample ready email sent (1a238fe307be741b). Next up: CCP-187, 189, 190, then 192–199 (briefs in Gmail; no briefs seen for 188/191).
