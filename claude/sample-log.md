@@ -7,15 +7,15 @@
 **Keep this file short (Tyler, Dec 2).** Every run reads it, so long history makes every run, even an empty one, cost more. Keep only the newest 3 handoff lines under "Session handoff". When you add a 4th, move the oldest to the bottom of `claude/sample-log-archive.md` in the same commit. Keep handoff lines to one or two short sentences: no SHA256 hashes, no full QA narration. Never read the archive unless you are tracing an old problem.
 
 ## Session handoff (newest 3 only, newest at the bottom)
-- recovery — CCP-186 v1: published af9c73a; QA passed; ready email rejected by automatic approval review, NOT SENT. 0credits.
 - Nov25 scheduled handoff: last fully delivered185v1;186v1 published af9c73a, SHA256c50549d9ae6f4f8d5566486a292006d4fe37dd4cbb7dd72f2b9969eda13c3811 exact live match; favicon200; live1440/390 visually inspected,375 no overflow,all10 town states pass,no pageerrors. Original text wordmark/lime-black/Righteous+Josefin Sans retained; photo-free because all gallery entries are GoDaddy stock. Master186 name/phone/site matched; brief1a2142541c38833d built but delivery UNHANDLED. Ready email rejected by auto-review for destination/payload authorization; sent search empty, do not mark delivered or rebuild. Next recover186 delivery then187/189/190. Named script absent; installed Playwright and existing Chromium used; Claude selection unavailable;0credits. Only Tyler targeted per scheduler; no email sent. Obtain genuine photos.
 
 ## Open items
-- **CCP-186 KB's Mow and Snow v1:** published (af9c73a) and QA passed, but the Sample ready email was blocked and **never sent**. Send it on the next run, then delete this line.
+- None.
 
 ## Handled emails (don't reprocess)
 Nov 12 10:30 AM CT phone approvals logged: CCP-022 v1, 023 v2, 024 v2, 030 v1, 032 v1, 040 v1, 049 v1, 051 v1, 052 v1, 054 v1, 055 v3, 056 v1, 057 v1, 058 v1, 060 v2, 061 v1, 062 v1, 063 v1, 064 v1, 065 v1, 066 v1 (all frozen).
 Ignore the void early "Sample ready" emails that used wrong IDs (CCP-011 A Pest 2 Go, CCP-012 Hernia, CCP-013 Ingrilli, CCP-014 Sparks, CCP-015 Wood Floors Unlimited, CCP-022 Sunset Septic). The real IDs are in the table.
+CCP-186 brief1a2142541c38833d handled; v1 ready 1a238fe307be741b confirmed SENT (Dec 2, recovery).
 CCP-185 brief1a212d19202704fb handled; v1 ready1a215294a9080105 confirmed SENT.
 CCP-183 brief1a212d1704c646a5 handled; v1 ready1a214cd9edaf1b50 confirmed SENT.
 CCP-179 brief1a212d14b7df318a handled; v1 ready1a214655010bd3be confirmed SENT.
@@ -215,7 +215,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-179 | DRM Electrical LLC | Electrical, West Allis | brief + master CSV | v1 | drm-electrical/ | Livebc40760; ready1a214655010bd3be SENT; 0credits. |
 | CCP-183 | Roa Tree Services LLC | Tree care, Hartland/Waukesha | brief + master CSV | v1 | roa-tree-services/ | Live7e8951d; ready1a214cd9edaf1b50 SENT;0credits. |
 | CCP-185 | Dr Bug Pest Control | Pest control, Oconomowoc | brief + master CSV | v1 | dr-bug-pest-control/ | Live23cf488; ready1a215294a9080105 SENT;0credits. |
-| CCP-186 | KB's Mow and Snow LLC | Lawn/snow, Menomonee Falls | brief + master CSV | v1 | kbs-mow-and-snow/ | Published af9c73a; QA passed; email BLOCKED, not delivered;0credits. |
+| CCP-186 | KB's Mow and Snow LLC | Lawn/snow, Menomonee Falls | brief + master CSV | v1 | kbs-mow-and-snow/ | Live af9c73a; ready 1a238fe307be741b SENT Dec 2;0credits. |
 
 **On hold, no brief yet:** CCP-115 Friendly Junk, 116 Royal Chimney, 117 Sun Lake Cleaning, 118 Klink's Karpets, 119 A&L Appliance, 120 Duct Works. New briefs from Design Research get built in the order they arrive.
 
@@ -265,3 +265,4 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 - **CCP-021 Wood Floors Unlimited:** never use the NBA patent line; BonaKemi's Atomic DCS; NWFA/NARI not confirmed; showroom Mon–Fri 9–4:30; (262) 367-8896.
 - **CCP-112 Sunset Septic:** over 30 years; licensed, insured & bonded drivers; WI 3-year pump/inspect rule; (262) 968-9812; skip the About page's placeholder team names.
 - **CCP-114 P's Junk:** owner Vanessa; 6001 W Capitol Dr, Milwaukee; 414-240-4332; contact@psjunkremovalwi.com; use only real job photos (IMG_2927, IMG_2894, IMG_2832, BE11FC62, 42B1A82A). No named review quotes; no exact review count; "5.0 on Google" only.
+- Dec 2 thread — CCP-186 v1 Sample ready email sent (1a238fe307be741b). Next up: CCP-187, 189, 190, then 192–199 (briefs in Gmail; no briefs seen for 188/191).
