@@ -67,6 +67,7 @@ CCP-091 creative brief 1a1d19c19c136832 handled; v1 ready 1a1d2bd9971200d5 confi
 CCP-090 creative brief 1a1d1955b3667fb0 handled; v1 ready 1a1d28a7a7db8637 confirmed SENT.
 CCP-090 revision1a1ea936e9a2824e handled; v2 ready1a1eb2336af06177 confirmed SENT.
 CCP-087 creative brief 1a1d169b6a3ee7a5 handled; v1 ready 1a1d28740ce02b50 confirmed SENT.
+CCP-085 v1 revision 1a23902a86ce90ac handled; v2 ready 1a2390c282568628 SENT (Dec 2).
 CCP-085 creative brief 1a1d168495bbf706 handled; v1 ready 1a1d2727a929825a confirmed SENT (Nov 12).
 CCP-084 creative brief 1a1d166bd8b6b2a6 handled; v1 ready sent 1a1d25551339d5cc (Nov 12).
 CCP-084 revision1a1ea903e0113e6e handled; v2 ready1a1eb1f3f04635e5 SENT, folder clear-vision-prowash/.
@@ -182,7 +183,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-082 | Heating and Cooling Drs of West Allis, Milwaukee and New Berlin LLC | HVAC, Milwaukee | brief 1a1d1367beff6fb2 | v1 | heating-cooling-drs/ | v2 live d4577d9; ready 1a1eafea05c5516b SENT (Nov 17); 0 credits. Footer build note removed. |
 | CCP-083 | Devix Heating & Cooling | HVAC, West Allis | brief + revision | v2 | devix-heating-cooling/ | v2 dce2a56; ready 1a1eb0f70e128007 SENT; 2 credits. |
 | CCP-084 | Clear Vision ProWash | Exterior cleaning, Waukesha | brief | v2 | clear-vision-prowash/ | v2 live; ready 1a1eb1f3f04635e5 SENT Nov17; 2credits. |
-| CCP-085 | Forced Air Systems | HVAC, Greendale | brief | v1 | forced-air-systems/ | v1 emailed Nov 12; 0 credits. |
+| CCP-085 | Forced Air Systems | HVAC, Greendale | brief | v2 | forced-air-systems/ | v2 live 652077d (SVG fan hero); ready 1a2390c282568628 SENT Dec 2; 0 credits. |
 | CCP-087 | Lake Country Clean | Eco home cleaning + organizing, Waukesha County | brief 1a1d169b6a3ee7a5 | v1 | lake-country-clean/ | v1 emailed Nov 12, ~7:30 PM (1a1d28740ce02b50). 0 credits. One real photo. |
 | CCP-090 | Rescue Heating and Cooling | HVAC, West Allis | brief 1a1d1955b3667fb0 | v2 | rescue-heating-cooling/ | v2 live; ready 1a1eb2336af06177 SENT Nov17; 0credits. |
 | CCP-091 | The Clear Difference | Window cleaning, Waukesha | brief 1a1d19c19c136832 | v2 | clear-difference/ | v2 live 2ceac1c; ready 1a1eb33bb0528825 SENT (Nov 17); 0 credits. Full-size own-site photos; "owner" removed. |
@@ -273,6 +274,6 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 
 done — CCP-187 v1 (Dec 2 scheduled run), 0 credits; ready confirmed SENT; no delivery work open.
 in progress — CCP-034 revision (2026-12-02 17:15 CT, scheduled run)
-in progress — CCP-085 revision (2026-12-02 17:15 CT, scheduled run)
+done — CCP-085 v2 (Dec 2, scheduled run): live, ready sent, 0 credits (Higgsfield balance 0.64; needs top-up).
 in progress — CCP-179 revision (2026-12-02 17:15 CT, scheduled run)
 in progress — CCP-183 revision (2026-12-02 17:15 CT, scheduled run)
