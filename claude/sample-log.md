@@ -7,10 +7,9 @@
 **Keep this file short (Tyler, Dec 2).** Every run reads it, so long history makes every run, even an empty one, cost more. Keep only the newest 3 handoff lines under "Session handoff". When you add a 4th, move the oldest to the bottom of `claude/sample-log-archive.md` in the same commit. Keep handoff lines to one or two short sentences: no SHA256 hashes, no full QA narration. Never read the archive unless you are tracing an old problem.
 
 ## Session handoff (newest 3 only, newest at the bottom)
-- Nov25 scheduled handoff: last fully delivered185v1;186v1 published af9c73a, SHA256c50549d9ae6f4f8d5566486a292006d4fe37dd4cbb7dd72f2b9969eda13c3811 exact live match; favicon200; live1440/390 visually inspected,375 no overflow,all10 town states pass,no pageerrors. Original text wordmark/lime-black/Righteous+Josefin Sans retained; photo-free because all gallery entries are GoDaddy stock. Master186 name/phone/site matched; brief1a2142541c38833d built but delivery UNHANDLED. Ready email rejected by auto-review for destination/payload authorization; sent search empty, do not mark delivered or rebuild. Next recover186 delivery then187/189/190. Named script absent; installed Playwright and existing Chromium used; Claude selection unavailable;0credits. Only Tyler targeted per scheduler; no email sent. Obtain genuine photos.
 - Dec 2 thread — CCP-186 v1 Sample ready email sent (1a238fe307be741b). Next up: CCP-187, 189, 190, then 192–199 (briefs in Gmail; no briefs seen for 188/191).
-
 - Dec 2 scheduled run: finished CCP-187 v1, 0 credits; next unbuilt CCP-189, then 190 and 192–199. Other session owns revisions 034/085/179/183; used existing text identity and section navigation because the source has only a Divi logo and no useful business subpages; Claude selection unavailable, supported Higgsfield Playwright used.
+- Dec 2 17:30 CT scheduled run — revisions CCP-034 v3, 085 v2, 179 v2 (1.75 credits), 183 v2 done and Sample ready sent. Higgsfield balance ~0.6 credits, needs a top-up. Next up: CCP-189, 190, then 192–199 (187 done by another session).
 
 ## Open items
 - None.
@@ -21,6 +20,7 @@ Nov 12 10:30 AM CT phone approvals logged: CCP-022 v1, 023 v2, 024 v2, 030 v1, 0
 Ignore the void early "Sample ready" emails that used wrong IDs (CCP-011 A Pest 2 Go, CCP-012 Hernia, CCP-013 Ingrilli, CCP-014 Sparks, CCP-015 Wood Floors Unlimited, CCP-022 Sunset Septic). The real IDs are in the table.
 CCP-186 brief1a2142541c38833d handled; v1 ready 1a238fe307be741b confirmed SENT (Dec 2, recovery).
 CCP-185 brief1a212d19202704fb handled; v1 ready1a215294a9080105 confirmed SENT.
+CCP-183 v1 revision 1a23902d9221d88d handled; v2 ready 1a2391044a1d9a4f SENT (Dec 2).
 CCP-183 brief1a212d1704c646a5 handled; v1 ready1a214cd9edaf1b50 confirmed SENT.
 CCP-179 v1 revision 1a23902bd3d117a7 handled; v2 ready 1a2390d06bda1a77 SENT (Dec 2).
 CCP-179 brief1a212d14b7df318a handled; v1 ready1a214655010bd3be confirmed SENT.
@@ -220,7 +220,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-176 | Tallboy Home Improvement | Handyman, Cedarburg | brief | v1 | tallboy-home-improvement/ | Live3ce657d; ready1a20f994f1308d5f SENT; 0credits. |
 | CCP-178 | Concrete by Will | Concrete, SE Wisconsin | brief + master CSV | v1 | concrete-by-will/ | Live1b34d21; ready1a21464d34c069af SENT; 0credits;photo-free. |
 | CCP-179 | DRM Electrical LLC | Electrical, West Allis | brief + master CSV | v2 | drm-electrical/ | v2 live 6ef012a (AI illustrative hero labeled, SVG service art); ready 1a2390d06bda1a77 SENT Dec 2; 1.75 credits. |
-| CCP-183 | Roa Tree Services LLC | Tree care, Hartland/Waukesha | brief + master CSV | v1 | roa-tree-services/ | Live7e8951d; ready1a214cd9edaf1b50 SENT;0credits. |
+| CCP-183 | Roa Tree Services LLC | Tree care, Hartland/Waukesha | brief + master CSV | v2 | roa-tree-services/ | v2 live 52d3b5f (split full-width hero, gallery explorer, tight layout); ready 1a2391044a1d9a4f SENT Dec 2; 0 credits. |
 | CCP-185 | Dr Bug Pest Control | Pest control, Oconomowoc | brief + master CSV | v1 | dr-bug-pest-control/ | Live23cf488; ready1a215294a9080105 SENT;0credits. |
 | CCP-186 | KB's Mow and Snow LLC | Lawn/snow, Menomonee Falls | brief + master CSV | v1 | kbs-mow-and-snow/ | Live af9c73a; ready 1a238fe307be741b SENT Dec 2;0credits. |
 | CCP-187 | Cut My Lawn Lawn Care | Lawn care, Pewaukee | brief + master CSV | v1 | cut-my-lawn/ | Live a7ef09e; ready1a239077ffd841a9 SENT Dec 2;0credits. |
@@ -278,4 +278,4 @@ done — CCP-187 v1 (Dec 2 scheduled run), 0 credits; ready confirmed SENT; no d
 done — CCP-034 v3 (Dec 2, scheduled run): live, ready sent, 0 credits.
 done — CCP-085 v2 (Dec 2, scheduled run): live, ready sent, 0 credits (Higgsfield balance 0.64; needs top-up).
 done — CCP-179 v2 (Dec 2, scheduled run): live, ready sent, 1.75 credits.
-in progress — CCP-183 revision (2026-12-02 17:15 CT, scheduled run)
+done — CCP-183 v2 (Dec 2, scheduled run): live, ready sent, 0 credits.
