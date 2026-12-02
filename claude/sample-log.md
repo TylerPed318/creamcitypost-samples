@@ -117,6 +117,7 @@ CCP-055 v3 chat visual revision ready 1a1cde2b6d8f43bf; CCP-060 v2 chat visual r
 CCP-055 chat slider revision handled; v2 ready 1a1cdd3cd48a120c, confirmed SENT.
 CCP-055 creative brief 1a1cc38c89d60fe2 handled; v1 ready sent 1a1cdc8921a22a82 (Nov 11).
 CCP-054 creative brief 1a1cc293ef95a96f handled; v1 ready sent 1a1cdba7719f6498 (Nov 11).
+CCP-034 v2 revision 1a239029752b4852 handled; v3 ready 1a2390ca718223e5 SENT (Dec 2).
 CCP-034 v1 revision 1a1d07f980712d19 handled; v2 ready sent 1a1d0964f1d07a5b (Nov 12).
 CCP-033 v1 revision 1a1d07fcdd007384 handled; v2 ready sent 1a1d0963cbf623df (Nov 12).
 CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision (→v2) and v2 approval; CCP-021 v1 revision (→v2); CCP-112 v2 approval; CCP-012 v1 approval; CCP-011 v1 revision (→v2); CCP-114 v1 revision (→v2); CCP-011 v2 and CCP-114 v2 approvals (Nov 11); CCP-015 v1 and CCP-016 v1 approvals (Nov 11); CCP-023 v1 revision (→v2); CCP-024 v1 revision (→v2).
@@ -148,7 +149,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-030 | Luna Beauty Salon | Salon/barbershop, Milwaukee | brief | v1 | luna-beauty-salon/ | v1 emailed Nov 11, ~6:50 PM. 0 credits. Facebook/Google-only lead. |
 | CCP-032 | Fernandez Auto Service | Auto repair, Waukesha | brief | v1 | fernandez-auto-service/ | v1 emailed Nov 11, ~7:05 PM. 0 credits. Photo-free; Facebook/Google-only lead. |
 | CCP-033 | Macias Auto Repair | Auto repair + body, Waukesha | brief | v2 | macias-auto-repair/ | v2 emailed Nov 12, ~10:45 AM (typographic hero). 0 credits. Facebook/Google-only lead. |
-| CCP-034 | Cantrall Carpet Cleaners | Carpet cleaning, Waukesha | brief | v2 | cantrall-carpet-cleaners/ | v2 emailed Nov 12, ~10:45 AM (no review themes; small photo). 0 credits. Facebook/Google-only lead; typographic. |
+| CCP-034 | Cantrall Carpet Cleaners | Carpet cleaning, Waukesha | brief | v3 | cantrall-carpet-cleaners/ | v3 live 6586088 (CSS clean-line hero); ready 1a2390ca718223e5 SENT Dec 2; 0 credits. Facebook/Google-only lead; typographic. |
 | CCP-040 | Filut Electric | Electrician, Oconomowoc | brief | v1 | filut-electric/ | v1 emailed Nov 11, ~8:10 PM. 0 credits. Facebook/Google-only lead. |
 | CCP-049 | Lake Time Services | Marine upholstery + mobile boat service, Pewaukee | brief | v1 | lake-time-services/ | v1 emailed Nov 11, ~8:45 PM. 0 credits. |
 | CCP-051 | Gary's Auto Repair | Auto repair (imports + all makes), Delafield | brief | v1 | garys-auto-repair/ | v1 emailed Nov 11, ~9:00 PM. 0 credits. |
@@ -273,7 +274,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 - **CCP-114 P's Junk:** owner Vanessa; 6001 W Capitol Dr, Milwaukee; 414-240-4332; contact@psjunkremovalwi.com; use only real job photos (IMG_2927, IMG_2894, IMG_2832, BE11FC62, 42B1A82A). No named review quotes; no exact review count; "5.0 on Google" only.
 
 done — CCP-187 v1 (Dec 2 scheduled run), 0 credits; ready confirmed SENT; no delivery work open.
-in progress — CCP-034 revision (2026-12-02 17:15 CT, scheduled run)
+done — CCP-034 v3 (Dec 2, scheduled run): live, ready sent, 0 credits.
 done — CCP-085 v2 (Dec 2, scheduled run): live, ready sent, 0 credits (Higgsfield balance 0.64; needs top-up).
 in progress — CCP-179 revision (2026-12-02 17:15 CT, scheduled run)
 in progress — CCP-183 revision (2026-12-02 17:15 CT, scheduled run)
