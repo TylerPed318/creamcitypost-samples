@@ -10,13 +10,23 @@ Read [sample-design-guidelines.md](sample-design-guidelines.md) fully before eve
 
 ## 1. Efficiency rules (Tyler, Nov 11)
 
-1. **New session every 3–4 samples.** At the end of each session, add a one-line handoff to the "Session handoff" section of `claude/sample-log.md`: last ID finished, next ID up, anything open. Start the next session by reading this playbook, then only that handoff and the sample-log table.
+1. **New session every 3–4 samples.** At the end of each session, add a one-line handoff to the "Session handoff" section of `claude/sample-log.md`: last ID finished, next ID up, anything open. Start the next session by reading this playbook, then only that handoff and the sample-log table. **Keep the log short (Dec 2):** only the newest 3 handoff lines stay in `sample-log.md`; move older ones to `sample-log-archive.md` in the same commit. Write handoffs in one or two plain sentences, with no SHA256 hashes or QA narration. Every run reads the log, so its length is paid on every run.
 2. **Read the required rule pair.** Read this playbook and `sample-design-guidelines.md`. Open `revision-lessons.md` only for the full photo-host URL tricks or the revision history. Open `sample-log.md` for the status table, per-company notes and the handoff line.
 3. ~~Shared template~~ **Not adopted. Every sample is unique to its client:** its own layout, type, colors (from their logo) and interactive element. Never reuse another sample's page as a base.
 4. **Let the brief do the research.** Read the creative brief. On the prospect's site, fetch only the homepage plus About/History (needed to check claims and find trust lines) and the gallery page if you need photos. Don't crawl the rest of the site.
 5. **One round of screenshots.** Run one live-URL check at 1440 and 390 in the Higgsfield sandbox. Re-shoot only the part you fixed if something fails. Inspect photos at full size once, when you choose them, not again after publishing.
 6. **Use Higgsfield where it adds value, but keep it to a few credits.** It's worth using: sharpen the main/hero photo when it fails the sharpness math, or clean up a key photo. Budget is **up to ~4 credits per sample**, spent on the 1–2 photos that matter most. A revision email may approve more.
-7. **Model:** use **Sonnet** for routine v1 builds (Tyler picks it when he starts the session) and **Opus** for revisions and tricky builds. If a revision email names a "Recommended model," that wins.
+7. **Model plan (Tyler, Dec 2, 2026). Never use Fable.** Fable 5.2 costs twice as much as Opus 5.5 and four times as much as Sonnet 5.5, and the samples don't need it. Every scheduled task must have its model **set explicitly**; a blank model falls back to the account default, which is how Fable can slip in.
+
+   | Step | Model | Why |
+   |---|---|---|
+   | Scheduled run: Gmail check, queue check, "anything to do?" | **Sonnet 5.5** (task model) | Routine; empty runs should end within a few tool calls |
+   | Reading the prospect's homepage/About/History and pulling facts, hours, photo URLs | **Haiku 5.5** helper (Agent tool with `model: "haiku"`) | Plain extraction; it returns a short fact list with source URLs, not the page text |
+   | New v1 build (design, copy, interactive, publish, email) | **Sonnet 5.5** | Good design and code at half Opus's price |
+   | Revisions, before/after sliders, upscales with lettering, collage crops, fact conflicts between pages | **Opus 5.5** | Where past revisions came from; worth the extra judgment |
+   | A revision email that names a "Recommended model" | That model, unless it's Fable (then Opus 5.5) | |
+
+   Sonnet's risk is plainer designs and missed fact rules. Cover it with section 9 ("Top revision causes") and the pre-send checklist: a Sonnet build must pass both before emailing. If the same v1 issue comes back in two revisions, add it to section 9.
 
 ---
 
@@ -76,4 +86,17 @@ Header with real logo + tap-to-call → hero (headline + one framed real photo) 
 - [ ] Real logo + favicon; page < 1 MB
 - [ ] Higgsfield ≤ ~4 credits (or as approved)
 - [ ] One live check at 1440/390: no overflow, page and images return 200
+- [ ] Section 9 checked item by item
 - [ ] Sample ready email sent; sample-log table updated; handoff line written if the session is ending
+
+## 9. Top revision causes (check these before every Sample ready email)
+
+Taken from `revision-lessons.md` (Nov 11–25). These caused most revision requests. Read the full lessons file only when one of them needs detail.
+
+1. **Soft photos.** The most common cause (CCP-008, 009, 010, 024, 033, 034, 068, 069, 162). Use the site's largest original file, and do the 1.5× desktop and 3× phone (390px) math on every lead photo. A wide hero cropped on phones depends on its *height*.
+2. **Claims not on their own site.** "24/7" from one line (009), old coupon prices (020), a predecessor's patent (021), Google review counts or named Google quotes (074, 078), team size or towns guessed (084, 090), pests or towns in interactive data that their site doesn't list (167, 169). Check every number and list against homepage + About/History, including the data inside interactives.
+3. **Design too plain or too close to their current site.** Following the facts isn't enough (055, 060). Execute the brief's strongest visual idea at a confident scale, with one motif specific to this business, and never their own hero layout.
+4. **Too long.** Keep the 5-block teaser (021).
+5. **Wrong things in photos.** Another company's truck (007), Shutterstock watermarks (178), garbled lettering after an upscale (018), collage frame edges (008). Look at every photo at full size, corners and lettering included.
+6. **Logo and brand.** Redrawn wordmarks (009), heavy logo files, missing favicon (007). Use their real logo and colors.
+7. **Before/after.** A slider only with a real matching pair; disclose different camera angles; never invent a pair.
