@@ -22,6 +22,7 @@ Ignore the void early "Sample ready" emails that used wrong IDs (CCP-011 A Pest 
 CCP-186 brief1a2142541c38833d handled; v1 ready 1a238fe307be741b confirmed SENT (Dec 2, recovery).
 CCP-185 brief1a212d19202704fb handled; v1 ready1a215294a9080105 confirmed SENT.
 CCP-183 brief1a212d1704c646a5 handled; v1 ready1a214cd9edaf1b50 confirmed SENT.
+CCP-179 v1 revision 1a23902bd3d117a7 handled; v2 ready 1a2390d06bda1a77 SENT (Dec 2).
 CCP-179 brief1a212d14b7df318a handled; v1 ready1a214655010bd3be confirmed SENT.
 CCP-178 brief1a212d0fe57f3867 handled; v1 ready1a21464d34c069af confirmed SENT.
 CCP-176 brief1a20ef66ea287be1 handled; v1 ready1a20f994f1308d5f confirmed SENT.
@@ -218,7 +219,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-174 | Air Solutions Heating & Cooling | HVAC, Milwaukee | brief | v1 | air-solutions-heating-cooling/ | Live9f52c78; ready1a20f660c20e2a93 SENT; 0credits. |
 | CCP-176 | Tallboy Home Improvement | Handyman, Cedarburg | brief | v1 | tallboy-home-improvement/ | Live3ce657d; ready1a20f994f1308d5f SENT; 0credits. |
 | CCP-178 | Concrete by Will | Concrete, SE Wisconsin | brief + master CSV | v1 | concrete-by-will/ | Live1b34d21; ready1a21464d34c069af SENT; 0credits;photo-free. |
-| CCP-179 | DRM Electrical LLC | Electrical, West Allis | brief + master CSV | v1 | drm-electrical/ | Livebc40760; ready1a214655010bd3be SENT; 0credits. |
+| CCP-179 | DRM Electrical LLC | Electrical, West Allis | brief + master CSV | v2 | drm-electrical/ | v2 live 6ef012a (AI illustrative hero labeled, SVG service art); ready 1a2390d06bda1a77 SENT Dec 2; 1.75 credits. |
 | CCP-183 | Roa Tree Services LLC | Tree care, Hartland/Waukesha | brief + master CSV | v1 | roa-tree-services/ | Live7e8951d; ready1a214cd9edaf1b50 SENT;0credits. |
 | CCP-185 | Dr Bug Pest Control | Pest control, Oconomowoc | brief + master CSV | v1 | dr-bug-pest-control/ | Live23cf488; ready1a215294a9080105 SENT;0credits. |
 | CCP-186 | KB's Mow and Snow LLC | Lawn/snow, Menomonee Falls | brief + master CSV | v1 | kbs-mow-and-snow/ | Live af9c73a; ready 1a238fe307be741b SENT Dec 2;0credits. |
@@ -276,5 +277,5 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 done — CCP-187 v1 (Dec 2 scheduled run), 0 credits; ready confirmed SENT; no delivery work open.
 done — CCP-034 v3 (Dec 2, scheduled run): live, ready sent, 0 credits.
 done — CCP-085 v2 (Dec 2, scheduled run): live, ready sent, 0 credits (Higgsfield balance 0.64; needs top-up).
-in progress — CCP-179 revision (2026-12-02 17:15 CT, scheduled run)
+done — CCP-179 v2 (Dec 2, scheduled run): live, ready sent, 1.75 credits.
 in progress — CCP-183 revision (2026-12-02 17:15 CT, scheduled run)
