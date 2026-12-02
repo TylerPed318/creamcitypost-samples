@@ -268,3 +268,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 - **CCP-114 P's Junk:** owner Vanessa; 6001 W Capitol Dr, Milwaukee; 414-240-4332; contact@psjunkremovalwi.com; use only real job photos (IMG_2927, IMG_2894, IMG_2832, BE11FC62, 42B1A82A). No named review quotes; no exact review count; "5.0 on Google" only.
 
 in progress — CCP-187 (2026-12-02 17:05 -06:00 America/Chicago, scheduled run)
+in progress — CCP-034 revision (2026-12-02 17:15 CT, scheduled run)
+in progress — CCP-085 revision (2026-12-02 17:15 CT, scheduled run)
+in progress — CCP-179 revision (2026-12-02 17:15 CT, scheduled run)
+in progress — CCP-183 revision (2026-12-02 17:15 CT, scheduled run)
