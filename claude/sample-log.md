@@ -287,3 +287,5 @@ released — CCP-189 (Dec 3, 2026 scheduled run): simultaneous second claim/buil
 done — CCP-189 v1 (Dec 3 scheduled run; 0 credits; ready1a23c77012e6837a SENT; logo/gallery limitations disclosed)
 
 | CCP-189 | G J Kohler Trees and More | Tree care, Hartland | brief 1a214259aaa9469d | v1 | gj-kohler-trees-and-more/ | v1 live 0e148f0; ready1a23c77012e6837a SENT Dec 3; 0 credits; logo/gallery unavailable, disclosed. |
+
+in progress — CCP-190 (2026-12-03 10:01:51 America/Chicago, scheduled run)
