@@ -10,14 +10,16 @@
 
 
 
-- Dec 3 scheduled run: reviewed four new v2 revisions (189/190/192/193); all remain open for hero-photo instruction conflicts, status notices sent. Last finished 193 v1; next unbuilt brief 194; 186 unchanged; 0 credits, Claude models unavailable.
+
 
 - Dec 3 scheduled run: finished CCP-194 v1, 0 credits; next verified brief CCP-195, then 196–199 and 200/204/207/209. Existing five photo conflicts unchanged; Claude models unavailable, supported Higgsfield Playwright used; About facts follow verified brief.
 
 - Dec 3 scheduled run: finished CCP-195 v1, photo-free, original ICSC mark, 0 credits; next CCP-196 then 197–199 and 200/204/207/209. Five prior photo conflicts unchanged; Claude models unavailable, supported Higgsfield Playwright used; missing photos/rating disclosed.
 
+- Dec 3 scheduled run: finished CCP-196 v1, original brand and real-photo slider, 0 credits; next CCP-197 then 198–199 and 200/204/207/209. Five photo conflicts unchanged; Claude models unavailable, installed Higgsfield Playwright used.
+
 ## Open items
-in progress — CCP-196 (2026-12-03 17:07 -06:00, scheduled run)
+done — CCP-196 v1 (Dec 3 scheduled run; 0 credits; ready1a23e2e2c1dadd97 confirmed SENT to Tyler only; no delivery work open)
 done — CCP-194 v1 (Dec 3 scheduled run; 0 credits; ready1a23d96a612aebef confirmed SENT; no delivery work open)
 blocked — CCP-189 v2 revision remains open; generated-hero request conflicts with scheduled real-company-photo-only rule; status 1a23d4a0b8c27a15 confirmed SENT to Tyler only Dec 3; v1 unchanged, 0 credits.
 blocked — CCP-190 v2 revision remains open; generated-hero request conflicts with scheduled real-company-photo-only rule; status 1a23d4a166ad03e5 confirmed SENT to Tyler only Dec 3; v1 unchanged, 0 credits.
@@ -27,6 +29,7 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-196 brief1a2194720b1d3d1a handled; v1 ready1a23e2e2c1dadd97 confirmed SENT Dec 3 to Tyler only; original logo, real comparison, 0 credits.
 CCP-195 brief1a217fd72df2fd93 handled; v1 ready1a23deb8b24c0ad0 confirmed SENT Dec 3 to Tyler only; photo-free, original ICSC mark, 0 credits.
 CCP-194 brief1a217faab54bf45c handled; v1 ready1a23d96a612aebef confirmed SENT Dec 3 to Tyler only; original logo/DIN, 0 credits.
 CCP-193 brief1a217f70b6ae7937 handled; v1 ready1a23d175d118f379 confirmed SENT Dec 3 to Tyler only; 0 credits.
@@ -145,6 +148,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 
 | ID | Business | Trade / City | Source lead | Latest | Folder | Status |
 |---|---|---|---|---|---|---|
+| CCP-196 | Able Carpet Cleaners | Carpet, Pewaukee | brief | v1 | able-carpet-cleaners/ | Ready emailed Dec 3; real-photo slider, 0 credits; years/rating omitted. |
 | CCP-005 | Dale's Tree Service | Tree, Hartland | 10-20 #1 | v3 | dales/ | **Approved v3.** |
 | CCP-006 | OnTime Handyman | Handyman, Sussex | 10-20 #2 | v1 | ontime-handyman/ | Awaiting review. |
 | CCP-007 | Urban Loggers LLC | Tree, Pewaukee | 10-20 #3 | v3 | urban-loggers/ | **Approved v3.** |
