@@ -7,16 +7,18 @@
 **Keep this file short (Tyler, Dec 2).** Every run reads it, so long history makes every run, even an empty one, cost more. Keep only the newest 3 handoff lines under "Session handoff". When you add a 4th, move the oldest to the bottom of `claude/sample-log-archive.md` in the same commit. Keep handoff lines to one or two short sentences: no SHA256 hashes, no full QA narration. Never read the archive unless you are tracing an old problem.
 
 ## Session handoff (newest 3 only, newest at the bottom)
-- Dec 3 scheduled run: finished CCP-190 v1, 0 credits; next verified brief CCP-192, then 193–199. Photo-free with original brand illustration and Trebuchet MS/Arial preserved; CCP-186 image conflict remains open; Claude model selection unavailable, supported Higgsfield Playwright used.
+
 - Dec 3 scheduled run: finished CCP-192 v1, 0 credits; next CCP-193, then 194–199. Photo-free, original logo/Fira Sans preserved; CCP-186 image conflict remains open; Claude selection unavailable, supported Higgsfield Playwright used.
 
 - Dec 3 scheduled run: finished CCP-193 v1, 0 credits; next verified brief CCP-194, then 195–199. CCP-186 image conflict remains open; Claude models unavailable, global Playwright in Higgsfield used; years conflict omitted.
 
+- Dec 3 scheduled run: reviewed four new v2 revisions (189/190/192/193); all remain open for hero-photo instruction conflicts, status notices sent. Last finished 193 v1; next unbuilt brief 194; 186 unchanged; 0 credits, Claude models unavailable.
+
 ## Open items
-in progress — CCP-189 (2026-12-03 13:02 -06:00 America/Chicago, scheduled run; revision blocker review)
-in progress — CCP-190 (2026-12-03 13:02 -06:00 America/Chicago, scheduled run; revision blocker review)
-in progress — CCP-192 (2026-12-03 13:02 -06:00 America/Chicago, scheduled run; revision blocker review)
-in progress — CCP-193 (2026-12-03 13:02 -06:00 America/Chicago, scheduled run; revision blocker review)
+blocked — CCP-189 v2 revision remains open; generated-hero request conflicts with scheduled real-company-photo-only rule; status 1a23d4a0b8c27a15 confirmed SENT to Tyler only Dec 3; v1 unchanged, 0 credits.
+blocked — CCP-190 v2 revision remains open; generated-hero request conflicts with scheduled real-company-photo-only rule; status 1a23d4a166ad03e5 confirmed SENT to Tyler only Dec 3; v1 unchanged, 0 credits.
+blocked — CCP-192 v2 revision remains open; generated-hero request conflicts with scheduled real-company-photo-only rule; status 1a23d4a20172dcdc confirmed SENT to Tyler only Dec 3; v1 unchanged, 0 credits.
+blocked — CCP-193 v2 revision remains open; generated-hero request conflicts with scheduled real-company-photo-only rule; status 1a23d4a31aef364f confirmed SENT to Tyler only Dec 3; v1 unchanged, 0 credits.
 done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confirmed SENT; years omitted)
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
