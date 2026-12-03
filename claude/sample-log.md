@@ -7,17 +7,15 @@
 **Keep this file short (Tyler, Dec 2).** Every run reads it, so long history makes every run, even an empty one, cost more. Keep only the newest 3 handoff lines under "Session handoff". When you add a 4th, move the oldest to the bottom of `claude/sample-log-archive.md` in the same commit. Keep handoff lines to one or two short sentences: no SHA256 hashes, no full QA narration. Never read the archive unless you are tracing an old problem.
 
 ## Session handoff (newest 3 only, newest at the bottom)
-- Dec 2 scheduled run: finished CCP-187 v1, 0 credits; next unbuilt CCP-189, then 190 and 192–199. Other session owns revisions 034/085/179/183; used existing text identity and section navigation because the source has only a Divi logo and no useful business subpages; Claude selection unavailable, supported Higgsfield Playwright used.
-- Dec 2 17:30 CT scheduled run — revisions CCP-034 v3, 085 v2, 179 v2 (1.75 credits), 183 v2 done and Sample ready sent. Higgsfield balance ~0.6 credits, needs a top-up. Next up: CCP-189, 190, then 192–199 (187 done by another session).
-
 - Dec 3 scheduled run: finished CCP-189 v1, 0 credits; next CCP-190, then 192–199. CCP-186 v2 awaits resolution of generated-hero versus real-photo-only instructions; original logo/gallery unavailable for 189 and disclosed; Claude model selection unavailable, supported Higgsfield Playwright used.
-
 - Dec 3 scheduled run: finished CCP-190 v1, 0 credits; next verified brief CCP-192, then 193–199. Photo-free with original brand illustration and Trebuchet MS/Arial preserved; CCP-186 image conflict remains open; Claude model selection unavailable, supported Higgsfield Playwright used.
+- Dec 3 scheduled run: finished CCP-192 v1, 0 credits; next CCP-193, then 194–199. Photo-free, original logo/Fira Sans preserved; CCP-186 image conflict remains open; Claude selection unavailable, supported Higgsfield Playwright used.
 
 ## Open items
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-192 brief1a217f604ff928af handled; v1 ready1a23ce632c05945e confirmed SENT Dec 3 to Tyler only; photo-free, original logo, 0 credits.
 CCP-190 brief1a21425beefee9ae handled; v1 ready1a23ca930909a388 confirmed SENT Dec 3 to Tyler only. Photo-free, original artwork retained, no generated imagery; 0 credits.
 CCP-189 brief1a214259aaa9469d handled; v1 ready1a23c77012e6837a confirmed SENT Dec 3 to Tyler only. Original logo/gallery unavailable; text identity and original truck photo used, disclosed in ready email.
 CCP-187 brief1a21425797bd08e2 handled; v1 ready1a239077ffd841a9 confirmed SENT Dec 2, Tyler only per scheduler.
@@ -295,4 +293,6 @@ done — CCP-190 v1 (Dec 3 scheduled run; 0 credits; ready1a23ca930909a388 confi
 
 | CCP-190 | Aarons Lawn Care | Lawn care, Waukesha | brief + master CSV | v1 | aarons-lawn-care/ | v1 live 9388be8; ready1a23ca930909a388 SENT Dec 3; 0 credits; photo-free. |
 
-in progress — CCP-192 (2026-12-03 11:15 CT, scheduled run)
+done — CCP-192 v1 (Dec 3 scheduled run; 0 credits; ready1a23ce632c05945e SENT; photo-free, owner email confirmation open)
+
+| CCP-192 | Peace of Mind Cleaning & Concierge Service | Cleaning, Germantown | brief 1a217f604ff928af + master CSV | v1 | peace-of-mind-cleaning/ | Live 841130a; ready1a23ce632c05945e SENT Dec 3; 0 credits; photo-free, original logo. |
