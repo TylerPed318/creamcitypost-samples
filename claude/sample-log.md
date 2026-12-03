@@ -17,6 +17,7 @@
 - Dec 3 scheduled run: finished CCP-195 v1, photo-free, original ICSC mark, 0 credits; next CCP-196 then 197–199 and 200/204/207/209. Five prior photo conflicts unchanged; Claude models unavailable, supported Higgsfield Playwright used; missing photos/rating disclosed.
 
 ## Open items
+in progress — CCP-196 (2026-12-03 17:07 -06:00, scheduled run)
 done — CCP-194 v1 (Dec 3 scheduled run; 0 credits; ready1a23d96a612aebef confirmed SENT; no delivery work open)
 blocked — CCP-189 v2 revision remains open; generated-hero request conflicts with scheduled real-company-photo-only rule; status 1a23d4a0b8c27a15 confirmed SENT to Tyler only Dec 3; v1 unchanged, 0 credits.
 blocked — CCP-190 v2 revision remains open; generated-hero request conflicts with scheduled real-company-photo-only rule; status 1a23d4a166ad03e5 confirmed SENT to Tyler only Dec 3; v1 unchanged, 0 credits.
