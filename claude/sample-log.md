@@ -8,14 +8,14 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 3 scheduled run: finished CCP-192 v1, 0 credits; next CCP-193, then 194–199. Photo-free, original logo/Fira Sans preserved; CCP-186 image conflict remains open; Claude selection unavailable, supported Higgsfield Playwright used.
-
 - Dec 3 scheduled run: finished CCP-193 v1, 0 credits; next verified brief CCP-194, then 195–199. CCP-186 image conflict remains open; Claude models unavailable, global Playwright in Higgsfield used; years conflict omitted.
 
 - Dec 3 scheduled run: reviewed four new v2 revisions (189/190/192/193); all remain open for hero-photo instruction conflicts, status notices sent. Last finished 193 v1; next unbuilt brief 194; 186 unchanged; 0 credits, Claude models unavailable.
 
+- Dec 3 scheduled run: finished CCP-194 v1, 0 credits; next verified brief CCP-195, then 196–199 and 200/204/207/209. Existing five photo conflicts unchanged; Claude models unavailable, supported Higgsfield Playwright used; About facts follow verified brief.
+
 ## Open items
-in progress — CCP-194 (2026-12-03 14:19 -06:00 America/Chicago, scheduled run)
+done — CCP-194 v1 (Dec 3 scheduled run; 0 credits; ready1a23d96a612aebef confirmed SENT; no delivery work open)
 blocked — CCP-189 v2 revision remains open; generated-hero request conflicts with scheduled real-company-photo-only rule; status 1a23d4a0b8c27a15 confirmed SENT to Tyler only Dec 3; v1 unchanged, 0 credits.
 blocked — CCP-190 v2 revision remains open; generated-hero request conflicts with scheduled real-company-photo-only rule; status 1a23d4a166ad03e5 confirmed SENT to Tyler only Dec 3; v1 unchanged, 0 credits.
 blocked — CCP-192 v2 revision remains open; generated-hero request conflicts with scheduled real-company-photo-only rule; status 1a23d4a20172dcdc confirmed SENT to Tyler only Dec 3; v1 unchanged, 0 credits.
@@ -24,6 +24,7 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-194 brief1a217faab54bf45c handled; v1 ready1a23d96a612aebef confirmed SENT Dec 3 to Tyler only; original logo/DIN, 0 credits.
 CCP-193 brief1a217f70b6ae7937 handled; v1 ready1a23d175d118f379 confirmed SENT Dec 3 to Tyler only; 0 credits.
 CCP-192 brief1a217f604ff928af handled; v1 ready1a23ce632c05945e confirmed SENT Dec 3 to Tyler only; photo-free, original logo, 0 credits.
 CCP-190 brief1a21425beefee9ae handled; v1 ready1a23ca930909a388 confirmed SENT Dec 3 to Tyler only. Photo-free, original artwork retained, no generated imagery; 0 credits.
@@ -308,3 +309,5 @@ done — CCP-192 v1 (Dec 3 scheduled run; 0 credits; ready1a23ce632c05945e SENT;
 | CCP-192 | Peace of Mind Cleaning & Concierge Service | Cleaning, Germantown | brief 1a217f604ff928af + master CSV | v1 | peace-of-mind-cleaning/ | Live 841130a; ready1a23ce632c05945e SENT Dec 3; 0 credits; photo-free, original logo. |
 
 | CCP-193 | KJ Services | Painting, Muskego | brief + master CSV | v1 | kj-services/ | Live 6a8e369; ready1a23d175d118f379 SENT Dec 3; 0 credits; years conflict omitted. |
+
+| CCP-194 | 360 Degree Maintenance | Handyman, Franklin | brief + master CSV | v1 | 360-degree-maintenance/ | Live 0d077ba; ready1a23d96a612aebef SENT Dec 3; 0 credits; original logo/DIN, three real photos. |

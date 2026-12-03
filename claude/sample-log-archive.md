@@ -188,3 +188,5 @@ Old handoff and "done" lines moved out of `sample-log.md` on Dec 2, 2026 so each
 - Dec 2 17:30 CT scheduled run — revisions CCP-034 v3, 085 v2, 179 v2 (1.75 credits), 183 v2 done and Sample ready sent. Higgsfield balance ~0.6 credits, needs a top-up. Next up: CCP-189, 190, then 192–199 (187 done by another session).
 - Dec 3 scheduled run: finished CCP-189 v1, 0 credits; next CCP-190, then 192–199. CCP-186 v2 awaits resolution of generated-hero versus real-photo-only instructions; original logo/gallery unavailable for 189 and disclosed; Claude model selection unavailable, supported Higgsfield Playwright used.
 - Dec 3 scheduled run: finished CCP-190 v1, 0 credits; next verified brief CCP-192, then 193–199. Photo-free with original brand illustration and Trebuchet MS/Arial preserved; CCP-186 image conflict remains open; Claude model selection unavailable, supported Higgsfield Playwright used.
+
+- Dec 3 scheduled run: finished CCP-192 v1, 0 credits; next CCP-193, then 194–199. Photo-free, original logo/Fira Sans preserved; CCP-186 image conflict remains open; Claude selection unavailable, supported Higgsfield Playwright used.
