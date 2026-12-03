@@ -7,14 +7,16 @@
 **Keep this file short (Tyler, Dec 2).** Every run reads it, so long history makes every run, even an empty one, cost more. Keep only the newest 3 handoff lines under "Session handoff". When you add a 4th, move the oldest to the bottom of `claude/sample-log-archive.md` in the same commit. Keep handoff lines to one or two short sentences: no SHA256 hashes, no full QA narration. Never read the archive unless you are tracing an old problem.
 
 ## Session handoff (newest 3 only, newest at the bottom)
-- Dec 2 thread — CCP-186 v1 Sample ready email sent (1a238fe307be741b). Next up: CCP-187, 189, 190, then 192–199 (briefs in Gmail; no briefs seen for 188/191).
 - Dec 2 scheduled run: finished CCP-187 v1, 0 credits; next unbuilt CCP-189, then 190 and 192–199. Other session owns revisions 034/085/179/183; used existing text identity and section navigation because the source has only a Divi logo and no useful business subpages; Claude selection unavailable, supported Higgsfield Playwright used.
 - Dec 2 17:30 CT scheduled run — revisions CCP-034 v3, 085 v2, 179 v2 (1.75 credits), 183 v2 done and Sample ready sent. Higgsfield balance ~0.6 credits, needs a top-up. Next up: CCP-189, 190, then 192–199 (187 done by another session).
 
+- Dec 3 scheduled run: finished CCP-189 v1, 0 credits; next CCP-190, then 192–199. CCP-186 v2 awaits resolution of generated-hero versus real-photo-only instructions; original logo/gallery unavailable for 189 and disclosed; Claude model selection unavailable, supported Higgsfield Playwright used.
+
 ## Open items
-- None.
+- CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-189 brief1a214259aaa9469d handled; v1 ready1a23c77012e6837a confirmed SENT Dec 3 to Tyler only. Original logo/gallery unavailable; text identity and original truck photo used, disclosed in ready email.
 CCP-187 brief1a21425797bd08e2 handled; v1 ready1a239077ffd841a9 confirmed SENT Dec 2, Tyler only per scheduler.
 Nov 12 10:30 AM CT phone approvals logged: CCP-022 v1, 023 v2, 024 v2, 030 v1, 032 v1, 040 v1, 049 v1, 051 v1, 052 v1, 054 v1, 055 v3, 056 v1, 057 v1, 058 v1, 060 v2, 061 v1, 062 v1, 063 v1, 064 v1, 065 v1, 066 v1 (all frozen).
 Ignore the void early "Sample ready" emails that used wrong IDs (CCP-011 A Pest 2 Go, CCP-012 Hernia, CCP-013 Ingrilli, CCP-014 Sparks, CCP-015 Wood Floors Unlimited, CCP-022 Sunset Septic). The real IDs are in the table.
@@ -282,4 +284,6 @@ done — CCP-183 v2 (Dec 2, scheduled run): live, ready sent, 0 credits.
 
 released — CCP-189 (Dec 3, 2026 scheduled run): simultaneous second claim/build detected in shared checkout; other process owns QA/delivery. This run sent CCP-186 status 1a23c710191df8a1 (confirmed SENT): generated-hero revision conflicts with current real-company-photo-only run instruction; v1 unchanged, 0 credits. Last finished remains CCP-183 v2; next unclaimed brief CCP-190. Claude model selection unavailable.
 
-in progress — CCP-189 (2026-12-03 09:06 America/Chicago, scheduled run)
+done — CCP-189 v1 (Dec 3 scheduled run; 0 credits; ready1a23c77012e6837a SENT; logo/gallery limitations disclosed)
+
+| CCP-189 | G J Kohler Trees and More | Tree care, Hartland | brief 1a214259aaa9469d | v1 | gj-kohler-trees-and-more/ | v1 live 0e148f0; ready1a23c77012e6837a SENT Dec 3; 0 credits; logo/gallery unavailable, disclosed. |
