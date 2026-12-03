@@ -12,6 +12,7 @@
 - Dec 3 scheduled run: finished CCP-192 v1, 0 credits; next CCP-193, then 194–199. Photo-free, original logo/Fira Sans preserved; CCP-186 image conflict remains open; Claude selection unavailable, supported Higgsfield Playwright used.
 
 ## Open items
+- in progress — CCP-193 (2026-12-03 12:03:04 America/Chicago, scheduled run)
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
