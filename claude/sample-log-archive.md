@@ -190,3 +190,4 @@ Old handoff and "done" lines moved out of `sample-log.md` on Dec 2, 2026 so each
 - Dec 3 scheduled run: finished CCP-190 v1, 0 credits; next verified brief CCP-192, then 193–199. Photo-free with original brand illustration and Trebuchet MS/Arial preserved; CCP-186 image conflict remains open; Claude model selection unavailable, supported Higgsfield Playwright used.
 
 - Dec 3 scheduled run: finished CCP-192 v1, 0 credits; next CCP-193, then 194–199. Photo-free, original logo/Fira Sans preserved; CCP-186 image conflict remains open; Claude selection unavailable, supported Higgsfield Playwright used.
+- Dec 3 scheduled run: finished CCP-193 v1, 0 credits; next verified brief CCP-194, then 195–199. CCP-186 image conflict remains open; Claude models unavailable, global Playwright in Higgsfield used; years conflict omitted.
