@@ -279,3 +279,5 @@ done — CCP-034 v3 (Dec 2, scheduled run): live, ready sent, 0 credits.
 done — CCP-085 v2 (Dec 2, scheduled run): live, ready sent, 0 credits (Higgsfield balance 0.64; needs top-up).
 done — CCP-179 v2 (Dec 2, scheduled run): live, ready sent, 1.75 credits.
 done — CCP-183 v2 (Dec 2, scheduled run): live, ready sent, 0 credits.
+
+in progress — CCP-189 (Dec 3, 2026 09:06 America/Chicago, scheduled run)
