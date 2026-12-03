@@ -12,10 +12,13 @@
 
 - Dec 3 scheduled run: finished CCP-189 v1, 0 credits; next CCP-190, then 192–199. CCP-186 v2 awaits resolution of generated-hero versus real-photo-only instructions; original logo/gallery unavailable for 189 and disclosed; Claude model selection unavailable, supported Higgsfield Playwright used.
 
+- Dec 3 scheduled run: finished CCP-190 v1, 0 credits; next verified brief CCP-192, then 193–199. Photo-free with original brand illustration and Trebuchet MS/Arial preserved; CCP-186 image conflict remains open; Claude model selection unavailable, supported Higgsfield Playwright used.
+
 ## Open items
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-190 brief1a21425beefee9ae handled; v1 ready1a23ca930909a388 confirmed SENT Dec 3 to Tyler only. Photo-free, original artwork retained, no generated imagery; 0 credits.
 CCP-189 brief1a214259aaa9469d handled; v1 ready1a23c77012e6837a confirmed SENT Dec 3 to Tyler only. Original logo/gallery unavailable; text identity and original truck photo used, disclosed in ready email.
 CCP-187 brief1a21425797bd08e2 handled; v1 ready1a239077ffd841a9 confirmed SENT Dec 2, Tyler only per scheduler.
 Nov 12 10:30 AM CT phone approvals logged: CCP-022 v1, 023 v2, 024 v2, 030 v1, 032 v1, 040 v1, 049 v1, 051 v1, 052 v1, 054 v1, 055 v3, 056 v1, 057 v1, 058 v1, 060 v2, 061 v1, 062 v1, 063 v1, 064 v1, 065 v1, 066 v1 (all frozen).
@@ -288,4 +291,6 @@ done — CCP-189 v1 (Dec 3 scheduled run; 0 credits; ready1a23c77012e6837a SENT;
 
 | CCP-189 | G J Kohler Trees and More | Tree care, Hartland | brief 1a214259aaa9469d | v1 | gj-kohler-trees-and-more/ | v1 live 0e148f0; ready1a23c77012e6837a SENT Dec 3; 0 credits; logo/gallery unavailable, disclosed. |
 
-in progress — CCP-190 (2026-12-03 10:01:51 America/Chicago, scheduled run)
+done — CCP-190 v1 (Dec 3 scheduled run; 0 credits; ready1a23ca930909a388 confirmed SENT; original illustration retained, photo-free)
+
+| CCP-190 | Aarons Lawn Care | Lawn care, Waukesha | brief + master CSV | v1 | aarons-lawn-care/ | v1 live 9388be8; ready1a23ca930909a388 SENT Dec 3; 0 credits; photo-free. |
