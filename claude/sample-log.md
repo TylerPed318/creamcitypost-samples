@@ -311,3 +311,4 @@ done — CCP-192 v1 (Dec 3 scheduled run; 0 credits; ready1a23ce632c05945e SENT;
 | CCP-193 | KJ Services | Painting, Muskego | brief + master CSV | v1 | kj-services/ | Live 6a8e369; ready1a23d175d118f379 SENT Dec 3; 0 credits; years conflict omitted. |
 
 | CCP-194 | 360 Degree Maintenance | Handyman, Franklin | brief + master CSV | v1 | 360-degree-maintenance/ | Live 0d077ba; ready1a23d96a612aebef SENT Dec 3; 0 credits; original logo/DIN, three real photos. |
+`nin progress — CCP-195 (2026-12-03 15:55 -06:00, scheduled run)
