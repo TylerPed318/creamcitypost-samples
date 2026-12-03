@@ -13,6 +13,10 @@
 - Dec 3 scheduled run: finished CCP-193 v1, 0 credits; next verified brief CCP-194, then 195–199. CCP-186 image conflict remains open; Claude models unavailable, global Playwright in Higgsfield used; years conflict omitted.
 
 ## Open items
+in progress — CCP-189 (2026-12-03 13:02 -06:00 America/Chicago, scheduled run; revision blocker review)
+in progress — CCP-190 (2026-12-03 13:02 -06:00 America/Chicago, scheduled run; revision blocker review)
+in progress — CCP-192 (2026-12-03 13:02 -06:00 America/Chicago, scheduled run; revision blocker review)
+in progress — CCP-193 (2026-12-03 13:02 -06:00 America/Chicago, scheduled run; revision blocker review)
 done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confirmed SENT; years omitted)
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
