@@ -294,3 +294,5 @@ done — CCP-189 v1 (Dec 3 scheduled run; 0 credits; ready1a23c77012e6837a SENT;
 done — CCP-190 v1 (Dec 3 scheduled run; 0 credits; ready1a23ca930909a388 confirmed SENT; original illustration retained, photo-free)
 
 | CCP-190 | Aarons Lawn Care | Lawn care, Waukesha | brief + master CSV | v1 | aarons-lawn-care/ | v1 live 9388be8; ready1a23ca930909a388 SENT Dec 3; 0 credits; photo-free. |
+
+in progress — CCP-192 (2026-12-03 11:15 CT, scheduled run)
