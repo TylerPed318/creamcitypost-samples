@@ -280,6 +280,6 @@ done — CCP-085 v2 (Dec 2, scheduled run): live, ready sent, 0 credits (Higgsfi
 done — CCP-179 v2 (Dec 2, scheduled run): live, ready sent, 1.75 credits.
 done — CCP-183 v2 (Dec 2, scheduled run): live, ready sent, 0 credits.
 
-in progress — CCP-189 (Dec 3, 2026 09:06 America/Chicago, scheduled run)
+released — CCP-189 (Dec 3, 2026 scheduled run): simultaneous second claim/build detected in shared checkout; other process owns QA/delivery. This run sent CCP-186 status 1a23c710191df8a1 (confirmed SENT): generated-hero revision conflicts with current real-company-photo-only run instruction; v1 unchanged, 0 credits. Last finished remains CCP-183 v2; next unclaimed brief CCP-190. Claude model selection unavailable.
 
 in progress — CCP-189 (2026-12-03 09:06 America/Chicago, scheduled run)
