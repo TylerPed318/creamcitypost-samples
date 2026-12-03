@@ -15,6 +15,7 @@
 - Dec 3 scheduled run: reviewed four new v2 revisions (189/190/192/193); all remain open for hero-photo instruction conflicts, status notices sent. Last finished 193 v1; next unbuilt brief 194; 186 unchanged; 0 credits, Claude models unavailable.
 
 ## Open items
+in progress — CCP-194 (2026-12-03 14:19 -06:00 America/Chicago, scheduled run)
 blocked — CCP-189 v2 revision remains open; generated-hero request conflicts with scheduled real-company-photo-only rule; status 1a23d4a0b8c27a15 confirmed SENT to Tyler only Dec 3; v1 unchanged, 0 credits.
 blocked — CCP-190 v2 revision remains open; generated-hero request conflicts with scheduled real-company-photo-only rule; status 1a23d4a166ad03e5 confirmed SENT to Tyler only Dec 3; v1 unchanged, 0 credits.
 blocked — CCP-192 v2 revision remains open; generated-hero request conflicts with scheduled real-company-photo-only rule; status 1a23d4a20172dcdc confirmed SENT to Tyler only Dec 3; v1 unchanged, 0 credits.
