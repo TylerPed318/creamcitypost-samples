@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Clear-Vu Window Cleaning/Janitorial Inc. — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230070C0'/%3E%3Crect x='12' y='12' width='18' height='18' fill='%23fff'/%3E%3Crect x='34' y='12' width='18' height='18' fill='%235DA1D2'/%3E%3Crect x='12' y='34' width='18' height='18' fill='%235DA1D2'/%3E%3Crect x='34' y='34' width='18' height='18' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#0070C0; --blue-dk:#00508a; --deep:#06233d; --light:#5DA1D2; --glass:#e8f2fa;
+  --gold:#C9A227; --gold-lt:#f3e6b8; --ink:#13202c; --muted:#4b5b69; --white:#fff;
+  --serif:'DM Serif Display',Georgia,serif; --sans:'Work Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#fff;line-height:1.55;font-size:17px;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid transparent;transition:background .15s,transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.pri{background:var(--blue);color:#fff}.btn.pri:hover{background:var(--blue-dk)}
+.btn.gold{background:var(--gold);color:var(--deep)}
+.btn.line{border-color:currentColor}
+
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:3px solid var(--blue)}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:74px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1;color:var(--blue)}
+.logo small{display:block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:3px}
+nav{display:flex;align-items:center;gap:4px}
+nav a.l{text-decoration:none;padding:12px;font-weight:500;color:var(--muted)}
+nav a.l:hover{color:var(--blue)}
+
+/* hero: building facade of panes */
+.hero{background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.hero-in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center;padding:clamp(52px,8vw,104px) 0}
+.eyebrow{display:flex;align-items:center;gap:10px;color:var(--gold-lt);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
+.eyebrow::before{content:"";width:36px;height:2px;background:var(--gold)}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.5rem,5.6vw,4.6rem);line-height:1;margin:16px 0 18px;letter-spacing:-.01em}
+h1 i{color:var(--light);font-style:italic}
+.sub{color:#cfe0ee;max-width:33em;font-size:1.08rem}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .btn.line{color:#fff}
+.facade{position:relative;aspect-ratio:4/5;max-height:520px;justify-self:center;width:100%;max-width:420px}
+.facade .frame{position:absolute;inset:0;background:#0b3557;border:10px solid #0e4370;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(6,1fr);gap:8px;padding:8px}
+.pane{position:relative;overflow:hidden;background:linear-gradient(160deg,#3d5f78,#2a4458);transition:background .5s}
+.pane::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.55) 45%,transparent 60%);transform:translateX(-120%);transition:transform .7s}
+.pane.clean{background:linear-gradient(160deg,#bfe0f6,#5DA1D2)}
+.pane.clean::after{transform:translateX(120%)}
+.ribbon{position:absolute;right:-18px;bottom:28px;background:var(--gold);color:var(--deep);padding:14px 20px;font-weight:700;box-shadow:0 10px 24px rgba(0,0,0,.35);text-align:center;line-height:1.1}
+.ribbon b{display:block;font-family:var(--serif);font-weight:400;font-size:2.2rem}
+.ribbon small{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase}
+.hint{position:absolute;left:0;right:0;bottom:-30px;text-align:center;font-size:.82rem;color:#9fbfd8}
+
+.proof{background:var(--blue);color:#fff}
+.proof ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:20px 18px;border-left:1px solid rgba(255,255,255,.25);font-weight:500}
+.proof li:first-child{border-left:0}
+.proof b{display:block;font-family:var(--serif);font-weight:400;font-size:1.6rem;line-height:1.1}
+
+/* picker */
+.who{padding:clamp(56px,8vw,100px) 0;background:linear-gradient(180deg,var(--glass),#fff)}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,3.8vw,3rem);line-height:1.05;color:var(--deep)}
+.lead{color:var(--muted);max-width:42em;margin-top:10px}
+.pick{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px;margin-top:34px}
+.tabs{display:grid;gap:8px}
+.tabs button{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;padding:0 18px;border:2px solid #cfe0ee;background:#fff;font:600 1.02rem var(--sans);color:var(--deep);text-align:left;cursor:pointer;border-radius:4px}
+.tabs button::after{content:"→";color:var(--light)}
+.tabs button[aria-selected="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.tabs button[aria-selected="true"]::after{color:#fff}
+.out{background:var(--deep);color:#fff;padding:clamp(24px,4vw,40px);border-radius:4px;position:relative;overflow:hidden;min-height:300px}
+.out::before{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border:24px solid rgba(93,161,210,.18);border-radius:50%}
+.out h3{font-family:var(--serif);font-weight:400;font-size:2rem;line-height:1.1}
+.floors{display:flex;gap:6px;margin:18px 0}
+.floors span{flex:1;height:10px;background:rgba(255,255,255,.15)}
+.floors span.on{background:var(--gold)}
+.out p{color:#d6e6f2;max-width:34em}
+.out blockquote{margin-top:18px;border-left:3px solid var(--gold);padding-left:16px;font-family:var(--serif);font-size:1.25rem;line-height:1.35}
+.out cite{display:block;font-family:var(--sans);font-style:normal;font-size:.88rem;color:var(--gold-lt);margin-top:6px}
+.out .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.out .btn.line{color:#fff}
+
+/* clients strip */
+.clients{padding:48px 0;border-top:1px solid #e3edf5;border-bottom:1px solid #e3edf5}
+.clients p{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+.clients ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:14px}
+.clients li{font-family:var(--serif);font-size:1.45rem;color:var(--blue-dk)}
+
+/* testimonials + contact */
+.talk{padding:clamp(56px,8vw,100px) 0}
+.t-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px;margin-top:30px;align-items:start}
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.q{background:var(--glass);padding:24px;border-top:4px solid var(--light)}
+.q:nth-child(2){border-top-color:var(--gold)}
+.q p{font-family:var(--serif);font-size:1.2rem;line-height:1.35;color:var(--deep)}
+.q cite{display:block;font-style:normal;margin-top:10px;font-size:.88rem;color:var(--muted);font-weight:600}
+.card{background:var(--deep);color:#fff;padding:30px;border-radius:4px}
+.status{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;font-weight:700;font-size:.85rem;background:rgba(255,255,255,.1)}
+.status i{width:10px;height:10px;border-radius:50%;background:#9aa9b5}
+.status.open i{background:#5bd68a}
+.card h3{font-family:var(--serif);font-weight:400;font-size:1.7rem;margin:14px 0 4px}
+.card dl{display:grid;gap:12px;margin:18px 0 22px}
+.card dt{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-lt);font-weight:700}
+.card dd a{font-weight:600;text-decoration:none;word-break:break-word}
+.card dd a:hover{text-decoration:underline}
+.card .btn{width:100%;margin-top:8px}
+.card .btn.line{color:#fff}
+
+.closer{background:var(--blue);color:#fff;padding:52px 0}
+.closer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
+.closer p{font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.1;max-width:20em}
+footer{background:#041a2d;color:#b4c6d4;font-size:.88rem;padding:26px 0 30px}
+footer a{color:#fff}
+.callbar{display:none}
+@media (max-width:900px){
+  .hero-in,.pick,.t-grid{grid-template-columns:minmax(0,1fr)}
+  .facade{max-width:340px;margin-bottom:30px}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof li:nth-child(3){border-left:0}
+  .proof li:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.25)}
+  nav a.l{display:none}
+}
+@media (max-width:600px){
+  body{padding-bottom:76px}
+  .logo small,.hn{display:none}
+  .logo b{font-size:1.3rem}
+  .quotes{grid-template-columns:minmax(0,1fr)}
+  .ribbon{right:-6px}
+  .proof li{padding:14px 12px;font-size:.92rem}
+  .callbar{display:grid;grid-template-columns:1.3fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.15)}
+  .callbar .btn{padding:0 10px}
+  .callbar .btn.line{color:var(--blue)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top" aria-label="Clear-Vu Window Cleaning/Janitorial Inc., home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#0070C0"/><rect x="12" y="12" width="18" height="18" fill="#fff"/><rect x="34" y="12" width="18" height="18" fill="#5DA1D2"/><rect x="12" y="34" width="18" height="18" fill="#5DA1D2"/><rect x="34" y="34" width="18" height="18" fill="#fff"/></svg>
+      <span><b>Clear-Vu</b><small>Window Cleaning / Janitorial Inc.</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a class="l" href="https://www.clear-vuwindowcleaning.com/services">Services</a>
+      <a class="l" href="https://www.clear-vuwindowcleaning.com/locations">Locations</a>
+      <a class="l" href="https://www.clear-vuwindowcleaning.com/our-team">Our Team</a>
+      <a class="l" href="https://www.clear-vuwindowcleaning.com/testimonials">Testimonials</a>
+      <a class="btn pri" href="tel:+14146451919" aria-label="Call (414) 645-1919">Call<span class="hn">&nbsp;(414) 645-1919</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap hero-in">
+    <div>
+      <span class="eyebrow">Established in 1971 · Milwaukee</span>
+      <h1 id="h1">Window cleaning, <i>first floor</i> to high rise.</h1>
+      <p class="sub">A 3rd generation, family-owned, Wisconsin based company with over 50 years of experience, serving commercial and residential customers year-round, with chemical-free/green cleaning options.</p>
+      <div class="ctas">
+        <a class="btn gold" href="tel:+14146451919">Call (414) 645-1919</a>
+        <a class="btn line" href="mailto:info@clear-vuwindowcleaning.com?subject=Window%20cleaning%20quote">Email for a quote</a>
+      </div>
+    </div>
+    <div class="facade" aria-hidden="true">
+      <div class="frame" id="frame"></div>
+      <div class="ribbon"><small>Since</small><b>1971</b></div>
+      <p class="hint">Hover or tap the glass</p>
+    </div>
+  </div>
+</section>
+
+<section class="proof" aria-label="At a glance">
+  <ul class="wrap">
+    <li><b>50+ years</b>Established in 1971</li>
+    <li><b>3rd generation</b>Family-owned</li>
+    <li><b>Fully insured</b>Trained window cleaners</li>
+    <li><b>6 counties</b>Across Southeastern Wisconsin</li>
+  </ul>
+</section>
+
+<section class="who" aria-labelledby="wh">
+  <div class="wrap">
+    <h2 id="wh">What are we cleaning for you?</h2>
+    <p class="lead">Pick your kind of property to see how Clear-Vu handles it, with work and words from customers like you.</p>
+    <div class="pick">
+      <div class="tabs" role="tablist" aria-label="Property type" id="tabs"></div>
+      <div class="out" role="tabpanel" id="out" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="clients" aria-label="Customers in their own words">
+  <div class="wrap">
+    <p>Businesses on the testimonials page</p>
+    <ul>
+      <li>Heritage Printing</li><li>Lifetime Door Co</li><li>M&amp;M Motors</li><li>Hartford Chiropractic Company</li><li>Three Cellars</li>
+    </ul>
+  </div>
+</section>
+
+<section class="talk" aria-labelledby="th">
+  <div class="wrap">
+    <h2 id="th">Clean and consistent, year after year.</h2>
+    <div class="t-grid">
+      <div class="quotes">
+        <figure class="q"><p>“Dave and Juan were extremely nice and very, very accommodating while cleaning my home windows.”</p><cite>Linda in New Berlin</cite></figure>
+        <figure class="q"><p>“M&amp;M Motors has been a loyal customer for years, and we would never consider changing.”</p><cite>Mike</cite></figure>
+        <figure class="q"><p>“Clear-Vu always does an exceptional job! Clean and consistent.”</p><cite>Heritage Printing</cite></figure>
+        <figure class="q"><p>“Friendly, efficient and timely!”</p><cite>Hartford Chiropractic Company</cite></figure>
+      </div>
+      <aside class="card" aria-labelledby="ch">
+        <span class="status" id="status"><i></i><span>Office hours</span></span>
+        <h3 id="ch">Talk to the office</h3>
+        <p id="statusText" style="color:#cfe0ee">Staffed Monday through Friday, 8:30 AM to 3:30 PM. After hours and weekends, voicemail is available.</p>
+        <dl>
+          <div><dt>Phone</dt><dd><a href="tel:+14146451919">(414) 645-1919</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:info@clear-vuwindowcleaning.com">info@clear-vuwindowcleaning.com</a><br><a href="mailto:clear-vu@outlook.com">clear-vu@outlook.com</a></dd></div>
+          <div><dt>Office</dt><dd>2094 South 56th Street, Milwaukee, Wisconsin 53219</dd></div>
+        </dl>
+        <a class="btn gold" href="tel:+14146451919">Call (414) 645-1919</a>
+        <a class="btn line" href="https://www.clear-vuwindowcleaning.com/locations">See every town served</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <p>A first look at your new site: fifty-plus years of clear glass, finally front and center.</p>
+    <a class="btn gold" href="tel:+14146451919">Call (414) 645-1919</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><p>Website by Cream City Post · Independent website concept, not the official Clear-Vu Window Cleaning/Janitorial Inc. site. Name set in type with a simple window mark (original logo and photos not used); history, services, hours, service area and testimonials from <a href="https://www.clear-vuwindowcleaning.com/" rel="nofollow">clear-vuwindowcleaning.com</a>. Window artwork is an illustration.</p></div>
+</footer>
+
+<div class="callbar">
+  <a class="btn pri" href="tel:+14146451919">Call (414) 645-1919</a>
+  <a class="btn line" href="mailto:info@clear-vuwindowcleaning.com">Email</a>
+</div>
+
+<script>
+(function(){
+  var G='https://www.clear-vuwindowcleaning.com/';
+  var T=[
+    {k:'Residential',f:2,d:'Home windows, cleaned year-round by trained window cleaners, with chemical-free/green cleaning options available.',q:'Dave and Juan were extremely nice and very, very accommodating while cleaning my home windows.',c:'Linda in New Berlin',u:'residential',l:'Residential gallery'},
+    {k:'Restaurants & Storefronts',f:1,d:'Chain and franchise restaurants and storefronts, where the glass is the first thing customers see.',u:'restaurants',l:'Restaurants & Storefronts gallery'},
+    {k:'Auto Dealerships',f:2,d:'Showroom glass for auto dealerships, kept on schedule by a professional staff.',u:'auto-dealerships',l:'Auto Dealerships gallery'},
+    {k:'Banks',f:2,d:'Banks, with computerized invoicing and open communication between supervisors, staff and customers.',u:'banks',l:'Banks gallery'},
+    {k:'Commercial & Industrial',f:6,d:'Commercial and industrial buildings, any cleaning task from first floor to high rise work. Some customers pay for a half year, or even a full year, of maintenance in advance.',q:'Clear-Vu always does an exceptional job! Clean and consistent.',c:'Heritage Printing',u:'commercial',l:'Commercial gallery'}
+  ];
+  var tabs=document.getElementById('tabs'),out=document.getElementById('out');
+  function esc(s){return s.replace(/&/g,'&amp;')}
+  function show(i){
+    [].forEach.call(tabs.children,function(b,j){b.setAttribute('aria-selected',i===j);b.tabIndex=i===j?0:-1});
+    var t=T[i],fl='';for(var n=1;n<=6;n++)fl+='<span class="'+(n<=t.f?'on':'')+'"></span>';
+    out.innerHTML='<h3>'+esc(t.k)+'</h3><div class="floors" title="Floors">'+fl+'</div><p>'+esc(t.d)+'</p>'+
+      (t.q?'<blockquote>“'+t.q+'”<cite>'+t.c+'</cite></blockquote>':'')+
+      '<div class="row"><a class="btn gold" href="tel:+14146451919">Call (414) 645-1919</a><a class="btn line" href="'+G+t.u+'">'+esc(t.l)+'</a></div>';
+  }
+  T.forEach(function(t,i){var b=document.createElement('button');b.type='button';b.role='tab';b.setAttribute('role','tab');b.textContent=t.k;b.onclick=function(){show(i)};
+    b.onkeydown=function(e){var d=e.key==='ArrowDown'||e.key==='ArrowRight'?1:e.key==='ArrowUp'||e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();var n=(i+d+T.length)%T.length;show(n);tabs.children[n].focus()}};
+    tabs.appendChild(b)});
+  show(0);
+  // facade panes
+  var fr=document.getElementById('frame');
+  for(var i=0;i<24;i++){var p=document.createElement('div');p.className='pane';fr.appendChild(p)}
+  var panes=[].slice.call(fr.children);
+  function wipe(e){if(e.target.classList.contains('pane'))e.target.classList.add('clean')}
+  fr.addEventListener('pointerover',wipe);fr.addEventListener('pointerdown',wipe);
+  var k=0,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(rm){panes.forEach(function(p,j){if(j%3)p.classList.add('clean')})}
+  else{var iv=setInterval(function(){if(k>=14){clearInterval(iv);return}panes[[0,5,10,15,1,6,11,4,9,14,19,8,13,18][k++]].classList.add('clean')},180)}
+  // office open now (America/Chicago)
+  var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date()),o={};
+  parts.forEach(function(x){o[x.type]=x.value});
+  var mins=(+o.hour%24)*60+(+o.minute),wk=['Mon','Tue','Wed','Thu','Fri'].indexOf(o.weekday)>-1;
+  var open=wk&&mins>=510&&mins<930,st=document.getElementById('status');
+  st.classList.toggle('open',open);
+  st.lastElementChild.textContent=open?'Office open now':'Office closed now · voicemail on';
+})();
+</script>
+</body>
+</html>
