@@ -23,6 +23,7 @@
 - Dec 3 scheduled run: finished CCP-197 v1, 0 credits; next CCP-198 (brief flags phone mismatch), then 199/200/204/207/209. Five photo conflicts unchanged; original logo retained, Claude models unavailable, installed Higgsfield Playwright used.
 
 ## Open items
+in progress — CCP-197 v2 revision (Dec 4 12:22 PM CT, scheduled run)
 done — CCP-197 v1 (Dec 3 scheduled run; 0 credits; ready1a23ecd318361416 confirmed SENT to Tyler only; current bidding availability/hours need owner confirmation)
 done — CCP-196 v1 (Dec 3 scheduled run; 0 credits; ready1a23e2e2c1dadd97 confirmed SENT to Tyler only; no delivery work open)
 done — CCP-194 v1 (Dec 3 scheduled run; 0 credits; ready1a23d96a612aebef confirmed SENT; no delivery work open)
