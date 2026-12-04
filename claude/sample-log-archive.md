@@ -198,3 +198,5 @@ Old handoff and "done" lines moved out of `sample-log.md` on Dec 2, 2026 so each
 - Dec 3 scheduled run: finished CCP-196 v1, original brand and real-photo slider, 0 credits; next CCP-197 then 198–199 and 200/204/207/209. Five photo conflicts unchanged; Claude models unavailable, installed Higgsfield Playwright used.
 
 - Dec 3 scheduled run: finished CCP-194 v2 and CCP-195 v2, 0 credits; next unbuilt brief CCP-197. Five existing photo conflicts unchanged; Claude models unavailable, installed Higgsfield Playwright used for live QA.
+
+- Dec 3 scheduled run: finished CCP-197 v1, 0 credits; next CCP-198 (brief flags phone mismatch), then 199/200/204/207/209. Five photo conflicts unchanged; original logo retained, Claude models unavailable, installed Higgsfield Playwright used.

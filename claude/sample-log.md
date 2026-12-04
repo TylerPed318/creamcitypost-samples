@@ -8,14 +8,14 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 3 scheduled run: finished CCP-197 v1, 0 credits; next CCP-198 (brief flags phone mismatch), then 199/200/204/207/209. Five photo conflicts unchanged; original logo retained, Claude models unavailable, installed Higgsfield Playwright used.
-
 - Dec 4 scheduled run: finished CCP-197 v2 and CCP-199 v1, 0 credits. CCP-198 is still skipped (phone mismatch flagged). Next up are CCP-200, then 204/207/209/210–213. CCP-186/189/190/192/193 stay blocked on the generated-hero question.
 
 - Dec 4 scheduled run (~1 PM CT): finished CCP-200 v1, 0 credits. Prospect sites and logo hosts are blocked from the container and fetching them through the Higgsfield sandbox was refused, so v1 used a typeset name; next up CCP-204/207/209/210–213.
 
+- Dec 4 scheduled run (~2–3 PM CT): finished CCP-204, 207 and 209 v1, all photo-free, 0 credits. Next up CCP-210–217; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
+
 ## Open items
-in progress — CCP-209 (Dec 4, 2:45 PM CT, scheduled run)
+done — CCP-209 v1 (Dec 4 scheduled run; 0 credits; ready1a242b3746defe52 SENT to Tyler only; photo-free because site images are blocked, belt mark stands in for logo)
 done — CCP-207 v1 (Dec 4 scheduled run; 0 credits; ready1a242b081610a617 SENT to Tyler only; site unreachable, photo-free, wave mark stands in for logo)
 done — CCP-204 v1 (Dec 4 scheduled run; 0 credits; ready1a242ad8d63e4e99 SENT to Tyler only; typeset name, photo-free since site images are AI/template)
 done — CCP-200 v1 (Dec 4 scheduled run; 0 credits; ready1a2427774a33a983 SENT to Tyler only; typeset name, logo/site not fetchable, photo-free, lead-list phone to confirm)
@@ -32,6 +32,7 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-209 brief1a23d597c99637b5 handled; v1 ready1a242b3746defe52 SENT, 0 credits, photo-free.
 CCP-207 brief1a23d572ef768269 handled; v1 ready1a242b081610a617 SENT, 0 credits, photo-free.
 CCP-204 brief1a23d5315dd8ee2e handled; v1 ready1a242ad8d63e4e99 SENT, 0 credits, photo-free, typeset name.
 CCP-200 brief1a23d50a3709cf38 handled; v1 ready1a2427774a33a983 SENT, 0 credits, typeset name (logo file blocked).
@@ -159,6 +160,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 
 | ID | Business | Trade / City | Source lead | Latest | Folder | Status |
 |---|---|---|---|---|---|---|
+| CCP-209 | DoJo Pro-Clean, LLC | Mat cleaning, Oak Creek | brief | v1 | dojo-pro-clean/ | Ready emailed Dec 4; gym floor-plan explorer, verbatim testimonials, photo-free, 0 credits |
 | CCP-207 | Great Lakes Carpet & Upholstery Cleaning LLC | Carpet, Muskego/Caledonia | brief | v1 | great-lakes-carpet-cleaning/ | Ready emailed Dec 4; North/South county checker, photo-free, 0 credits |
 | CCP-204 | Milwaukee's Best Handyman LLC | Handyman/remodel, Milwaukee | brief | v1 | milwaukees-best-handyman/ | Ready emailed Dec 4; job-list builder (text/email), photo-free, 0 credits |
 | CCP-200 | 911 Chimney Doctors | Chimney, Milwaukee | brief | v1 | 911-chimney-doctors/ | Ready emailed Dec 4; warning-sign check-up, photo-free, 0 credits; phone from lead list |
