@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Custom Home Heating and Air Inc. — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111111'/%3E%3Cpath d='M32 8a24 24 0 0 0 0 48' fill='none' stroke='%23F82D1C' stroke-width='8'/%3E%3Cpath d='M32 8a24 24 0 0 1 0 48' fill='none' stroke='%231C72FB' stroke-width='8'/%3E%3Ctext x='32' y='40' font-family='Arial' font-weight='700' font-size='22' fill='%23fff' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#F82D1C; --red-ink:#C81E10; --blue:#1C72FB; --blue-ink:#0F55C8;
+  --ink:#111111; --ink-2:#2a2d33; --paper:#ffffff; --mist:#f2f4f8; --line:#dfe3ea; --muted:#555b66;
+  --display:"Barlow Condensed",Impact,"Arial Narrow",sans-serif; --body:"Inter",system-ui,-apple-system,Segoe UI,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(17,17,17,.96);color:#fff;backdrop-filter:blur(6px)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{flex:none}
+.brand b{font-family:var(--display);font-weight:800;font-size:1.45rem;letter-spacing:.02em;line-height:1;text-transform:uppercase}
+.brand b span{display:block;font-size:.72rem;letter-spacing:.24em;font-weight:600;color:#c9ced8;margin-top:3px}
+nav.main{display:flex;gap:22px;font-size:.9rem}
+nav.main a{text-decoration:none;color:#dfe3ea;padding:12px 0}
+nav.main a:hover{color:#fff;text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--red-ink);color:#fff}
+.btn-red:hover{background:#a8180c}
+.btn-ghost{border-color:currentColor}
+.btn-blue{background:var(--blue-ink);color:#fff}
+.btn-blue:hover{background:#0b46a6}
+
+/* hero */
+.hero{position:relative;background:var(--ink);color:#fff;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding:72px 0 88px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.8rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#c9ced8}
+.eyebrow i{width:34px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--red) 50%,var(--blue) 50%)}
+h1{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2.9rem,7.2vw,6rem);line-height:.9;margin:.35em 0 .3em;letter-spacing:.005em}
+h1 .hot{color:var(--red)} h1 .cold{color:#5c9bff}
+.hero p.sub{font-size:1.12rem;color:#d6dae2;max-width:34em;margin:0 0 28px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn-ghost{color:#fff}
+.hero .btn-ghost:hover{background:#fff;color:var(--ink)}
+/* dial motif */
+.dial{position:relative;aspect-ratio:1;width:min(100%,420px);justify-self:center}
+.dial svg{width:100%;height:auto;display:block}
+.dial .read{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.dial .read b{font-family:var(--display);font-size:clamp(3.6rem,9vw,6.2rem);line-height:.85;font-weight:800}
+.dial .read span{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:#c9ced8}
+.needle{transform-origin:200px 200px;animation:sweep 6s ease-in-out infinite alternate}
+@keyframes sweep{from{transform:rotate(-58deg)}to{transform:rotate(58deg)}}
+@media (prefers-reduced-motion:reduce){.needle{animation:none}.btn:hover{transform:none}html{scroll-behavior:auto}}
+
+/* proof strip */
+.proof{background:linear-gradient(90deg,var(--red-ink) 0 50%,var(--blue-ink) 50% 100%);color:#fff}
+.proof ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:20px 18px;border-left:1px solid rgba(255,255,255,.25);font-size:.92rem;line-height:1.35}
+.proof li:first-child{border-left:0}
+.proof b{display:block;font-family:var(--display);font-size:1.5rem;text-transform:uppercase;letter-spacing:.02em}
+
+/* services split */
+.services{padding:88px 0 40px}
+h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:.95;margin:0 0 14px}
+.lede{color:var(--muted);max-width:40em;margin:0 0 36px}
+.svc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:0;border:2px solid var(--ink);border-radius:18px;overflow:hidden}
+.svc a{display:block;padding:28px 26px 30px;text-decoration:none;border-left:2px solid var(--ink);position:relative;transition:background .2s}
+.svc a:first-child{border-left:0}
+.svc a:hover{background:var(--mist)}
+.svc .tag{font-family:var(--display);font-weight:800;font-size:3rem;line-height:1;text-transform:uppercase}
+.svc a:nth-child(1) .tag{color:var(--red-ink)}
+.svc a:nth-child(2) .tag{color:var(--ink)}
+.svc a:nth-child(3) .tag{color:var(--blue-ink)}
+.svc p{margin:10px 0 14px;color:var(--ink-2)}
+.svc .more{font-weight:600;font-size:.9rem;text-decoration:underline;text-underline-offset:4px}
+
+/* agreement band */
+.agree{margin:56px 0 0;background:var(--mist);border-radius:22px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;padding:44px;align-items:center}
+.agree ol{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:p}
+.agree li{display:flex;gap:16px;align-items:center;background:#fff;border-radius:14px;padding:16px 18px;border:1px solid var(--line);font-weight:500}
+.agree li::before{counter-increment:p;content:counter(p);flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:1.3rem;color:#fff;background:var(--blue-ink)}
+.agree li:nth-child(2)::before{background:var(--ink)}
+.agree li:nth-child(3)::before{background:var(--red-ink)}
+
+/* town checker */
+.towns{background:var(--ink);color:#fff;margin-top:88px;padding:80px 0}
+.towns-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px;align-items:start}
+.towns .lede{color:#c9ced8}
+.checker{background:#1d1f24;border:1px solid #33363d;border-radius:20px;padding:28px}
+.checker label{display:block;font-weight:600;margin-bottom:10px}
+.checker .row{display:flex;gap:10px}
+.checker input{flex:1;min-width:0;min-height:52px;border-radius:12px;border:2px solid #444852;background:#111;color:#fff;font:inherit;font-size:1.05rem;padding:0 16px}
+.checker input:focus{border-color:var(--blue);outline:none}
+.result{min-height:3.2em;margin:16px 0 18px;font-size:1.05rem}
+.result.yes b{color:#7fb0ff}
+.result.ask b{color:#ff8a7f}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips button{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid #444852;background:transparent;color:#dfe3ea;font:inherit;font-size:.88rem;cursor:pointer}
+.chips button:hover,.chips button.on{background:#fff;color:var(--ink);border-color:#fff}
+
+/* brands joined */
+.joined{padding:84px 0}
+.jgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:44px;align-items:center}
+.jcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.jcards div{border:2px solid var(--ink);border-radius:14px;padding:22px 20px;font-family:var(--display);font-weight:700;font-size:1.5rem;text-transform:uppercase;line-height:1.05;position:relative}
+.jcards div small{display:block;font-family:var(--body);font-size:.78rem;font-weight:500;letter-spacing:.06em;color:var(--muted);text-transform:none;margin-top:6px}
+.jcards div::after{content:"";position:absolute;right:16px;top:16px;width:14px;height:14px;border-radius:50%;background:var(--red)}
+.jcards div:nth-child(even)::after{background:var(--blue)}
+
+/* contact */
+.contact{padding:0 0 88px}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.card{border-radius:20px;padding:34px}
+.card.dark{background:var(--ink);color:#fff}
+.card.light{background:var(--mist)}
+.card dl{margin:0;display:grid;gap:14px}
+.card dt{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:#a9afba}
+.card dd{margin:2px 0 0;font-size:1.05rem}
+.card dd a{text-decoration:none;border-bottom:2px solid var(--red)}
+.card.light p{color:var(--ink-2)}
+.card.light .themes{list-style:none;padding:0;margin:18px 0 24px;display:grid;gap:10px}
+.card.light .themes li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-weight:500}
+.closer{text-align:center;padding:64px 0;background:linear-gradient(90deg,var(--red-ink),var(--blue-ink));color:#fff}
+.closer h2{margin-bottom:10px}
+.closer p{margin:0 0 24px;color:#eef1f6}
+.closer .btn{background:#fff;color:var(--ink)}
+footer{background:#0a0a0a;color:#a9afba;font-size:.85rem;padding:28px 0 32px}
+footer a{color:#dfe3ea}
+
+.callbar{display:none}
+@media (max-width:980px){
+  nav.main{display:none}
+  .hero-grid,.towns-grid,.jgrid,.agree{grid-template-columns:minmax(0,1fr)}
+  .dial{width:min(70%,320px)}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof li:nth-child(3){border-left:0}
+  .proof li{border-top:1px solid rgba(255,255,255,.25)}
+  .svc{grid-template-columns:minmax(0,1fr)}
+  .svc a{border-left:0;border-top:2px solid var(--ink)}
+  .svc a:first-child{border-top:0}
+}
+@media (max-width:600px){
+  body{padding-bottom:74px}
+  .hdr-call{display:none}
+  .hero-grid{padding:48px 0 60px;gap:28px}
+  .agree{padding:26px 20px}
+  .cgrid{grid-template-columns:minmax(0,1fr)}
+  .card{padding:26px 22px}
+  .jcards{grid-template-columns:minmax(0,1fr)}
+  .checker{padding:20px}
+  .checker .row{flex-direction:column}
+  .callbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px;background:#111;border-top:3px solid var(--red)}
+  .callbar a{min-height:50px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hbar">
+    <a class="brand" href="#top" aria-label="Custom Home Heating and Air, home">
+      <svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6a26 26 0 0 0 0 52" fill="none" stroke="#F82D1C" stroke-width="7"/><path d="M32 6a26 26 0 0 1 0 52" fill="none" stroke="#1C72FB" stroke-width="7"/><text x="32" y="41" font-family="Barlow Condensed,Arial" font-weight="800" font-size="26" fill="#fff" text-anchor="middle">CH</text></svg>
+      <b>Custom Home<span>Heating &amp; Air Inc.</span></b>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="https://www.customhomeheating.com/about-us/">About</a>
+      <a href="https://www.customhomeheating.com/maintenance/">Maintenance</a>
+      <a href="https://www.customhomeheating.com/repairs-emergency-services/">Repairs</a>
+      <a href="https://www.customhomeheating.com/our-hvac-service-areas/">Service areas</a>
+      <a href="https://www.customhomeheating.com/contact/">Contact</a>
+    </nav>
+    <a class="btn btn-red hdr-call" href="tel:+12627834328">Call 262-783-4328</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><i></i>Family-owned · Menomonee Falls</span>
+      <h1>24-hour <span class="hot">heating</span> &amp; <span class="cold">cooling</span>, Menomonee Falls</h1>
+      <p class="sub">Installations, maintenance, repairs and emergency service for furnaces, AC, heat pumps and ductless mini-splits, for homes, new builds and businesses.</p>
+      <div class="cta-row">
+        <a class="btn btn-red" href="tel:+12627834328">Call 262-783-4328</a>
+        <a class="btn btn-ghost" href="mailto:info@customhomeheating.com">Email info@customhomeheating.com</a>
+      </div>
+    </div>
+    <div class="dial" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <circle cx="200" cy="200" r="186" fill="#1a1c21"/>
+        <path d="M60 280 A150 150 0 0 1 200 50" fill="none" stroke="#1C72FB" stroke-width="22" stroke-linecap="round"/>
+        <path d="M200 50 A150 150 0 0 1 340 280" fill="none" stroke="#F82D1C" stroke-width="22" stroke-linecap="round"/>
+        <g stroke="#3a3e46" stroke-width="3">
+          <line x1="200" y1="78" x2="200" y2="94"/><line x1="113" y1="113" x2="124" y2="124"/><line x1="287" y1="113" x2="276" y2="124"/><line x1="78" y1="200" x2="94" y2="200"/><line x1="322" y1="200" x2="306" y2="200"/>
+        </g>
+        <g class="needle"><line x1="200" y1="200" x2="200" y2="72" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="200" cy="200" r="12" fill="#fff"/></g>
+      </svg>
+      <div class="read"><b>24 HR</b><span>Emergency HVAC service</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="proof" aria-label="Quick facts">
+  <ul class="wrap">
+    <li><b>24-hour</b>emergency HVAC service</li>
+    <li><b>Since 2009</b>serving Menomonee Falls</li>
+    <li><b>22 towns</b>Brookfield to Whitefish Bay</li>
+    <li><b>All brands</b>furnace repair</li>
+  </ul>
+</section>
+
+<section class="services">
+  <div class="wrap">
+    <h2>Repair. Install. Maintain.</h2>
+    <p class="lede">One local team for repairs, new installs and upkeep, plus air quality and smart home technology.</p>
+    <div class="svc">
+      <a href="https://www.customhomeheating.com/repairs-emergency-services/"><span class="tag">Repair</span><p>Repairs and 24-hour emergency service, including furnace repair on all brands.</p><span class="more">Repairs &amp; emergency service</span></a>
+      <a href="https://www.customhomeheating.com/new-air-conditioner-sales-and-installation/"><span class="tag">Install</span><p>Residential, new-build and commercial installations, with financing available.</p><span class="more">Sales &amp; installation</span></a>
+      <a href="https://www.customhomeheating.com/maintenance/"><span class="tag">Maintain</span><p>Maintenance for AC, heating, heat pump and ductless mini-split systems.</p><span class="more">HVAC maintenance</span></a>
+    </div>
+
+    <div class="agree">
+      <div>
+        <h2>The Maintenance Agreement</h2>
+        <p class="lede" style="margin:0">Members get three perks that matter most when something breaks. Ask about joining when you call.</p>
+      </div>
+      <ol>
+        <li>Priority service for emergency repairs</li>
+        <li>No out-of-hours extra fees</li>
+        <li>10% off any parts</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="towns" aria-labelledby="townsH">
+  <div class="wrap towns-grid">
+    <div>
+      <span class="eyebrow"><i></i>Service area</span>
+      <h2 id="townsH" style="margin-top:12px">Do we come to your town?</h2>
+      <p class="lede">Type your town or tap one below. These are the 22 communities listed on our site. Don’t see yours? Just call to ask.</p>
+    </div>
+    <div class="checker">
+      <label for="town">Your town</label>
+      <div class="row"><input id="town" type="text" autocomplete="address-level2" placeholder="e.g. Wauwatosa"></div>
+      <p class="result" id="result" aria-live="polite">Start typing to check.</p>
+      <ul class="chips" id="chips"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="joined">
+  <div class="wrap jgrid">
+    <div>
+      <h2>Four local names, one team</h2>
+      <p class="lede" style="margin:0">Custom Home Heating and Air has acquired TH Heating, Metro Mechanical and Franklin Heating and Air, and more recently Dretzka Heating.</p>
+    </div>
+    <div class="jcards">
+      <div>TH Heating<small>Past acquisition</small></div>
+      <div>Metro Mechanical<small>Past acquisition</small></div>
+      <div>Franklin Heating and Air<small>Past acquisition</small></div>
+      <div>Dretzka Heating<small>Recent acquisition</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="wrap cgrid">
+    <div class="card light">
+      <h2 style="font-size:2rem">Why call Custom Home</h2>
+      <p>A family-owned Menomonee Falls shop that has acquired four local HVAC companies.</p>
+      <ul class="themes">
+        <li>Emergency help around the clock</li>
+        <li>Maintenance members skip the line</li>
+        <li>Furnace repair on all brands</li>
+      </ul>
+      <a class="btn btn-blue" href="https://www.customhomeheating.com/about-us/">About our family</a>
+    </div>
+    <div class="card dark">
+      <h2 style="font-size:2rem">Call or email</h2>
+      <dl>
+        <div><dt>Phone (24-hour emergency)</dt><dd><a href="tel:+12627834328">262-783-4328</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:info@customhomeheating.com">info@customhomeheating.com</a></dd></div>
+        <div><dt>Shop</dt><dd>N84W13562 Leon Road<br>Menomonee Falls, WI 53051</dd></div>
+        <div><dt>Serving</dt><dd>22 towns, Brookfield to Whitefish Bay</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site</h2>
+    <p>Built for Custom Home Heating and Air Inc. by Cream City Post.</p>
+    <a class="btn" href="tel:+12627834328">Call 262-783-4328</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Website by Cream City Post · Independent website concept, not the official Custom Home Heating and Air Inc. site. Name set in type as a stand-in for the logo; services, service area, acquisitions, Maintenance Agreement perks and contact details from <a href="https://www.customhomeheating.com/">customhomeheating.com</a>.</div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-red" href="tel:+12627834328">Call 262-783-4328</a>
+  <a class="btn btn-blue" href="mailto:info@customhomeheating.com">Email</a>
+</div>
+
+<script>
+(function(){
+  var towns=["Brookfield","Brown Deer","Cedarburg","Elm Grove","Fox Point","Franklin","Germantown","Glendale","Greenfield","Greendale","Mequon","Milwaukee","Oak Creek","Pewaukee","Richfield","Shorewood","Slinger","Sussex","Thiensville","Waukesha","Wauwatosa","Whitefish Bay"];
+  var input=document.getElementById('town'),out=document.getElementById('result'),chips=document.getElementById('chips');
+  towns.forEach(function(t){var li=document.createElement('li'),b=document.createElement('button');b.type='button';b.textContent=t;b.addEventListener('click',function(){input.value=t;check();});li.appendChild(b);chips.appendChild(li);});
+  function norm(s){return s.toLowerCase().replace(/[^a-z]/g,'');}
+  function check(){
+    var q=norm(input.value);
+    [].forEach.call(chips.querySelectorAll('button'),function(b){b.classList.toggle('on',q&&norm(b.textContent)===q);});
+    if(!q){out.className='result';out.textContent='Start typing to check.';return;}
+    var hit=towns.filter(function(t){return norm(t)===q;})[0];
+    var partial=towns.filter(function(t){return norm(t).indexOf(q)===0;});
+    if(hit){out.className='result yes';out.innerHTML='<b>Yes, '+hit+' is on our list.</b> Call 262-783-4328 for service.';}
+    else if(partial.length){out.className='result';out.textContent='Did you mean '+partial.join(', ')+'?';}
+    else{out.className='result ask';out.innerHTML='<b>Not on our posted list yet.</b> Just call 262-783-4328 to ask.';}
+  }
+  input.addEventListener('input',check);
+})();
+</script>
+</body>
+</html>
