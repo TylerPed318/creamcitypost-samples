@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Great Lakes Carpet &amp; Upholstery Cleaning LLC — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%230F2A43'/%3E%3Cpath d='M10 38c7-6 15-6 22 0s15 6 22 0' fill='none' stroke='%2347B05A' stroke-width='5'/%3E%3Cpath d='M10 28c7-6 15-6 22 0s15 6 22 0' fill='none' stroke='%23F7FAFC' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --lake:#1F5F8B; --lake-2:#2C76A8; --navy:#0F2A43; --navy-2:#173A5A; --white:#F7FAFC; --mist:#E4EEF5;
+  --green:#3FA34D; --green-dk:#2B7A37; --ink:#10202E; --muted:#47596A; --line:#C9D9E5; --steam:#FF8A3D;
+  --display:'Outfit',system-ui,sans-serif; --body:'Source Sans 3',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--white);font-size:18px;line-height:1.55}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:10px 14px;z-index:99}
+.skip:focus{left:10px}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;font-family:var(--body);font-size:1.02rem;cursor:pointer;transition:background .2s,transform .2s,color .2s;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-green{background:var(--green-dk);color:#fff}
+.btn-green:hover{background:#215f2b;transform:translateY(-1px)}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--navy)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--lake)}
+
+header{position:sticky;top:0;z-index:20;background:rgba(247,250,252,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:46px;height:46px;flex:none}
+.brand b{display:block;font-family:var(--display);font-weight:800;font-size:1.18rem;line-height:1.05;color:var(--navy);letter-spacing:-.01em}
+.brand small{display:block;font-size:.76rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--lake)}
+nav.links{display:flex;gap:22px;font-weight:600;font-size:.96rem}
+nav.links a{text-decoration:none;color:var(--muted);padding:10px 0}
+nav.links a:hover{color:var(--lake)}
+.hbar .short{display:none}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:70px;background:var(--white);clip-path:path('M0 40 C 240 0, 480 70, 720 36 S 1200 10, 1600 46 L1600 80 L0 80 Z');}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,70px);align-items:center;padding:clamp(48px,7vw,96px) 0 clamp(90px,10vw,130px);position:relative;z-index:1}
+.eyebrow{display:inline-block;font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:#9FD6A7;margin-bottom:14px}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2.3rem,5.2vw,4.3rem);line-height:1.02;letter-spacing:-.02em;margin:0 0 20px}
+h1 em{font-style:normal;color:#8CC8EE}
+.lede{font-size:clamp(1.05rem,1.6vw,1.24rem);color:#D4E3EF;max-width:34em;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta small{display:block;width:100%;color:#B9CDDD;font-size:.92rem;margin-top:4px}
+
+/* 200-degree gauge */
+.gauge{position:relative;aspect-ratio:1/1;max-width:400px;width:100%;justify-self:center}
+.gauge svg{width:100%;height:100%;overflow:visible}
+.gauge .read{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.gauge .read b{font-family:var(--display);font-weight:800;font-size:clamp(3.4rem,8vw,5.4rem);line-height:.9;letter-spacing:-.03em}
+.gauge .read b sup{font-size:.45em;vertical-align:.9em;color:var(--steam)}
+.gauge .read span{font-size:.95rem;color:#C9DBE8;max-width:12em;margin-top:8px}
+.steam path{stroke-dasharray:6 10;animation:rise 3.6s linear infinite}
+@keyframes rise{to{stroke-dashoffset:-64}}
+
+/* proof */
+.proof{padding:0 0 10px}
+.proof .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:-6px}
+.proof div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;box-shadow:0 8px 20px rgba(15,42,67,.06)}
+.proof b{display:block;font-family:var(--display);font-size:1.3rem;color:var(--navy);line-height:1.1}
+.proof span{font-size:.92rem;color:var(--muted)}
+
+/* coverage checker */
+.cover{padding:clamp(56px,8vw,96px) 0}
+.head{max-width:44em;margin-bottom:30px}
+.head .eyebrow{color:var(--green-dk)}
+.head h2{font-family:var(--display);font-weight:800;font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.05;letter-spacing:-.015em;color:var(--navy);margin:0 0 12px}
+.head p{margin:0;color:var(--muted)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:26px;align-items:stretch}
+.counties{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.counties fieldset{display:contents}
+.ct{appearance:none;font-family:var(--body);font-weight:700;font-size:1rem;color:var(--navy);background:#fff;border:2px solid var(--line);border-radius:12px;min-height:64px;padding:10px 12px;cursor:pointer;text-align:left;display:flex;flex-direction:column;justify-content:center;transition:border-color .15s,background .15s}
+.ct small{font-weight:600;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.ct:hover{border-color:var(--lake-2)}
+.ct[data-g="north"].dim,.ct[data-g="south"].dim{opacity:.55}
+.ct[aria-pressed="true"]{background:var(--lake);border-color:var(--lake);color:#fff}
+.ct[aria-pressed="true"] small{color:#D7E8F4}
+.legend{display:flex;gap:18px;flex-wrap:wrap;margin:14px 0 0;font-size:.92rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.result{background:var(--navy);color:#fff;border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.result::before{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;border-radius:50%;border:24px solid rgba(140,200,238,.12)}
+.result .tag{display:inline-flex;align-self:flex-start;background:var(--green-dk);color:#fff;font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:5px 12px}
+.result h3{font-family:var(--display);font-size:1.6rem;margin:0;line-height:1.1}
+.result address{font-style:normal;color:#D4E3EF}
+.result p{margin:0;color:#C9DBE8;font-size:.98rem}
+.result .btn{align-self:flex-start;margin-top:auto}
+
+/* services band */
+.svc{background:var(--mist);padding:clamp(52px,7vw,88px) 0}
+.sgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,60px);align-items:start}
+.sgrid h2{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.06;color:var(--navy);margin:8px 0 14px}
+.sgrid p{color:var(--muted);margin:0 0 12px}
+.sgrid .eyebrow{color:var(--green-dk)}
+.list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.list li{background:#fff;border-radius:12px;padding:16px 16px 16px 52px;position:relative;font-weight:700;color:var(--navy);border:1px solid var(--line)}
+.list li span{display:block;font-weight:400;color:var(--muted);font-size:.92rem}
+.list li::before{content:"";position:absolute;left:16px;top:18px;width:22px;height:22px;border-radius:50%;background:var(--green-dk) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5l3.2 3L13 4.5' fill='none' stroke='white' stroke-width='2.4'/%3E%3C/svg%3E") center/13px no-repeat}
+blockquote{margin:22px 0 0;padding:18px 20px;border-left:5px solid var(--lake);background:#fff;border-radius:0 12px 12px 0;font-size:1.08rem;color:var(--navy)}
+blockquote cite{display:block;margin-top:6px;font-style:normal;font-size:.88rem;color:var(--muted)}
+
+/* contact */
+.contact{padding:clamp(56px,7vw,92px) 0}
+.ctgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px);align-items:center}
+.contact h2{font-family:var(--display);font-weight:800;font-size:clamp(1.9rem,3.6vw,2.8rem);line-height:1.06;color:var(--navy);margin:8px 0 14px}
+.contact .eyebrow{color:var(--green-dk)}
+.contact p{color:var(--muted);margin:0 0 12px}
+.card{border:2px solid var(--navy);border-radius:18px;padding:26px;background:#fff;box-shadow:12px 12px 0 var(--lake)}
+.card dl{margin:0;display:grid;gap:14px}
+.card dt{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.card dd{margin:2px 0 0;font-weight:700;color:var(--navy)}
+.card dd a{display:inline-block;padding:6px 0;text-underline-offset:4px;text-decoration-color:var(--green)}
+.card .btn{width:100%;margin-top:18px}
+
+footer{background:var(--navy);color:#BFD0DE;padding:34px 0 40px;font-size:.9rem}
+footer .first{font-family:var(--display);font-weight:800;color:#fff;font-size:1.25rem;margin:0 0 8px}
+footer p{margin:0 0 6px;max-width:72em}
+
+.mbar{display:none}
+@media (max-width:960px){
+  nav.links{display:none}
+  .hero-grid,.cgrid,.sgrid,.ctgrid{grid-template-columns:minmax(0,1fr)}
+  .gauge{max-width:300px}
+  .proof .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:600px){
+  body{padding-bottom:72px}
+  .brand small{display:none}
+  .brand b{font-size:1rem}
+  .hbar .num{display:none}.hbar .short{display:inline}
+  .hbar .btn{padding:10px 16px}
+  .counties{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .list{grid-template-columns:1fr}
+  .card{box-shadow:8px 8px 0 var(--lake);margin-right:8px}
+  .mbar{display:grid;grid-template-columns:1.3fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--navy);box-shadow:0 -4px 16px rgba(0,0,0,.2)}
+  .mbar .btn{padding:10px;font-size:.96rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap hbar">
+    <a class="brand" href="#top" aria-label="Great Lakes Carpet and Upholstery Cleaning, back to top">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="32" fill="#0F2A43"/><path d="M10 38c7-6 15-6 22 0s15 6 22 0" fill="none" stroke="#47B05A" stroke-width="5"/><path d="M10 28c7-6 15-6 22 0s15 6 22 0" fill="none" stroke="#F7FAFC" stroke-width="5"/></svg>
+      <span><b>Great Lakes Carpet &amp; Upholstery Cleaning</b><small>Southeast Wisconsin · since 2003</small></span>
+    </a>
+    <nav class="links" aria-label="Page sections"><a href="#coverage">Coverage</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn-navy" href="tel:+12628440528"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.6a1 1 0 01-.25 1z"/></svg><span class="num">262-844-0528</span><span class="short">Call</span></a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Serving Southeast Wisconsin since 2003</span>
+      <h1>Truck-mounted carpet &amp; upholstery cleaning, <em>from Muskego to Caledonia.</em></h1>
+      <p class="lede">Hot water extraction with over 200 degree heated water, plus a portable unit for hard-to-reach areas. Residential and commercial, with pet odor abatement, spot treatments and carpet and fabric protector.</p>
+      <div class="cta">
+        <a class="btn btn-green" href="tel:+12628440528">Call 262-844-0528</a>
+        <a class="btn btn-ghost" href="#coverage">Check your county</a>
+        <small>Free estimates · Credit cards accepted</small>
+      </div>
+    </div>
+    <div class="gauge" aria-hidden="true">
+      <svg viewBox="0 0 200 200">
+        <circle cx="100" cy="100" r="82" fill="none" stroke="#173A5A" stroke-width="14"/>
+        <circle cx="100" cy="100" r="82" fill="none" stroke="#8CC8EE" stroke-width="14" stroke-linecap="round" stroke-dasharray="412 515" transform="rotate(135 100 100)" opacity=".35"/>
+        <circle cx="100" cy="100" r="82" fill="none" stroke="#FF8A3D" stroke-width="14" stroke-linecap="round" stroke-dasharray="330 515" transform="rotate(135 100 100)"/>
+        <g stroke="#C9DBE8" stroke-width="2">
+          <path d="M100 6v10M33.5 33.5l7 7M6 100h10M166.5 33.5l-7 7M194 100h-10"/>
+        </g>
+        <g class="steam" fill="none" stroke="#C9DBE8" stroke-width="2.5" stroke-linecap="round" opacity=".55">
+          <path d="M78 -6c-8-10 8-16 0-28"/><path d="M100 -10c-8-10 8-16 0-28"/><path d="M122 -6c-8-10 8-16 0-28"/>
+        </g>
+      </svg>
+      <div class="read"><b>200<sup>°+</sup></b><span>heated water in every hot water extraction</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="proof" aria-label="At a glance">
+  <div class="wrap">
+    <div><b>Since 2003</b><span>serving Southeast Wisconsin</span></div>
+    <div><b>Two locations</b><span>North in Muskego, South in Caledonia</span></div>
+    <div><b>9 counties</b><span>covered between the two</span></div>
+    <div><b>Free estimates</b><span>credit cards accepted</span></div>
+  </div>
+</section>
+
+<section class="cover" id="coverage" aria-labelledby="cov-h">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">North or South?</span>
+      <h2 id="cov-h">Tap your county to see which location comes to you.</h2>
+      <p>Great Lakes runs two locations. Each one covers its own group of counties.</p>
+    </div>
+    <div class="cgrid">
+      <div>
+        <div class="counties" role="group" aria-label="Choose your county">
+          <button class="ct" data-g="north" aria-pressed="false">Milwaukee<small>County</small></button>
+          <button class="ct" data-g="north" aria-pressed="false">Waukesha<small>County</small></button>
+          <button class="ct" data-g="north" aria-pressed="false">Ozaukee<small>County</small></button>
+          <button class="ct" data-g="north" aria-pressed="false">Washington<small>County</small></button>
+          <button class="ct" data-g="north" aria-pressed="false">Dodge<small>County</small></button>
+          <button class="ct" data-g="north" aria-pressed="false">Jefferson<small>County</small></button>
+          <button class="ct" data-g="south" aria-pressed="false">Racine<small>County</small></button>
+          <button class="ct" data-g="south" aria-pressed="false">Kenosha<small>County</small></button>
+          <button class="ct" data-g="south" aria-pressed="false">Walworth<small>County</small></button>
+        </div>
+        <p class="legend"><span><i style="background:#1F5F8B"></i>Six counties: North location</span><span><i style="background:#2B7A37"></i>Three counties: South location</span></p>
+      </div>
+      <div class="result" aria-live="polite" id="result">
+        <span class="tag" id="r-tag">Two locations</span>
+        <h3 id="r-h">Pick a county to start</h3>
+        <address id="r-a">North: W166 S7133 Still Meadow Ct, Muskego<br>South: 9625 7 Mile Rd, Caledonia</address>
+        <p id="r-p">Not sure which side you're on? One call to 262-844-0528 sorts it out.</p>
+        <a class="btn btn-green" href="tel:+12628440528">Call 262-844-0528</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="services" aria-labelledby="svc-h">
+  <div class="wrap sgrid">
+    <div>
+      <span class="eyebrow">What they clean</span>
+      <h2 id="svc-h">Carpet, upholstery and the spots in between.</h2>
+      <p>Truck-mounted units do the heavy lifting with hot water extraction. A portable unit reaches the places a hose can't.</p>
+      <blockquote>“We typically don't advertise and have always relied on word-of-mouth.”<cite>From the Great Lakes Carpet Cleaning website</cite></blockquote>
+    </div>
+    <ul class="list">
+      <li>Hot water extraction<span>over 200 degree heated water</span></li>
+      <li>Truck-mounted units<span>plus a portable unit for hard-to-reach areas</span></li>
+      <li>Upholstery cleaning<span>furniture and fabric</span></li>
+      <li>Pet odor abatement<span>for carpet and fabric</span></li>
+      <li>Spot treatments<span>for the stubborn ones</span></li>
+      <li>Carpet &amp; fabric protector<span>applied after cleaning</span></li>
+      <li>Residential<span>homes across both regions</span></li>
+      <li>Commercial<span>business carpet and furniture</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="c-h">
+  <div class="wrap ctgrid">
+    <div>
+      <span class="eyebrow">A first look at your new site</span>
+      <h2 id="c-h">Twenty-plus years of word-of-mouth, now with a front door online.</h2>
+      <p>Call for a free estimate. Credit cards accepted.</p>
+    </div>
+    <div class="card">
+      <dl>
+        <div><dt>Phone</dt><dd><a href="tel:+12628440528">262-844-0528</a></dd></div>
+        <div><dt>North location</dt><dd>W166 S7133 Still Meadow Ct, Muskego</dd></div>
+        <div><dt>South location</dt><dd>9625 7 Mile Rd, Caledonia</dd></div>
+      </dl>
+      <a class="btn btn-navy" href="tel:+12628440528">Call for a free estimate</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="first">Great Lakes Carpet &amp; Upholstery Cleaning LLC</p>
+    <p>Website by Cream City Post · Independent website concept, not the official Great Lakes Carpet &amp; Upholstery Cleaning LLC site. Wave mark and name set as a placeholder for their logo; services, locations, counties, since-2003 line and quote from glcarpetcleaning.com. No photos used.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-green" href="tel:+12628440528">Call 262-844-0528</a>
+  <a class="btn btn-ghost" href="#coverage">My county</a>
+</div>
+
+<script>
+(function(){
+  var btns=[].slice.call(document.querySelectorAll('.ct')),tag=document.getElementById('r-tag'),h=document.getElementById('r-h'),a=document.getElementById('r-a'),p=document.getElementById('r-p');
+  var loc={north:{tag:'North location',addr:'W166 S7133 Still Meadow Ct, Muskego',also:'Milwaukee, Waukesha, Ozaukee, Dodge, Jefferson and Washington counties'},
+           south:{tag:'South location',addr:'9625 7 Mile Rd, Caledonia',also:'Racine, Kenosha and Walworth counties'}};
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    btns.forEach(function(x){x.setAttribute('aria-pressed',x===b);x.classList.toggle('dim',x.dataset.g!==b.dataset.g);});
+    var g=loc[b.dataset.g],name=b.firstChild.textContent.trim();
+    tag.textContent=g.tag;h.textContent=name+' County is covered';a.textContent=g.addr;
+    p.textContent='This location serves '+g.also+'. Call for a free estimate.';
+  });});
+})();
+</script>
+</body>
+</html>
