@@ -46,34 +46,39 @@ nav.links a:hover{color:var(--brick-dk)}
 .btn svg{width:18px;height:18px;flex:none}
 .hbar .btn{white-space:nowrap}.hbar .short{display:none}
 
-/* hero */
-.hero{position:relative;overflow:hidden;padding:clamp(48px,7vw,92px) 0 0}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:end}
-.kicker{display:inline-flex;align-items:center;gap:10px;font-size:.8rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--brick-dk)}
-.kicker::before{content:"";width:34px;height:3px;background:var(--brick)}
-h1{font-family:var(--display);font-weight:700;color:var(--navy);font-size:clamp(2.4rem,5.6vw,4.6rem);line-height:1.02;letter-spacing:-.01em;margin:18px 0 20px}
-h1 .u{position:relative;white-space:nowrap}
-h1 .u::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.16em;background:var(--brick);opacity:.85;z-index:-1}
-.lede{font-size:clamp(1.05rem,1.6vw,1.22rem);color:var(--slate);max-width:36em;margin:0 0 28px}
-.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:clamp(40px,6vw,70px)}
+/* hero: full-bleed blueprint field */
+.hero{position:relative;overflow:hidden;background-color:#14242D;
+  background-image:
+    linear-gradient(rgba(241,239,233,.12) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(241,239,233,.12) 1px,transparent 1px),
+    linear-gradient(rgba(241,239,233,.07) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(241,239,233,.07) 1px,transparent 1px);
+  background-size:160px 160px,160px 160px,32px 32px,32px 32px;
+  min-height:min(88vh,780px);display:flex;flex-direction:column;justify-content:center;padding:clamp(48px,6vw,80px) 0 0}
+.rust{position:absolute;top:0;right:0;bottom:0;width:40%;background:#B5532F;clip-path:polygon(84px 0,100% 0,100% 100%,0 100%)}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,6vw,110px);align-items:center;padding-bottom:clamp(80px,8vw,110px)}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:.8rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#E8B949}
+.kicker::before{content:"";width:34px;height:3px;background:#E8B949}
+h1{font-family:var(--display);font-weight:700;color:#F1EFE9;font-size:clamp(2.5rem,5vw,4.5rem);line-height:1.02;letter-spacing:-.01em;margin:18px 0 20px}
+h1 .u{white-space:nowrap;text-decoration:underline;text-decoration-color:#E8B949;text-decoration-thickness:6px;text-underline-offset:.12em}
+.lede{font-size:clamp(1.05rem,1.6vw,1.22rem);color:rgba(241,239,233,.8);max-width:34em;margin:0 0 28px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.btn-rust{background:#B5532F;color:#fff}
+.btn-rust:hover{background:var(--brick-dk);transform:translateY(-1px)}
+.btn-cream{border-color:#F1EFE9;color:#F1EFE9;background:transparent}
+.btn-cream:hover{background:#F1EFE9;color:#14242D}
+.hchips{display:none}
 
-/* plate: the big tape-measure card */
-.plate{background:var(--navy);color:var(--cream);border-radius:6px 6px 0 0;padding:30px 28px 0;position:relative;box-shadow:14px -14px 0 var(--sage)}
-.plate h2{font-family:var(--display);font-size:1.5rem;margin:0 0 6px;color:#fff}
-.plate p{margin:0 0 18px;color:#D5D9D2;font-size:.96rem}
-.plate ul{list-style:none;margin:0 0 26px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;font-size:.95rem}
+/* plate: service card on the rust panel */
+.plate{background:#F1EFE9;color:#14242D;border-radius:6px;padding:28px 26px 24px;transform:rotate(-2deg);box-shadow:0 24px 40px rgba(10,18,22,.35)}
+.plate h2{font-family:var(--display);font-size:1.6rem;margin:0 0 6px;color:#14242D}
+.plate p{margin:0 0 16px;color:var(--slate);font-size:.96rem}
+.plate ul{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;font-size:.95rem;font-weight:500}
 .plate li{display:flex;gap:8px;align-items:baseline}
-.plate li::before{content:"";width:8px;height:8px;background:var(--brick);flex:none;transform:translateY(-1px)}
-.tape{height:58px;margin:0 -28px;background:#E9C46A;position:relative;overflow:hidden;border-top:3px solid #C9A245}
+.plate li::before{content:"";width:8px;height:8px;background:#B5532F;flex:none;transform:translateY(-1px)}
+.plate .yrs{margin:0;padding-top:12px;border-top:2px dashed #CFC9BB;font-weight:700;color:var(--brick-dk);font-size:.9rem}
+.tape{position:absolute;left:0;right:0;bottom:0;height:56px;background:#E8B949;border-top:3px solid #C9A245;z-index:2}
 .tape svg{position:absolute;inset:0;width:100%;height:100%}
-
-/* ruler band along hero bottom */
-.ruler{height:34px;background:
-  repeating-linear-gradient(90deg,var(--navy) 0 2px,transparent 2px 100%) 0 0/48px 100% no-repeat,
-  var(--cream-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);position:relative}
-.ruler i{position:absolute;inset:0;background:
-  repeating-linear-gradient(90deg,var(--slate) 0 1px,transparent 1px 12px) 0 0/100% 10px no-repeat,
-  repeating-linear-gradient(90deg,var(--navy) 0 2px,transparent 2px 48px) 0 0/100% 20px no-repeat}
 
 /* proof strip */
 .proof{background:var(--white);border-bottom:1px solid var(--line)}
@@ -140,7 +145,12 @@ footer p{margin:0 0 6px;max-width:70em}
 @media (max-width:960px){
   nav.links{display:none}
   .hero-grid,.bgrid,.cgrid,.sec-head{grid-template-columns:minmax(0,1fr)}
-  .plate{box-shadow:10px -10px 0 var(--sage);margin-right:10px}
+  .rust{display:none}
+  .hero{min-height:calc(100svh - 64px);padding-top:28px;justify-content:flex-start}
+  .hero-grid{padding-bottom:96px;gap:36px}
+  .plate{transform:rotate(-1.5deg);margin:0 6px;border-top:8px solid #B5532F}
+  .hchips{display:grid;grid-template-columns:1fr 1fr;gap:6px;list-style:none;margin:16px 0 0;padding:0}
+  .hchips li{background:#B5532F;color:#FFFDF8;font-size:13px;font-weight:600;line-height:1.2;padding:7px 10px;border-radius:3px}
   .ticket{position:static}
   .proof .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
   .proof div:nth-child(3){border-left:0}
@@ -154,6 +164,9 @@ footer p{margin:0 0 6px;max-width:70em}
   .brand small{display:none}
   .hbar .num{display:none}.hbar .short{display:inline}
   .plate ul{grid-template-columns:1fr}
+  h1{font-size:40px;margin:12px 0 12px}
+  .lede{font-size:1rem;margin-bottom:18px}
+  .cta-row .btn{flex:1 1 auto;padding:12px 14px}
   .chips{grid-template-columns:1fr}
   .doors button{font-size:.98rem;padding:12px 4px}
   .doors button small{font-size:.7rem}
@@ -179,15 +192,23 @@ footer p{margin:0 0 6px;max-width:70em}
 
 <main id="main">
 <section class="hero" id="top">
+  <div class="rust" aria-hidden="true"></div>
   <div class="wrap hero-grid">
-    <div>
+    <div class="hero-copy">
       <span class="kicker">Milwaukee, WI</span>
       <h1>Repairs, remodels &amp; roofing, <span class="u">measured</span> right.</h1>
       <p class="lede">Professional remodeling, repairs and upgrades from Milwaukee's Best Handyman: kitchens, baths, floors, drywall, painting, demolition and roofing, for homes and commercial spaces.</p>
       <div class="cta-row">
-        <a class="btn btn-brick" href="tel:+14147224620">Call 414-722-4620</a>
-        <a class="btn btn-line" href="#plan">Plan your job list</a>
+        <a class="btn btn-rust" href="tel:+14147224620">Call 414-722-4620</a>
+        <a class="btn btn-cream" href="#plan">Plan your job list</a>
       </div>
+      <ul class="hchips" aria-label="Services">
+        <li>General contractor</li><li>Interior painting</li>
+        <li>Flooring</li><li>Bathroom remodel</li>
+        <li>Kitchen remodel</li><li>Drywall install</li>
+        <li>Full renovation</li><li>Demolition</li>
+        <li>Roofing</li><li>Commercial work</li>
+      </ul>
     </div>
     <aside class="plate" id="services" aria-labelledby="svc-h">
       <h2 id="svc-h">The full service list</h2>
@@ -199,20 +220,10 @@ footer p{margin:0 0 6px;max-width:70em}
         <li>Full house renovation</li><li>Demolition</li>
         <li>Roofing services</li><li>Commercial work</li>
       </ul>
-      <div class="tape" aria-hidden="true">
-        <svg viewBox="0 0 480 58" preserveAspectRatio="none">
-          <g stroke="#14242D" stroke-width="1.5">
-            <path d="M0 0v12M12 0v8M24 0v12M36 0v8M48 0v22M60 0v8M72 0v12M84 0v8M96 0v22M108 0v8M120 0v12M132 0v8M144 0v22M156 0v8M168 0v12M180 0v8M192 0v22M204 0v8M216 0v12M228 0v8M240 0v22M252 0v8M264 0v12M276 0v8M288 0v22M300 0v8M312 0v12M324 0v8M336 0v22M348 0v8M360 0v12M372 0v8M384 0v22M396 0v8M408 0v12M420 0v8M432 0v22M444 0v8M456 0v12M468 0v8M480 0v22"/>
-          </g>
-          <g font-family="Work Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#14242D">
-            <text x="44" y="40">1</text><text x="92" y="40">2</text><text x="140" y="40">3</text><text x="188" y="40">4</text><text x="236" y="40">5</text><text x="284" y="40">6</text><text x="332" y="40">7</text><text x="380" y="40">8</text><text x="428" y="40">9</text>
-          </g>
-          <text x="470" y="52" font-family="Work Sans,Arial,sans-serif" font-size="9" font-weight="700" fill="#B5532F" text-anchor="end">10+ YRS</text>
-        </svg>
-      </div>
+      <p class="yrs">Over a decade in the contracting industry</p>
     </aside>
   </div>
-  <div class="ruler" aria-hidden="true"><i></i></div>
+  <div class="tape" aria-hidden="true"><svg viewBox="0 0 1920 56" preserveAspectRatio="xMinYMid slice"><path d="M0 0v24M12 0v9M24 0v14M36 0v9M48 0v24M60 0v9M72 0v14M84 0v9M96 0v24M108 0v9M120 0v14M132 0v9M144 0v24M156 0v9M168 0v14M180 0v9M192 0v24M204 0v9M216 0v14M228 0v9M240 0v24M252 0v9M264 0v14M276 0v9M288 0v24M300 0v9M312 0v14M324 0v9M336 0v24M348 0v9M360 0v14M372 0v9M384 0v24M396 0v9M408 0v14M420 0v9M432 0v24M444 0v9M456 0v14M468 0v9M480 0v24M492 0v9M504 0v14M516 0v9M528 0v24M540 0v9M552 0v14M564 0v9M576 0v24M588 0v9M600 0v14M612 0v9M624 0v24M636 0v9M648 0v14M660 0v9M672 0v24M684 0v9M696 0v14M708 0v9M720 0v24M732 0v9M744 0v14M756 0v9M768 0v24M780 0v9M792 0v14M804 0v9M816 0v24M828 0v9M840 0v14M852 0v9M864 0v24M876 0v9M888 0v14M900 0v9M912 0v24M924 0v9M936 0v14M948 0v9M960 0v24M972 0v9M984 0v14M996 0v9M1008 0v24M1020 0v9M1032 0v14M1044 0v9M1056 0v24M1068 0v9M1080 0v14M1092 0v9M1104 0v24M1116 0v9M1128 0v14M1140 0v9M1152 0v24M1164 0v9M1176 0v14M1188 0v9M1200 0v24M1212 0v9M1224 0v14M1236 0v9M1248 0v24M1260 0v9M1272 0v14M1284 0v9M1296 0v24M1308 0v9M1320 0v14M1332 0v9M1344 0v24M1356 0v9M1368 0v14M1380 0v9M1392 0v24M1404 0v9M1416 0v14M1428 0v9M1440 0v24M1452 0v9M1464 0v14M1476 0v9M1488 0v24M1500 0v9M1512 0v14M1524 0v9M1536 0v24M1548 0v9M1560 0v14M1572 0v9M1584 0v24M1596 0v9M1608 0v14M1620 0v9M1632 0v24M1644 0v9M1656 0v14M1668 0v9M1680 0v24M1692 0v9M1704 0v14M1716 0v9M1728 0v24M1740 0v9M1752 0v14M1764 0v9M1776 0v24M1788 0v9M1800 0v14M1812 0v9M1824 0v24M1836 0v9M1848 0v14M1860 0v9M1872 0v24M1884 0v9M1896 0v14M1908 0v9M1920 0v24" stroke="#14242D" stroke-width="1.6"/><g font-family="Work Sans,Arial,sans-serif" font-size="14" font-weight="700" fill="#14242D" text-anchor="middle"><text x="44" y="44">1</text><text x="92" y="44">2</text><text x="140" y="44">3</text><text x="188" y="44">4</text><text x="236" y="44">5</text><text x="284" y="44">6</text><text x="332" y="44">7</text><text x="380" y="44">8</text><text x="428" y="44">9</text><text x="476" y="44">10</text><text x="524" y="44">11</text><text x="572" y="44">12</text><text x="620" y="44">13</text><text x="668" y="44">14</text><text x="716" y="44">15</text><text x="764" y="44">16</text><text x="812" y="44">17</text><text x="860" y="44">18</text><text x="908" y="44">19</text><text x="956" y="44">20</text><text x="1004" y="44">21</text><text x="1052" y="44">22</text><text x="1100" y="44">23</text><text x="1148" y="44">24</text><text x="1196" y="44">25</text><text x="1244" y="44">26</text><text x="1292" y="44">27</text><text x="1340" y="44">28</text><text x="1388" y="44">29</text><text x="1436" y="44">30</text><text x="1484" y="44">31</text><text x="1532" y="44">32</text><text x="1580" y="44">33</text><text x="1628" y="44">34</text><text x="1676" y="44">35</text><text x="1724" y="44">36</text><text x="1772" y="44">37</text><text x="1820" y="44">38</text><text x="1868" y="44">39</text></g></svg></div>
 </section>
 
 <section class="proof" aria-label="At a glance">
