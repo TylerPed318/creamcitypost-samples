@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Milwaukee's Best Handyman LLC — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314242D'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%23F1EFE9' text-anchor='middle'%3EMB%3C/text%3E%3Crect x='12' y='50' width='40' height='4' fill='%23B5532F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#F1EFE9; --cream-2:#E6E2D8; --slate:#57584E; --sage:#8A9184;
+  --navy:#14242D; --navy-2:#1E3440; --brick:#B5532F; --brick-dk:#97411F;
+  --ink:#1C1F1C; --line:#CFC9BB; --white:#FFFDF8;
+  --display:'Zilla Slab',Georgia,serif; --body:'Work Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--cream);line-height:1.55;font-size:17px}
+a{color:inherit}
+img,svg{max-width:100%}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:10px 14px;z-index:99}
+.skip:focus{left:10px}
+:focus-visible{outline:3px solid var(--brick);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(241,239,233,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand .mark{width:44px;height:44px;flex:none}
+.brand b{font-family:var(--display);font-size:1.22rem;line-height:1.05;color:var(--navy);display:block}
+.brand small{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--slate);font-weight:600}
+nav.links{display:flex;gap:22px;font-weight:500;font-size:.95rem}
+nav.links a{text-decoration:none;color:var(--slate);padding:10px 0}
+nav.links a:hover{color:var(--brick-dk)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:var(--body);font-size:1rem;transition:background .2s,transform .2s,color .2s}
+.btn-navy{background:var(--navy);color:var(--cream)}
+.btn-navy:hover{background:var(--navy-2);transform:translateY(-1px)}
+.btn-brick{background:var(--brick-dk);color:#fff}
+.btn-brick:hover{background:#7f3418;transform:translateY(-1px)}
+.btn-line{border-color:var(--navy);color:var(--navy);background:transparent}
+.btn-line:hover{background:var(--navy);color:var(--cream)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(48px,7vw,92px) 0 0}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:end}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:.8rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--brick-dk)}
+.kicker::before{content:"";width:34px;height:3px;background:var(--brick)}
+h1{font-family:var(--display);font-weight:700;color:var(--navy);font-size:clamp(2.4rem,5.6vw,4.6rem);line-height:1.02;letter-spacing:-.01em;margin:18px 0 20px}
+h1 .u{position:relative;white-space:nowrap}
+h1 .u::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.16em;background:var(--brick);opacity:.85;z-index:-1}
+.lede{font-size:clamp(1.05rem,1.6vw,1.22rem);color:var(--slate);max-width:36em;margin:0 0 28px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:clamp(40px,6vw,70px)}
+
+/* plate: the big tape-measure card */
+.plate{background:var(--navy);color:var(--cream);border-radius:6px 6px 0 0;padding:30px 28px 0;position:relative;box-shadow:14px -14px 0 var(--sage)}
+.plate h2{font-family:var(--display);font-size:1.5rem;margin:0 0 6px;color:#fff}
+.plate p{margin:0 0 18px;color:#D5D9D2;font-size:.96rem}
+.plate ul{list-style:none;margin:0 0 26px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;font-size:.95rem}
+.plate li{display:flex;gap:8px;align-items:baseline}
+.plate li::before{content:"";width:8px;height:8px;background:var(--brick);flex:none;transform:translateY(-1px)}
+.tape{height:58px;margin:0 -28px;background:#E9C46A;position:relative;overflow:hidden;border-top:3px solid #C9A245}
+.tape svg{position:absolute;inset:0;width:100%;height:100%}
+
+/* ruler band along hero bottom */
+.ruler{height:34px;background:
+  repeating-linear-gradient(90deg,var(--navy) 0 2px,transparent 2px 100%) 0 0/48px 100% no-repeat,
+  var(--cream-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);position:relative}
+.ruler i{position:absolute;inset:0;background:
+  repeating-linear-gradient(90deg,var(--slate) 0 1px,transparent 1px 12px) 0 0/100% 10px no-repeat,
+  repeating-linear-gradient(90deg,var(--navy) 0 2px,transparent 2px 48px) 0 0/100% 20px no-repeat}
+
+/* proof strip */
+.proof{background:var(--white);border-bottom:1px solid var(--line)}
+.proof .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof div{padding:22px 18px;border-left:1px solid var(--line)}
+.proof div:first-child{border-left:0}
+.proof b{display:block;font-family:var(--display);font-size:1.3rem;color:var(--navy);line-height:1.15}
+.proof span{font-size:.88rem;color:var(--slate)}
+
+/* job builder */
+.builder{padding:clamp(56px,8vw,100px) 0;background:var(--cream)}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:34px}
+.sec-head h2{font-family:var(--display);font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.05;color:var(--navy);margin:10px 0 0}
+.sec-head p{margin:0;color:var(--slate)}
+.bgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:28px;align-items:start}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:2px solid var(--navy);border-bottom:0;border-radius:6px 6px 0 0;overflow:hidden}
+.doors button{appearance:none;border:0;border-left:2px solid var(--navy);background:var(--cream-2);color:var(--navy);font-family:var(--display);font-weight:700;font-size:1.12rem;padding:16px 10px;min-height:64px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+.doors button:first-child{border-left:0}
+.doors button small{font-family:var(--body);font-weight:500;font-size:.78rem;color:var(--slate)}
+.doors button[aria-selected="true"]{background:var(--navy);color:#fff}
+.doors button[aria-selected="true"] small{color:#C9CFC6}
+.doors button:hover:not([aria-selected="true"]){background:#DDD8CB}
+.panel{border:2px solid var(--navy);border-radius:0 0 6px 6px;background:var(--white);padding:22px}
+.panel[hidden]{display:none}
+.panel p.note{margin:0 0 14px;color:var(--slate);font-size:.95rem}
+.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip label{display:flex;align-items:center;gap:12px;min-height:56px;padding:12px 14px;border:1.5px solid var(--line);border-radius:4px;cursor:pointer;font-weight:600;color:var(--navy);background:var(--cream);transition:border-color .15s,background .15s}
+.chip label::before{content:"";width:22px;height:22px;border:2px solid var(--slate);border-radius:3px;flex:none;background:#fff center/14px no-repeat}
+.chip input:checked + label{border-color:var(--brick);background:#F7E6DE}
+.chip input:checked + label::before{background-color:var(--brick);border-color:var(--brick);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5l3.2 3L13 4.5' fill='none' stroke='white' stroke-width='2.4'/%3E%3C/svg%3E")}
+.chip input:focus-visible + label{outline:3px solid var(--brick);outline-offset:2px}
+.ticket{background:var(--navy);color:var(--cream);border-radius:6px;padding:24px;position:sticky;top:92px}
+.ticket h3{font-family:var(--display);font-size:1.4rem;margin:0 0 4px;color:#fff}
+.ticket .sub{font-size:.9rem;color:#C9CFC6;margin:0 0 16px}
+.ticket ol{margin:0 0 18px;padding:14px 14px 14px 34px;background:var(--navy-2);border-radius:4px;min-height:70px;font-size:.95rem}
+.ticket ol:empty::before{content:"Tap the jobs you have in mind.";display:block;margin-left:-20px;color:#AEB6AB;font-style:italic}
+.ticket .count{font-family:var(--display);color:#E9C46A}
+.ticket .acts{display:grid;gap:10px}
+.ticket .btn-line{border-color:#C9CFC6;color:var(--cream)}
+.ticket .btn-line:hover{background:var(--cream);color:var(--navy)}
+.ticket .tip{font-size:.85rem;color:#C9CFC6;margin:14px 0 0}
+
+/* contact */
+.contact{background:var(--slate);color:var(--cream);padding:clamp(56px,7vw,90px) 0;position:relative}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.contact h2{font-family:var(--display);font-size:clamp(1.9rem,3.6vw,2.8rem);line-height:1.08;margin:12px 0 16px;color:#fff}
+.contact .kicker{color:#F0C7B5}
+.contact .kicker::before{background:#F0C7B5}
+.contact p{color:#E4E2DA;margin:0 0 14px;max-width:34em}
+.card{background:var(--cream);color:var(--ink);border-radius:6px;padding:28px;box-shadow:-14px 14px 0 var(--navy)}
+.card dl{margin:0;display:grid;gap:16px}
+.card dt{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--slate)}
+.card dd{margin:2px 0 0;font-size:1.12rem;font-weight:600;color:var(--navy)}
+.card dd a{text-decoration-color:var(--brick);text-underline-offset:4px;display:inline-block;padding:6px 0}
+.card .btn{width:100%;margin-top:20px}
+
+footer{background:var(--navy);color:#C9CFC6;padding:34px 0 40px;font-size:.88rem}
+footer .first{font-family:var(--display);font-size:1.3rem;color:#fff;margin:0 0 8px}
+footer p{margin:0 0 6px;max-width:70em}
+
+.mbar{display:none}
+@media (max-width:960px){
+  nav.links{display:none}
+  .hero-grid,.bgrid,.cgrid,.sec-head{grid-template-columns:minmax(0,1fr)}
+  .plate{box-shadow:10px -10px 0 var(--sage);margin-right:10px}
+  .ticket{position:static}
+  .proof .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof div:nth-child(3){border-left:0}
+  .proof div:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media (max-width:600px){
+  body{padding-bottom:72px}
+  .hbar .btn{padding:10px 14px;font-size:.92rem}
+  .hbar .btn .full{display:none}
+  .brand b{font-size:1.05rem}
+  .plate ul{grid-template-columns:1fr}
+  .chips{grid-template-columns:1fr}
+  .doors button{font-size:.98rem;padding:12px 4px}
+  .doors button small{font-size:.7rem}
+  .card{box-shadow:-8px 8px 0 var(--navy);margin-left:8px}
+  .mbar{display:grid;grid-template-columns:1.3fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--navy);box-shadow:0 -4px 16px rgba(0,0,0,.2)}
+  .mbar a{min-height:48px;padding:10px;font-size:.95rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap hbar">
+    <a class="brand" href="#top" aria-label="Milwaukee's Best Handyman LLC, back to top">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#14242D"/><text x="32" y="42" font-family="Zilla Slab,Georgia,serif" font-size="28" font-weight="700" fill="#F1EFE9" text-anchor="middle">MB</text><rect x="12" y="49" width="40" height="4" fill="#B5532F"/></svg>
+      <span><b>Milwaukee's Best Handyman</b><small>LLC · Milwaukee, WI</small></span>
+    </a>
+    <nav class="links" aria-label="Page sections"><a href="#services">Services</a><a href="#plan">Plan a job</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn-navy" href="tel:+14147224620"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.6a1 1 0 01-.25 1z"/></svg><span class="full">Call&nbsp;</span>414-722-4620</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">Milwaukee, WI</span>
+      <h1>Repairs, remodels &amp; roofing, <span class="u">measured</span> right.</h1>
+      <p class="lede">Professional remodeling, repairs and upgrades from Milwaukee's Best Handyman: kitchens, baths, floors, drywall, painting, demolition and roofing, for homes and commercial spaces.</p>
+      <div class="cta-row">
+        <a class="btn btn-brick" href="tel:+14147224620">Call 414-722-4620</a>
+        <a class="btn btn-line" href="#plan">Plan your job list</a>
+      </div>
+    </div>
+    <aside class="plate" id="services" aria-labelledby="svc-h">
+      <h2 id="svc-h">The full service list</h2>
+      <p>Straight from their own list, start to finish:</p>
+      <ul>
+        <li>General contractor</li><li>Interior painting</li>
+        <li>Flooring installation</li><li>Bathroom remodeling</li>
+        <li>Kitchen remodel</li><li>Drywall install</li>
+        <li>Full house renovation</li><li>Demolition</li>
+        <li>Roofing services</li><li>Commercial work</li>
+      </ul>
+      <div class="tape" aria-hidden="true">
+        <svg viewBox="0 0 480 58" preserveAspectRatio="none">
+          <g stroke="#14242D" stroke-width="1.5">
+            <path d="M0 0v12M12 0v8M24 0v12M36 0v8M48 0v22M60 0v8M72 0v12M84 0v8M96 0v22M108 0v8M120 0v12M132 0v8M144 0v22M156 0v8M168 0v12M180 0v8M192 0v22M204 0v8M216 0v12M228 0v8M240 0v22M252 0v8M264 0v12M276 0v8M288 0v22M300 0v8M312 0v12M324 0v8M336 0v22M348 0v8M360 0v12M372 0v8M384 0v22M396 0v8M408 0v12M420 0v8M432 0v22M444 0v8M456 0v12M468 0v8M480 0v22"/>
+          </g>
+          <g font-family="Work Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#14242D">
+            <text x="44" y="40">1</text><text x="92" y="40">2</text><text x="140" y="40">3</text><text x="188" y="40">4</text><text x="236" y="40">5</text><text x="284" y="40">6</text><text x="332" y="40">7</text><text x="380" y="40">8</text><text x="428" y="40">9</text>
+          </g>
+          <text x="470" y="52" font-family="Work Sans,Arial,sans-serif" font-size="9" font-weight="700" fill="#B5532F" text-anchor="end">10+ YRS</text>
+        </svg>
+      </div>
+    </aside>
+  </div>
+  <div class="ruler" aria-hidden="true"><i></i></div>
+</section>
+
+<section class="proof" aria-label="At a glance">
+  <div class="wrap">
+    <div><b>Over a decade</b><span>of experience in the contracting industry</span></div>
+    <div><b>Milwaukee, WI</b><span>home base</span></div>
+    <div><b>Homes &amp; commercial</b><span>remodels, repairs and upgrades</span></div>
+    <div><b>Plumbing &amp; electrical</b><span>experience behind every renovation</span></div>
+  </div>
+</section>
+
+<section class="builder" id="plan" aria-labelledby="plan-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker">Plan a job</span><h2 id="plan-h">Pick a door, tap your jobs, send one message.</h2></div>
+      <p>Every option below comes from Milwaukee's Best Handyman's own service list. Build your list, then call, text or email it, with photos of the space if you have them.</p>
+    </div>
+    <div class="bgrid">
+      <div>
+        <div class="doors" role="tablist" aria-label="Job type">
+          <button role="tab" id="t-rep" aria-controls="p-rep" aria-selected="true">Repairs<small>walls · floors · paint</small></button>
+          <button role="tab" id="t-rem" aria-controls="p-rem" aria-selected="false" tabindex="-1">Remodels<small>kitchen · bath · whole house</small></button>
+          <button role="tab" id="t-ext" aria-controls="p-ext" aria-selected="false" tabindex="-1">Roofing &amp; more<small>roof · demo · commercial</small></button>
+        </div>
+        <div class="panel" role="tabpanel" id="p-rep" aria-labelledby="t-rep">
+          <p class="note">Fixes and upgrades, room by room.</p>
+          <div class="chips">
+            <div class="chip"><input type="checkbox" id="j1" value="Drywall install"><label for="j1">Drywall install</label></div>
+            <div class="chip"><input type="checkbox" id="j2" value="Interior painting"><label for="j2">Interior painting</label></div>
+            <div class="chip"><input type="checkbox" id="j3" value="Flooring installation"><label for="j3">Flooring installation</label></div>
+            <div class="chip"><input type="checkbox" id="j4" value="General contractor work"><label for="j4">General contractor work</label></div>
+          </div>
+        </div>
+        <div class="panel" role="tabpanel" id="p-rem" aria-labelledby="t-rem" hidden>
+          <p class="note">Bigger projects, planned start to finish.</p>
+          <div class="chips">
+            <div class="chip"><input type="checkbox" id="j5" value="Kitchen remodel"><label for="j5">Kitchen remodel</label></div>
+            <div class="chip"><input type="checkbox" id="j6" value="Bathroom remodeling"><label for="j6">Bathroom remodeling</label></div>
+            <div class="chip"><input type="checkbox" id="j7" value="Full house renovation"><label for="j7">Full house renovation</label></div>
+          </div>
+        </div>
+        <div class="panel" role="tabpanel" id="p-ext" aria-labelledby="t-ext" hidden>
+          <p class="note">Up top, tear-outs and business spaces.</p>
+          <div class="chips">
+            <div class="chip"><input type="checkbox" id="j8" value="Roofing services"><label for="j8">Roofing services</label></div>
+            <div class="chip"><input type="checkbox" id="j9" value="Demolition"><label for="j9">Demolition</label></div>
+            <div class="chip"><input type="checkbox" id="j10" value="Commercial work"><label for="j10">Commercial work</label></div>
+          </div>
+        </div>
+      </div>
+      <aside class="ticket" aria-labelledby="tk-h">
+        <h3 id="tk-h">Your job list <span class="count" id="count"></span></h3>
+        <p class="sub">Nothing is sent from this page. Your phone opens the message for you.</p>
+        <ol id="list" aria-live="polite"></ol>
+        <div class="acts">
+          <a class="btn btn-brick" id="sms" href="sms:+14147224620">Text this list</a>
+          <a class="btn btn-line" id="mail" href="mailto:jcpmbh2@gmail.com">Email this list</a>
+          <a class="btn btn-line" href="tel:+14147224620">Or call 414-722-4620</a>
+        </div>
+        <p class="tip">Tip: attach a few photos of the space so they can see the job before calling you back.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="c-h">
+  <div class="wrap cgrid">
+    <div>
+      <span class="kicker">A first look at your new site</span>
+      <h2 id="c-h">One call for the repair list and the remodel.</h2>
+      <p>From a single drywall patch to a full house renovation, Milwaukee's Best Handyman brings over a decade in the contracting industry, including renovations, plumbing and electrical work.</p>
+      <p>Call or email to talk through your project.</p>
+    </div>
+    <div class="card">
+      <dl>
+        <div><dt>Phone</dt><dd><a href="tel:+14147224620">414-722-4620</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:jcpmbh2@gmail.com">jcpmbh2@gmail.com</a></dd></div>
+        <div><dt>Based in</dt><dd>Milwaukee, WI</dd></div>
+      </dl>
+      <a class="btn btn-navy" href="tel:+14147224620">Call 414-722-4620</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="first">Milwaukee's Best Handyman LLC</p>
+    <p>Website by Cream City Post · Independent website concept, not the official Milwaukee's Best Handyman LLC site. Name set in type (no logo on their current site); services, experience, phone and email from jcpmbh2.wixsite.com/milwaukee. No photos used: their current site shows only template images.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-brick" href="tel:+14147224620">Call 414-722-4620</a>
+  <a class="btn btn-line" style="border-color:#C9CFC6;color:#F1EFE9" href="#plan">Plan a job</a>
+</div>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  function sel(t,focus){tabs.forEach(function(b){var on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on;});if(focus)t.focus();}
+  tabs.forEach(function(b,i){
+    b.addEventListener('click',function(){sel(b)});
+    b.addEventListener('keydown',function(e){var k=e.key,n=null;if(k==='ArrowRight')n=tabs[(i+1)%tabs.length];if(k==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];if(k==='Home')n=tabs[0];if(k==='End')n=tabs[tabs.length-1];if(n){e.preventDefault();sel(n,true);}});
+  });
+  var boxes=[].slice.call(document.querySelectorAll('.chip input')),list=document.getElementById('list'),count=document.getElementById('count'),sms=document.getElementById('sms'),mail=document.getElementById('mail');
+  function upd(){
+    var picked=boxes.filter(function(b){return b.checked}).map(function(b){return b.value});
+    list.innerHTML='';picked.forEach(function(p){var li=document.createElement('li');li.textContent=p;list.appendChild(li);});
+    count.textContent=picked.length?'('+picked.length+')':'';
+    var msg=picked.length?'Hi, I found you online and would like a quote for: '+picked.join(', ')+'. ':'Hi, I would like a quote. ';
+    msg+='My address/area is: ';
+    sms.href='sms:+14147224620?body='+encodeURIComponent(msg);
+    mail.href='mailto:jcpmbh2@gmail.com?subject='+encodeURIComponent('Quote request'+(picked.length?': '+picked.join(', '):''))+'&body='+encodeURIComponent(msg);
+  }
+  boxes.forEach(function(b){b.addEventListener('change',upd)});upd();
+})();
+</script>
+</body>
+</html>
