@@ -8,14 +8,14 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 4 scheduled run: finished CCP-197 v2 and CCP-199 v1, 0 credits. CCP-198 is still skipped (phone mismatch flagged). Next up are CCP-200, then 204/207/209/210–213. CCP-186/189/190/192/193 stay blocked on the generated-hero question.
-
 - Dec 4 scheduled run (~1 PM CT): finished CCP-200 v1, 0 credits. Prospect sites and logo hosts are blocked from the container and fetching them through the Higgsfield sandbox was refused, so v1 used a typeset name; next up CCP-204/207/209/210–213.
 
 - Dec 4 scheduled run (~2–3 PM CT): finished CCP-204, 207 and 209 v1, all photo-free, 0 credits. Next up CCP-210–217; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
 
+- Dec 4 scheduled run (~3–4 PM CT): finished CCP-210, 211 and 212 v1, all photo-free, 0 credits. Next up CCP-213–217; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
+
 ## Open items
-in progress — CCP-212 (Dec 4 3:12 PM CT, scheduled run)
+done — CCP-212 v1 (Dec 4 scheduled run; 0 credits; ready1a242e999b386649 SENT to Tyler only; photo-free, HTTP-only site, typeset name)
 done — CCP-211 v1 (Dec 4 scheduled run; 0 credits; ready1a242e65f164d6a2 SENT to Tyler only; photo-free, typeset name, Squarespace photos blocked)
 done — CCP-210 v1 (Dec 4 scheduled run; 0 credits; ready1a242e31e2a5a4c1 SENT to Tyler only; photo-free graphic hero, typeset name, no service area shown)
 done — CCP-209 v1 (Dec 4 scheduled run; 0 credits; ready1a242b3746defe52 SENT to Tyler only; photo-free because site images are blocked, belt mark stands in for logo)
@@ -35,6 +35,7 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-212 brief1a24138823a84eb0 handled; v1 ready1a242e999b386649 SENT, 0 credits, photo-free.
 CCP-211 brief1a24131aa87acf7f handled; v1 ready1a242e65f164d6a2 SENT, 0 credits, photo-free.
 CCP-210 brief1a241315cf912d4e handled; v1 ready1a242e31e2a5a4c1 SENT, 0 credits, photo-free.
 CCP-209 brief1a23d597c99637b5 handled; v1 ready1a242b3746defe52 SENT, 0 credits, photo-free.
@@ -165,6 +166,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 
 | ID | Business | Trade / City | Source lead | Latest | Folder | Status |
 |---|---|---|---|---|---|---|
+| CCP-212 | Suburban Fence Inc. | Fences, Milwaukee/North Shore | brief | v1 | suburban-fence/ | Ready emailed Dec 4; live fence sketcher (style/height/gate/arbor), photo-free, 0 credits |
 | CCP-211 | Clear-Vu Window Cleaning/Janitorial Inc. | Window cleaning, Milwaukee | brief | v1 | clear-vu-window-cleaning/ | Ready emailed Dec 4; property-type picker + office open-now card, photo-free, 0 credits |
 | CCP-210 | Squeaky Clean Pressure Washing | Pressure washing, Franklin (lead list) | brief | v1 | squeaky-clean-pressure-washing/ | Ready emailed Dec 4; tap-the-house quote planner, photo-free, 0 credits |
 | CCP-209 | DoJo Pro-Clean, LLC | Mat cleaning, Oak Creek | brief | v1 | dojo-pro-clean/ | Ready emailed Dec 4; gym floor-plan explorer, verbatim testimonials, photo-free, 0 credits |
