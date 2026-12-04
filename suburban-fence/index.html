@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Suburban Fence Inc. — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232F4F3A'/%3E%3Cpath d='M14 52V20l6-8 6 8v32M29 52V20l6-8 6 8v32M44 52V20l6-8 6 8v32' fill='%23A0643C'/%3E%3Crect x='8' y='26' width='50' height='5' fill='%23F5F1EA'/%3E%3Crect x='8' y='40' width='50' height='5' fill='%23F5F1EA'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cedar:#A0643C; --cedar-dk:#7a4a2a; --cedar-lt:#d9b08c; --forest:#2F4F3A; --forest-dk:#1f3527;
+  --char:#2B2B2B; --off:#F5F1EA; --muted:#5b5650; --white:#fff;
+  --slab:'Zilla Slab',Georgia,serif; --sans:'Karla',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--char);background:var(--off);line-height:1.6;font-size:17px;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid #e0a63a;outline-offset:3px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;font-weight:700;text-decoration:none;border:2px solid transparent;border-radius:2px;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.cedar{background:var(--cedar-dk);color:#fff}.btn.cedar:hover{background:#633b20}
+.btn.light{background:var(--off);color:var(--forest-dk)}
+.btn.line{border-color:currentColor}
+
+header{position:sticky;top:0;z-index:50;background:var(--forest-dk);color:#fff}
+.hd{display:flex;justify-content:space-between;align-items:center;min-height:72px;gap:14px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:44px;height:44px;flex:none}
+.logo b{font-family:var(--slab);font-size:1.4rem;line-height:1;display:block}
+.logo small{display:block;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cedar-lt);margin-top:3px}
+nav{display:flex;align-items:center;gap:2px}
+nav a.l{padding:12px 10px;text-decoration:none;color:#dfe8e1;font-weight:500}
+nav a.l:hover{color:#fff;text-decoration:underline}
+
+.hero{background:linear-gradient(180deg,#e9dcc8 0%,var(--off) 60%);position:relative;overflow:hidden}
+.hero-in{position:relative;z-index:2;padding:clamp(48px,7vw,92px) 0 0;max-width:760px}
+.stamp{display:inline-block;border:2px solid var(--forest);color:var(--forest);padding:6px 12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem;transform:rotate(-2deg)}
+h1{font-family:var(--slab);font-weight:700;font-size:clamp(2.4rem,5.6vw,4.6rem);line-height:1;color:var(--forest-dk);margin:18px 0 16px;letter-spacing:-.01em}
+h1 span{color:var(--cedar-dk)}
+.sub{font-size:1.1rem;max-width:36em;color:var(--muted)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .btn.line{color:var(--forest-dk)}
+.fenceline{display:block;width:100%;height:auto;margin-top:-10px}
+
+.proof{background:var(--forest);color:#fff}
+.proof ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:20px 18px;border-left:1px dashed rgba(255,255,255,.3)}
+.proof li:first-child{border-left:0}
+.proof b{display:block;font-family:var(--slab);font-size:1.5rem;line-height:1.1;color:var(--cedar-lt)}
+
+.build{padding:clamp(56px,8vw,100px) 0}
+h2{font-family:var(--slab);font-size:clamp(2rem,3.8vw,3rem);line-height:1.05;color:var(--forest-dk)}
+.lead{color:var(--muted);max-width:42em;margin-top:10px}
+.b-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:28px;margin-top:32px;align-items:start}
+.stage{background:#fff;border:2px solid #e2d7c6;padding:14px}
+.stage svg{display:block;width:100%;height:auto}
+.opts{display:grid;gap:18px}
+fieldset{border:0}
+legend{font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cedar-dk);margin-bottom:8px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:44px;padding:0 14px;border:2px solid var(--forest);background:#fff;color:var(--forest-dk);font:700 .95rem var(--sans);cursor:pointer;border-radius:2px}
+.seg button[aria-pressed="true"]{background:var(--forest);color:#fff}
+.summary{background:var(--forest-dk);color:#fff;padding:22px}
+.summary p{font-family:var(--slab);font-size:1.25rem;line-height:1.3}
+.summary small{display:block;color:#c9d6cc;margin-top:6px}
+.summary .btn{width:100%;margin-top:12px}
+.summary .btn.line{color:#fff}
+
+.styles{background:var(--char);color:#fff;padding:clamp(56px,8vw,100px) 0}
+.styles h2{color:#fff}
+.s-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:14px;margin-top:30px}
+.tile{position:relative;padding:24px;min-height:220px;display:flex;flex-direction:column;justify-content:flex-end;text-decoration:none;background:#3a3a3a;overflow:hidden;transition:transform .2s}
+.tile:hover{transform:translateY(-4px)}
+.tile svg{position:absolute;top:18px;right:18px;width:70px;height:70px;opacity:.9}
+.tile b{font-family:var(--slab);font-size:1.45rem;line-height:1.1}
+.tile small{color:#d8d2c8;margin-top:6px}
+.tile.wood{background:repeating-linear-gradient(90deg,#8d5532 0 22px,#9c6039 22px 26px,#8a5230 26px 48px,#7a4a2a 48px 50px)}
+.tile.wood::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.65),transparent 70%)}
+.tile.wood>*{position:relative}
+.tile.iron{background:#262626;border:1px solid #444}
+.tile.gate{background:var(--forest)}
+.tile.arbor{background:#4a3a2c}
+.alu{margin-top:14px;color:#d8d2c8}
+.alu a{color:#fff}
+
+.visit{padding:clamp(56px,8vw,100px) 0}
+.v-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border:2px solid #e2d7c6;background:#fff}
+.towns{padding:clamp(24px,4vw,40px)}
+.towns ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.towns li{padding:8px 14px;background:var(--off);border-left:4px solid var(--cedar);font-weight:700;color:var(--forest-dk)}
+.towns p{margin-top:18px;color:var(--muted)}
+.contact{background:var(--cedar-dk);color:#fff;padding:clamp(24px,4vw,40px)}
+.contact h3{font-family:var(--slab);font-size:1.8rem;line-height:1.1}
+.contact dl{display:grid;gap:12px;margin:18px 0 22px}
+.contact dt{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#f2dcc8}
+.contact dd a{font-weight:700;text-decoration:none;font-size:1.1rem}
+.contact dd a:hover{text-decoration:underline}
+.contact .btn{margin:6px 8px 0 0}
+.contact .btn.line{color:#fff}
+
+.closer{background:var(--forest-dk);color:#fff;padding:50px 0}
+.closer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
+.closer p{font-family:var(--slab);font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.1;max-width:21em}
+footer{background:#151f18;color:#b9c3bb;font-size:.88rem;padding:26px 0 30px}
+footer a{color:#fff}
+.callbar{display:none}
+@media (max-width:900px){
+  .b-grid,.v-grid{grid-template-columns:minmax(0,1fr)}
+  .s-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof li:nth-child(3){border-left:0}
+  .proof li:nth-child(-n+2){border-bottom:1px dashed rgba(255,255,255,.3)}
+  nav a.l{display:none}
+}
+@media (max-width:600px){
+  body{padding-bottom:76px}
+  .logo small,.hn{display:none}
+  .s-grid{grid-template-columns:minmax(0,1fr)}
+  .tile{min-height:150px}
+  .proof li{padding:14px 12px;font-size:.92rem}
+  .callbar{display:grid;grid-template-columns:1.3fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--off);box-shadow:0 -6px 20px rgba(0,0,0,.18)}
+  .callbar .btn{padding:0 10px}
+  .callbar .btn.line{color:var(--forest-dk)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top" aria-label="Suburban Fence Inc., home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#A0643C"/><path d="M14 52V20l6-8 6 8v32M29 52V20l6-8 6 8v32M44 52V20l6-8 6 8v32" fill="#F5F1EA"/><rect x="8" y="26" width="50" height="5" fill="#2F4F3A"/><rect x="8" y="40" width="50" height="5" fill="#2F4F3A"/></svg>
+      <span><b>Suburban Fence</b><small>Inc. · Milwaukee</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a class="l" href="#build">Plan a fence</a>
+      <a class="l" href="#styles">Fence styles</a>
+      <a class="l" href="#visit">Towns &amp; contact</a>
+      <a class="btn cedar" href="tel:+14149625000" aria-label="Call (414) 962-5000">Call<span class="hn">&nbsp;(414) 962-5000</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap hero-in">
+    <span class="stamp">Serving Southeastern Wisconsin for 35 years</span>
+    <h1 id="h1">Custom <span>wood</span> and <span>iron</span> fences for Milwaukee and the North Shore.</h1>
+    <p class="sub">Wood fences, iron and aluminum fences, gates, arbors and pergolas, from a Milwaukee fence company proud to serve the area for 35 years.</p>
+    <div class="ctas">
+      <a class="btn cedar" href="tel:+14149625000">Call (414) 962-5000</a>
+      <a class="btn line" href="#build">Sketch your fence</a>
+    </div>
+  </div>
+  <svg class="fenceline" viewBox="0 0 1440 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <rect y="196" width="1440" height="24" fill="#2F4F3A"/>
+    <g id="pickets"></g>
+    <rect x="0" y="92" width="760" height="10" fill="#7a4a2a"/><rect x="0" y="160" width="760" height="10" fill="#7a4a2a"/>
+    <g id="iron" fill="#2B2B2B"></g>
+    <rect x="770" y="80" width="670" height="6" fill="#2B2B2B"/><rect x="770" y="176" width="670" height="6" fill="#2B2B2B"/>
+  </svg>
+</section>
+
+<section class="proof" aria-label="At a glance">
+  <ul class="wrap">
+    <li><b>35 years</b>Serving Southeastern Wisconsin</li>
+    <li><b>Custom fences</b>Wood, iron &amp; aluminum</li>
+    <li><b>Gates, arbors</b>&amp; pergolas too</li>
+    <li><b>8 communities</b>Milwaukee to Cedarburg</li>
+  </ul>
+</section>
+
+<section class="build" id="build" aria-labelledby="bh">
+  <div class="wrap">
+    <h2 id="bh">Sketch the fence you have in mind.</h2>
+    <p class="lead">Pick a style, a height and the extras. The sketch updates as you go, and one tap turns it into an estimate request for Suburban Fence. Nothing is sent from this page.</p>
+    <div class="b-grid">
+      <div class="stage"><svg id="sketch" viewBox="0 0 640 300" role="img" aria-label="Fence sketch"></svg></div>
+      <div class="opts">
+        <fieldset><legend>Style</legend><div class="seg" data-k="style">
+          <button type="button" data-v="Wood fence" aria-pressed="true">Wood</button>
+          <button type="button" data-v="Iron fence" aria-pressed="false">Iron</button>
+          <button type="button" data-v="Aluminum fence" aria-pressed="false">Aluminum</button>
+        </div></fieldset>
+        <fieldset><legend>Height</legend><div class="seg" data-k="height">
+          <button type="button" data-v="Low (front yard)" aria-pressed="false">Low</button>
+          <button type="button" data-v="Privacy height" aria-pressed="true">Privacy</button>
+        </div></fieldset>
+        <fieldset><legend>Extras</legend><div class="seg" data-k="extra" data-multi>
+          <button type="button" data-v="Gate" aria-pressed="true">Gate</button>
+          <button type="button" data-v="Arbor or pergola" aria-pressed="false">Arbor / pergola</button>
+        </div></fieldset>
+        <div class="summary" aria-live="polite">
+          <p id="sum"></p><small>Add your address and rough footage when you send it.</small>
+          <a class="btn light" id="mail" href="mailto:subfenceguy@att.net">Email this sketch</a>
+          <a class="btn line" href="tel:+14149625000">Or call (414) 962-5000</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="styles" id="styles" aria-labelledby="sth">
+  <div class="wrap">
+    <h2 id="sth">Four ways to finish the yard.</h2>
+    <div class="s-grid">
+      <a class="tile wood" href="http://subfenceinc.com/wood-fence/"><b>Wood Fences</b><small>Custom wood, built to fit the lot.</small></a>
+      <a class="tile iron" href="http://subfenceinc.com/iron-fences/"><svg viewBox="0 0 70 70" aria-hidden="true"><path d="M10 64V18M24 64V18M38 64V18M52 64V18M66 64V18" stroke="#d8d2c8" stroke-width="3"/><path d="M10 10l-4 8h8zM24 10l-4 8h8zM38 10l-4 8h8zM52 10l-4 8h8zM66 10l-4 8h8z" fill="#d8d2c8"/><path d="M4 28h66M4 56h66" stroke="#d8d2c8" stroke-width="3"/></svg><b>Iron Fences</b><small>Ornamental iron, see the gallery.</small></a>
+      <a class="tile gate" href="http://subfenceinc.com/gates/"><svg viewBox="0 0 70 70" aria-hidden="true"><path d="M6 64V20M64 64V20M6 34q29-22 58 0M6 62h58M20 62V30M35 62V24M50 62V30" fill="none" stroke="#F5F1EA" stroke-width="3"/></svg><b>Gates</b><small>Walk-through and drive gates.</small></a>
+      <a class="tile arbor" href="http://subfenceinc.com/arbors-pergolas/"><svg viewBox="0 0 70 70" aria-hidden="true"><path d="M14 66V22M56 66V22M6 22h58M6 14h58M18 14v8M30 14v8M42 14v8M54 14v8" fill="none" stroke="#d9b08c" stroke-width="3"/></svg><b>Arbors &amp; Pergolas</b><small>A finished entry for the garden.</small></a>
+    </div>
+    <p class="alu">Also on their site: <a href="http://subfenceinc.com/">Aluminum Fences</a>.</p>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="vh">
+  <div class="wrap v-grid">
+    <div class="towns">
+      <h2 id="vh">Where they build.</h2>
+      <ul>
+        <li>Milwaukee</li><li>Whitefish Bay</li><li>Shorewood</li><li>Fox Point</li><li>Mequon</li><li>Cedarburg</li><li>Grafton</li><li>Brookfield</li>
+      </ul>
+      <p>Based on Milwaukee's north side, serving Southeastern Wisconsin.</p>
+    </div>
+    <div class="contact">
+      <h3>Suburban Fence Inc.</h3>
+      <dl>
+        <div><dt>Call</dt><dd><a href="tel:+14149625000">(414) 962-5000</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:subfenceguy@att.net">subfenceguy@att.net</a></dd></div>
+        <div><dt>Shop</dt><dd>5111 N Lydell Ave, Milwaukee, WI 53217</dd></div>
+      </dl>
+      <a class="btn light" href="tel:+14149625000">Call for an estimate</a>
+      <a class="btn line" href="mailto:subfenceguy@att.net?subject=Fence%20estimate">Email</a>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <p>A first look at your new site: 35 years of fences, with an estimate one tap away.</p>
+    <a class="btn light" href="tel:+14149625000">Call (414) 962-5000</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><p>Website by Cream City Post · Independent website concept, not the official Suburban Fence Inc. site. Name set in type with a simple picket mark (original logo and photos not used); services, towns, years, phone, email and address from <a href="http://subfenceinc.com/" rel="nofollow">subfenceinc.com</a>. Fence artwork is an illustration.</p></div>
+</footer>
+
+<div class="callbar">
+  <a class="btn cedar" href="tel:+14149625000">Call (414) 962-5000</a>
+  <a class="btn line" href="#build">Sketch a fence</a>
+</div>
+
+<script>
+(function(){
+  var NS='http://www.w3.org/2000/svg';
+  function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+  // hero line
+  var pk=document.getElementById('pickets');
+  for(var x=4;x<760;x+=30){el('path',{d:'M'+x+' 196V58l12-14 12 14v138z',fill:x%60?'#A0643C':'#94593a'},pk)}
+  var ir=document.getElementById('iron');
+  for(var x=776;x<1440;x+=22){el('rect',{x:x,y:56,width:5,height:140},ir);el('path',{d:'M'+(x-3)+' 58l5.5-14 5.5 14z'},ir)}
+  // builder
+  var st={style:'Wood fence',height:'Privacy height',extra:['Gate']},svg=document.getElementById('sketch'),
+      sum=document.getElementById('sum'),mail=document.getElementById('mail');
+  function draw(){
+    while(svg.firstChild)svg.removeChild(svg.firstChild);
+    el('rect',{width:640,height:300,fill:'#eef3ee'},svg);el('rect',{y:250,width:640,height:50,fill:'#7fa27f'},svg);
+    var low=st.height.indexOf('Low')===0,top=low?150:60,gate=st.extra.indexOf('Gate')>-1,arb=st.extra.indexOf('Arbor or pergola')>-1;
+    var g0=270,g1=370;
+    if(arb){el('path',{d:'M'+(g0-6)+' 252V'+(top-40)+'M'+(g1+6)+' 252V'+(top-40),stroke:'#7a4a2a','stroke-width':10},svg);
+      el('rect',{x:g0-30,y:top-52,width:g1-g0+60,height:12,fill:'#7a4a2a'},svg);
+      for(var a=g0-20;a<=g1+20;a+=20)el('rect',{x:a,y:top-60,width:6,height:28,fill:'#94593a'},svg)}
+    function run(x0,x1){
+      if(st.style==='Wood fence'){
+        for(var x=x0;x<x1;x+=22)el('path',{d:'M'+x+' 252V'+(top+10)+'l9-10 9 10V252z',fill:(x/22|0)%2?'#A0643C':'#94593a'},svg);
+        el('rect',{x:x0,y:top+30,width:x1-x0,height:7,fill:'#7a4a2a'},svg);el('rect',{x:x0,y:228,width:x1-x0,height:7,fill:'#7a4a2a'},svg);
+      }else{
+        var c=st.style==='Iron fence'?'#2B2B2B':'#3d4a44';
+        for(var x=x0+4;x<x1;x+=16){el('rect',{x:x,y:top+8,width:4,height:252-top-8,fill:c},svg);if(st.style==='Iron fence')el('path',{d:'M'+(x-3)+' '+(top+10)+'l5-12 5 12z',fill:c},svg)}
+        el('rect',{x:x0,y:top+18,width:x1-x0,height:5,fill:c},svg);el('rect',{x:x0,y:236,width:x1-x0,height:5,fill:c},svg);
+      }
+    }
+    if(gate){run(0,g0-4);run(g1+4,640);
+      var gc=st.style==='Wood fence'?'#7a4a2a':'#2B2B2B';
+      el('path',{d:'M'+g0+' 252V'+(top+20)+'Q'+((g0+g1)/2)+' '+(top-8)+' '+g1+' '+(top+20)+'V252',fill:'none',stroke:gc,'stroke-width':6},svg);
+      for(var x=g0+14;x<g1;x+=16)el('rect',{x:x,y:top+16,width:3,height:236-top,fill:gc},svg);
+      el('rect',{x:g0,y:236,width:g1-g0,height:6,fill:gc},svg);
+    }else run(0,640);
+    var parts=[st.height,st.style.toLowerCase()].concat(st.extra.map(function(e){return 'with '+e.toLowerCase()}));
+    sum.textContent=st.style+', '+st.height.toLowerCase()+(st.extra.length?', '+st.extra.join(' + ').toLowerCase():'')+'.';
+    svg.setAttribute('aria-label','Fence sketch: '+sum.textContent);
+    var body='Hi, I would like an estimate for:\n- '+st.style+'\n- '+st.height+'\n'+st.extra.map(function(e){return '- '+e+'\n'}).join('')+'\nAddress: \nApprox. length: \nName / phone: ';
+    mail.href='mailto:subfenceguy@att.net?subject='+encodeURIComponent('Fence estimate request')+'&body='+encodeURIComponent(body);
+  }
+  [].forEach.call(document.querySelectorAll('.seg'),function(seg){
+    var k=seg.dataset.k,multi=seg.hasAttribute('data-multi');
+    [].forEach.call(seg.children,function(b){b.addEventListener('click',function(){
+      if(multi){var i=st[k].indexOf(b.dataset.v);if(i>-1)st[k].splice(i,1);else st[k].push(b.dataset.v);b.setAttribute('aria-pressed',i<0)}
+      else{st[k]=b.dataset.v;[].forEach.call(seg.children,function(o){o.setAttribute('aria-pressed',o===b)})}
+      draw();})});
+  });
+  draw();
+})();
+</script>
+</body>
+</html>
