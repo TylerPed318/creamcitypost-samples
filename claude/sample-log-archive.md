@@ -196,3 +196,5 @@ Old handoff and "done" lines moved out of `sample-log.md` on Dec 2, 2026 so each
 - Dec 3 scheduled run: finished CCP-194 v1, 0 credits; next verified brief CCP-195, then 196–199 and 200/204/207/209. Existing five photo conflicts unchanged; Claude models unavailable, supported Higgsfield Playwright used; About facts follow verified brief.
 - Dec 3 scheduled run: finished CCP-195 v1, photo-free, original ICSC mark, 0 credits; next CCP-196 then 197–199 and 200/204/207/209. Five prior photo conflicts unchanged; Claude models unavailable, supported Higgsfield Playwright used; missing photos/rating disclosed.
 - Dec 3 scheduled run: finished CCP-196 v1, original brand and real-photo slider, 0 credits; next CCP-197 then 198–199 and 200/204/207/209. Five photo conflicts unchanged; Claude models unavailable, installed Higgsfield Playwright used.
+
+- Dec 3 scheduled run: finished CCP-194 v2 and CCP-195 v2, 0 credits; next unbuilt brief CCP-197. Five existing photo conflicts unchanged; Claude models unavailable, installed Higgsfield Playwright used for live QA.
