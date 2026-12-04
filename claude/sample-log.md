@@ -21,6 +21,7 @@
 - Dec 3 scheduled run: finished CCP-194 v2 and CCP-195 v2, 0 credits; next unbuilt brief CCP-197. Five existing photo conflicts unchanged; Claude models unavailable, installed Higgsfield Playwright used for live QA.
 
 ## Open items
+in progress — CCP-197 (2026-12-03 19:59 -06:00 America/Chicago, scheduled run)
 done — CCP-196 v1 (Dec 3 scheduled run; 0 credits; ready1a23e2e2c1dadd97 confirmed SENT to Tyler only; no delivery work open)
 done — CCP-194 v1 (Dec 3 scheduled run; 0 credits; ready1a23d96a612aebef confirmed SENT; no delivery work open)
 blocked — CCP-189 v2 revision remains open; generated-hero request conflicts with scheduled real-company-photo-only rule; status 1a23d4a0b8c27a15 confirmed SENT to Tyler only Dec 3; v1 unchanged, 0 credits.
