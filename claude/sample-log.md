@@ -15,6 +15,7 @@
 - Dec 4 scheduled run (~3–4 PM CT): finished CCP-210, 211 and 212 v1, all photo-free, 0 credits. Next up CCP-213–217; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
 
 ## Open items
+in progress — CCP-213 (Dec 4 4:06 PM CT, scheduled run)
 done — CCP-212 v1 (Dec 4 scheduled run; 0 credits; ready1a242e999b386649 SENT to Tyler only; photo-free, HTTP-only site, typeset name)
 done — CCP-211 v1 (Dec 4 scheduled run; 0 credits; ready1a242e65f164d6a2 SENT to Tyler only; photo-free, typeset name, Squarespace photos blocked)
 done — CCP-210 v1 (Dec 4 scheduled run; 0 credits; ready1a242e31e2a5a4c1 SENT to Tyler only; photo-free graphic hero, typeset name, no service area shown)
