@@ -54,7 +54,7 @@ h1 .hot{color:var(--red)} h1 .cold{color:#5c9bff}
 /* dial motif */
 .dial{position:relative;aspect-ratio:1;width:min(100%,420px);justify-self:center}
 .dial svg{width:100%;height:auto;display:block}
-.dial .read{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.dial .read{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding-top:38%}
 .dial .read b{font-family:var(--display);font-size:clamp(3.6rem,9vw,6.2rem);line-height:.85;font-weight:800}
 .dial .read span{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:#c9ced8}
 .needle{transform-origin:200px 200px;animation:sweep 6s ease-in-out infinite alternate}
@@ -62,7 +62,9 @@ h1 .hot{color:var(--red)} h1 .cold{color:#5c9bff}
 @media (prefers-reduced-motion:reduce){.needle{animation:none}.btn:hover{transform:none}html{scroll-behavior:auto}}
 
 /* proof strip */
-.proof{background:linear-gradient(90deg,var(--red-ink) 0 50%,var(--blue-ink) 50% 100%);color:#fff}
+.proof{background:var(--blue-ink);color:#fff}
+.proof li:nth-child(-n+2){background:var(--red-ink)}
+.proof ul{width:100%;max-width:none}
 .proof ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
 .proof li{padding:20px 18px;border-left:1px solid rgba(255,255,255,.25);font-size:.92rem;line-height:1.35}
 .proof li:first-child{border-left:0}
@@ -201,7 +203,7 @@ footer a{color:#dfe3ea}
         <g stroke="#3a3e46" stroke-width="3">
           <line x1="200" y1="78" x2="200" y2="94"/><line x1="113" y1="113" x2="124" y2="124"/><line x1="287" y1="113" x2="276" y2="124"/><line x1="78" y1="200" x2="94" y2="200"/><line x1="322" y1="200" x2="306" y2="200"/>
         </g>
-        <g class="needle"><line x1="200" y1="200" x2="200" y2="72" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="200" cy="200" r="12" fill="#fff"/></g>
+        <g class="needle"><line x1="200" y1="200" x2="200" y2="120" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="200" cy="200" r="10" fill="#fff"/></g>
       </svg>
       <div class="read"><b>24 HR</b><span>Emergency HVAC service</span></div>
     </div>
