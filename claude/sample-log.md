@@ -29,6 +29,7 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-194 revision1a23e3760663af87 handled; v2 ready1a23e91c2e39f987 SENT, 0 credits.
 CCP-196 brief1a2194720b1d3d1a handled; v1 ready1a23e2e2c1dadd97 confirmed SENT Dec 3 to Tyler only; original logo, real comparison, 0 credits.
 CCP-195 brief1a217fd72df2fd93 handled; v1 ready1a23deb8b24c0ad0 confirmed SENT Dec 3 to Tyler only; photo-free, original ICSC mark, 0 credits.
 CCP-194 brief1a217faab54bf45c handled; v1 ready1a23d96a612aebef confirmed SENT Dec 3 to Tyler only; original logo/DIN, 0 credits.
@@ -318,8 +319,8 @@ done — CCP-192 v1 (Dec 3 scheduled run; 0 credits; ready1a23ce632c05945e SENT;
 
 | CCP-193 | KJ Services | Painting, Muskego | brief + master CSV | v1 | kj-services/ | Live 6a8e369; ready1a23d175d118f379 SENT Dec 3; 0 credits; years conflict omitted. |
 
-| CCP-194 | 360 Degree Maintenance | Handyman, Franklin | brief + master CSV | v1 | 360-degree-maintenance/ | Live 0d077ba; ready1a23d96a612aebef SENT Dec 3; 0 credits; original logo/DIN, three real photos. |
+| CCP-194 | 360 Degree Maintenance | Handyman, Franklin | brief + master CSV | v2 | 360-degree-maintenance/ | Live 6ade01f; ready1a23e91c2e39f987 SENT; Kenosha included, 0 credits. |
 done — CCP-195 v1 (Dec 3 scheduled run; 0 credits; ready1a23deb8b24c0ad0 confirmed SENT; photo-free)
 
 | CCP-195 | Ideal Cleaning Service | Carpet cleaning, Cedarburg | brief + master CSV | v1 | ideal-cleaning-service/ | Live aca8561; ready1a23deb8b24c0ad0 SENT Dec 3; 0 credits; original ICSC mark, photo-free. |
-in progress — CCP-194 (2026-12-03T18:59:23.7820658-06:00, scheduled run)
+done — CCP-194 v2 (Dec 3 scheduled run; 0 credits; ready1a23e91c2e39f987 confirmed SENT; Kenosha corrected)
