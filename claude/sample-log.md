@@ -322,3 +322,4 @@ done — CCP-192 v1 (Dec 3 scheduled run; 0 credits; ready1a23ce632c05945e SENT;
 done — CCP-195 v1 (Dec 3 scheduled run; 0 credits; ready1a23deb8b24c0ad0 confirmed SENT; photo-free)
 
 | CCP-195 | Ideal Cleaning Service | Carpet cleaning, Cedarburg | brief + master CSV | v1 | ideal-cleaning-service/ | Live aca8561; ready1a23deb8b24c0ad0 SENT Dec 3; 0 credits; original ICSC mark, photo-free. |
+in progress — CCP-194 (2026-12-03T18:59:23.7820658-06:00, scheduled run)
