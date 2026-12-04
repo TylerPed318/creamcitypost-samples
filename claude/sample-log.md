@@ -15,7 +15,8 @@
 - Dec 4 scheduled run (~2–3 PM CT): finished CCP-204, 207 and 209 v1, all photo-free, 0 credits. Next up CCP-210–217; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
 
 ## Open items
-in progress — CCP-211 (Dec 4 3:08 PM CT, scheduled run)
+in progress — CCP-212 (Dec 4 3:12 PM CT, scheduled run)
+done — CCP-211 v1 (Dec 4 scheduled run; 0 credits; ready1a242e65f164d6a2 SENT to Tyler only; photo-free, typeset name, Squarespace photos blocked)
 done — CCP-210 v1 (Dec 4 scheduled run; 0 credits; ready1a242e31e2a5a4c1 SENT to Tyler only; photo-free graphic hero, typeset name, no service area shown)
 done — CCP-209 v1 (Dec 4 scheduled run; 0 credits; ready1a242b3746defe52 SENT to Tyler only; photo-free because site images are blocked, belt mark stands in for logo)
 done — CCP-207 v1 (Dec 4 scheduled run; 0 credits; ready1a242b081610a617 SENT to Tyler only; site unreachable, photo-free, wave mark stands in for logo)
@@ -34,6 +35,7 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-211 brief1a24131aa87acf7f handled; v1 ready1a242e65f164d6a2 SENT, 0 credits, photo-free.
 CCP-210 brief1a241315cf912d4e handled; v1 ready1a242e31e2a5a4c1 SENT, 0 credits, photo-free.
 CCP-209 brief1a23d597c99637b5 handled; v1 ready1a242b3746defe52 SENT, 0 credits, photo-free.
 CCP-207 brief1a23d572ef768269 handled; v1 ready1a242b081610a617 SENT, 0 credits, photo-free.
@@ -163,6 +165,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 
 | ID | Business | Trade / City | Source lead | Latest | Folder | Status |
 |---|---|---|---|---|---|---|
+| CCP-211 | Clear-Vu Window Cleaning/Janitorial Inc. | Window cleaning, Milwaukee | brief | v1 | clear-vu-window-cleaning/ | Ready emailed Dec 4; property-type picker + office open-now card, photo-free, 0 credits |
 | CCP-210 | Squeaky Clean Pressure Washing | Pressure washing, Franklin (lead list) | brief | v1 | squeaky-clean-pressure-washing/ | Ready emailed Dec 4; tap-the-house quote planner, photo-free, 0 credits |
 | CCP-209 | DoJo Pro-Clean, LLC | Mat cleaning, Oak Creek | brief | v1 | dojo-pro-clean/ | Ready emailed Dec 4; gym floor-plan explorer, verbatim testimonials, photo-free, 0 credits |
 | CCP-207 | Great Lakes Carpet & Upholstery Cleaning LLC | Carpet, Muskego/Caledonia | brief | v1 | great-lakes-carpet-cleaning/ | Ready emailed Dec 4; North/South county checker, photo-free, 0 credits |
