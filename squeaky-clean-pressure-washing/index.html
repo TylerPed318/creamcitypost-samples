@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Squeaky Clean Pressure Washing — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23336799'/%3E%3Cpath d='M32 12C25 23 19 31 19 39a13 13 0 0 0 26 0c0-8-6-16-13-27z' fill='%23E9F5F9'/%3E%3Cpath d='M44 14l2 5 5 2-5 2-2 5-2-5-5-2 5-2z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --slate:#336799; --slate-dk:#1f4467; --navy:#132c44; --sky:#7291AF; --ice:#E9F5F9; --white:#fff;
+  --grime:#8b8576; --grime-dk:#6f6a5d; --ink:#14212e; --muted:#4a5a6a;
+  --display:'Bricolage Grotesque',system-ui,sans-serif; --body:'Archivo',system-ui,sans-serif;
+  --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--white);line-height:1.55;font-size:17px;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid #f2b705;outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #d8e6ee}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:44px;height:44px;flex:none}
+.brand b{font-family:var(--display);font-weight:800;font-size:1.15rem;line-height:1;color:var(--slate-dk);display:block;letter-spacing:-.01em}
+.brand small{display:block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--slate);margin-top:4px;font-weight:700}
+nav{display:flex;gap:6px;align-items:center}
+nav a.l{text-decoration:none;font-weight:500;padding:12px 12px;border-radius:10px;color:var(--muted)}
+nav a.l:hover{background:var(--ice);color:var(--slate-dk)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.pri{background:var(--slate);color:#fff}
+.btn.pri:hover{background:var(--slate-dk)}
+.btn.ghost{border-color:currentColor}
+.btn.white{background:#fff;color:var(--slate-dk)}
+
+/* hero: grimy pavers with a cleaned swath */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden;isolation:isolate}
+.pavers{position:absolute;inset:0;z-index:-2;display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(56px,8vw,96px);gap:5px;padding:5px;background:#4e4a40;transform:rotate(-4deg) scale(1.25)}
+.pavers i{background:linear-gradient(135deg,var(--grime),var(--grime-dk));border-radius:3px;position:relative}
+.pavers i:nth-child(3n){background:linear-gradient(160deg,#7d786a,#5f5b50)}
+.pavers i:nth-child(7n){background:radial-gradient(circle at 30% 40%,#5b5a46 0 18%,transparent 19%),linear-gradient(135deg,#8a8473,#6b675a)}
+.swath{position:absolute;inset:0;z-index:-1;clip-path:polygon(38% 0,100% 0,100% 100%,22% 100%);background:var(--ice)}
+.swath::before{content:"";position:absolute;inset:0;background:
+  repeating-linear-gradient(90deg,transparent 0 calc(100%/12 - 5px),#c9dbe5 calc(100%/12 - 5px) calc(100%/12));opacity:.7}
+.swath::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 clamp(56px,8vw,96px),#c9dbe5 clamp(56px,8vw,96px) calc(clamp(56px,8vw,96px) + 5px));opacity:.7}
+.edge{position:absolute;z-index:-1;top:-10%;bottom:-10%;left:30%;width:16%;transform:skewX(-9deg);background:linear-gradient(90deg,transparent,rgba(233,245,249,.55) 55%,transparent);filter:blur(6px)}
+.hero-in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center;padding:clamp(56px,9vw,120px) 0}
+.panel{background:rgba(19,44,68,.9);padding:clamp(26px,4vw,44px);border-radius:var(--r);box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.kicker{display:inline-flex;gap:8px;align-items:center;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#bfd6e8}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2.3rem,5.4vw,4.3rem);line-height:.98;letter-spacing:-.025em;margin:14px 0 16px}
+h1 em{font-style:normal;color:#9fd0f0;position:relative;white-space:nowrap}
+.sub{color:#dbe8f2;font-size:1.08rem;max-width:34em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .btn.ghost{color:#fff}
+.tag{justify-self:end;align-self:end;background:var(--white);color:var(--slate-dk);border-radius:var(--r);padding:22px 24px;max-width:320px;box-shadow:12px 12px 0 var(--slate)}
+.tag p{font-family:var(--display);font-weight:800;font-size:1.5rem;line-height:1.1}
+.tag span{display:block;font-size:.85rem;color:var(--muted);margin-top:8px}
+
+/* proof strip */
+.proof{background:var(--slate);color:#fff}
+.proof ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:20px 18px;border-right:1px solid rgba(255,255,255,.2);font-weight:500;display:flex;gap:10px;align-items:center}
+.proof li:last-child{border-right:0}
+.proof b{font-family:var(--display);font-size:1.6rem;font-weight:800}
+
+/* planner */
+.plan{background:var(--ice);padding:clamp(56px,8vw,100px) 0}
+.sec-h{font-family:var(--display);font-weight:800;font-size:clamp(1.9rem,3.6vw,2.8rem);line-height:1.05;letter-spacing:-.02em;color:var(--slate-dk)}
+.lead{color:var(--muted);max-width:40em;margin-top:10px}
+.plan-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:32px;margin-top:36px;align-items:start}
+.house{background:#fff;border-radius:var(--r);padding:16px;box-shadow:0 18px 40px rgba(31,68,103,.12)}
+.house svg{width:100%;height:auto;display:block}
+.zone{cursor:pointer;transition:fill .2s,stroke .2s}
+.zone:hover,.zone:focus{stroke:#f2b705;stroke-width:4;outline:none}
+.zone.on{fill:var(--slate) !important}
+.zone.on + .lbl{fill:#fff}
+.lbl{font:700 13px var(--body);fill:var(--slate-dk);pointer-events:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--slate);background:#fff;color:var(--slate-dk);font:600 .95rem var(--body);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--slate);color:#fff}
+.list{background:var(--navy);color:#fff;border-radius:var(--r);padding:28px;position:sticky;top:96px}
+.list h3{font-family:var(--display);font-size:1.4rem}
+.list ol{margin:14px 0 6px 20px;min-height:3em}
+.list li{padding:4px 0}
+.list .empty{color:#bfd6e8;font-size:.95rem;margin:14px 0}
+.list .note{font-size:.88rem;color:#bfd6e8;margin:10px 0 18px}
+.list .btn{width:100%;margin-top:10px}
+.list .btn.ghost{color:#fff}
+
+/* services */
+.svc{padding:clamp(56px,8vw,100px) 0}
+.svc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:32px}
+.card{border:2px solid #d8e6ee;border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px;min-height:150px;background:#fff;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--slate);transform:translateY(-3px)}
+.card svg{width:38px;height:38px}
+.card b{font-family:var(--display);font-size:1.1rem;color:var(--slate-dk)}
+.card small{color:var(--muted)}
+.card.winter{background:var(--slate-dk);border-color:var(--slate-dk);color:#fff}
+.card.winter b{color:#fff}.card.winter small{color:#d6e6f2}
+
+/* quote / contact */
+.quote{background:linear-gradient(180deg,#fff 0,#fff 30%,var(--ice) 30%);padding-bottom:clamp(56px,8vw,100px)}
+.q-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border-radius:var(--r);overflow:hidden;box-shadow:0 24px 50px rgba(31,68,103,.15)}
+.steps{background:#fff;padding:clamp(26px,4vw,44px)}
+.steps ol{list-style:none;counter-reset:s;margin-top:20px;display:grid;gap:18px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}
+.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--ice);color:var(--slate-dk);font:800 1.2rem var(--display);display:grid;place-items:center}
+.steps q{font-style:italic}
+.contact{background:var(--slate);color:#fff;padding:clamp(26px,4vw,44px)}
+.contact h3{font-family:var(--display);font-size:1.7rem;line-height:1.1}
+.contact dl{margin:20px 0;display:grid;gap:14px}
+.contact dt{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:#d6e6f2;font-weight:700}
+.contact dd a{font-size:1.15rem;font-weight:700;text-decoration:none;word-break:break-word}
+.contact dd a:hover{text-decoration:underline}
+.contact .btn{margin-top:6px}
+
+/* closer/footer */
+.closer{background:var(--navy);color:#fff;text-align:left;padding:56px 0}
+.closer .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.closer p{font-family:var(--display);font-size:clamp(1.5rem,3vw,2.2rem);font-weight:800;line-height:1.1;max-width:22em}
+footer{background:#0c1d2e;color:#b9c9d6;font-size:.88rem;padding:26px 0 30px}
+footer a{color:#fff}
+.callbar{display:none}
+@media (max-width:900px){
+  .hero-in,.plan-grid,.q-grid{grid-template-columns:minmax(0,1fr)}
+  .tag{justify-self:start}
+  .svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof li:nth-child(2){border-right:0}
+  .proof li:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.2)}
+  .list{position:static}
+  nav a.l{display:none}
+  .swath{clip-path:polygon(70% 0,100% 0,100% 100%,55% 100%)}
+  .edge{left:55%}
+}
+@media (max-width:600px){
+  body{padding-bottom:76px}
+  .hd .btn{padding:0 14px;font-size:.92rem}
+  .brand small{display:none}
+  .svc-grid{grid-template-columns:minmax(0,1fr)}
+  .card{min-height:0;flex-direction:row;align-items:center}
+  .proof li{padding:14px 12px;font-size:.9rem}
+  .proof b{font-size:1.3rem}
+  .callbar{display:grid;grid-template-columns:1.3fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.15)}
+  .callbar .btn{padding:0 10px;font-size:.95rem}
+  .callbar .btn.ghost{color:var(--slate-dk)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#top" aria-label="Squeaky Clean Pressure Washing, home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#336799"/><path d="M32 12C25 23 19 31 19 39a13 13 0 0 0 26 0c0-8-6-16-13-27z" fill="#E9F5F9"/><path d="M44 14l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#fff"/></svg>
+      <span><b>Squeaky Clean</b><small>Pressure Washing</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a class="l" href="#planner">Plan a wash</a>
+      <a class="l" href="#services">Services</a>
+      <a class="l" href="#quote">Free quote</a>
+      <a class="btn pri" href="tel:+14142357319">Call (414) 235-7319</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+  <div class="pavers" aria-hidden="true"></div>
+  <div class="swath" aria-hidden="true"></div>
+  <div class="edge" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div class="panel">
+      <span class="kicker">Residential &amp; commercial exterior cleaning</span>
+      <h1 id="h1">Pressure washing &amp; soft washing, <em>done right.</em></h1>
+      <p class="sub">Driveways, siding, roofs, decks, fences, gutters and garage floors, plus snow removal when winter hits. <q>Instantly elevate your curb appeal.</q></p>
+      <div class="ctas">
+        <a class="btn white" href="tel:+14142357319">Call (414) 235-7319</a>
+        <a class="btn ghost" href="#planner">Plan your wash</a>
+      </div>
+    </div>
+    <div class="tag" aria-hidden="true">
+      <p>Grime on the left. Squeaky clean on the right.</p>
+      <span>Free quotes on every service.</span>
+    </div>
+  </div>
+</section>
+
+<section class="proof" aria-label="At a glance">
+  <ul class="wrap">
+    <li><b>8</b> exterior services</li>
+    <li><b>2</b> methods: pressure &amp; soft wash</li>
+    <li>Homes &amp; businesses</li>
+    <li>Free quotes, call or email</li>
+  </ul>
+</section>
+
+<section class="plan" id="planner" aria-labelledby="ph">
+  <div class="wrap">
+    <h2 class="sec-h" id="ph">Tap what needs cleaning.</h2>
+    <p class="lead">Pick the spots around your property and we'll turn them into a quote request you can send in one tap. Nothing is submitted from this page.</p>
+    <div class="plan-grid">
+      <div class="house">
+        <svg viewBox="0 0 640 420" role="group" aria-label="Property diagram. Select areas to clean.">
+          <rect x="0" y="0" width="640" height="420" fill="#f4f9fb"/>
+          <!-- roof -->
+          <polygon class="zone" data-s="Roof Soft Wash" tabindex="0" role="button" aria-pressed="false" points="130,170 300,60 470,170" fill="#c3d6e3" stroke="#336799" stroke-width="2"/>
+          <text class="lbl" x="300" y="140" text-anchor="middle">Roof</text>
+          <!-- gutter -->
+          <rect class="zone" data-s="Gutter Cleaning" tabindex="0" role="button" aria-pressed="false" x="120" y="170" width="360" height="16" rx="4" fill="#9fb8cb" stroke="#336799" stroke-width="2"/>
+          <text class="lbl" x="490" y="184">Gutters</text>
+          <!-- siding -->
+          <rect class="zone" data-s="Siding Soft Wash" tabindex="0" role="button" aria-pressed="false" x="140" y="186" width="320" height="150" fill="#dbe8f0" stroke="#336799" stroke-width="2"/>
+          <text class="lbl" x="200" y="230">Siding</text>
+          <rect x="190" y="250" width="56" height="44" fill="#fff" stroke="#7291AF" stroke-width="2"/>
+          <rect x="350" y="250" width="56" height="44" fill="#fff" stroke="#7291AF" stroke-width="2"/>
+          <!-- garage -->
+          <rect class="zone" data-s="Garage Floor Deep Cleaning" tabindex="0" role="button" aria-pressed="false" x="460" y="230" width="140" height="106" fill="#cfdde7" stroke="#336799" stroke-width="2"/>
+          <text class="lbl" x="530" y="290" text-anchor="middle">Garage floor</text>
+          <!-- driveway -->
+          <polygon class="zone" data-s="Driveway/Walkway Cleaning" tabindex="0" role="button" aria-pressed="false" points="460,336 600,336 640,420 420,420" fill="#b9b3a3" stroke="#336799" stroke-width="2"/>
+          <text class="lbl" x="530" y="392" text-anchor="middle">Driveway / walk</text>
+          <!-- patio -->
+          <polygon class="zone" data-s="Patio/Deck Cleaning" tabindex="0" role="button" aria-pressed="false" points="150,336 400,336 420,400 120,400" fill="#d9c8ad" stroke="#336799" stroke-width="2"/>
+          <text class="lbl" x="270" y="376" text-anchor="middle">Patio / deck</text>
+          <!-- fence -->
+          <g>
+            <rect class="zone" data-s="Fence Cleaning" tabindex="0" role="button" aria-pressed="false" x="10" y="250" width="110" height="90" fill="#e6dccb" stroke="#336799" stroke-width="2"/>
+            <text class="lbl" x="65" y="300" text-anchor="middle">Fence</text>
+          </g>
+        </svg>
+        <div class="chips" aria-label="Seasonal">
+          <button class="chip" type="button" data-s="Snow Removal" aria-pressed="false">❄ Add winter snow removal</button>
+          <button class="chip" type="button" id="all" aria-pressed="false">Whole-house refresh</button>
+        </div>
+      </div>
+      <aside class="list" aria-live="polite">
+        <h3>Your quote list</h3>
+        <p class="empty" id="empty">Nothing picked yet. Tap the roof, siding, driveway or any other spot.</p>
+        <ol id="picked"></ol>
+        <p class="note">Their tip: include your address and what you'd like quoted.</p>
+        <a class="btn white" id="mail" href="mailto:zachary@squeakycleanpw.com?subject=Free%20quote%20request">Email this list</a>
+        <a class="btn ghost" href="tel:+14142357319">Or call (414) 235-7319</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="services" aria-labelledby="sh">
+  <div class="wrap">
+    <h2 class="sec-h" id="sh">Every surface outside, one crew to call.</h2>
+    <div class="svc-grid">
+      <div class="card"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 34L14 6h12l8 28z" fill="none" stroke="#336799" stroke-width="3"/><path d="M20 10v4M20 19v4M20 28v4" stroke="#336799" stroke-width="3"/></svg><b>Driveway / Walkway</b><small>Curb appeal starts at the curb.</small></div>
+      <div class="card"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 18L20 6l15 12" fill="none" stroke="#336799" stroke-width="3"/><path d="M9 16v18h22V16" fill="none" stroke="#7291AF" stroke-width="3"/></svg><b>Siding Soft Wash</b><small>Soft wash for your home's exterior walls.</small></div>
+      <div class="card"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 24L20 8l17 16" fill="none" stroke="#336799" stroke-width="4"/><path d="M9 26l11-10 11 10" fill="none" stroke="#7291AF" stroke-width="3"/></svg><b>Roof Soft Wash</b><small>Soft wash for the top of the house.</small></div>
+      <div class="card"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 12h32v6H4z" fill="none" stroke="#336799" stroke-width="3"/><path d="M30 18v16" stroke="#7291AF" stroke-width="3"/></svg><b>Gutter Cleaning</b><small>Clear the channels before they overflow.</small></div>
+      <div class="card"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 28h32M8 22h24M12 16h16" stroke="#336799" stroke-width="3"/></svg><b>Patio / Deck</b><small>Boards and pavers, ready for summer.</small></div>
+      <div class="card"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 34V10l3-4 3 4v24M19 34V10l3-4 3 4v24M30 34V10l3-4 3 4v24" fill="none" stroke="#336799" stroke-width="2.5"/><path d="M4 16h34M4 28h34" stroke="#7291AF" stroke-width="2.5"/></svg><b>Fence Cleaning</b><small>Give the fence a fresh start.</small></div>
+      <div class="card"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 16L20 6l16 10v18H4z" fill="none" stroke="#336799" stroke-width="3"/><path d="M10 34V20h20v14M10 25h20M10 30h20" stroke="#7291AF" stroke-width="2"/></svg><b>Garage Floor Deep Cleaning</b><small>Concrete inside the door, too.</small></div>
+      <div class="card winter"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4v32M6 12l28 16M6 28l28-16" stroke="#E9F5F9" stroke-width="3" stroke-linecap="round"/></svg><b>Snow Removal</b><small>When winter hits.</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="quote" id="quote" aria-labelledby="qh">
+  <div class="wrap q-grid">
+    <div class="steps">
+      <h2 class="sec-h" id="qh">Request a free quote today.</h2>
+      <ol>
+        <li><span><b>Call or email.</b> (414) 235-7319 or zachary@squeakycleanpw.com.</span></li>
+        <li><span><b>Tell them what and where.</b> <q>Don't forget to add your address … and what you'd like a quote for.</q></span></li>
+        <li><span><b>Get your price.</b> Free quotes on every service, residential and commercial.</span></li>
+      </ol>
+    </div>
+    <div class="contact">
+      <h3>Squeaky Clean Pressure Washing</h3>
+      <dl>
+        <div><dt>Call</dt><dd><a href="tel:+14142357319">(414) 235-7319</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:zachary@squeakycleanpw.com">zachary@squeakycleanpw.com</a></dd></div>
+        <div><dt>Serving</dt><dd>Residential &amp; commercial properties</dd></div>
+      </dl>
+      <a class="btn white" href="tel:+14142357319">Call for a free quote</a>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <p>A first look at your new site: phone up top, services you can tap, quotes in one step.</p>
+    <a class="btn white" href="tel:+14142357319">Call (414) 235-7319</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Website by Cream City Post · Independent website concept, not the official Squeaky Clean Pressure Washing site. Name set in type with a simple droplet mark (original logo file not used); services, phone, email and quote wording from <a href="https://squeakycleanpw.com/" rel="nofollow">squeakycleanpw.com</a>. Paver and house artwork are illustrations, not job photos.</p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn pri" href="tel:+14142357319">Call (414) 235-7319</a>
+  <a class="btn ghost" href="#planner">Plan a wash</a>
+</div>
+
+<script>
+(function(){
+  var p=document.querySelector('.pavers');
+  for(var i=0;i<12*9;i++)p.appendChild(document.createElement('i'));
+  var sel=[],zones=[].slice.call(document.querySelectorAll('[data-s]')),
+      ol=document.getElementById('picked'),empty=document.getElementById('empty'),
+      mail=document.getElementById('mail'),all=document.getElementById('all');
+  var house=['Roof Soft Wash','Gutter Cleaning','Siding Soft Wash','Driveway/Walkway Cleaning','Patio/Deck Cleaning'];
+  function render(){
+    zones.forEach(function(z){var on=sel.indexOf(z.dataset.s)>-1;z.classList.toggle('on',on);z.setAttribute('aria-pressed',on)});
+    all.setAttribute('aria-pressed',house.every(function(h){return sel.indexOf(h)>-1}));
+    ol.innerHTML='';sel.forEach(function(s){var li=document.createElement('li');li.textContent=s;ol.appendChild(li)});
+    empty.hidden=sel.length>0;
+    var body='Hi, I would like a free quote for:\n'+sel.map(function(s){return '- '+s}).join('\n')+'\n\nAddress: \nName: \nPhone: ';
+    mail.href='mailto:zachary@squeakycleanpw.com?subject='+encodeURIComponent('Free quote request')+(sel.length?'&body='+encodeURIComponent(body):'');
+    mail.textContent=sel.length?'Email this list ('+sel.length+')':'Email this list';
+  }
+  function toggle(s){var i=sel.indexOf(s);if(i>-1)sel.splice(i,1);else sel.push(s);render()}
+  zones.forEach(function(z){
+    z.addEventListener('click',function(){toggle(z.dataset.s)});
+    z.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle(z.dataset.s)}});
+  });
+  all.addEventListener('click',function(){
+    var full=house.every(function(h){return sel.indexOf(h)>-1});
+    house.forEach(function(h){var i=sel.indexOf(h);if(full&&i>-1)sel.splice(i,1);if(!full&&i<0)sel.push(h)});render();
+  });
+  render();
+})();
+</script>
+</body>
+</html>
