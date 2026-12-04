@@ -44,6 +44,7 @@ nav.links a:hover{color:var(--brick-dk)}
 .btn-line{border-color:var(--navy);color:var(--navy);background:transparent}
 .btn-line:hover{background:var(--navy);color:var(--cream)}
 .btn svg{width:18px;height:18px;flex:none}
+.hbar .btn{white-space:nowrap}.hbar .short{display:none}
 
 /* hero */
 .hero{position:relative;overflow:hidden;padding:clamp(48px,7vw,92px) 0 0}
@@ -149,7 +150,9 @@ footer p{margin:0 0 6px;max-width:70em}
   body{padding-bottom:72px}
   .hbar .btn{padding:10px 14px;font-size:.92rem}
   .hbar .btn .full{display:none}
-  .brand b{font-size:1.05rem}
+  .brand b{font-size:1rem}
+  .brand small{display:none}
+  .hbar .num{display:none}.hbar .short{display:inline}
   .plate ul{grid-template-columns:1fr}
   .chips{grid-template-columns:1fr}
   .doors button{font-size:.98rem;padding:12px 4px}
@@ -170,7 +173,7 @@ footer p{margin:0 0 6px;max-width:70em}
       <span><b>Milwaukee's Best Handyman</b><small>LLC · Milwaukee, WI</small></span>
     </a>
     <nav class="links" aria-label="Page sections"><a href="#services">Services</a><a href="#plan">Plan a job</a><a href="#contact">Contact</a></nav>
-    <a class="btn btn-navy" href="tel:+14147224620"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.6a1 1 0 01-.25 1z"/></svg><span class="full">Call&nbsp;</span>414-722-4620</a>
+    <a class="btn btn-navy" href="tel:+14147224620"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.6a1 1 0 01-.25 1z"/></svg><span class="full">Call&nbsp;</span><span class="num">414-722-4620</span><span class="short">Call</span></a>
   </div>
 </header>
 
