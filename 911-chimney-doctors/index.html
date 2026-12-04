@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>911 Chimney Doctors — Website concept by Cream City Post</title>
+<meta name="description" content="Chimney inspection, cleaning and repair in Milwaukee, Wisconsin. A website concept by Cream City Post.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23121F2A'/%3E%3Crect x='18' y='14' width='28' height='40' fill='%23B36443'/%3E%3Crect x='14' y='10' width='36' height='8' fill='%23DD390C'/%3E%3Cpath d='M28 30h8M32 26v8' stroke='%23EFEBE7' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#DD390C;        /* logo chimney red */
+  --red-ink:#B8300A;    /* AA text red on light */
+  --brick:#B36443;
+  --brick-ink:#9A3F22;
+  --navy:#121F2A;
+  --navy-2:#1B2C3B;
+  --cream:#EFEBE7;
+  --char:#333333;
+  --white:#FFFFFF;
+  --ember:#FF6A3D;      /* red tint that passes AA on navy */
+  --radius:14px;
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Public Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--navy);background:var(--cream);line-height:1.55;font-size:17px}
+img,svg{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ember);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;transition:transform .15s ease,background .15s ease,box-shadow .15s ease;border:2px solid transparent}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--red);color:var(--white);box-shadow:0 6px 0 #8e2507}
+.btn-red:hover{background:var(--red-ink)}
+.btn-ghost{border-color:currentColor;color:var(--cream)}
+.btn-ghost:hover{background:rgba(239,235,231,.08)}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--char);color:var(--cream);border-bottom:4px solid var(--red)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:40px;height:48px;flex:none}
+.brand b{font-family:var(--display);font-weight:800;font-size:1.25rem;letter-spacing:-.01em;line-height:1}
+.brand b span{color:var(--ember)}
+.brand small{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;opacity:.8;margin-top:3px}
+nav{display:flex;gap:4px;align-items:center}
+nav a{text-decoration:none;font-weight:600;font-size:.92rem;padding:12px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px}
+nav a:hover{background:rgba(255,255,255,.08)}
+.hd .btn{min-height:44px;padding:10px 18px;box-shadow:none}
+@media (max-width:860px){nav .nl{display:none}}
+@media (max-width:520px){.hd .btn .t{display:none}.brand small{display:none}}
+
+/* hero */
+.hero{background:var(--navy);color:var(--cream);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;opacity:.09;background-image:
+  linear-gradient(var(--cream) 2px,transparent 2px),
+  linear-gradient(90deg,var(--cream) 2px,transparent 2px),
+  linear-gradient(90deg,var(--cream) 2px,transparent 2px);
+  background-size:100% 36px,72px 72px,72px 72px;background-position:0 0,0 0,36px 36px}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(48px,8vw,96px) 0 clamp(40px,6vw,72px)}
+.tag{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ember)}
+.tag::before{content:"";width:28px;height:3px;background:var(--ember)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2.3rem,6vw,4.6rem);line-height:.98;letter-spacing:-.025em;margin:16px 0 18px}
+h1 em{font-style:normal;color:var(--ember);white-space:nowrap}
+.lede{font-size:clamp(1.05rem,1.6vw,1.2rem);max-width:34em;opacity:.92;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.callnum{font-family:var(--display);font-size:1.25rem}
+.pulse{position:relative;margin-top:36px;height:46px}
+.pulse svg{width:100%;height:46px;display:block}
+.pulse path{fill:none;stroke:var(--ember);stroke-width:3;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:900;stroke-dashoffset:900;animation:draw 2.6s ease-out .3s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+
+/* chart card */
+.chart{background:var(--cream);color:var(--navy);border-radius:var(--radius);padding:26px 24px 22px;box-shadow:14px 14px 0 var(--red);position:relative;transform:rotate(1.2deg)}
+.chart::before{content:"";position:absolute;top:-14px;left:50%;transform:translateX(-50%);width:110px;height:28px;border-radius:8px;background:var(--char);box-shadow:inset 0 -6px 0 rgba(0,0,0,.25)}
+.chart h2{font-family:var(--display);font-size:1.5rem;margin:6px 0 2px;letter-spacing:-.01em}
+.chart .rx{font-family:var(--display);font-weight:800;font-size:3.2rem;color:var(--red-ink);line-height:1;float:right;margin:-4px 0 0 10px}
+.chart p{margin:0 0 14px;font-size:.95rem;color:var(--char)}
+.chart ol{list-style:none;padding:0;margin:0;border-top:2px dashed rgba(18,31,42,.25)}
+.chart li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:2px dashed rgba(18,31,42,.25);font-weight:600}
+.chart li span:last-child{color:var(--brick-ink);font-weight:700}
+.chart .sig{margin-top:14px;font-size:.82rem;color:var(--char)}
+@media (max-width:860px){.hero-grid{grid-template-columns:minmax(0,1fr)}.chart{transform:none;max-width:520px}}
+
+/* proof strip */
+.proof{background:var(--red);color:var(--white)}
+.proof ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:18px 16px;font-weight:700;display:flex;align-items:center;gap:10px;border-left:2px solid rgba(255,255,255,.25);font-size:.98rem}
+.proof li:first-child{border-left:0}
+.proof svg{width:22px;height:22px;flex:none}
+@media (max-width:860px){.proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}.proof li:nth-child(3){border-left:0}.proof li:nth-child(n+3){border-top:2px solid rgba(255,255,255,.25)}}
+
+/* checkup */
+.checkup{padding:clamp(56px,8vw,104px) 0;background:
+  repeating-linear-gradient(0deg,transparent 0 34px,rgba(179,100,67,.08) 34px 36px),var(--cream)}
+.ck-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:start}
+h2.big{font-family:var(--display);font-weight:800;font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.02;letter-spacing:-.02em;margin:12px 0 16px}
+.ck-intro .tag{color:var(--red-ink)}.ck-intro .tag::before{background:var(--red-ink)}
+.ck-intro p{color:var(--char);max-width:30em}
+.meter{margin-top:26px;background:var(--navy);color:var(--cream);border-radius:var(--radius);padding:22px;position:sticky;top:96px}
+.meter .row{display:flex;align-items:baseline;gap:10px}
+.meter .n{font-family:var(--display);font-weight:800;font-size:3.4rem;line-height:1;color:var(--ember)}
+.flue{height:14px;border-radius:99px;background:rgba(239,235,231,.15);overflow:hidden;margin:14px 0}
+.flue i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--brick),var(--ember));transition:width .35s ease}
+.meter p{margin:0 0 14px;font-size:.98rem;color:var(--cream)}
+.meter .btn{width:100%}
+.signs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.sign{position:relative}
+.sign input{position:absolute;opacity:0;width:1px;height:1px}
+.sign label{display:flex;gap:14px;align-items:flex-start;min-height:88px;padding:16px;background:var(--white);border:2px solid rgba(18,31,42,.14);border-radius:12px;cursor:pointer;font-weight:600;line-height:1.35;transition:border-color .15s,box-shadow .15s,transform .15s}
+.sign label:hover{border-color:var(--brick);transform:translateY(-2px)}
+.sign .box{flex:none;width:26px;height:26px;border-radius:7px;border:2px solid var(--brick);display:grid;place-items:center;margin-top:1px;background:var(--cream)}
+.sign .box svg{width:16px;height:16px;opacity:0;transform:scale(.4);transition:.15s}
+.sign input:checked + label{border-color:var(--red);box-shadow:5px 5px 0 var(--red)}
+.sign input:checked + label .box{background:var(--red);border-color:var(--red)}
+.sign input:checked + label .box svg{opacity:1;transform:none}
+.sign input:focus-visible + label{outline:3px solid var(--navy);outline-offset:3px}
+.src{font-size:.85rem;color:var(--char);margin-top:14px}
+@media (max-width:860px){.ck-grid{grid-template-columns:minmax(0,1fr)}.meter{position:static}}
+@media (max-width:560px){.signs{grid-template-columns:minmax(0,1fr)}.sign label{min-height:0}}
+
+/* services */
+.svc{background:var(--char);color:var(--cream);padding:clamp(56px,8vw,96px) 0}
+.svc-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+.svc-head .big{margin:0}
+.svc-head a{font-weight:700;color:var(--ember);min-height:44px;display:inline-flex;align-items:center}
+.cards{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:18px}
+.card{position:relative;border-radius:var(--radius);padding:28px 24px 26px;background:var(--navy);overflow:hidden;min-height:250px;display:flex;flex-direction:column}
+.card:first-child{background:var(--red);color:var(--white)}
+.card .num{font-family:var(--display);font-weight:800;font-size:4.4rem;line-height:.8;opacity:.18;position:absolute;right:16px;top:18px}
+.card svg.ic{width:56px;height:56px;margin-bottom:auto}
+.card h3{font-family:var(--display);font-size:1.6rem;margin:22px 0 8px;letter-spacing:-.01em}
+.card p{margin:0;opacity:.92}
+@media (max-width:860px){.cards{grid-template-columns:minmax(0,1fr)}.card{min-height:0}.card svg.ic{margin-bottom:0}}
+
+/* contact */
+.contact{padding:clamp(56px,8vw,96px) 0}
+.ct-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:stretch}
+.about{border-left:6px solid var(--brick);padding:6px 0 6px clamp(18px,3vw,30px)}
+.about p{font-size:1.12rem;color:var(--char);margin:0 0 14px;max-width:32em}
+.about .q{font-family:var(--display);font-size:clamp(1.35rem,2.4vw,1.75rem);line-height:1.2;color:var(--navy);font-weight:600}
+.ccard{background:var(--white);border-radius:var(--radius);padding:28px;border:2px solid rgba(18,31,42,.12);box-shadow:10px 10px 0 var(--navy)}
+.ccard h3{font-family:var(--display);font-size:1.6rem;margin:0 0 6px}
+.ccard dl{margin:18px 0 22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px}
+.ccard dt{font-weight:700;color:var(--brick-ink);font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;padding-top:3px}
+.ccard dd{margin:0;font-weight:600}
+.ccard dd a{min-height:44px;display:inline-flex;align-items:center}
+.ccard .btn{width:100%}
+
+/* closer + footer */
+.closer{background:var(--navy);color:var(--cream);padding:clamp(44px,6vw,72px) 0;text-align:left}
+.closer .wrap{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.closer h2{font-family:var(--display);font-size:clamp(1.7rem,3.6vw,2.6rem);margin:0;letter-spacing:-.02em;max-width:18em}
+footer{background:var(--char);color:var(--cream);padding:26px 0 30px;font-size:.88rem}
+footer p{margin:0;opacity:.9}
+@media (max-width:860px){.ct-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* mobile call bar */
+.mbar{display:none}
+@media (max-width:600px){
+  body{padding-bottom:76px}
+  .mbar{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px;background:var(--char);border-top:3px solid var(--red)}
+  .mbar a{min-height:50px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700;text-decoration:none}
+  .mbar .c{background:var(--red);color:var(--white)}
+  .mbar .s{border:2px solid var(--cream);color:var(--cream)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  .pulse path{stroke-dashoffset:0}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#top" aria-label="911 Chimney Doctors, home">
+      <svg viewBox="0 0 40 48" aria-hidden="true">
+        <rect x="9" y="12" width="22" height="34" fill="#B36443"/>
+        <path d="M9 20h22M9 28h22M9 36h22M20 12v8M14 20v8M26 20v8M20 28v8M14 36v10M26 36v10" stroke="#8a4a30" stroke-width="1.5"/>
+        <rect x="5" y="6" width="30" height="7" rx="1.5" fill="#DD390C"/>
+        <path d="M20 23v9M15.5 27.5h9" stroke="#EFEBE7" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span><b><span>911</span> Chimney Doctors</b><small>Milwaukee, Wisconsin</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a class="nl" href="https://www.911chimneydoctors.com/our-chimney-services">Services</a>
+      <a class="nl" href="https://www.911chimneydoctors.com/chimney-inspection">Inspection</a>
+      <a class="nl" href="https://www.911chimneydoctors.com/chimney-repair">Repair</a>
+      <a class="btn btn-red" href="tel:+14148616249" aria-label="Call 911 Chimney Doctors at (414) 861-6249"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.6a1 1 0 0 1-.25 1z"/></svg><span class="t">(414) 861-6249</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">Locally owned &amp; operated</span>
+        <h1>Milwaukee chimney inspection, cleaning <em>&amp; repair.</em></h1>
+        <p class="lede">911 Chimney Doctors is your go-to chimney service provider in Milwaukee, Wisconsin, with a focus on customer satisfaction and safety.</p>
+        <div class="cta">
+          <a class="btn btn-red" href="tel:+14148616249">Call <span class="callnum">(414) 861-6249</span></a>
+          <a class="btn btn-ghost" href="#checkup">Run the chimney check-up</a>
+        </div>
+        <div class="pulse" aria-hidden="true">
+          <svg viewBox="0 0 600 46" preserveAspectRatio="none"><path d="M0 34 H150 L166 34 L176 10 L188 40 L198 22 L206 34 H300 V14 H312 V8 H336 V14 H348 V34 H430 L442 34 L452 6 L464 42 L474 22 L482 34 H600"/></svg>
+        </div>
+      </div>
+      <aside class="chart" aria-label="Chimney chart: services">
+        <span class="rx" aria-hidden="true">℞</span>
+        <h2>Chimney chart</h2>
+        <p>Three services, one call.</p>
+        <ol>
+          <li><span>Inspection</span><span>Safe chimney</span></li>
+          <li><span>Cleaning</span><span>Less fire risk</span></li>
+          <li><span>Repair</span><span>Integrity restored</span></li>
+        </ol>
+        <p class="sig">Serving Milwaukee, Wisconsin · (414) 861-6249</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="proof" aria-label="At a glance">
+    <ul class="wrap">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 3 9v13h6v-7h6v7h6V9z"/></svg>Locally owned &amp; operated</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Milwaukee, Wisconsin</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 3h10v4H7zM5 8h14v13H5z"/></svg>Inspect · clean · repair</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5z"/></svg>Focused on safety</li>
+    </ul>
+  </section>
+
+  <section class="checkup" id="checkup" aria-labelledby="ck-h">
+    <div class="wrap ck-grid">
+      <div class="ck-intro">
+        <span class="tag">Chimney check-up</span>
+        <h2 class="big" id="ck-h">Does your chimney need an inspection?</h2>
+        <p>These are the eight warning signs 911 Chimney Doctors lists. Tap any you've noticed at home.</p>
+        <div class="meter" aria-live="polite">
+          <div class="row"><span class="n" id="ck-n">0</span><span>of 8 signs checked</span></div>
+          <div class="flue" aria-hidden="true"><i id="ck-bar"></i></div>
+          <p id="ck-msg">Nothing checked yet. Start with what you can see from the yard or the fireplace.</p>
+          <a class="btn btn-red" href="tel:+14148616249">Call (414) 861-6249</a>
+        </div>
+      </div>
+      <div>
+        <ul class="signs" id="signs"></ul>
+        <p class="src">List from the FAQ “What are signs that my chimney needs an inspection” on 911chimneydoctors.com.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="svc" aria-labelledby="svc-h">
+    <div class="wrap">
+      <div class="svc-head">
+        <h2 class="big" id="svc-h">Our chimney services</h2>
+        <a href="https://www.911chimneydoctors.com/our-chimney-services">See the services page →</a>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="num" aria-hidden="true">01</span>
+          <svg class="ic" viewBox="0 0 56 56" aria-hidden="true"><circle cx="24" cy="24" r="14" fill="none" stroke="currentColor" stroke-width="4"/><path d="M34 34l12 12" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M17 24h14M24 17v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+          <h3>Chimney Inspection</h3>
+          <p>Comprehensive inspections and expert recommendations for a safe chimney.</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">02</span>
+          <svg class="ic" viewBox="0 0 56 56" aria-hidden="true"><path d="M28 6v30" stroke="#FF6A3D" stroke-width="4" stroke-linecap="round"/><circle cx="28" cy="42" r="9" fill="none" stroke="#FF6A3D" stroke-width="4"/><path d="M19 42h18M28 33v18M21.5 35.5l13 13M34.5 35.5l-13 13" stroke="#FF6A3D" stroke-width="2.5"/></svg>
+          <h3>Chimney Cleaning</h3>
+          <p>Professional cleaning for improved efficiency and reduced fire risk.</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">03</span>
+          <svg class="ic" viewBox="0 0 56 56" aria-hidden="true"><rect x="8" y="10" width="40" height="38" fill="none" stroke="#FF6A3D" stroke-width="4"/><path d="M8 23h40M8 36h40M28 10v13M18 23v13M38 23v13M28 36v12" stroke="#FF6A3D" stroke-width="3"/></svg>
+          <h3>Chimney Repair</h3>
+          <p>Skilled repairs to restore your chimney's integrity and safety.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" aria-labelledby="ct-h">
+    <div class="wrap ct-grid">
+      <div class="about">
+        <span class="tag" style="color:var(--red-ink)">About us</span>
+        <p class="q">“A locally owned and operated business dedicated to providing top-quality chimney services in Milwaukee.”</p>
+        <p>“With a focus on customer satisfaction and safety, we strive to exceed our clients' expectations.”</p>
+      </div>
+      <div class="ccard">
+        <h3 id="ct-h">Book a chimney visit</h3>
+        <p style="margin:0;color:var(--char)">Call to set up an inspection, cleaning or repair.</p>
+        <dl>
+          <dt>Phone</dt><dd><a href="tel:+14148616249">(414) 861-6249</a></dd>
+          <dt>Area</dt><dd>Milwaukee, Wisconsin</dd>
+          <dt>Online</dt><dd><a href="https://www.911chimneydoctors.com/contact">Message form on their contact page</a></dd>
+        </dl>
+        <a class="btn btn-red" href="tel:+14148616249">Call (414) 861-6249</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="closer">
+    <div class="wrap">
+      <h2>A first look at your new site: one tap from “something's off” to a booked chimney visit.</h2>
+      <a class="btn btn-red" href="tel:+14148616249">Call (414) 861-6249</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Website by Cream City Post · Independent website concept, not the official 911 Chimney Doctors site. Name set in type (logo not redrawn); services, warning signs and About wording from 911chimneydoctors.com; phone from our lead list.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="c" href="tel:+14148616249">Call (414) 861-6249</a>
+  <a class="s" href="#checkup">Check-up</a>
+</div>
+
+<script>
+(function(){
+  var signs=[
+    "Cracked or crumbling bricks/mortar (on the chimney or inside the flue)",
+    "White staining (efflorescence) on bricks — a sign of moisture problems",
+    "Rust on the damper, firebox, or chimney cap",
+    "Strong smoky or musty odors, even when not in use",
+    "Creosote buildup (black, tar-like residue inside the flue)",
+    "Loose, missing, or damaged chimney cap",
+    "Water leaks or damp spots around the fireplace or ceiling",
+    "Poor draft (smoke backing up into the room)"
+  ];
+  var ul=document.getElementById('signs'),n=document.getElementById('ck-n'),bar=document.getElementById('ck-bar'),msg=document.getElementById('ck-msg');
+  var tick='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  signs.forEach(function(s,i){
+    var li=document.createElement('li');li.className='sign';
+    li.innerHTML='<input type="checkbox" id="s'+i+'"><label for="s'+i+'"><span class="box">'+tick+'</span><span></span></label>';
+    li.querySelector('label span:last-child').textContent=s;
+    ul.appendChild(li);
+  });
+  ul.addEventListener('change',function(){
+    var c=ul.querySelectorAll('input:checked').length;
+    n.textContent=c;bar.style.width=(c/8*100)+'%';
+    msg.textContent=c===0?"Nothing checked yet. Start with what you can see from the yard or the fireplace."
+      :c===1?"You've noticed 1 sign on their list. Each one is a reason they give to book an inspection."
+      :"You've noticed "+c+" signs on their list. Each one is a reason they give to book an inspection.";
+  });
+})();
+</script>
+</body>
+</html>
