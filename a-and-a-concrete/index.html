@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>A&amp;A Concrete and Removal LLC — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232B2B2B'/%3E%3Crect x='6' y='6' width='52' height='52' fill='none' stroke='%23A02030' stroke-width='5'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='900' font-size='24' fill='%23fff' text-anchor='middle'%3EA%26A%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#A02030; --red-dark:#7d1825; --char:#2B2B2B; --char-2:#1e1e1e; --grey:#BBBDC0; --slab:#e7e8e9; --slab-2:#d9dadc; --white:#fff; --muted:#555;
+  --display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif; --body:"Work Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--char);background:var(--white);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:.92;margin:0;letter-spacing:.01em}
+h2{font-size:clamp(2.4rem,5vw,3.8rem);font-weight:900}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;font-weight:600;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s,color .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--char)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-dark)}
+.btn-out{border-color:var(--char);color:var(--char);background:#fff}
+.btn-white{background:#fff;color:var(--char)}
+
+header{position:sticky;top:0;z-index:20;background:var(--char);color:#fff;border-bottom:4px solid var(--red)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand .mark{display:grid;place-items:center;width:48px;height:48px;border:4px solid var(--red);font-family:var(--display);font-weight:900;font-size:1.25rem;letter-spacing:.02em}
+.brand b{font-family:var(--display);font-weight:800;font-size:1.35rem;text-transform:uppercase;line-height:1;letter-spacing:.03em}
+.brand b span{display:block;font-size:.85rem;color:var(--grey);letter-spacing:.16em}
+nav.main{display:flex;gap:24px;font-size:.95rem}
+nav.main a{text-decoration:none;color:#e2e3e4;padding:12px 0}
+nav.main a:hover{color:#fff;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:3px;text-underline-offset:6px}
+header .btn-red:hover{box-shadow:4px 4px 0 #000}
+
+/* slab motif: control joints */
+.slab{background-color:var(--slab);background-image:
+  radial-gradient(rgba(0,0,0,.05) 1px,transparent 1.4px),
+  linear-gradient(90deg,transparent calc(50% - 2px),var(--slab-2) calc(50% - 2px),var(--slab-2) calc(50% + 2px),transparent calc(50% + 2px)),
+  linear-gradient(transparent calc(50% - 2px),var(--slab-2) calc(50% - 2px),var(--slab-2) calc(50% + 2px),transparent calc(50% + 2px));
+  background-size:7px 7px,240px 240px,240px 240px}
+
+.hero{position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:40px;align-items:center;padding:80px 0 84px}
+.kicker{display:inline-block;font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;background:var(--char);color:#fff;padding:8px 12px}
+h1{font-size:clamp(3.2rem,8.4vw,7.2rem);font-weight:900;margin:22px 0 20px;color:var(--char)}
+h1 .stamp{color:var(--red);display:inline-block;border:6px solid var(--red);padding:0 .12em;margin-top:.06em}
+.hero p.sub{font-size:1.15rem;max-width:32em;margin:0 0 28px;color:#333}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.pour{background:var(--char);color:#fff;padding:30px;position:relative;box-shadow:14px 14px 0 var(--red)}
+.pour h3{font-size:1.9rem;font-weight:800;margin-bottom:14px}
+.pour ul{list-style:none;margin:0 0 6px;padding:0;display:grid;gap:10px}
+.pour li{display:flex;gap:12px;align-items:center;font-weight:500;padding:12px 0;border-top:1px dashed #555}
+.pour li:first-child{border-top:0}
+.pour li::before{content:"";flex:none;width:14px;height:14px;background:var(--red);transform:rotate(45deg)}
+
+.proof{background:var(--red);color:#fff}
+.proof ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:20px 18px;border-left:2px solid rgba(255,255,255,.25);font-size:.95rem;line-height:1.35}
+.proof li:first-child{border-left:0}
+.proof b{display:block;font-family:var(--display);font-weight:900;font-size:1.7rem;text-transform:uppercase}
+
+/* planner */
+.plan{padding:92px 0;background:#fff}
+.plan-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:start}
+.plan .lede{color:var(--muted);margin:14px 0 0;max-width:34em}
+fieldset{border:0;margin:0 0 26px;padding:0}
+legend{font-family:var(--display);font-weight:800;font-size:1.4rem;text-transform:uppercase;margin-bottom:12px}
+.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.choices label{position:relative;display:flex;align-items:center;min-height:56px;padding:12px 16px 12px 46px;border:2px solid var(--char);cursor:pointer;font-weight:600;background:#fff;transition:background .15s,color .15s}
+.choices input{position:absolute;opacity:0;pointer-events:none}
+.choices label::before{content:"";position:absolute;left:16px;top:50%;width:18px;height:18px;margin-top:-9px;border:2px solid currentColor}
+.choices label:has(input:checked){background:var(--char);color:#fff}
+.choices label:has(input:checked)::before{background:var(--red);border-color:var(--red)}
+.choices label:has(input:focus-visible){outline:3px solid var(--red);outline-offset:3px}
+.ticket{background:var(--char);color:#fff;padding:32px;position:sticky;top:96px;box-shadow:14px 14px 0 var(--grey)}
+.ticket small{display:block;letter-spacing:.18em;text-transform:uppercase;color:var(--grey);font-size:.78rem;margin-bottom:10px}
+.ticket .job{font-family:var(--display);font-weight:900;font-size:clamp(2rem,3.6vw,2.8rem);text-transform:uppercase;line-height:.95;margin:0 0 14px}
+.ticket .job span{color:#ff6b78}
+.ticket p{margin:0 0 20px;color:#ddd}
+.ticket .acts{display:flex;flex-wrap:wrap;gap:10px}
+.ticket .btn-out{background:transparent;color:#fff;border-color:#fff}
+.ticket .btn:hover{box-shadow:4px 4px 0 var(--red)}
+
+/* jorge */
+.owner{padding:88px 0;color:#fff;background:var(--char-2)}
+.owner-grid{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:48px;align-items:center}
+.initials{aspect-ratio:1;max-width:300px;display:grid;place-items:center;border:10px solid var(--red);font-family:var(--display);font-weight:900;font-size:clamp(5rem,12vw,9rem);color:#fff;background:#2B2B2B}
+.owner blockquote{margin:22px 0 0;font-size:clamp(1.3rem,2.4vw,1.75rem);line-height:1.35;font-weight:500;border-left:6px solid var(--red);padding-left:22px}
+.owner blockquote footer{margin-top:12px;font-size:1rem;color:var(--grey)}
+.owner p{color:#d6d6d6;max-width:40em}
+
+/* services tiles */
+.tiles{padding:88px 0}
+.tgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:3px solid var(--char);margin-top:30px}
+.tgrid a{display:block;padding:28px 22px 30px;text-decoration:none;border-left:3px solid var(--char);background:#fff;transition:background .15s}
+.tgrid a:first-child{border-left:0}
+.tgrid a:hover{background:var(--slab)}
+.tgrid b{display:block;font-family:var(--display);font-weight:900;font-size:3rem;color:var(--red);line-height:1}
+.tgrid h3{font-size:1.6rem;margin:10px 0 8px}
+.tgrid p{margin:0;color:var(--muted);font-size:.95rem}
+
+/* contact */
+.contact{padding:0 0 88px}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:0;border:3px solid var(--char)}
+.cgrid > div{padding:36px}
+.cgrid .left{border-right:3px solid var(--char)}
+.cgrid ul{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.cgrid ul li{padding-left:22px;position:relative}
+.cgrid ul li::before{content:"";position:absolute;left:0;top:.5em;width:10px;height:10px;background:var(--red)}
+.cgrid dl{margin:0;display:grid;gap:14px}
+.cgrid dt{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.cgrid dd{margin:2px 0 0;font-weight:600;font-size:1.06rem;overflow-wrap:anywhere}
+.cgrid dd a{text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:4px}
+.closer{background:var(--char);color:#fff;text-align:center;padding:60px 0}
+.closer p{margin:10px 0 22px;color:#ddd}
+footer.site{background:#111;color:#b5b5b5;font-size:.86rem;padding:26px 0 30px}
+footer.site a{color:#fff}
+.callbar{display:none}
+@media (prefers-reduced-motion:reduce){.btn:hover{transform:none;box-shadow:none}html{scroll-behavior:auto}}
+@media (max-width:980px){
+  nav.main{display:none}
+  .hero-grid,.plan-grid,.owner-grid,.cgrid{grid-template-columns:minmax(0,1fr)}
+  .cgrid .left{border-right:0;border-bottom:3px solid var(--char)}
+  .tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tgrid a:nth-child(3){border-left:0}
+  .tgrid a:nth-child(n+3){border-top:3px solid var(--char)}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof li:nth-child(3){border-left:0}
+  .proof li:nth-child(n+3){border-top:2px solid rgba(255,255,255,.25)}
+  .ticket{position:static}
+  .initials{max-width:200px}
+}
+@media (max-width:600px){
+  body{padding-bottom:76px}
+  .hdr-call{display:none}
+  .hero-grid{padding:52px 0 60px}
+  .pour,.ticket{box-shadow:8px 8px 0 var(--red);padding:24px}
+  .ticket{box-shadow:8px 8px 0 var(--grey)}
+  .choices{grid-template-columns:minmax(0,1fr)}
+  .tgrid{grid-template-columns:minmax(0,1fr)}
+  .tgrid a{border-left:0!important;border-top:3px solid var(--char)}
+  .tgrid a:first-child{border-top:0}
+  .cgrid > div{padding:24px 20px}
+  .callbar{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px;background:var(--char);border-top:4px solid var(--red)}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hbar">
+    <a class="brand" href="#top" aria-label="A&amp;A Concrete and Removal, home"><span class="mark" aria-hidden="true">A&amp;A</span><b>A&amp;A Concrete<span>and Removal LLC</span></b></a>
+    <nav class="main" aria-label="Main">
+      <a href="https://www.a-n-aconcrete.com/about-us">About</a>
+      <a href="https://www.a-n-aconcrete.com/services-8">Services</a>
+      <a href="https://www.a-n-aconcrete.com/contact-5">Contact</a>
+    </nav>
+    <a class="btn btn-red hdr-call" href="tel:+14144992756">Call 414-499-2756</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero slab">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">Milwaukee &amp; surrounding areas</span>
+      <h1>Driveways, patios &amp; <span class="stamp">stamped</span> concrete</h1>
+      <p class="sub">New installs, repairs and old-slab removal for driveways, sidewalks, patios, hardscaping and flatwork, done with the care of an owner who treats every project like his own property.</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="tel:+14144992756">Call for a free quote</a>
+        <a class="btn btn-out" href="#plan">Plan your project</a>
+      </div>
+    </div>
+    <div class="pour">
+      <h3>What we pour &amp; pull</h3>
+      <ul>
+        <li>Concrete removal</li>
+        <li>Driveways &amp; sidewalks</li>
+        <li>Patios &amp; hardscaping</li>
+        <li>Stamped concrete</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="proof" aria-label="Quick facts">
+  <ul class="wrap">
+    <li><b>Free</b>estimates</li>
+    <li><b>10 years</b>of experience</li>
+    <li><b>Family owned</b>and local</li>
+    <li><b>Quick</b>response times</li>
+  </ul>
+</section>
+
+<section class="plan" id="plan" aria-labelledby="planH">
+  <div class="wrap plan-grid">
+    <div>
+      <h2 id="planH">Plan your project</h2>
+      <p class="lede">Pick the job and what needs to happen. We’ll turn it into a one-line request you can call or email to Jorge for a free quote.</p>
+      <form id="planner" onsubmit="return false" style="margin-top:30px">
+        <fieldset>
+          <legend>The job</legend>
+          <div class="choices">
+            <label><input type="radio" name="job" value="Driveway" checked>Driveway</label>
+            <label><input type="radio" name="job" value="Sidewalk">Sidewalk</label>
+            <label><input type="radio" name="job" value="Patio / hardscaping">Patio / hardscaping</label>
+            <label><input type="radio" name="job" value="Stamped concrete">Stamped concrete</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>What it needs</legend>
+          <div class="choices">
+            <label><input type="radio" name="need" value="new install" checked>New install</label>
+            <label><input type="radio" name="need" value="repair">Repair</label>
+            <label><input type="radio" name="need" value="tear-out and removal">Tear out old concrete</label>
+            <label><input type="radio" name="need" value="tear-out and new pour">Tear out &amp; replace</label>
+          </div>
+        </fieldset>
+      </form>
+    </div>
+    <div class="ticket" aria-live="polite">
+      <small>Your free-quote request</small>
+      <p class="job" id="tJob"></p>
+      <p id="tText"></p>
+      <div class="acts">
+        <a class="btn btn-red" href="tel:+14144992756">Call 414-499-2756</a>
+        <a class="btn btn-out" id="tMail" href="mailto:a_aconcreteandremoval@yahoo.com">Email this request</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="owner">
+  <div class="wrap owner-grid">
+    <div class="initials" aria-hidden="true">JA</div>
+    <div>
+      <h2>Meet Jorge Acosta</h2>
+      <p style="margin-top:16px">Jorge got into concrete work over a decade ago because he wanted a change. When his old boss retired, he started A&amp;A Concrete and Removal.</p>
+      <blockquote>
+        “I treat every project like it’s my own property, focusing on the details and making sure it’s done to last.”
+        <footer>Jorge Acosta, owner</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="tiles slab">
+  <div class="wrap">
+    <h2>All types of concrete work</h2>
+    <div class="tgrid">
+      <a href="https://www.a-n-aconcrete.com/services-8"><b>01</b><h3>Driveways &amp; sidewalks</h3><p>New installations or repairs, built for quality and durability.</p></a>
+      <a href="https://www.a-n-aconcrete.com/services-8"><b>02</b><h3>Patios &amp; hardscaping</h3><p>Patios and hardscaping, new or repaired.</p></a>
+      <a href="https://www.a-n-aconcrete.com/services-8"><b>03</b><h3>Stamped concrete</h3><p>Stamped concrete, new installs or repairs.</p></a>
+      <a href="https://www.a-n-aconcrete.com/services-8"><b>04</b><h3>Concrete removal</h3><p>Removal of old concrete. It’s in our name.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" style="padding-top:88px">
+  <div class="wrap cgrid">
+    <div class="left">
+      <h2 style="font-size:2.4rem">Why A&amp;A</h2>
+      <ul>
+        <li>An owner who treats every project like his own property</li>
+        <li>Family owned and local</li>
+        <li>Quick response times and free estimates</li>
+        <li>Milwaukee and surrounding areas, and all throughout Wisconsin</li>
+      </ul>
+    </div>
+    <div>
+      <h2 style="font-size:2.4rem;margin-bottom:18px">Get a free quote</h2>
+      <dl>
+        <div><dt>Phone</dt><dd><a href="tel:+14144992756">414-499-2756</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:a_aconcreteandremoval@yahoo.com">a_aconcreteandremoval@yahoo.com</a></dd></div>
+        <div><dt>Service area</dt><dd>Milwaukee and surrounding areas</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site</h2>
+    <p>Built for A&amp;A Concrete and Removal LLC by Cream City Post.</p>
+    <a class="btn btn-red" href="tel:+14144992756">Call 414-499-2756</a>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">Website by Cream City Post · Independent website concept, not the official A&amp;A Concrete and Removal LLC site. Name set in type as a stand-in for the logo; services, owner story, service area and contact details from <a href="https://www.a-n-aconcrete.com/">a-n-aconcrete.com</a>.</div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-red" href="tel:+14144992756">Call 414-499-2756</a>
+  <a class="btn btn-white" href="#plan">Plan</a>
+</div>
+
+<script>
+(function(){
+  var f=document.getElementById('planner'),job=document.getElementById('tJob'),txt=document.getElementById('tText'),mail=document.getElementById('tMail');
+  function upd(){
+    var j=f.querySelector('input[name=job]:checked').value,n=f.querySelector('input[name=need]:checked').value;
+    job.innerHTML=j+' <span>· '+n+'</span>';
+    var line='I’d like a free quote for a '+j.toLowerCase()+' '+n+'.';
+    txt.textContent='Tell Jorge: “'+line+'” Include your address and rough size.';
+    mail.href='mailto:a_aconcreteandremoval@yahoo.com?subject='+encodeURIComponent('Free quote: '+j+' '+n)+'&body='+encodeURIComponent(line+'\n\nAddress:\nRough size:\nBest phone:');
+  }
+  f.addEventListener('change',upd);upd();
+})();
+</script>
+</body>
+</html>
