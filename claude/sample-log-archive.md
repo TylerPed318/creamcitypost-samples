@@ -193,3 +193,4 @@ Old handoff and "done" lines moved out of `sample-log.md` on Dec 2, 2026 so each
 - Dec 3 scheduled run: finished CCP-193 v1, 0 credits; next verified brief CCP-194, then 195–199. CCP-186 image conflict remains open; Claude models unavailable, global Playwright in Higgsfield used; years conflict omitted.
 
 - Dec 3 scheduled run: reviewed four new v2 revisions (189/190/192/193); all remain open for hero-photo instruction conflicts, status notices sent. Last finished 193 v1; next unbuilt brief 194; 186 unchanged; 0 credits, Claude models unavailable.
+- Dec 3 scheduled run: finished CCP-194 v1, 0 credits; next verified brief CCP-195, then 196–199 and 200/204/207/209. Existing five photo conflicts unchanged; Claude models unavailable, supported Higgsfield Playwright used; About facts follow verified brief.

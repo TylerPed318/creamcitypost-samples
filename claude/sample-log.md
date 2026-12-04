@@ -12,11 +12,13 @@
 
 
 
-- Dec 3 scheduled run: finished CCP-194 v1, 0 credits; next verified brief CCP-195, then 196–199 and 200/204/207/209. Existing five photo conflicts unchanged; Claude models unavailable, supported Higgsfield Playwright used; About facts follow verified brief.
+
 
 - Dec 3 scheduled run: finished CCP-195 v1, photo-free, original ICSC mark, 0 credits; next CCP-196 then 197–199 and 200/204/207/209. Five prior photo conflicts unchanged; Claude models unavailable, supported Higgsfield Playwright used; missing photos/rating disclosed.
 
 - Dec 3 scheduled run: finished CCP-196 v1, original brand and real-photo slider, 0 credits; next CCP-197 then 198–199 and 200/204/207/209. Five photo conflicts unchanged; Claude models unavailable, installed Higgsfield Playwright used.
+
+- Dec 3 scheduled run: finished CCP-194 v2 and CCP-195 v2, 0 credits; next unbuilt brief CCP-197. Five existing photo conflicts unchanged; Claude models unavailable, installed Higgsfield Playwright used for live QA.
 
 ## Open items
 done — CCP-196 v1 (Dec 3 scheduled run; 0 credits; ready1a23e2e2c1dadd97 confirmed SENT to Tyler only; no delivery work open)
@@ -29,6 +31,7 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-195 revision1a23e3762e712de1 handled; v2 ready1a23e944a1c3cf11 confirmed SENT, 0 credits.
 CCP-194 revision1a23e3760663af87 handled; v2 ready1a23e91c2e39f987 SENT, 0 credits.
 CCP-196 brief1a2194720b1d3d1a handled; v1 ready1a23e2e2c1dadd97 confirmed SENT Dec 3 to Tyler only; original logo, real comparison, 0 credits.
 CCP-195 brief1a217fd72df2fd93 handled; v1 ready1a23deb8b24c0ad0 confirmed SENT Dec 3 to Tyler only; photo-free, original ICSC mark, 0 credits.
@@ -322,6 +325,6 @@ done — CCP-192 v1 (Dec 3 scheduled run; 0 credits; ready1a23ce632c05945e SENT;
 | CCP-194 | 360 Degree Maintenance | Handyman, Franklin | brief + master CSV | v2 | 360-degree-maintenance/ | Live 6ade01f; ready1a23e91c2e39f987 SENT; Kenosha included, 0 credits. |
 done — CCP-195 v1 (Dec 3 scheduled run; 0 credits; ready1a23deb8b24c0ad0 confirmed SENT; photo-free)
 
-| CCP-195 | Ideal Cleaning Service | Carpet cleaning, Cedarburg | brief + master CSV | v1 | ideal-cleaning-service/ | Live aca8561; ready1a23deb8b24c0ad0 SENT Dec 3; 0 credits; original ICSC mark, photo-free. |
+| CCP-195 | Ideal Cleaning Service | Carpet cleaning, Cedarburg | brief + master CSV | v2 | ideal-cleaning-service/ | Live 88c7eda; ready1a23e944a1c3cf11 SENT; teal graphic hero, 0 credits. |
 done — CCP-194 v2 (Dec 3 scheduled run; 0 credits; ready1a23e91c2e39f987 confirmed SENT; Kenosha corrected)
-in progress — CCP-195 (2026-12-03T19:01:41.0239914-06:00, scheduled run)
+done — CCP-195 v2 (Dec 3 scheduled run; 0 credits; ready1a23e944a1c3cf11 confirmed SENT; graphic hero rebuilt)
