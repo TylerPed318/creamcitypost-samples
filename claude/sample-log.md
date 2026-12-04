@@ -8,14 +8,14 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 4 scheduled run (~1 PM CT): finished CCP-200 v1, 0 credits. Prospect sites and logo hosts are blocked from the container and fetching them through the Higgsfield sandbox was refused, so v1 used a typeset name; next up CCP-204/207/209/210–213.
-
 - Dec 4 scheduled run (~2–3 PM CT): finished CCP-204, 207 and 209 v1, all photo-free, 0 credits. Next up CCP-210–217; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
 
 - Dec 4 scheduled run (~3–4 PM CT): finished CCP-210, 211 and 212 v1, all photo-free, 0 credits. Next up CCP-213–217; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
 
+- Dec 4 scheduled run (~4–5 PM CT): finished CCP-213, 214 and 215 v1, all photo-free (site/Wix images blocked), 0 credits. Next up CCP-216 and 217; earlier blocks unchanged.
+
 ## Open items
-in progress — CCP-215 (Dec 4 4:35 PM CT, scheduled run)
+done — CCP-215 v1 (Dec 4 scheduled run; 0 credits; ready1a2432023cbb1e50 SENT to Tyler only; photo-free, Wix photos/logo blocked, typeset name)
 done — CCP-214 v1 (Dec 4 scheduled run; 0 credits; ready1a2431f432f4eafc SENT to Tyler only; photo-free, FAQ price ranges shown, brief asks to confirm pitch)
 done — CCP-213 v1 (Dec 4 scheduled run; 0 credits; ready1a2431b9e981835f SENT to Tyler only; photo-free, typeset name, site images blocked)
 done — CCP-212 v1 (Dec 4 scheduled run; 0 credits; ready1a242e999b386649 SENT to Tyler only; photo-free, HTTP-only site, typeset name)
@@ -38,6 +38,7 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-215 brief1a2427951dffd5e7 handled; v1 ready1a2432023cbb1e50 SENT, 0 credits, photo-free.
 CCP-214 brief1a242791b934f277 handled; v1 ready1a2431f432f4eafc SENT, 0 credits, photo-free.
 CCP-213 brief1a24138b31f21d90 handled; v1 ready1a2431b9e981835f SENT, 0 credits, photo-free.
 CCP-212 brief1a24138823a84eb0 handled; v1 ready1a242e999b386649 SENT, 0 credits, photo-free.
@@ -171,6 +172,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 
 | ID | Business | Trade / City | Source lead | Latest | Folder | Status |
 |---|---|---|---|---|---|---|
+| CCP-215 | A&A Concrete and Removal LLC | Concrete, Milwaukee | brief | v1 | a-and-a-concrete/ | Ready emailed Dec 4; job + need project planner, slab motif, photo-free, 0 credits |
 | CCP-214 | Neighborhood Plumbing | Plumbing, Milwaukee/Waukesha | brief | v1 | neighborhood-plumbing/ | Ready emailed Dec 4; problem picker with FAQ price ranges, photo-free, 0 credits |
 | CCP-213 | Custom Home Heating and Air Inc. | HVAC, Menomonee Falls | brief | v1 | custom-home-heating/ | Ready emailed Dec 4; town checker (22 towns), thermostat-dial motif, photo-free, 0 credits |
 | CCP-212 | Suburban Fence Inc. | Fences, Milwaukee/North Shore | brief | v1 | suburban-fence/ | Ready emailed Dec 4; live fence sketcher (style/height/gate/arbor), photo-free, 0 credits |

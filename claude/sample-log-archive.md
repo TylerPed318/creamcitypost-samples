@@ -202,3 +202,4 @@ Old handoff and "done" lines moved out of `sample-log.md` on Dec 2, 2026 so each
 - Dec 3 scheduled run: finished CCP-197 v1, 0 credits; next CCP-198 (brief flags phone mismatch), then 199/200/204/207/209. Five photo conflicts unchanged; original logo retained, Claude models unavailable, installed Higgsfield Playwright used.
 
 - Dec 4 scheduled run: finished CCP-197 v2 and CCP-199 v1, 0 credits. CCP-198 is still skipped (phone mismatch flagged). Next up are CCP-200, then 204/207/209/210–213. CCP-186/189/190/192/193 stay blocked on the generated-hero question.
+- Dec 4 scheduled run (~1 PM CT): finished CCP-200 v1, 0 credits. Prospect sites and logo hosts are blocked from the container and fetching them through the Higgsfield sandbox was refused, so v1 used a typeset name; next up CCP-204/207/209/210–213.
