@@ -24,6 +24,7 @@
 - Dec 4 scheduled run: finished CCP-197 v2 and CCP-199 v1, 0 credits. CCP-198 is still skipped (phone mismatch flagged). Next up are CCP-200, then 204/207/209/210–213. CCP-186/189/190/192/193 stay blocked on the generated-hero question.
 
 ## Open items
+in progress — CCP-200 (Dec 4, 2026 ~1:05 PM CT, scheduled run)
 done — CCP-199 v1 (Dec 4 scheduled run; 0 credits; ready1a2425265a69b75a SENT to Tyler only; no reviews/hours on their site)
 done — CCP-197 v2 (Dec 4 scheduled run; full-bleed graphic hero, 0 credits; ready1a2424de21e56194 SENT to Tyler only)
 done — CCP-197 v1 (Dec 3 scheduled run; 0 credits; ready1a23ecd318361416 confirmed SENT to Tyler only; current bidding availability/hours need owner confirmation)
