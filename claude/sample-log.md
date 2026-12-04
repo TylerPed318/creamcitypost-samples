@@ -8,14 +8,16 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 4 scheduled run (~2–3 PM CT): finished CCP-204, 207 and 209 v1, all photo-free, 0 credits. Next up CCP-210–217; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
-
 - Dec 4 scheduled run (~3–4 PM CT): finished CCP-210, 211 and 212 v1, all photo-free, 0 credits. Next up CCP-213–217; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
 
 - Dec 4 scheduled run (~4–5 PM CT): finished CCP-213, 214 and 215 v1, all photo-free (site/Wix images blocked), 0 credits. Next up CCP-216 and 217; earlier blocks unchanged.
 
+- Dec 4 scheduled run (~5–6 PM CT): finished revisions CCP-200, 207 and 204 v2, 0 credits. Next up CCP-216 and 217 v1; earlier blocks unchanged.
+
 ## Open items
-in progress — CCP-200 v2, CCP-207 v2, CCP-204 v2 (Dec 4 5:05 PM CT, scheduled run)
+done — CCP-204 v2 (Dec 4 scheduled run; 0 credits; ready1a24351d03418626 SENT to Tyler only; full-bleed blueprint/rust/tape hero, mobile chips)
+done — CCP-207 v2 (Dec 4 scheduled run; 0 credits; ready1a24351cfdc76b36 SENT to Tyler only; claims trimmed to name/phone/Muskego, county picker replaced by carpet/upholstery picker)
+done — CCP-200 v2 (Dec 4 scheduled run; 0 credits; ready1a24351ccd66151d SENT to Tyler only; phone now (262) 256-1147)
 done — CCP-215 v1 (Dec 4 scheduled run; 0 credits; ready1a2432023cbb1e50 SENT to Tyler only; photo-free, Wix photos/logo blocked, typeset name)
 done — CCP-214 v1 (Dec 4 scheduled run; 0 credits; ready1a2431f432f4eafc SENT to Tyler only; photo-free, FAQ price ranges shown, brief asks to confirm pitch)
 done — CCP-213 v1 (Dec 4 scheduled run; 0 credits; ready1a2431b9e981835f SENT to Tyler only; photo-free, typeset name, site images blocked)
@@ -39,6 +41,9 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-204 v1 revision1a24320f89abf57e handled; v2 ready1a24351d03418626 SENT, 0 credits.
+CCP-207 v1 revision1a24320fe3b413b7 handled; v2 ready1a24351cfdc76b36 SENT, 0 credits.
+CCP-200 v1 revision1a24320ef52d513e handled; v2 ready1a24351ccd66151d SENT, 0 credits.
 CCP-215 brief1a2427951dffd5e7 handled; v1 ready1a2432023cbb1e50 SENT, 0 credits, photo-free.
 CCP-214 brief1a242791b934f277 handled; v1 ready1a2431f432f4eafc SENT, 0 credits, photo-free.
 CCP-213 brief1a24138b31f21d90 handled; v1 ready1a2431b9e981835f SENT, 0 credits, photo-free.
@@ -180,9 +185,9 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-211 | Clear-Vu Window Cleaning/Janitorial Inc. | Window cleaning, Milwaukee | brief | v1 | clear-vu-window-cleaning/ | Ready emailed Dec 4; property-type picker + office open-now card, photo-free, 0 credits |
 | CCP-210 | Squeaky Clean Pressure Washing | Pressure washing, Franklin (lead list) | brief | v1 | squeaky-clean-pressure-washing/ | Ready emailed Dec 4; tap-the-house quote planner, photo-free, 0 credits |
 | CCP-209 | DoJo Pro-Clean, LLC | Mat cleaning, Oak Creek | brief | v1 | dojo-pro-clean/ | Ready emailed Dec 4; gym floor-plan explorer, verbatim testimonials, photo-free, 0 credits |
-| CCP-207 | Great Lakes Carpet & Upholstery Cleaning LLC | Carpet, Muskego/Caledonia | brief | v1 | great-lakes-carpet-cleaning/ | Ready emailed Dec 4; North/South county checker, photo-free, 0 credits |
-| CCP-204 | Milwaukee's Best Handyman LLC | Handyman/remodel, Milwaukee | brief | v1 | milwaukees-best-handyman/ | Ready emailed Dec 4; job-list builder (text/email), photo-free, 0 credits |
-| CCP-200 | 911 Chimney Doctors | Chimney, Milwaukee | brief | v1 | 911-chimney-doctors/ | Ready emailed Dec 4; warning-sign check-up, photo-free, 0 credits; phone from lead list |
+| CCP-207 | Great Lakes Carpet & Upholstery Cleaning LLC | Carpet, Muskego/Caledonia | brief | v2 | great-lakes-carpet-cleaning/ | v2 ready 1a24351cfdc76b36 Dec 4; site down, only Google-listing facts; carpet/upholstery picker; 0 credits |
+| CCP-204 | Milwaukee's Best Handyman LLC | Handyman/remodel, Milwaukee | brief | v2 | milwaukees-best-handyman/ | v2 ready 1a24351d03418626 Dec 4; full-bleed blueprint/rust/tape hero; job-list builder; 0 credits |
+| CCP-200 | 911 Chimney Doctors | Chimney, Milwaukee | brief | v2 | 911-chimney-doctors/ | v2 ready 1a24351ccd66151d Dec 4; phone (262) 256-1147 (BBB/directories); 0 credits |
 | CCP-199 | Paint Bruss LLC | Painting, Milwaukee | brief | v1 | paint-bruss/ | Ready emailed Dec 4; paint-chip service picker, 0 credits |
 | CCP-197 | TC Aluminum Affordable Gutter Systems | Gutters, Waukesha | brief | v2 | tc-aluminum/ | v2 ready emailed Dec 4; full-bleed graphic first screen, 0 credits |
 | CCP-196 | Able Carpet Cleaners | Carpet, Pewaukee | brief | v1 | able-carpet-cleaners/ | Ready emailed Dec 3; real-photo slider, 0 credits; years/rating omitted. |

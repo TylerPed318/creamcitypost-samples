@@ -203,3 +203,4 @@ Old handoff and "done" lines moved out of `sample-log.md` on Dec 2, 2026 so each
 
 - Dec 4 scheduled run: finished CCP-197 v2 and CCP-199 v1, 0 credits. CCP-198 is still skipped (phone mismatch flagged). Next up are CCP-200, then 204/207/209/210–213. CCP-186/189/190/192/193 stay blocked on the generated-hero question.
 - Dec 4 scheduled run (~1 PM CT): finished CCP-200 v1, 0 credits. Prospect sites and logo hosts are blocked from the container and fetching them through the Higgsfield sandbox was refused, so v1 used a typeset name; next up CCP-204/207/209/210–213.
+- Dec 4 scheduled run (~2–3 PM CT): finished CCP-204, 207 and 209 v1, all photo-free, 0 credits. Next up CCP-210–217; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
