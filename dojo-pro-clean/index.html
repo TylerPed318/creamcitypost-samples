@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>DoJo Pro-Clean, LLC — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23000'/%3E%3Crect x='8' y='27' width='48' height='10' fill='%23fff'/%3E%3Crect x='42' y='27' width='14' height='10' fill='%23D1022A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#D1022A; --red-dk:#B11B36; --cyan:#03C8E9; --cyan-dk:#027E93; --black:#000; --char:#111214; --char-2:#1C1D21;
+  --white:#FFFFFF; --paper:#F5F4F1; --mat:#E8E4DC; --muted:#55575C; --line:#D9D5CC;
+  --display:'Oswald',Impact,sans-serif; --body:'Inter',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--char);background:var(--paper);font-size:17px;line-height:1.55}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:#000;color:#fff;padding:10px 14px;z-index:99}
+.skip:focus{left:10px}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;font-family:var(--display);font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:1rem;text-decoration:none;border:2px solid transparent;cursor:pointer;white-space:nowrap;transition:background .2s,transform .2s,color .2s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:#A80022;transform:translateY(-1px)}
+.btn-line{border-color:#fff;color:#fff}
+.btn-line:hover{background:#fff;color:#000}
+.btn-black{background:#000;color:#fff}
+.btn-black:hover{background:var(--red)}
+
+header{position:sticky;top:0;z-index:20;background:#000;color:#fff}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:70px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand .belt{width:42px;height:42px;flex:none}
+.brand b{font-family:var(--display);font-weight:700;font-size:1.45rem;letter-spacing:.04em;text-transform:uppercase;line-height:1}
+.brand b span{color:var(--red)}
+.brand small{display:block;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:#A9ABB0;margin-top:3px}
+nav.links{display:flex;gap:24px;font-size:.92rem;font-weight:500}
+nav.links a{text-decoration:none;color:#D5D6D9;padding:10px 0}
+nav.links a:hover{color:var(--cyan)}
+.hbar .short{display:none}
+
+/* hero */
+.hero{background:var(--char);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px) 0 0/96px 96px,
+  linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px) 0 0/96px 96px;pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(52px,7vw,100px) 0 clamp(60px,7vw,100px)}
+.rank{display:inline-flex;align-items:center;gap:12px;font-family:var(--display);letter-spacing:.2em;text-transform:uppercase;font-size:.9rem;color:var(--cyan)}
+.rank::before{content:"";width:46px;height:10px;background:linear-gradient(90deg,#fff 0 70%,var(--red) 70%)}
+h1{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(2.6rem,6.2vw,5.4rem);line-height:.95;letter-spacing:.005em;margin:18px 0 22px}
+h1 .r{color:var(--red)}
+.lede{font-size:clamp(1.05rem,1.6vw,1.2rem);color:#C9CACE;max-width:34em;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+
+/* scrub meter card */
+.scrub{background:#fff;color:var(--char);padding:26px;position:relative;box-shadow:12px 12px 0 var(--red)}
+.scrub h2{font-family:var(--display);text-transform:uppercase;font-size:1.35rem;letter-spacing:.04em;margin:0 0 4px}
+.scrub p{margin:0 0 16px;color:var(--muted);font-size:.95rem}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;background:#000;color:#fff;font-family:var(--display);font-size:1.15rem}
+.steps li:last-child::before{background:var(--red)}
+.steps b{display:block;font-size:.98rem}
+.steps span{font-size:.88rem;color:var(--muted)}
+
+/* belt band */
+.beltband{height:22px;background:#000;position:relative}
+.beltband::after{content:"";position:absolute;right:12%;top:0;bottom:0;width:90px;background:var(--red)}
+.beltband::before{content:"";position:absolute;right:calc(12% + 100px);top:0;bottom:0;width:14px;background:var(--red)}
+
+/* proof */
+.proof{background:#fff;border-bottom:1px solid var(--line)}
+.proof .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof div{padding:22px 18px;border-left:1px solid var(--line)}
+.proof div:first-child{border-left:0}
+.proof b{display:block;font-family:var(--display);text-transform:uppercase;letter-spacing:.03em;font-size:1.2rem;line-height:1.15}
+.proof span{font-size:.88rem;color:var(--muted)}
+
+/* floor explorer */
+.floor{padding:clamp(56px,8vw,100px) 0}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:30px}
+.head h2{font-family:var(--display);text-transform:uppercase;font-size:clamp(2rem,4vw,3.2rem);line-height:.98;margin:10px 0 0}
+.head p{margin:0;color:var(--muted)}
+.head .rank{color:var(--cyan-dk)}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:26px;align-items:stretch}
+.plan{background:var(--mat);border:3px solid #000;padding:12px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(4,minmax(70px,auto));gap:8px}
+.zone{appearance:none;border:2px solid #000;background:#fff;font-family:var(--display);text-transform:uppercase;letter-spacing:.04em;font-size:1rem;color:#000;cursor:pointer;padding:10px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;text-align:left;min-height:70px;position:relative;transition:background .15s,color .15s}
+.zone small{font-family:var(--body);text-transform:none;letter-spacing:0;font-size:.76rem;color:var(--muted);font-weight:500}
+.zone:hover{background:#E9FBFE}
+.zone[aria-pressed="true"]{background:#000;color:#fff}
+.zone[aria-pressed="true"] small{color:#C9CACE}
+.zone[aria-pressed="true"]::after{content:"";position:absolute;top:8px;right:8px;width:14px;height:14px;background:var(--red)}
+.z-mats{grid-column:1/5;grid-row:1/4;background:repeating-linear-gradient(90deg,#fff 0 calc(25% - 1px),#000 calc(25% - 1px) 25%),#fff}
+.z-mats[aria-pressed="true"]{background:repeating-linear-gradient(90deg,#000 0 calc(25% - 1px),#444 calc(25% - 1px) 25%)}
+.z-mats span,.z-mats small{background:inherit}
+.z-mats .lbl{background:#fff;padding:6px 8px;border:2px solid #000}
+.z-mats[aria-pressed="true"] .lbl{background:#000;border-color:#fff}
+.z-pads{grid-column:5/7;grid-row:1/2}
+.z-turf{grid-column:5/7;grid-row:2/4}
+.z-lock{grid-column:1/3;grid-row:4/5}
+.z-air{grid-column:3/5;grid-row:4/5}
+.z-event{grid-column:5/7;grid-row:4/5}
+.detail{background:#000;color:#fff;padding:26px;display:flex;flex-direction:column;gap:12px;border-top:8px solid var(--red)}
+.detail .kick{font-family:var(--display);text-transform:uppercase;letter-spacing:.18em;font-size:.82rem;color:var(--cyan)}
+.detail h3{font-family:var(--display);text-transform:uppercase;font-size:1.7rem;line-height:1.05;margin:0}
+.detail p{margin:0;color:#D5D6D9}
+.detail ul{margin:0;padding-left:18px;color:#D5D6D9}
+.detail .btn{margin-top:auto;align-self:flex-start}
+
+/* testimonials */
+.voices{background:#000;color:#fff;padding:clamp(56px,7vw,92px) 0}
+.vgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,60px);align-items:start}
+.voices h2{font-family:var(--display);text-transform:uppercase;font-size:clamp(2rem,3.8vw,3rem);line-height:.98;margin:10px 0 14px}
+.voices .intro p{color:#C9CACE;margin:0 0 18px}
+.clients{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.clients li{border:1px solid #45474D;padding:6px 10px;font-size:.84rem;color:#E4E5E7}
+.quotes{display:grid;gap:14px}
+.quotes figure{margin:0;background:var(--char-2);padding:22px 22px 18px 26px;border-left:6px solid var(--red)}
+.quotes figure:nth-child(2){border-left-color:var(--cyan)}
+.quotes blockquote{margin:0;font-size:1.12rem;line-height:1.45}
+.quotes figcaption{margin-top:10px;font-size:.86rem;color:#A9ABB0}
+
+/* contact */
+.contact{padding:clamp(56px,7vw,90px) 0}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px);align-items:center}
+.contact h2{font-family:var(--display);text-transform:uppercase;font-size:clamp(2rem,3.8vw,3rem);line-height:.98;margin:10px 0 14px}
+.contact p{color:var(--muted);margin:0 0 12px}
+.contact .rank{color:var(--cyan-dk)}
+.card{background:#fff;border:3px solid #000;padding:26px;box-shadow:12px 12px 0 var(--cyan)}
+.card dl{margin:0;display:grid;gap:14px}
+.card dt{font-family:var(--display);text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;color:var(--muted)}
+.card dd{margin:2px 0 0;font-weight:600}
+.card dd a{display:inline-block;padding:6px 0;text-decoration-color:var(--red);text-underline-offset:4px}
+.card .btn{width:100%;margin-top:18px}
+
+footer{background:#000;color:#A9ABB0;padding:32px 0 40px;font-size:.88rem;border-top:6px solid var(--red)}
+footer .first{font-family:var(--display);text-transform:uppercase;letter-spacing:.06em;color:#fff;font-size:1.25rem;margin:0 0 8px}
+footer p{margin:0 0 6px;max-width:72em}
+
+.mbar{display:none}
+@media (max-width:960px){
+  nav.links{display:none}
+  .hero-grid,.fgrid,.vgrid,.cgrid,.head{grid-template-columns:minmax(0,1fr)}
+  .scrub{margin-right:12px}
+  .proof .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof div:nth-child(3){border-left:0}
+  .proof div:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media (max-width:600px){
+  body{padding-bottom:72px}
+  .brand small{display:none}
+  .brand b{font-size:1.2rem}
+  .hbar .num{display:none}.hbar .short{display:inline}
+  .plan{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none}
+  .z-mats{grid-column:1/3;grid-row:auto;min-height:130px}
+  .z-pads,.z-turf,.z-lock,.z-air,.z-event{grid-column:auto;grid-row:auto}
+  .zone{font-size:.92rem}
+  .card{box-shadow:8px 8px 0 var(--cyan);margin-right:8px}
+  .mbar{display:grid;grid-template-columns:1.3fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#000;box-shadow:0 -4px 16px rgba(0,0,0,.3)}
+  .mbar .btn{padding:10px;font-size:.92rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap hbar">
+    <a class="brand" href="#top" aria-label="DoJo Pro-Clean, back to top">
+      <svg class="belt" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="#1C1D21"/><rect x="6" y="26" width="52" height="12" fill="#fff"/><rect x="42" y="26" width="16" height="12" fill="#D1022A"/></svg>
+      <span><b>DoJo <span>Pro-Clean</span></b><small>Martial arts &amp; gym mat cleaning</small></span>
+    </a>
+    <nav class="links" aria-label="Site"><a href="https://dojoproclean.com/services/">Services</a><a href="https://dojoproclean.com/testimonials/">Testimonials</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn-red" href="tel:+14147369553"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.6a1 1 0 01-.25 1z"/></svg><span class="num">(414) 736-9553</span><span class="short">Call</span></a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="rank">Oak Creek, WI · Fort Myers, FL</span>
+      <h1>Deep mat cleaning for martial arts schools <span class="r">&amp; gyms.</span></h1>
+      <p class="lede">Professional cleaning for high-contact facilities. DoJo Pro-Clean uses professional machine scrubbers to deliver a deeper, faster, and more effective clean.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="tel:+14147369553">Call (414) 736-9553</a>
+        <a class="btn btn-line" href="#floor">Walk the floor</a>
+      </div>
+    </div>
+    <aside class="scrub" aria-labelledby="sc-h">
+      <h2 id="sc-h">What the machine pulls out</h2>
+      <p>Deep mat cleaning and sanitization, in their words:</p>
+      <ol class="steps">
+        <li><div><b>Extraction</b><span>of embedded sweat, grime, and bacteria</span></div></li>
+        <li><div><b>Odor treatment</b><span>enzyme-based or hospital-grade, neutralizing long-standing sweat odors</span></div></li>
+        <li><div><b>Fast-drying sanitization</b><span>so the mats are back in use</span></div></li>
+      </ol>
+    </aside>
+  </div>
+  <div class="beltband" aria-hidden="true"></div>
+</section>
+
+<section class="proof" aria-label="At a glance">
+  <div class="wrap">
+    <div><b>Licensed &amp; Insured</b><span>as listed on their contact page</span></div>
+    <div><b>Machine scrubbers</b><span>professional equipment, not mops</span></div>
+    <div><b>Two states</b><span>Oak Creek, WI and Fort Myers, FL</span></div>
+    <div><b>Flexible scheduling</b><span>around classes and events</span></div>
+  </div>
+</section>
+
+<section class="floor" id="floor" aria-labelledby="fl-h">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="rank">Walk the floor</span><h2 id="fl-h">Tap any part of your gym to see how it gets cleaned.</h2></div>
+      <p>Every zone below maps to a service on DoJo Pro-Clean's own list, from the mats to the locker room.</p>
+    </div>
+    <div class="fgrid">
+      <div class="plan" role="group" aria-label="Gym floor plan">
+        <button class="zone z-mats" data-k="mats" aria-pressed="true"><span class="lbl">Training mats<br><small>the main floor</small></span></button>
+        <button class="zone z-pads" data-k="pads" aria-pressed="false">Wall pads &amp; bags<small>along the wall</small></button>
+        <button class="zone z-turf" data-k="turf" aria-pressed="false">Rubber floor &amp; turf<small>the fitness side</small></button>
+        <button class="zone z-lock" data-k="lock" aria-pressed="false">Locker room<small>showers to grout</small></button>
+        <button class="zone z-air" data-k="air" aria-pressed="false">Every surface<small>fogging &amp; spraying</small></button>
+        <button class="zone z-event" data-k="event" aria-pressed="false">Event day<small>before &amp; after</small></button>
+      </div>
+      <div class="detail" aria-live="polite">
+        <span class="kick" id="d-k">Zone 1 · Training mats</span>
+        <h3 id="d-h">Deep Mat Cleaning &amp; Sanitization</h3>
+        <p id="d-p">Extraction of embedded sweat, grime, and bacteria, with fast-drying sanitization.</p>
+        <ul id="d-l"><li>Mat Odor Removal &amp; Deodorization Treatment</li><li>Mold &amp; Mildew Prevention Coatings</li></ul>
+        <a class="btn btn-red" href="tel:+14147369553">Call about this zone</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="voices" aria-labelledby="v-h">
+  <div class="wrap vgrid">
+    <div class="intro">
+      <span class="rank">Trusted on the mat</span>
+      <h2 id="v-h">Schools and gyms that call Steve.</h2>
+      <p>Named on DoJo Pro-Clean's testimonials page:</p>
+      <ul class="clients">
+        <li>J.K. Lee Black Belt Academy</li><li>Chosun Black Belt Academy</li><li>Sorce Martial Arts</li><li>Brickyard Gym</li><li>FIT PRO MKE</li><li>NOVA GYMS</li><li>Uplift Self Storage</li>
+      </ul>
+    </div>
+    <div class="quotes">
+      <figure><blockquote>“I can't believe the dirt and grime his machine removed.”</blockquote><figcaption>Brickyard Gym / Mr. Ken Weber: Owner / Fitness Instructor / Milwaukee, WI</figcaption></figure>
+      <figure><blockquote>“Steven has been very professional, extremely reliable and his attention to detail is outstanding.”</blockquote><figcaption>Sorce Martial Arts / Mr. Peter Sorce: Owner / Master Instructor / South Milwaukee, WI</figcaption></figure>
+      <figure><blockquote>“Steve never disappoints us.”</blockquote><figcaption>J.K. Lee Black Belt Academy / Master Duke Lee / Germantown, WI</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="c-h">
+  <div class="wrap cgrid">
+    <div>
+      <span class="rank">A first look at your new site</span>
+      <h2 id="c-h">Contact Steve for your true deep clean.</h2>
+      <p>Call, or email with your facility and mat count. Flexible scheduling around your classes, belt tests and tournaments.</p>
+    </div>
+    <div class="card">
+      <dl>
+        <div><dt>Phone</dt><dd><a href="tel:+14147369553">(414) 736-9553</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:dojoproclean@yahoo.com">dojoproclean@yahoo.com</a></dd></div>
+        <div><dt>Wisconsin</dt><dd>6508 S. 27th Street, Suite 9, #276, Oak Creek, WI 53154</dd></div>
+        <div><dt>Florida</dt><dd>2855 Work Dr. Unit 8, Fort Myers, FL 33916</dd></div>
+      </dl>
+      <a class="btn btn-black" href="tel:+14147369553">Call (414) 736-9553</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="first">DoJo Pro-Clean, LLC</p>
+    <p>Website by Cream City Post · Independent website concept, not the official DoJo Pro-Clean, LLC site. Name set in type with a belt mark in their brand colors; services, testimonials, addresses, phone and email from dojoproclean.com. No photos used in this first look.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-red" href="tel:+14147369553">Call (414) 736-9553</a>
+  <a class="btn btn-line" href="mailto:dojoproclean@yahoo.com">Email</a>
+</div>
+
+<script>
+(function(){
+  var Z={
+    mats:{n:'1 · Training mats',h:'Deep Mat Cleaning & Sanitization',p:'Extraction of embedded sweat, grime, and bacteria, with fast-drying sanitization.',l:['Mat Odor Removal & Deodorization Treatment','Mold & Mildew Prevention Coatings']},
+    pads:{n:'2 · Wall pads & bags',h:'Wall Pad & Bag Cleaning',p:'Removes sweat, grime, and odor buildup.',l:['Mat Odor Removal & Deodorization Treatment']},
+    turf:{n:'3 · Rubber floor & turf',h:'Rubber Flooring & Turf Cleaning',p:'Removes chalk, sweat, and adhesive grime common in fitness gyms.',l:['Disinfectant Fogging / Electrostatic Spraying']},
+    lock:{n:'4 · Locker room',h:'Locker Room Deep Cleaning',p:'Showers, drains, lockers, benches, tile, grout.',l:['Mold & Mildew Prevention Coatings']},
+    air:{n:'5 · Every surface',h:'Disinfectant Fogging / Electrostatic Spraying',p:'Kills lingering surface pathogens.',l:['Deep Mat Cleaning & Sanitization']},
+    event:{n:'6 · Event day',h:'Pre-Event / Post Event Cleaning',p:'Great for tournaments, seminars, belt tests, and competitions.',l:['Deep Mat Cleaning & Sanitization','Disinfectant Fogging / Electrostatic Spraying']}
+  };
+  var zs=[].slice.call(document.querySelectorAll('.zone')),k=document.getElementById('d-k'),h=document.getElementById('d-h'),p=document.getElementById('d-p'),l=document.getElementById('d-l');
+  zs.forEach(function(z){z.addEventListener('click',function(){
+    zs.forEach(function(x){x.setAttribute('aria-pressed',x===z)});
+    var d=Z[z.dataset.k];k.textContent='Zone '+d.n;h.textContent=d.h;p.textContent=d.p;
+    l.innerHTML='';d.l.forEach(function(t){var li=document.createElement('li');li.textContent=t;l.appendChild(li);});
+  });});
+})();
+</script>
+</body>
+</html>
