@@ -15,6 +15,7 @@
 - Dec 4 scheduled run (~1 PM CT): finished CCP-200 v1, 0 credits. Prospect sites and logo hosts are blocked from the container and fetching them through the Higgsfield sandbox was refused, so v1 used a typeset name; next up CCP-204/207/209/210–213.
 
 ## Open items
+in progress — CCP-204 (Dec 4, 2:08 PM CT, scheduled run)
 done — CCP-200 v1 (Dec 4 scheduled run; 0 credits; ready1a2427774a33a983 SENT to Tyler only; typeset name, logo/site not fetchable, photo-free, lead-list phone to confirm)
 done — CCP-199 v1 (Dec 4 scheduled run; 0 credits; ready1a2425265a69b75a SENT to Tyler only; no reviews/hours on their site)
 done — CCP-197 v2 (Dec 4 scheduled run; full-bleed graphic hero, 0 credits; ready1a2424de21e56194 SENT to Tyler only)
