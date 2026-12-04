@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Paint Bruss LLC — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2323201B'/%3E%3Cpath d='M8 44c12-6 30-8 48-5l-2 9c-16-3-31-1-44 4z' fill='%23F2C230'/%3E%3Ctext x='32' y='38' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23F4F1EA' text-anchor='middle'%3EPB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--espresso:#23201B;--taupe:#615C4E;--stone:#9C9583;--warm:#CDCAC1;--paper:#F4F1EA;--white:#fff;--yellow:#F2C230;--yellow-deep:#d9a90f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--espresso);font:17px/1.6 'Work Sans',system-ui,sans-serif}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;line-height:1.04;margin:0}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:12px 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-yellow{background:var(--yellow);color:var(--espresso)}
+.btn-yellow:hover{background:#f6cf55}
+.btn-line{border-color:var(--warm);color:var(--paper)}
+.btn-line:hover{background:rgba(244,241,234,.1)}
+.btn-dark{background:var(--espresso);color:var(--paper)}
+/* header */
+header{position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:1px solid var(--warm)}
+.head{display:flex;align-items:center;gap:28px;min-height:76px}
+.mark{display:flex;align-items:baseline;gap:6px;text-decoration:none;position:relative}
+.mark b{font-family:'DM Serif Display',serif;font-weight:400;font-size:30px;line-height:1;position:relative;z-index:1}
+.mark b em{font-style:normal;position:relative}
+.mark b em svg{position:absolute;left:-4px;right:-6px;bottom:-2px;width:calc(100% + 10px);height:16px;z-index:-1}
+.mark small{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--taupe)}
+nav{margin-left:auto;display:flex;gap:6px}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:6px}
+.head .btn{min-height:46px;padding:10px 20px}
+/* hero */
+.hero{background:var(--espresso);color:var(--paper);position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:min(82vh,720px)}
+.hero-copy{padding:72px 56px 72px max(32px,calc((100vw - 1200px)/2 + 32px));display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.hero .eyebrow{color:var(--yellow)}
+.hero h1{font-size:clamp(46px,5.4vw,80px);margin:18px 0 18px}
+.swash{position:relative;white-space:nowrap;display:inline-block}
+.swash svg{position:absolute;left:-2%;bottom:-.08em;width:104%;height:.42em;z-index:-1}
+.hero h1 .swash{color:var(--paper);z-index:0}
+.hero h1 .swash svg{height:.3em;bottom:-.2em}
+.tag{font-family:'DM Serif Display',serif;font-style:italic;font-size:24px;color:var(--warm);margin:0 0 30px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-photo{position:relative;margin:0}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:28% 55%;clip-path:polygon(9% 0,100% 0,100% 100%,0 100%,4% 86%,1% 70%,6% 52%,2% 34%,7% 16%)}
+.hero-photo figcaption{position:absolute;right:24px;bottom:24px;background:var(--paper);color:var(--espresso);font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px}
+/* proof */
+.proof{background:var(--yellow);color:var(--espresso)}
+.proof ul{list-style:none;margin:0 auto;padding:18px 32px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;max-width:1200px}
+.proof li{font-weight:600;font-size:16px;display:flex;align-items:center;gap:10px}
+.proof li:before{content:'';flex:0 0 18px;height:10px;border-radius:10px 4px 10px 4px;background:var(--espresso);transform:rotate(-8deg)}
+/* picker */
+.picker{padding-top:80px;padding-bottom:72px}
+.picker-top{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:34px}
+.picker-top h2{font-size:clamp(38px,4.4vw,58px);max-width:640px}
+.picker-top p{max-width:380px;margin:0;color:var(--taupe)}
+.chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:26px}
+.chip{appearance:none;font:inherit;text-align:left;cursor:pointer;border:2px solid var(--warm);background:var(--white);padding:0;border-radius:6px;overflow:hidden;min-height:44px;transition:transform .15s,border-color .15s;color:var(--espresso)}
+.chip:hover{transform:translateY(-3px)}
+.chip[aria-selected=true]{border-color:var(--espresso);box-shadow:6px 6px 0 var(--yellow)}
+.chip i{display:block;height:58px}
+.chip span{display:block;padding:12px 16px 14px;font-weight:700}
+.chip small{display:block;font-weight:500;color:var(--taupe);font-size:14px}
+.panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:0;background:var(--espresso);color:var(--paper);border-radius:6px;overflow:hidden;min-height:430px}
+.panel-img{position:relative;background:var(--taupe)}
+.panel-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.panel-copy{padding:48px 52px;display:flex;flex-direction:column;justify-content:center}
+.panel-copy .eyebrow{color:var(--yellow)}
+.panel-copy h3{font-size:44px;margin:12px 0 16px}
+.panel-copy p{margin:0 0 26px;color:var(--warm);max-width:470px}
+.panel-copy .btn{align-self:flex-start}
+/* process */
+.process{background:var(--white);padding:80px 0}
+.process-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;align-items:center}
+.process figure{margin:0;position:relative}
+.process figure img{border-radius:6px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.process figcaption{font-size:14px;color:var(--taupe);margin-top:10px}
+.process h2{font-size:clamp(36px,4vw,54px);margin:12px 0 28px}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid var(--warm)}
+.steps li:before{content:counter(s,decimal-leading-zero);font-family:'DM Serif Display',serif;font-size:34px;line-height:1;color:var(--taupe)}
+.steps b{display:block;font-size:19px;margin-bottom:2px}
+.steps span{color:var(--taupe)}
+/* contact */
+.contact{padding:80px 0}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:stretch}
+.words{position:relative;padding:44px 0 0}
+.words blockquote{margin:0;font-family:'DM Serif Display',serif;font-size:clamp(30px,3.2vw,42px);line-height:1.18}
+.words cite{display:block;margin-top:20px;font-style:normal;font-weight:600;color:var(--taupe)}
+.words .q{position:absolute;top:-20px;left:-8px;font-family:'DM Serif Display',serif;font-size:120px;line-height:1;color:var(--yellow)}
+.card{background:var(--espresso);color:var(--paper);border-radius:6px;padding:40px;position:relative;overflow:hidden}
+.card h2{font-size:40px;margin-bottom:8px}
+.card p{color:var(--warm);margin:0 0 22px}
+.card dl{margin:24px 0 0;display:grid;gap:14px}
+.card dt{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--stone);font-weight:600}
+.card dd{margin:2px 0 0;font-weight:600}
+.card dd a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+.card .btn{width:100%}
+.card:after{content:'';position:absolute;right:-60px;top:-30px;width:220px;height:70px;background:var(--yellow);border-radius:60px 20px 70px 18px;transform:rotate(-14deg);opacity:.95}
+.card>*{position:relative;z-index:1}
+.closer{background:var(--yellow);text-align:center;padding:30px 24px}
+.closer p{margin:0;font-family:'DM Serif Display',serif;font-size:28px}
+footer{padding:28px 0 36px;font-size:13px;color:var(--taupe)}
+.mobile-bar{display:none}
+@media (max-width:900px){
+ .hero-grid{grid-template-columns:minmax(0,1fr);min-height:0}
+ .hero-copy{padding:40px 24px 30px}
+ .hero-photo{height:300px;order:2}
+ .hero-photo img{clip-path:polygon(0 7%,18% 2%,40% 6%,62% 0,84% 5%,100% 1%,100% 100%,0 100%)}
+ .proof ul{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:16px 24px;gap:12px}
+ .picker-top{flex-direction:column;align-items:flex-start;gap:12px}
+ .panel{grid-template-columns:minmax(0,1fr)}
+ .panel-img{height:300px}
+ .panel-copy{padding:30px 26px}
+ .process-grid,.contact-grid{grid-template-columns:minmax(0,1fr);gap:36px}
+ .process figure{max-width:380px}
+}
+@media (max-width:640px){
+ .wrap{padding:0 20px}
+ .head{min-height:64px;gap:12px}
+ nav{display:none}
+ .head .btn{margin-left:auto;padding:8px 16px;font-size:15px}
+ .mark b{font-size:25px}
+ .hero h1{font-size:44px}
+ .tag{font-size:20px;margin-bottom:22px}
+ .actions .btn{flex:1 1 auto}
+ .chips{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .chip i{height:38px}
+ .chip span{padding:9px 10px 10px;font-size:15px}
+ .chip small{display:none}
+ .panel-img{height:270px}
+ .panel-copy h3{font-size:34px}
+ .picker{padding-top:56px;padding-bottom:56px}.process,.contact{padding:56px 0}
+ .card{padding:30px 22px}.card:after{top:auto;bottom:-24px;right:-40px;width:130px;height:56px}
+ .mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--espresso);box-shadow:0 -4px 16px rgba(0,0,0,.2)}
+ .mobile-bar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:56px;font-weight:700;text-decoration:none;color:var(--paper)}
+ .mobile-bar a:first-child{background:var(--yellow);color:var(--espresso);flex:1.6}
+ body{padding-bottom:56px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.btn:hover,.chip:hover{transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="stroke" d="M4 30 C40 12 120 6 196 10 C210 11 214 22 200 26 C140 32 60 36 10 44 C0 46 -2 34 4 30Z"/></defs></svg>
+<header>
+ <div class="wrap head">
+  <a class="mark" href="#top" aria-label="Paint Bruss LLC, home"><b>Paint <em>Bruss<svg viewBox="0 0 210 48" preserveAspectRatio="none" aria-hidden="true"><use href="#stroke" fill="#F2C230"/></svg></em></b><small>LLC</small></a>
+  <nav aria-label="Main navigation"><a href="#services">Services</a><a href="https://paintbrussllc.wixsite.com/about/about">About</a><a href="https://www.facebook.com/paintbruss">Facebook</a></nav>
+  <a class="btn btn-dark" href="tel:+12626064757">(262) 606-4757</a>
+ </div>
+</header>
+<main id="top">
+<section class="hero" aria-labelledby="hero-title">
+ <div class="hero-grid">
+  <div class="hero-copy">
+   <div class="eyebrow">Owner-run by Harley Bruss · Milwaukee, WI</div>
+   <h1 id="hero-title">Milwaukee interior, exterior &amp; <span class="swash">wood finishing.<svg viewBox="0 0 210 48" preserveAspectRatio="none" aria-hidden="true"><use href="#stroke" fill="#F2C230"/></svg></span></h1>
+   <p class="tag">“Different Strokes, For Different Folks!”</p>
+   <div class="actions">
+    <a class="btn btn-yellow" href="tel:+12626064757">Call (262) 606-4757</a>
+    <a class="btn btn-line" href="mailto:paintbruss@gmail.com">Email Harley</a>
+   </div>
+  </div>
+  <figure class="hero-photo"><img src="img/skyline-brush.jpg" width="1800" height="1350" alt="A Paint Bruss brush held up in a curved high-rise room with windows over the downtown Milwaukee skyline"><figcaption>Downtown condo · Paint Bruss photo</figcaption></figure>
+ </div>
+</section>
+
+<section class="proof" aria-label="At a glance">
+ <ul><li>“Top Quality Guaranteed”</li><li>Homes and businesses</li><li>Interior · exterior · wood work</li><li>Owner-run in Milwaukee</li></ul>
+</section>
+
+<section class="picker wrap" id="services" aria-labelledby="svc-title">
+ <div class="picker-top">
+  <div><div class="eyebrow" style="color:var(--taupe)">Pick your stroke</div><h2 id="svc-title">Three crafts, one careful crew.</h2></div>
+  <p>Choose a paint chip to see how Paint Bruss handles each kind of project, in their own words, with their own photos.</p>
+ </div>
+ <div class="chips" role="tablist" aria-label="Paint Bruss services">
+  <button class="chip" role="tab" id="t0" aria-controls="svc-panel" aria-selected="true" tabindex="0"><i style="background:var(--warm)"></i><span>Interior<small>Warm white</small></span></button>
+  <button class="chip" role="tab" id="t1" aria-controls="svc-panel" aria-selected="false" tabindex="-1"><i style="background:var(--taupe)"></i><span>Exterior<small>Taupe</small></span></button>
+  <button class="chip" role="tab" id="t2" aria-controls="svc-panel" aria-selected="false" tabindex="-1"><i style="background:var(--yellow)"></i><span>Wood work<small>Brush yellow</small></span></button>
+ </div>
+ <div class="panel" id="svc-panel" role="tabpanel" aria-labelledby="t0">
+  <div class="panel-img"><img id="svc-img" src="img/round-hall.jpg" width="900" height="1090" alt="Freshly finished rounded hallway with a lit dome ceiling in a high-rise condo" loading="lazy"></div>
+  <div class="panel-copy" aria-live="polite">
+   <div class="eyebrow" id="svc-kicker">Always Prepared</div>
+   <h3 id="svc-name">Interior House Painting</h3>
+   <p id="svc-text">We strive to make things hassle-free and convenient; especially when it comes to our Interior House Painting. When doing work inside of your home or business, we make sure to leave the place looking better than when we walked in.</p>
+   <a class="btn btn-yellow" href="tel:+12626064757">Talk interior with Harley</a>
+  </div>
+ </div>
+</section>
+
+<section class="process" aria-labelledby="proc-title">
+ <div class="wrap process-grid">
+  <figure><img src="img/condo.jpg" width="1000" height="1000" alt="Open high-rise condo with curved walls, light wood floors and a wall of windows" loading="lazy"><figcaption>High-rise condo interior · Paint Bruss project photo</figcaption></figure>
+  <div>
+   <div class="eyebrow" style="color:var(--taupe)">More than just a contract</div>
+   <h2 id="proc-title">From first call to final walkthrough.</h2>
+   <ol class="steps">
+    <li><div><b>Get in touch</b><span>Your relationship with Paint Bruss begins on the first day of contact.</span></div></li>
+    <li><div><b>Plan every step</b><span>Harley’s team works with you to plan every step of the process.</span></div></li>
+    <li><div><b>Leave it better</b><span>The goal is a place that looks better than when the crew walked in.</span></div></li>
+    <li><div><b>Fully satisfied</b><span>The job only ends once you’re fully satisfied with the work.</span></div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="contact" aria-labelledby="contact-title">
+ <div class="wrap contact-grid">
+  <div class="words"><span class="q" aria-hidden="true">“</span>
+   <blockquote>Here at Paint Bruss we treat your home or business as if it were our own.</blockquote>
+   <cite>From the Paint Bruss LLC About page</cite>
+  </div>
+  <div class="card">
+   <h2 id="contact-title">Talk to Harley.</h2>
+   <p>Questions, comments or requests? Paint Bruss would love to hear from you.</p>
+   <a class="btn btn-yellow" href="tel:+12626064757">Call (262) 606-4757</a>
+   <dl>
+    <div><dt>Owner</dt><dd>Harley Bruss</dd></div>
+    <div><dt>Email</dt><dd><a href="mailto:paintbruss@gmail.com">paintbruss@gmail.com</a></dd></div>
+    <div><dt>Based in</dt><dd>Milwaukee, WI</dd></div>
+    <div><dt>Follow the work</dt><dd><a href="https://www.facebook.com/paintbruss">facebook.com/paintbruss</a></dd></div>
+   </dl>
+  </div>
+ </div>
+</section>
+<div class="closer"><p>A first look at your new site, Harley.</p></div>
+</main>
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Paint Bruss LLC site. Wordmark set in type from the business name; services, wording, contact details and photos from paintbrussllc.wixsite.com.</div></footer>
+<div class="mobile-bar"><a href="tel:+12626064757">Call (262) 606-4757</a><a href="mailto:paintbruss@gmail.com">Email</a></div>
+<script>
+const svcs=[
+ {k:'Always Prepared',n:'Interior House Painting',t:'We strive to make things hassle-free and convenient; especially when it comes to our Interior House Painting. When doing work inside of your home or business, we make sure to leave the place looking better than when we walked in.',img:'img/round-hall.jpg',w:900,h:1090,alt:'Freshly finished rounded hallway with a lit dome ceiling in a high-rise condo',c:'Talk interior with Harley'},
+ {k:'A New Home Without Moving',n:'Exterior House Painting',t:"Whether it's a total restoration, or just a quick recoat we take pride in making your home or business look brand new. Its not all about looks, our work will stand the test of time.",img:'img/victorian.jpg',w:1000,h:928,alt:'Victorian house exterior in deep red with cream and sage trim details',c:'Talk exterior with Harley'},
+ {k:'Timeless Beauty',n:'Wood Work',t:'When handled properly, wood can last for generations. We specialize in restoring, staining and finishing many types of woodwork. Whether its 100 years old or brand new, we work on giving you an ageless product.',img:'img/deck.jpg',w:815,h:826,alt:'Freshly finished wood deck with built-in bench seating',c:'Talk wood work with Harley'}];
+const tabs=[...document.querySelectorAll('.chip')],panel=document.getElementById('svc-panel'),img=document.getElementById('svc-img');
+function pick(i,focus){tabs.forEach((t,j)=>{t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1});const s=svcs[i];
+ document.getElementById('svc-kicker').textContent=s.k;document.getElementById('svc-name').textContent=s.n;document.getElementById('svc-text').textContent=s.t;
+ img.src=s.img;img.width=s.w;img.height=s.h;img.alt=s.alt;panel.querySelector('.btn').textContent=s.c;panel.setAttribute('aria-labelledby','t'+i);if(focus)tabs[i].focus();}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>pick(i));t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();pick((i+(e.key==='ArrowRight'?1:2))%3,true)}})});
+</script>
+</body>
+</html>
