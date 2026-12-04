@@ -54,12 +54,13 @@ h1 em{font-style:normal;color:#8CC8EE}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .cta small{display:block;width:100%;color:#B9CDDD;font-size:.92rem;margin-top:4px}
 
-/* 200-degree gauge */
+/* hot-water gauge */
 .gauge{position:relative;aspect-ratio:1/1;max-width:400px;width:100%;justify-self:center}
 .gauge svg{width:100%;height:100%;overflow:visible}
 .gauge .read{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .gauge .read b{font-family:var(--display);font-weight:800;font-size:clamp(3.4rem,8vw,5.4rem);line-height:.9;letter-spacing:-.03em}
 .gauge .read b sup{font-size:.45em;vertical-align:.9em;color:var(--steam)}
+.gauge .read b.word{font-size:clamp(2.2rem,5vw,3.4rem)}
 .gauge .read span{font-size:.95rem;color:#C9DBE8;max-width:12em;margin-top:8px}
 .steam path{stroke-dasharray:6 10;animation:rise 3.6s linear infinite}
 @keyframes rise{to{stroke-dashoffset:-64}}
@@ -71,31 +72,23 @@ h1 em{font-style:normal;color:#8CC8EE}
 .proof b{display:block;font-family:var(--display);font-size:1.3rem;color:var(--navy);line-height:1.1}
 .proof span{font-size:.92rem;color:var(--muted)}
 
-/* coverage checker */
-.cover{padding:clamp(56px,8vw,96px) 0}
-.head{max-width:44em;margin-bottom:30px}
-.head .eyebrow{color:var(--green-dk)}
-.head h2{font-family:var(--display);font-weight:800;font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.05;letter-spacing:-.015em;color:var(--navy);margin:0 0 12px}
-.head p{margin:0;color:var(--muted)}
-.cgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:26px;align-items:stretch}
-.counties{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.counties fieldset{display:contents}
-.ct{appearance:none;font-family:var(--body);font-weight:700;font-size:1rem;color:var(--navy);background:#fff;border:2px solid var(--line);border-radius:12px;min-height:64px;padding:10px 12px;cursor:pointer;text-align:left;display:flex;flex-direction:column;justify-content:center;transition:border-color .15s,background .15s}
-.ct small{font-weight:600;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.ct:hover{border-color:var(--lake-2)}
-.ct[data-g="north"].dim,.ct[data-g="south"].dim{opacity:.55}
-.ct[aria-pressed="true"]{background:var(--lake);border-color:var(--lake);color:#fff}
-.ct[aria-pressed="true"] small{color:#D7E8F4}
-.legend{display:flex;gap:18px;flex-wrap:wrap;margin:14px 0 0;font-size:.92rem;color:var(--muted)}
-.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
-.result{background:var(--navy);color:#fff;border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
-.result::before{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;border-radius:50%;border:24px solid rgba(140,200,238,.12)}
-.result .tag{display:inline-flex;align-self:flex-start;background:var(--green-dk);color:#fff;font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:5px 12px}
-.result h3{font-family:var(--display);font-size:1.6rem;margin:0;line-height:1.1}
-.result address{font-style:normal;color:#D4E3EF}
-.result p{margin:0;color:#C9DBE8;font-size:.98rem}
-.result .btn{align-self:flex-start;margin-top:auto}
+/* area line */
+.area{padding:clamp(34px,5vw,56px) 0 clamp(40px,6vw,64px)}
+.area p{margin:0;font-family:var(--display);font-weight:700;font-size:clamp(1.3rem,2.4vw,1.8rem);line-height:1.25;color:var(--navy);text-align:center}
+.area a{color:var(--lake);text-underline-offset:5px;text-decoration-color:var(--green);white-space:nowrap}
 
+/* picker */
+.pick{display:grid;gap:14px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.op{appearance:none;font:700 1.1rem var(--body);color:var(--navy);background:#fff;border:2px solid var(--line);border-radius:14px;min-height:96px;padding:14px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;transition:border-color .15s,background .15s}
+.op svg{width:40px;height:40px}
+.op:hover{border-color:var(--lake-2)}
+.op[aria-pressed="true"]{background:var(--lake);border-color:var(--lake);color:#fff}
+.pres{background:var(--navy);color:#fff;border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+.pres::before{content:"";position:absolute;right:-40px;top:-40px;width:170px;height:170px;border-radius:50%;border:22px solid rgba(140,200,238,.12)}
+.pres h3{font-family:var(--display);font-size:1.5rem;margin:0;line-height:1.1}
+.pres p{margin:0;color:#C9DBE8}
+.pres .btn{align-self:flex-start;margin-top:6px}
 /* services band */
 .svc{background:var(--mist);padding:clamp(52px,7vw,88px) 0}
 .sgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,60px);align-items:start}
@@ -129,7 +122,7 @@ footer p{margin:0 0 6px;max-width:72em}
 .mbar{display:none}
 @media (max-width:960px){
   nav.links{display:none}
-  .hero-grid,.cgrid,.sgrid,.ctgrid{grid-template-columns:minmax(0,1fr)}
+  .hero-grid,.sgrid,.ctgrid{grid-template-columns:minmax(0,1fr)}
   .gauge{max-width:300px}
   .proof .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
@@ -139,7 +132,6 @@ footer p{margin:0 0 6px;max-width:72em}
   .brand b{font-size:1rem}
   .hbar .num{display:none}.hbar .short{display:inline}
   .hbar .btn{padding:10px 16px}
-  .counties{grid-template-columns:repeat(2,minmax(0,1fr))}
   .list{grid-template-columns:1fr}
   .card{box-shadow:8px 8px 0 var(--lake);margin-right:8px}
   .mbar{display:grid;grid-template-columns:1.3fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--navy);box-shadow:0 -4px 16px rgba(0,0,0,.2)}
@@ -154,9 +146,9 @@ footer p{margin:0 0 6px;max-width:72em}
   <div class="wrap hbar">
     <a class="brand" href="#top" aria-label="Great Lakes Carpet and Upholstery Cleaning, back to top">
       <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="32" fill="#0F2A43"/><path d="M10 38c7-6 15-6 22 0s15 6 22 0" fill="none" stroke="#47B05A" stroke-width="5"/><path d="M10 28c7-6 15-6 22 0s15 6 22 0" fill="none" stroke="#F7FAFC" stroke-width="5"/></svg>
-      <span><b>Great Lakes Carpet &amp; Upholstery Cleaning</b><small>Southeast Wisconsin · since 2003</small></span>
+      <span><b>Great Lakes Carpet &amp; Upholstery Cleaning</b><small>Muskego, Wisconsin</small></span>
     </a>
-    <nav class="links" aria-label="Page sections"><a href="#coverage">Coverage</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+    <nav class="links" aria-label="Page sections"><a href="#services">Services</a><a href="#area">Area</a><a href="#contact">Contact</a></nav>
     <a class="btn btn-navy" href="tel:+12628440528"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.6a1 1 0 01-.25 1z"/></svg><span class="num">262-844-0528</span><span class="short">Call</span></a>
   </div>
 </header>
@@ -165,13 +157,13 @@ footer p{margin:0 0 6px;max-width:72em}
 <section class="hero" id="top">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">Serving Southeast Wisconsin since 2003</span>
-      <h1>Truck-mounted carpet &amp; upholstery cleaning, <em>from Muskego to Caledonia.</em></h1>
-      <p class="lede">Hot water extraction with over 200 degree heated water, plus a portable unit for hard-to-reach areas. Residential and commercial, with pet odor abatement, spot treatments and carpet and fabric protector.</p>
+      <span class="eyebrow">Muskego, Wisconsin</span>
+      <h1>Carpet &amp; upholstery cleaning, <em>out of Muskego.</em></h1>
+      <p class="lede">Hot-water extraction for the carpet and furniture you live on every day. One call to 262-844-0528 checks your address and gets you an estimate.</p>
       <div class="cta">
         <a class="btn btn-green" href="tel:+12628440528">Call 262-844-0528</a>
-        <a class="btn btn-ghost" href="#coverage">Check your county</a>
-        <small>Free estimates · Credit cards accepted</small>
+        <a class="btn btn-ghost" href="#services">What needs cleaning?</a>
+        <small>Call for an estimate</small>
       </div>
     </div>
     <div class="gauge" aria-hidden="true">
@@ -186,71 +178,42 @@ footer p{margin:0 0 6px;max-width:72em}
           <path d="M78 -6c-8-10 8-16 0-28"/><path d="M100 -10c-8-10 8-16 0-28"/><path d="M122 -6c-8-10 8-16 0-28"/>
         </g>
       </svg>
-      <div class="read"><b>200<sup>°+</sup></b><span>heated water in every hot water extraction</span></div>
+      <div class="read"><b class="word">Hot-water</b><span>extraction</span></div>
     </div>
   </div>
 </section>
 
 <section class="proof" aria-label="At a glance">
   <div class="wrap">
-    <div><b>Since 2003</b><span>serving Southeast Wisconsin</span></div>
-    <div><b>Two locations</b><span>North in Muskego, South in Caledonia</span></div>
-    <div><b>9 counties</b><span>covered between the two</span></div>
-    <div><b>Free estimates</b><span>credit cards accepted</span></div>
+    <div><b>Muskego, WI</b><span>local carpet care</span></div>
+    <div><b>Carpet</b><span>cleaning</span></div>
+    <div><b>Upholstery</b><span>cleaning</span></div>
+    <div><b>Call for an estimate</b><span>262-844-0528</span></div>
   </div>
 </section>
 
-<section class="cover" id="coverage" aria-labelledby="cov-h">
-  <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">North or South?</span>
-      <h2 id="cov-h">Tap your county to see which location comes to you.</h2>
-      <p>Great Lakes runs two locations. Each one covers its own group of counties.</p>
-    </div>
-    <div class="cgrid">
-      <div>
-        <div class="counties" role="group" aria-label="Choose your county">
-          <button class="ct" data-g="north" aria-pressed="false">Milwaukee<small>County</small></button>
-          <button class="ct" data-g="north" aria-pressed="false">Waukesha<small>County</small></button>
-          <button class="ct" data-g="north" aria-pressed="false">Ozaukee<small>County</small></button>
-          <button class="ct" data-g="north" aria-pressed="false">Washington<small>County</small></button>
-          <button class="ct" data-g="north" aria-pressed="false">Dodge<small>County</small></button>
-          <button class="ct" data-g="north" aria-pressed="false">Jefferson<small>County</small></button>
-          <button class="ct" data-g="south" aria-pressed="false">Racine<small>County</small></button>
-          <button class="ct" data-g="south" aria-pressed="false">Kenosha<small>County</small></button>
-          <button class="ct" data-g="south" aria-pressed="false">Walworth<small>County</small></button>
-        </div>
-        <p class="legend"><span><i style="background:#1F5F8B"></i>Six counties: North location</span><span><i style="background:#2B7A37"></i>Three counties: South location</span></p>
-      </div>
-      <div class="result" aria-live="polite" id="result">
-        <span class="tag" id="r-tag">Two locations</span>
-        <h3 id="r-h">Pick a county to start</h3>
-        <address id="r-a">North: W166 S7133 Still Meadow Ct, Muskego<br>South: 9625 7 Mile Rd, Caledonia</address>
-        <p id="r-p">Not sure which side you're on? One call to 262-844-0528 sorts it out.</p>
-        <a class="btn btn-green" href="tel:+12628440528">Call 262-844-0528</a>
-      </div>
-    </div>
-  </div>
+<section class="area" id="area" aria-label="Service area">
+  <div class="wrap"><p>Serving the Muskego area. Call <a href="tel:+12628440528">262-844-0528</a> to check your address.</p></div>
 </section>
 
 <section class="svc" id="services" aria-labelledby="svc-h">
   <div class="wrap sgrid">
     <div>
       <span class="eyebrow">What they clean</span>
-      <h2 id="svc-h">Carpet, upholstery and the spots in between.</h2>
-      <p>Truck-mounted units do the heavy lifting with hot water extraction. A portable unit reaches the places a hose can't.</p>
-      <blockquote>“We typically don't advertise and have always relied on word-of-mouth.”<cite>From the Great Lakes Carpet Cleaning website</cite></blockquote>
+      <h2 id="svc-h">Carpet or upholstery? Tap one, then call.</h2>
+      <p>Both get hot-water extraction. Pick what needs cleaning and the call button is ready for it.</p>
     </div>
-    <ul class="list">
-      <li>Hot water extraction<span>over 200 degree heated water</span></li>
-      <li>Truck-mounted units<span>plus a portable unit for hard-to-reach areas</span></li>
-      <li>Upholstery cleaning<span>it is in the name</span></li>
-      <li>Pet odor abatement<span>for carpet and fabric</span></li>
-      <li>Spot treatments<span>targeted spot cleaning</span></li>
-      <li>Carpet &amp; fabric protector<span>for carpet and fabric</span></li>
-      <li>Residential<span>homes in both regions</span></li>
-      <li>Commercial<span>business spaces</span></li>
-    </ul>
+    <div class="pick">
+      <div class="opts" role="group" aria-label="What needs cleaning?">
+        <button class="op" type="button" aria-pressed="true" data-k="carpet"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="14" width="36" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><path d="M6 22h36M6 30h36" stroke="currentColor" stroke-width="2" opacity=".5"/><path d="M10 38v4M16 38v4M22 38v4M28 38v4M34 38v4M40 38v4" stroke="currentColor" stroke-width="2"/></svg>Carpet</button>
+        <button class="op" type="button" aria-pressed="false" data-k="upholstery"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 22v-6a4 4 0 014-4h20a4 4 0 014 4v6" fill="none" stroke="currentColor" stroke-width="3"/><path d="M6 24a4 4 0 018 0v4h20v-4a4 4 0 018 0v12H6z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M10 36v4M38 36v4" stroke="currentColor" stroke-width="3"/></svg>Upholstery</button>
+      </div>
+      <div class="pres" aria-live="polite">
+        <h3 id="p-h">Carpet cleaning</h3>
+        <p id="p-p">Hot-water extraction for the rooms you walk through most. Call to set it up.</p>
+        <a class="btn btn-green" id="p-b" href="tel:+12628440528">Call about carpet</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -258,16 +221,15 @@ footer p{margin:0 0 6px;max-width:72em}
   <div class="wrap ctgrid">
     <div>
       <span class="eyebrow">A first look at your new site</span>
-      <h2 id="c-h">Word-of-mouth since 2003, now with a front door online.</h2>
-      <p>Call for a free estimate. Credit cards accepted.</p>
+      <h2 id="c-h">A front door online, ready when you are.</h2>
+      <p>Call for an estimate.</p>
     </div>
     <div class="card">
       <dl>
         <div><dt>Phone</dt><dd><a href="tel:+12628440528">262-844-0528</a></dd></div>
-        <div><dt>North location</dt><dd>W166 S7133 Still Meadow Ct, Muskego</dd></div>
-        <div><dt>South location</dt><dd>9625 7 Mile Rd, Caledonia</dd></div>
+        <div><dt>Based in</dt><dd>Muskego, Wisconsin</dd></div>
       </dl>
-      <a class="btn btn-navy" href="tel:+12628440528">Call for a free estimate</a>
+      <a class="btn btn-navy" href="tel:+12628440528">Call for an estimate</a>
     </div>
   </div>
 </section>
@@ -276,25 +238,23 @@ footer p{margin:0 0 6px;max-width:72em}
 <footer>
   <div class="wrap">
     <p class="first">Great Lakes Carpet &amp; Upholstery Cleaning LLC</p>
-    <p>Website by Cream City Post · Independent website concept, not the official Great Lakes Carpet &amp; Upholstery Cleaning LLC site. Wave mark and name set as a placeholder for their logo; services, locations, counties, since-2003 line and quote from glcarpetcleaning.com. No photos used.</p>
+    <p>Website by Cream City Post · Independent website concept, not the official Great Lakes Carpet &amp; Upholstery Cleaning LLC site. Wave mark and name set as a placeholder for their logo. Name, phone and Muskego location from their Google listing (their website was down when this was built). No photos used.</p>
   </div>
 </footer>
 
 <div class="mbar">
   <a class="btn btn-green" href="tel:+12628440528">Call 262-844-0528</a>
-  <a class="btn btn-ghost" href="#coverage">My county</a>
+  <a class="btn btn-ghost" href="#services">Services</a>
 </div>
 
 <script>
 (function(){
-  var btns=[].slice.call(document.querySelectorAll('.ct')),tag=document.getElementById('r-tag'),h=document.getElementById('r-h'),a=document.getElementById('r-a'),p=document.getElementById('r-p');
-  var loc={north:{tag:'North location',addr:'W166 S7133 Still Meadow Ct, Muskego',also:'Milwaukee, Waukesha, Ozaukee, Dodge, Jefferson and Washington counties'},
-           south:{tag:'South location',addr:'9625 7 Mile Rd, Caledonia',also:'Racine, Kenosha and Walworth counties'}};
-  btns.forEach(function(b){b.addEventListener('click',function(){
-    btns.forEach(function(x){x.setAttribute('aria-pressed',x===b);x.classList.toggle('dim',x.dataset.g!==b.dataset.g);});
-    var g=loc[b.dataset.g],name=b.firstChild.textContent.trim();
-    tag.textContent=g.tag;h.textContent=name+' County is covered';a.textContent=g.addr;
-    p.textContent='This location serves '+g.also+'. Call for a free estimate.';
+  var d={carpet:{h:'Carpet cleaning',p:'Hot-water extraction for the rooms you walk through most. Call to set it up.',b:'Call about carpet'},
+         upholstery:{h:'Upholstery cleaning',p:'Hot-water extraction for the couch and chairs that see daily use. Call to set it up.',b:'Call about upholstery'}};
+  var ops=[].slice.call(document.querySelectorAll('.op'));
+  ops.forEach(function(o){o.addEventListener('click',function(){
+    ops.forEach(function(x){x.setAttribute('aria-pressed',x===o)});
+    var v=d[o.dataset.k];document.getElementById('p-h').textContent=v.h;document.getElementById('p-p').textContent=v.p;document.getElementById('p-b').textContent=v.b;
   });});
 })();
 </script>
