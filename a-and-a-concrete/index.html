@@ -309,7 +309,7 @@ footer.site a{color:#fff}
   function upd(){
     var j=f.querySelector('input[name=job]:checked').value,n=f.querySelector('input[name=need]:checked').value;
     job.innerHTML=j+' <span>· '+n+'</span>';
-    var line='I’d like a free quote for a '+j.toLowerCase()+' '+n+'.';
+    var line='I’d like a free quote. Job: '+j.toLowerCase()+'. Needs: '+n+'.';
     txt.textContent='Tell Jorge: “'+line+'” Include your address and rough size.';
     mail.href='mailto:a_aconcreteandremoval@yahoo.com?subject='+encodeURIComponent('Free quote: '+j+' '+n)+'&body='+encodeURIComponent(line+'\n\nAddress:\nRough size:\nBest phone:');
   }
