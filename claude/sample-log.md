@@ -23,7 +23,8 @@
 - Dec 3 scheduled run: finished CCP-197 v1, 0 credits; next CCP-198 (brief flags phone mismatch), then 199/200/204/207/209. Five photo conflicts unchanged; original logo retained, Claude models unavailable, installed Higgsfield Playwright used.
 
 ## Open items
-in progress — CCP-197 v2 revision (Dec 4 12:22 PM CT, scheduled run)
+in progress — CCP-199 v1 (Dec 4 12:40 PM CT, scheduled run)
+done — CCP-197 v2 (Dec 4 scheduled run; full-bleed graphic hero, 0 credits; ready1a2424de21e56194 SENT to Tyler only)
 done — CCP-197 v1 (Dec 3 scheduled run; 0 credits; ready1a23ecd318361416 confirmed SENT to Tyler only; current bidding availability/hours need owner confirmation)
 done — CCP-196 v1 (Dec 3 scheduled run; 0 credits; ready1a23e2e2c1dadd97 confirmed SENT to Tyler only; no delivery work open)
 done — CCP-194 v1 (Dec 3 scheduled run; 0 credits; ready1a23d96a612aebef confirmed SENT; no delivery work open)
@@ -35,6 +36,7 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-197 v1 revision1a24244dcbc3bbf7 handled; v2 ready1a2424de21e56194 SENT, 0 credits.
 CCP-197 brief1a219479af45da81 handled; v1 ready1a23ecd318361416 confirmed SENT, original logo and compact real photos, 0 credits.
 CCP-195 revision1a23e3762e712de1 handled; v2 ready1a23e944a1c3cf11 confirmed SENT, 0 credits.
 CCP-194 revision1a23e3760663af87 handled; v2 ready1a23e91c2e39f987 SENT, 0 credits.
@@ -157,7 +159,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 
 | ID | Business | Trade / City | Source lead | Latest | Folder | Status |
 |---|---|---|---|---|---|---|
-| CCP-197 | TC Aluminum Affordable Gutter Systems | Gutters, Waukesha | brief | v1 | tc-aluminum/ | Ready emailed Dec 3; 0 credits; original logo, six-service selector |
+| CCP-197 | TC Aluminum Affordable Gutter Systems | Gutters, Waukesha | brief | v2 | tc-aluminum/ | v2 ready emailed Dec 4; full-bleed graphic first screen, 0 credits |
 | CCP-196 | Able Carpet Cleaners | Carpet, Pewaukee | brief | v1 | able-carpet-cleaners/ | Ready emailed Dec 3; real-photo slider, 0 credits; years/rating omitted. |
 | CCP-005 | Dale's Tree Service | Tree, Hartland | 10-20 #1 | v3 | dales/ | **Approved v3.** |
 | CCP-006 | OnTime Handyman | Handyman, Sussex | 10-20 #2 | v1 | ontime-handyman/ | Awaiting review. |
