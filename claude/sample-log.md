@@ -15,6 +15,7 @@
 - Dec 4 scheduled run (~4–5 PM CT): finished CCP-213, 214 and 215 v1, all photo-free (site/Wix images blocked), 0 credits. Next up CCP-216 and 217; earlier blocks unchanged.
 
 ## Open items
+in progress — CCP-200 v2, CCP-207 v2, CCP-204 v2 (Dec 4 5:05 PM CT, scheduled run)
 done — CCP-215 v1 (Dec 4 scheduled run; 0 credits; ready1a2432023cbb1e50 SENT to Tyler only; photo-free, Wix photos/logo blocked, typeset name)
 done — CCP-214 v1 (Dec 4 scheduled run; 0 credits; ready1a2431f432f4eafc SENT to Tyler only; photo-free, FAQ price ranges shown, brief asks to confirm pitch)
 done — CCP-213 v1 (Dec 4 scheduled run; 0 credits; ready1a2431b9e981835f SENT to Tyler only; photo-free, typeset name, site images blocked)
