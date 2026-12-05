@@ -8,13 +8,15 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 4 scheduled run (~3–4 PM CT): finished CCP-210, 211 and 212 v1, all photo-free, 0 credits. Next up CCP-213–217; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
-
 - Dec 4 scheduled run (~4–5 PM CT): finished CCP-213, 214 and 215 v1, all photo-free (site/Wix images blocked), 0 credits. Next up CCP-216 and 217; earlier blocks unchanged.
 
 - Dec 4 scheduled run (~5–6 PM CT): finished revisions CCP-200, 207 and 204 v2, 0 credits. Next up CCP-216 and 217 v1; earlier blocks unchanged.
 
+- Dec 4 scheduled run (~6–7 PM CT): finished CCP-216 and 217 v1, both photo-free (site/wsimg hosts blocked), 0 credits. Brief queue is empty; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
+
 ## Open items
+done — CCP-217 v1 (Dec 4 scheduled run; 0 credits; ready1a2438926990f1e2 SENT to Tyler only; photo-free, picket mark + typeset name, project planner)
+done — CCP-216 v1 (Dec 4 scheduled run; 0 credits; ready1a2438924e8a73e3 SENT to Tyler only; photo-free, typeset name, wall-job picker)
 done — CCP-204 v2 (Dec 4 scheduled run; 0 credits; ready1a24351d03418626 SENT to Tyler only; full-bleed blueprint/rust/tape hero, mobile chips)
 done — CCP-207 v2 (Dec 4 scheduled run; 0 credits; ready1a24351cfdc76b36 SENT to Tyler only; claims trimmed to name/phone/Muskego, county picker replaced by carpet/upholstery picker)
 done — CCP-200 v2 (Dec 4 scheduled run; 0 credits; ready1a24351ccd66151d SENT to Tyler only; phone now (262) 256-1147)
@@ -41,6 +43,8 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-217 brief1a24279a8ec09f67 handled; v1 ready1a2438926990f1e2 SENT, 0 credits, photo-free.
+CCP-216 brief1a242797c1894daf handled; v1 ready1a2438924e8a73e3 SENT, 0 credits, photo-free.
 CCP-204 v1 revision1a24320f89abf57e handled; v2 ready1a24351d03418626 SENT, 0 credits.
 CCP-207 v1 revision1a24320fe3b413b7 handled; v2 ready1a24351cfdc76b36 SENT, 0 credits.
 CCP-200 v1 revision1a24320ef52d513e handled; v2 ready1a24351ccd66151d SENT, 0 credits.
@@ -288,6 +292,8 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-185 | Dr Bug Pest Control | Pest control, Oconomowoc | brief + master CSV | v1 | dr-bug-pest-control/ | Live23cf488; ready1a215294a9080105 SENT;0credits. |
 | CCP-186 | KB's Mow and Snow LLC | Lawn/snow, Menomonee Falls | brief + master CSV | v1 | kbs-mow-and-snow/ | Live af9c73a; ready 1a238fe307be741b SENT Dec 2;0credits. |
 | CCP-187 | Cut My Lawn Lawn Care | Lawn care, Pewaukee | brief + master CSV | v1 | cut-my-lawn/ | Live a7ef09e; ready1a239077ffd841a9 SENT Dec 2;0credits. |
+| CCP-216 | HG Drywall & Painting | Drywall/painting, Milwaukee | brief 1a242797c1894daf | v1 | hg-drywall-painting/ | Live cbac8d5; ready1a2438924e8a73e3 SENT Dec 4; 0 credits; photo-free. |
+| CCP-217 | Fence and Deck Pros | Fences/decks, Wauwatosa | brief 1a24279a8ec09f67 | v1 | fence-and-deck-pros/ | Live cbac8d5; ready1a2438926990f1e2 SENT Dec 4; 0 credits; photo-free. |
 
 **On hold, no brief yet:** CCP-115 Friendly Junk, 116 Royal Chimney, 117 Sun Lake Cleaning, 118 Klink's Karpets, 119 A&L Appliance, 120 Duct Works. New briefs from Design Research get built in the order they arrive.
 
@@ -367,5 +373,3 @@ done — CCP-195 v1 (Dec 3 scheduled run; 0 credits; ready1a23deb8b24c0ad0 confi
 done — CCP-194 v2 (Dec 3 scheduled run; 0 credits; ready1a23e91c2e39f987 confirmed SENT; Kenosha corrected)
 done — CCP-195 v2 (Dec 3 scheduled run; 0 credits; ready1a23e944a1c3cf11 confirmed SENT; graphic hero rebuilt)
 
-in progress — CCP-216 (Dec 4 ~6:05 PM CT, scheduled run)
-in progress — CCP-217 (Dec 4 ~6:05 PM CT, scheduled run)
