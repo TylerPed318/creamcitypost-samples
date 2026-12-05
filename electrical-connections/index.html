@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Electrical Connections — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23003079' stroke='%23B3662D' stroke-width='4'/%3E%3Cpath d='M36 8L18 36h12l-4 20 20-30H34z' fill='%23F8DE27' stroke='%23071a3d' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#003079; --navy-dk:#00194A; --navy-2:#0B3E8F; --orange:#B3662D; --orange-hi:#D98A3E; --yellow:#F8DE27;
+  --paper:#F5F6FA; --ink:#0B1630; --muted:#4A5675; --line:#D6DCEA;
+  --disp:'Archivo Black','Arial Black',sans-serif; --body:'Archivo',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:99}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.05;margin:0;letter-spacing:-.01em}
+.tag{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase}
+.tag:before{content:"";width:12px;height:18px;background:var(--yellow);clip-path:polygon(60% 0,0 58%,42% 58%,30% 100%,100% 38%,56% 38%)}
+
+header{position:sticky;top:0;z-index:40;background:var(--navy-dk);color:#fff}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:78px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
+.logo img{width:58px;height:58px}
+.logo span{font-family:var(--disp);font-size:1.05rem;line-height:1.05;letter-spacing:.02em}
+.logo span small{display:block;font-family:var(--body);font-weight:700;color:var(--yellow);font-size:.72rem;letter-spacing:.2em}
+nav.main{display:flex;gap:22px;font-weight:600;font-size:.94rem}
+nav.main a{text-decoration:none;padding:12px 0;color:#DCE4F5}
+nav.main a:hover{color:var(--yellow)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:800;text-decoration:none;border:2px solid transparent;font-size:1rem;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-yellow{background:var(--yellow);color:var(--navy-dk)}.btn-yellow:hover{background:#FFE95C}
+.btn-orange{background:var(--orange);color:#fff}.btn-orange:hover{background:#9A5524}
+.btn-line{border-color:rgba(255,255,255,.75);color:#fff}.btn-line:hover{background:rgba(255,255,255,.08)}
+.btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--navy-2)}
+
+/* hero: diagonal split, circuit traces */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;opacity:.18;background-image:linear-gradient(90deg,transparent 0 46px,#fff 46px 48px,transparent 48px),linear-gradient(0deg,transparent 0 46px,#fff 46px 48px,transparent 48px);background-size:96px 96px;mask-image:linear-gradient(90deg,#000,transparent 55%);-webkit-mask-image:linear-gradient(90deg,#000,transparent 55%)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:600px;position:relative}
+.hero-copy{padding:76px 40px 80px 0;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.hero .tag{color:var(--yellow)}
+.hero h1{font-size:clamp(2.5rem,5.4vw,4.6rem);margin:16px 0 18px}
+.hero h1 span{color:var(--yellow)}
+.hero p{font-size:1.14rem;color:#DCE4F5;max-width:31em;margin:0 0 28px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.hero-photo{position:relative;margin-right:calc(-1 * max(24px,(100vw - 1200px)/2 + 24px));clip-path:polygon(16% 0,100% 0,100% 100%,0 100%)}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-photo:after{content:"";position:absolute;left:0;top:0;bottom:0;width:22%;background:linear-gradient(90deg,var(--orange) 0 10px,transparent 10px);clip-path:polygon(72% 0,100% 0,28% 100%,0 100%)}
+.hero-photo figcaption{position:absolute;right:20px;bottom:20px;background:rgba(0,25,74,.85);font-size:.85rem;font-weight:600;padding:7px 12px;border-left:4px solid var(--yellow)}
+
+.proof{background:#fff;border-bottom:1px solid var(--line)}
+.proof ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:22px 20px;border-left:1px solid var(--line);font-weight:600;color:var(--muted);font-size:.95rem}
+.proof li:first-child{border-left:0}
+.proof b{display:block;font-family:var(--disp);font-weight:400;font-size:1.3rem;color:var(--navy);line-height:1.1}
+
+/* breaker panel */
+.panel-sec{padding:84px 0;background:var(--paper)}
+.ph-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:end;margin-bottom:34px}
+.ph-head .tag{color:var(--orange)}
+.ph-head h2{font-size:clamp(2rem,4vw,3.2rem);color:var(--navy);margin-top:10px}
+.ph-head p{color:var(--muted);margin:0}
+.board{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:0;background:var(--navy-dk);border-radius:16px;overflow:hidden;box-shadow:0 20px 50px rgba(0,25,74,.25)}
+.breakers{padding:26px;display:grid;gap:10px;background:linear-gradient(#0A2450,#061938);border-right:6px solid var(--orange)}
+.breakers .lbl{color:#9FB0D6;font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800;margin-bottom:4px}
+.brk{display:flex;align-items:center;gap:14px;min-height:56px;width:100%;padding:8px 14px;background:#0F2E61;border:1px solid #23467F;border-radius:8px;color:#fff;font:inherit;font-weight:700;text-align:left;cursor:pointer;transition:background .15s,border-color .15s}
+.brk:hover{border-color:var(--yellow)}
+.brk .sw{flex:0 0 22px;height:36px;border-radius:4px;background:#061938;position:relative;box-shadow:inset 0 0 0 2px #3C5C94}
+.brk .sw:after{content:"";position:absolute;left:3px;right:3px;height:15px;bottom:3px;background:#8C9BB8;border-radius:2px;transition:all .2s}
+.brk[aria-checked="true"]{background:#16407F;border-color:var(--yellow)}
+.brk[aria-checked="true"] .sw:after{bottom:18px;background:var(--yellow);box-shadow:0 0 12px rgba(248,222,39,.7)}
+.brk .led{margin-left:auto;width:10px;height:10px;border-radius:50%;background:#33466B}
+.brk[aria-checked="true"] .led{background:var(--yellow);box-shadow:0 0 10px var(--yellow)}
+.out{display:grid;grid-template-rows:auto 1fr;color:#fff}
+.out .pic{aspect-ratio:16/9;position:relative;background:#0F2E61}
+.out .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.out .pic span{position:absolute;left:14px;bottom:14px;background:rgba(0,25,74,.85);border-left:4px solid var(--yellow);padding:6px 12px;font-size:.85rem;font-weight:600}
+.out .txt{padding:28px 32px 32px}
+.out h3{font-size:1.9rem;color:var(--yellow);margin-bottom:10px}
+.out p{color:#D3DCF0;margin:0 0 22px}
+
+/* gallery */
+.gallery{padding:0 0 84px}
+.gallery h2{font-size:clamp(1.9rem,3.6vw,2.8rem);color:var(--navy);margin:10px 0 24px}
+.gallery .tag{color:var(--orange)}
+.g-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-rows:auto auto;gap:18px}
+.g-grid figure{margin:0;position:relative;overflow:hidden;border-radius:12px;background:var(--navy)}
+.g-grid figure:first-child{grid-row:1/3}
+.g-grid img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.g-grid figure:first-child img{aspect-ratio:auto;min-height:100%}
+.g-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 18px 14px;color:#fff;font-weight:700;background:linear-gradient(0deg,rgba(0,25,74,.92),rgba(0,25,74,0))}
+.g-grid figcaption span{display:block;font-weight:400;font-size:.9rem;color:#D3DCF0}
+
+/* minocqua + contact */
+.north{background:var(--orange);color:#fff}
+.north .wrap{display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center;justify-content:space-between;padding-top:26px;padding-bottom:26px}
+.north b{font-family:var(--disp);font-weight:400;font-size:1.6rem;line-height:1.1}
+.north p{margin:2px 0 0;color:#FFF1E4}
+.north .btn{background:#fff;color:var(--navy-dk)}
+.contact{background:var(--navy-dk);color:#fff;padding:84px 0}
+.c-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}
+.contact .tag{color:var(--yellow)}
+.contact h2{font-size:clamp(2rem,3.8vw,3rem);margin:12px 0 14px}
+.contact p{color:#C9D4EC;max-width:32em}
+.mission{margin-top:22px;padding:18px 22px;border-left:5px solid var(--yellow);background:rgba(255,255,255,.06);font-weight:600}
+.mission small{display:block;color:var(--yellow);font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800}
+.card{background:#fff;color:var(--ink);border-radius:14px;padding:32px;border-top:8px solid var(--yellow)}
+.card h3{font-size:1.7rem;color:var(--navy);margin-bottom:16px}
+.card dl{margin:0 0 22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px}
+.card dt{font-weight:800;color:var(--orange);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;padding-top:3px}
+.card dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.card dd a{color:var(--navy)}
+.card .btn-line{border-color:var(--navy);color:var(--navy)}
+.card .btn-line:hover{background:var(--paper)}
+
+.closer{padding:54px 0;text-align:center;background:var(--yellow);color:var(--navy-dk)}
+.closer h2{font-size:clamp(1.8rem,3.2vw,2.5rem);margin-bottom:8px}
+.closer p{margin:0 auto 20px;max-width:34em;font-weight:500}
+.closer .cta-row{justify-content:center}
+footer{background:#000E2C;color:#B8C4DE;font-size:.88rem;padding:26px 0 30px}
+footer a{color:#fff}
+
+.mbar{display:none}
+@media (max-width:900px){
+  nav.main{display:none}
+  .hero-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-photo{order:-1;min-height:280px;margin:0 -24px;clip-path:polygon(0 0,100% 0,100% 88%,0 100%)}
+  .hero-photo:after{display:none}
+  .hero-copy{padding:26px 0 64px}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof li:nth-child(3){border-left:0}
+  .proof li:nth-child(n+3){border-top:1px solid var(--line)}
+  .ph-head,.board,.c-grid{grid-template-columns:minmax(0,1fr)}
+  .breakers{border-right:0;border-bottom:6px solid var(--orange)}
+  .breakers .list{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+}
+@media (max-width:600px){
+  .logo img{width:46px;height:46px}
+  .logo span{font-size:.9rem}
+  .hbar .btn{padding:0 14px;font-size:.9rem}
+  .proof li{padding:16px 14px;font-size:.88rem}
+  .proof b{font-size:1.1rem}
+  .breakers{padding:18px}
+  .breakers .list{grid-template-columns:minmax(0,1fr)}
+  .out .txt,.card{padding:24px 20px}
+  .g-grid{grid-template-columns:minmax(0,1fr)}
+  .g-grid figure:first-child{grid-row:auto}
+  .g-grid figure:first-child img{aspect-ratio:4/3}
+  body{padding-bottom:70px}
+  .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--navy-dk);border-top:3px solid var(--yellow)}
+  .mbar a{min-height:60px;display:flex;align-items:center;justify-content:center;font-weight:800;text-decoration:none;color:#fff}
+  .mbar a:first-child{background:var(--yellow);color:var(--navy-dk)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="https://www.electricalconnections-inc.com/" aria-label="Electrical Connections home"><img src="https://static.wixstatic.com/media/06cf80_6a9ccd3a7a4848618c6873f0e33e6838~mv2.png/v1/fill/w_140,h_140,al_c,q_90,enc_auto/ec-logo.png" width="58" height="58" alt="Electrical Connections, Est. 2003 badge logo"><span>ELECTRICAL<br>CONNECTIONS<small>WALES, WI</small></span></a>
+    <nav class="main" aria-label="Main">
+      <a href="https://www.electricalconnections-inc.com/services">Services</a>
+      <a href="#work">Projects</a>
+      <a href="https://www.electricalconnections-inc.com/coming-soon-03">Minocqua</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-yellow" href="tel:+12629709170">(262) 970-9170</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="tag">Your trusted electrical partner since 2003</span>
+      <h1>Wales electrical contractor for <span>homes, businesses and industry.</span></h1>
+      <p>Panels, wiring and lighting for new homes and remodels, standby generators, EV chargers, and power distribution for commercial and industrial facilities. Fully insured and certified.</p>
+      <div class="cta-row">
+        <a class="btn btn-yellow" href="tel:+12629709170">Call (262) 970-9170</a>
+        <a class="btn btn-line" href="mailto:info@electricalconnections-inc.com?subject=Project%20inquiry">Email about a project</a>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="https://static.wixstatic.com/media/06cf80_ff55d0681b164fc5bfb7074a9952e92e~mv2.jpg/v1/fill/w_1800,h_1458,al_c,q_80,enc_auto/shop-fleet.jpg" width="1800" height="1458" alt="Aerial view of the Electrical Connections shop with a row of lettered service vans parked out front">
+      <figcaption>The Wales shop and van fleet</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="proof" aria-label="Quick facts">
+  <ul class="wrap">
+    <li><b>Since 2003</b>Serving partners for over two decades</li>
+    <li><b>3 markets</b>Industrial, commercial &amp; residential</li>
+    <li><b>Insured &amp; certified</b>In their own words: "fully insured and certified"</li>
+    <li><b>Now in Minocqua</b>Expanding up north</li>
+  </ul>
+</section>
+
+<section class="panel-sec" id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="ph-head">
+      <div><span class="tag">Flip a breaker</span><h2 id="svc-h">What are you powering?</h2></div>
+      <p>Switch on a circuit to see the work Electrical Connections does there. Every service comes from their own services page.</p>
+    </div>
+    <div class="board">
+      <div class="breakers">
+        <div class="lbl">Main panel · 6 circuits</div>
+        <div class="list" role="radiogroup" aria-label="Service type">
+          <button class="brk" role="radio" aria-checked="true" data-k="res"><span class="sw" aria-hidden="true"></span>Residential<span class="led" aria-hidden="true"></span></button>
+          <button class="brk" role="radio" aria-checked="false" tabindex="-1" data-k="new"><span class="sw" aria-hidden="true"></span>New home &amp; remodeling<span class="led" aria-hidden="true"></span></button>
+          <button class="brk" role="radio" aria-checked="false" tabindex="-1" data-k="ci"><span class="sw" aria-hidden="true"></span>Commercial &amp; industrial<span class="led" aria-hidden="true"></span></button>
+          <button class="brk" role="radio" aria-checked="false" tabindex="-1" data-k="gen"><span class="sw" aria-hidden="true"></span>Generators<span class="led" aria-hidden="true"></span></button>
+          <button class="brk" role="radio" aria-checked="false" tabindex="-1" data-k="ev"><span class="sw" aria-hidden="true"></span>EV chargers<span class="led" aria-hidden="true"></span></button>
+          <button class="brk" role="radio" aria-checked="false" tabindex="-1" data-k="design"><span class="sw" aria-hidden="true"></span>Electrical design<span class="led" aria-hidden="true"></span></button>
+        </div>
+      </div>
+      <div class="out" aria-live="polite">
+        <div class="pic"><img id="o-img" src="" alt=""><span id="o-cap"></span></div>
+        <div class="txt"><h3 id="o-t"></h3><p id="o-d"></p><div class="cta-row"><a class="btn btn-yellow" href="tel:+12629709170">Call (262) 970-9170</a><a class="btn btn-line" href="https://www.electricalconnections-inc.com/services">All services</a></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <span class="tag">Recent projects</span>
+    <h2 id="work-h">High-end homes, wired and lit right</h2>
+    <div class="g-grid">
+      <figure><img loading="lazy" src="https://static.wixstatic.com/media/06cf80_46fa72f73501443f899340e9d50174ba~mv2.jpg/v1/fill/w_1400,h_1050,al_c,q_78,enc_auto/wine-room.jpg" width="1400" height="1050" alt="A wine room with backlit bottle displays, recessed ceiling lights and two navy armchairs"><figcaption>Wine room<span>Backlit shelving and a lit tray ceiling.</span></figcaption></figure>
+      <figure><img loading="lazy" src="https://static.wixstatic.com/media/06cf80_de4c66eeef3446be9ea6c535e782cb53~mv2.jpg/v1/fill/w_1100,h_825,al_c,q_78,enc_auto/kitchen.jpg" width="1100" height="825" alt="A white kitchen with pendant lights over a wood island and recessed lighting"><figcaption>Kitchen<span>Pendants, recessed cans and under-cabinet light.</span></figcaption></figure>
+      <figure><img loading="lazy" src="https://static.wixstatic.com/media/06cf80_617defb93b164accbfcf6b78a94a058f~mv2.jpg/v1/fill/w_1100,h_825,al_c,q_78,enc_auto/home-gym.jpg" width="1100" height="825" alt="An indoor home basketball court with recessed ceiling lights"><figcaption>Home sport court<span>Bright, even lighting across the court.</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="north" aria-label="Minocqua">
+  <div class="wrap">
+    <div><b>Now Powering Minocqua</b><p>Electrical Connections is expanding to the Northwoods.</p></div>
+    <a class="btn" href="https://www.electricalconnections-inc.com/coming-soon-03">See the Minocqua page</a>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap c-grid">
+    <div>
+      <span class="tag">Start a project</span>
+      <h2 id="contact-h">Pride through power, from Wales.</h2>
+      <p>Providing reliable electrical solutions to industrial, commercial and residential partners.</p>
+      <div class="mission"><small>Our mission</small>"We Design and Create Pride Through Power"</div>
+    </div>
+    <div class="card">
+      <h3>Talk to Electrical Connections</h3>
+      <dl>
+        <dt>Phone</dt><dd><a href="tel:+12629709170">(262) 970-9170</a></dd>
+        <dt>Email</dt><dd><a href="mailto:info@electricalconnections-inc.com">info@electricalconnections-inc.com</a></dd>
+        <dt>Shop</dt><dd>571 AJ Allen Circle, Wales, WI 53183</dd>
+      </dl>
+      <div class="cta-row">
+        <a class="btn btn-navy" href="tel:+12629709170">Call now</a>
+        <a class="btn btn-line" href="mailto:info@electricalconnections-inc.com?subject=Project%20inquiry">Email</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site</h2>
+    <p>Your services, your best projects and your Minocqua news, all on the homepage.</p>
+    <div class="cta-row"><a class="btn btn-navy" href="tel:+12629709170">Call (262) 970-9170</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Website by Cream City Post · Independent website concept, not the official Electrical Connections site. Logo, services, mission, contact details and photos from <a href="https://www.electricalconnections-inc.com/">electricalconnections-inc.com</a>.</div>
+</footer>
+
+<nav class="mbar" aria-label="Quick contact">
+  <a href="tel:+12629709170">Call (262) 970-9170</a>
+  <a href="mailto:info@electricalconnections-inc.com?subject=Project%20inquiry">Email</a>
+</nav>
+
+<script>
+(function(){
+  var W='https://static.wixstatic.com/media/';
+  var D={
+    res:{t:'Residential',d:'New construction, renovations and existing homes: lighting, panel upgrades, wiring, outlets and electrical repairs.',img:W+'06cf80_de4c66eeef3446be9ea6c535e782cb53~mv2.jpg/v1/fill/w_1100,h_619,al_c,q_78,enc_auto/kitchen-w.jpg',alt:'Kitchen with pendant and recessed lighting',cap:'Kitchen lighting'},
+    new:{t:'New home & remodeling',d:'From initial wiring and panel setup to lighting design and system upgrades.',img:W+'06cf80_617defb93b164accbfcf6b78a94a058f~mv2.jpg/v1/fill/w_1100,h_619,al_c,q_78,enc_auto/gym-w.jpg',alt:'Home sport court with recessed lights',cap:'Home sport court'},
+    ci:{t:'Commercial & industrial',d:'New construction and existing facilities: power distribution, standby generator systems, and telephone and data wiring.',img:W+'06cf80_ff55d0681b164fc5bfb7074a9952e92e~mv2.jpg/v1/fill/w_1100,h_619,al_c,q_78,enc_auto/fleet-w.jpg',alt:'Electrical Connections shop and van fleet',cap:'Ready to roll from Wales'},
+    gen:{t:'Generator installation & services',d:'Generator installation and ongoing maintenance, with systems designed around your energy needs.',img:W+'06cf80_ff55d0681b164fc5bfb7074a9952e92e~mv2.jpg/v1/fill/w_1100,h_619,al_c,q_78,enc_auto/fleet-w.jpg',alt:'Electrical Connections shop and van fleet',cap:'Installed and maintained by their crew'},
+    ev:{t:'EV charger installation',d:'EV charger installation and repair.',img:W+'06cf80_de4c66eeef3446be9ea6c535e782cb53~mv2.jpg/v1/fill/w_1100,h_619,al_c,q_78,enc_auto/kitchen-w.jpg',alt:'Kitchen with pendant and recessed lighting',cap:'Residential work'},
+    design:{t:'Electrical design',d:'Residential and commercial design: layouts, load calculations and system integration.',img:W+'06cf80_46fa72f73501443f899340e9d50174ba~mv2.jpg/v1/fill/w_1100,h_619,al_c,q_78,enc_auto/wine-w.jpg',alt:'Wine room with backlit displays',cap:'Designed lighting in a wine room'}
+  };
+  var b=[].slice.call(document.querySelectorAll('.brk'));
+  function show(k){
+    var d=D[k];
+    b.forEach(function(x){var on=x.dataset.k===k;x.setAttribute('aria-checked',on);x.tabIndex=on?0:-1;});
+    var im=document.getElementById('o-img');im.src=d.img;im.alt=d.alt;
+    document.getElementById('o-cap').textContent=d.cap;
+    document.getElementById('o-t').textContent=d.t;
+    document.getElementById('o-d').textContent=d.d;
+  }
+  b.forEach(function(x,i){
+    x.addEventListener('click',function(){show(x.dataset.k);});
+    x.addEventListener('keydown',function(e){
+      var n=null;
+      if(e.key==='ArrowDown'||e.key==='ArrowRight')n=(i+1)%b.length;
+      else if(e.key==='ArrowUp'||e.key==='ArrowLeft')n=(i-1+b.length)%b.length;
+      if(n!==null){e.preventDefault();b[n].focus();show(b[n].dataset.k);}
+    });
+  });
+  show('res');
+})();
+</script>
+</body>
+</html>
