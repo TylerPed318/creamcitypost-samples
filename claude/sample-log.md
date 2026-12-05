@@ -15,6 +15,8 @@
 - Dec 4 scheduled run (~6–7 PM CT): finished CCP-216 and 217 v1, both photo-free (site/wsimg hosts blocked), 0 credits. Brief queue is empty; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
 
 ## Open items
+in progress — CCP-207 v3 (Dec 4, 7:05 PM CT, scheduled run)
+in progress — CCP-214 v2 (Dec 4, 7:05 PM CT, scheduled run)
 done — CCP-217 v1 (Dec 4 scheduled run; 0 credits; ready1a2438926990f1e2 SENT to Tyler only; photo-free, picket mark + typeset name, project planner)
 done — CCP-216 v1 (Dec 4 scheduled run; 0 credits; ready1a2438924e8a73e3 SENT to Tyler only; photo-free, typeset name, wall-job picker)
 done — CCP-204 v2 (Dec 4 scheduled run; 0 credits; ready1a24351d03418626 SENT to Tyler only; full-bleed blueprint/rust/tape hero, mobile chips)
