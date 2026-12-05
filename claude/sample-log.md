@@ -16,6 +16,8 @@
 - Dec 5 scheduled run (~2–3 PM CT): finished CCP-222, 223, 225 and 228 v1, 0 credits. 228 is photo-free (generated hero skipped, same as 186/189/190/192/193); brief queue empty, CCP-219 v2 still blocked.
 
 ## Open items
+in progress — CCP-223 v2 (5:05 PM CT Dec 5, scheduled run)
+in progress — CCP-228 v2 (5:05 PM CT Dec 5, scheduled run)
 done — CCP-228 v1 (Dec 5 scheduled run; 0 credits; ready1a247e0499e38a7f SENT to Tyler only; photo-free, branded Luebke Overhead Doors, troubleshooter; generated hero skipped, hours conflict omitted)
 done — CCP-225 v1 (Dec 5 scheduled run; 0 credits; ready1a247dab11c919c2 SENT to Tyler only; Wix photos/logo hotlinked, breaker-panel picker + Minocqua band; ABC badge and Octane Coffee photo left out)
 done — CCP-223 v1 (Dec 5 scheduled run; 0 credits; ready1a247d7250cdcd4d SENT to Tyler only; hibu photos hotlinked, job picker; town conflict Oconomowoc/Dousman so county only; ~1.3 MB)
