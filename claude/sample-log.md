@@ -6,16 +6,16 @@
 
 **Keep this file short (Tyler, Dec 2).** Every run reads it, so long history makes every run, even an empty one, cost more. Keep only the newest 3 handoff lines under "Session handoff". When you add a 4th, move the oldest to the bottom of `claude/sample-log-archive.md` in the same commit. Keep handoff lines to one or two short sentences: no SHA256 hashes, no full QA narration. Never read the archive unless you are tracing an old problem.
 
-## Session handoff (newest 3 only, newest at the bottom)
-
-- Dec 4 scheduled run (~6–7 PM CT): finished CCP-216 and 217 v1, both photo-free (site/wsimg hosts blocked), 0 credits. Brief queue is empty; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
+## Session handoff - Dec 4 scheduled run (~6–7 PM CT): finished CCP-216 and 217 v1, both photo-free (site/wsimg hosts blocked), 0 credits. Brief queue is empty; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
 
 - Dec 4 scheduled run (~7 PM CT): finished revisions CCP-207 v3 and CCP-214 v2, 0 credits; 214's photos and logo are hotlinked from their site. No briefs queued; CCP-186/189/190/192/193 and 198 still blocked as before.
 
 - Dec 5 scheduled run (~8–9 AM CT): finished CCP-218, 219, 220 and 221 v1, 0 credits. CCP-219 photos hotlink a host that was 503 all run (fallbacks in place); brief queue empty, older blocks unchanged.
 
+- Dec 5 scheduled run (~11 AM CT): CCP-219 v2 revision blocked (their image host 503; Wayback transfer refused), status emailed to Tyler, 0 credits. Brief queue empty; older blocks unchanged.
+
 ## Open items
-in progress — CCP-219 v2 (Dec 5 11:04 AM CT, scheduled run)
+blocked — CCP-219 v2 revision 1a246fe0f6fa09b1 open (Dec 5 scheduled run; 0 credits): their host still 503, Wayback copies exist but the sandbox transfer was refused by the permission check; status 1a2472b8064d3ee9 SENT to Tyler only; v1 unchanged.
 done — CCP-218 v1 (Dec 5 scheduled run; 0 credits; ready1a2468bef04907cd SENT to Tyler only; photo-free, real logo hotlinked, symptom picker + 53-town checker)
 done — CCP-219 v1 (Dec 5 scheduled run; 0 credits; ready1a2468e487043003 SENT to Tyler only; fleet/vintage/logo hotlinked but their host was 503 all run, graceful fallbacks; tank tool)
 done — CCP-221 v1 (Dec 5 scheduled run; 0 credits; ready1a246911e2726091 SENT to Tyler only; Wix renditions, equipment picker + location switcher; page name and club copy to confirm)
@@ -50,6 +50,7 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-219 v1 revision1a246fe0f6fa09b1 BLOCKED (status 1a2472b8064d3ee9 sent); reprocess only after Tyler supplies the files or approves the Wayback pull.
 CCP-221 brief1a24650bec5c8f2f handled; v1 ready1a246911e2726091 SENT, 0 credits.
 CCP-220 brief1a246508a971686c handled; v1 ready1a24690d29fd0c60 SENT, 0 credits.
 CCP-219 brief1a24650616fb1c58 handled; v1 ready1a2468e487043003 SENT, 0 credits.
