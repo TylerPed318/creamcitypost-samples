@@ -33,14 +33,14 @@ h2{font-size:clamp(2rem,4.4vw,3.1rem);font-weight:900}
 .btn-navy{background:var(--navy);color:#fff}
 .btn-navy:hover{background:var(--navy-deep)}
 
-header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:20;background:var(--navy-deep);border-bottom:3px solid var(--green)}
 .hbar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy)}
 .brand img{display:block;height:52px;width:auto}
 .brand b{font-family:var(--display);font-weight:900;font-size:1.3rem;line-height:1;letter-spacing:-.01em}
 .brand b span{display:block;font-weight:700;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--green-ink);margin-top:4px}
 nav.main{display:flex;gap:24px;font-weight:600;font-size:.98rem}
-nav.main a{text-decoration:none;color:var(--navy);padding:12px 0}
+nav.main a{text-decoration:none;color:#fff;padding:12px 0}
 nav.main a:hover{text-decoration:underline;text-decoration-color:var(--green);text-decoration-thickness:3px;text-underline-offset:6px}
 
 /* hero: their own bathroom photo, full-bleed */
@@ -134,7 +134,7 @@ footer.site a{color:#fff}
   body{padding-bottom:76px}
   .hdr-call{display:none}
   .hero{min-height:calc(100svh - 72px - 72px)}
-  .hero::before{background:linear-gradient(180deg,rgba(0,40,79,.72),rgba(0,40,79,.82))}
+  .hero::before{background:linear-gradient(180deg,rgba(0,40,79,.6),rgba(0,40,79,.78))}
   .hero-grid{padding:24px 0 28px}
   .hero .sub{font-size:1.05rem;margin-bottom:20px}
   .hero .sub .more{display:none}
@@ -158,7 +158,7 @@ footer.site a{color:#fff}
       <a href="https://neighborhood-plumber.com/plumber/milwaukee">Milwaukee</a>
       <a href="https://neighborhood-plumber.com/plumber/waukesha">Waukesha</a>
     </nav>
-    <a class="btn btn-navy hdr-call" href="tel:+14148405110">Call 414-840-5110</a>
+    <a class="btn btn-green hdr-call" href="tel:+14148405110">Call 414-840-5110</a>
   </div>
 </header>
 
