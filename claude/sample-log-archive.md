@@ -206,3 +206,5 @@ Old handoff and "done" lines moved out of `sample-log.md` on Dec 2, 2026 so each
 - Dec 4 scheduled run (~2–3 PM CT): finished CCP-204, 207 and 209 v1, all photo-free, 0 credits. Next up CCP-210–217; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
 
 - Dec 4 scheduled run (~3–4 PM CT): finished CCP-210, 211 and 212 v1, all photo-free, 0 credits. Next up CCP-213–217; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
+
+- Dec 4 scheduled run (~4–5 PM CT): finished CCP-213, 214 and 215 v1, all photo-free (site/Wix images blocked), 0 credits. Next up CCP-216 and 217; earlier blocks unchanged.

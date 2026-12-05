@@ -8,15 +8,15 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 4 scheduled run (~4–5 PM CT): finished CCP-213, 214 and 215 v1, all photo-free (site/Wix images blocked), 0 credits. Next up CCP-216 and 217; earlier blocks unchanged.
-
 - Dec 4 scheduled run (~5–6 PM CT): finished revisions CCP-200, 207 and 204 v2, 0 credits. Next up CCP-216 and 217 v1; earlier blocks unchanged.
 
 - Dec 4 scheduled run (~6–7 PM CT): finished CCP-216 and 217 v1, both photo-free (site/wsimg hosts blocked), 0 credits. Brief queue is empty; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
 
+- Dec 4 scheduled run (~7 PM CT): finished revisions CCP-207 v3 and CCP-214 v2, 0 credits; 214's photos and logo are hotlinked from their site. No briefs queued; CCP-186/189/190/192/193 and 198 still blocked as before.
+
 ## Open items
-in progress — CCP-207 v3 (Dec 4, 7:05 PM CT, scheduled run)
-in progress — CCP-214 v2 (Dec 4, 7:05 PM CT, scheduled run)
+done — CCP-214 v2 (Dec 4 scheduled run; 0 credits; ready1a243be4777bc413 SENT to Tyler only; their hero/logo/kitchen photos hotlinked from neighborhood-plumber.com since the host is blocked here)
+done — CCP-207 v3 (Dec 4 scheduled run; 0 credits; ready1a243be45e803f74 SENT to Tyler only; footer placeholder note removed)
 done — CCP-217 v1 (Dec 4 scheduled run; 0 credits; ready1a2438926990f1e2 SENT to Tyler only; photo-free, picket mark + typeset name, project planner)
 done — CCP-216 v1 (Dec 4 scheduled run; 0 credits; ready1a2438924e8a73e3 SENT to Tyler only; photo-free, typeset name, wall-job picker)
 done — CCP-204 v2 (Dec 4 scheduled run; 0 credits; ready1a24351d03418626 SENT to Tyler only; full-bleed blueprint/rust/tape hero, mobile chips)
@@ -45,6 +45,8 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-214 v1 revision1a2439032bd62856 handled; v2 ready1a243be4777bc413 SENT, 0 credits.
+CCP-207 v2 revision1a24390336a72334 handled; v3 ready1a243be45e803f74 SENT, 0 credits.
 CCP-217 brief1a24279a8ec09f67 handled; v1 ready1a2438926990f1e2 SENT, 0 credits, photo-free.
 CCP-216 brief1a242797c1894daf handled; v1 ready1a2438924e8a73e3 SENT, 0 credits, photo-free.
 CCP-204 v1 revision1a24320f89abf57e handled; v2 ready1a24351d03418626 SENT, 0 credits.
