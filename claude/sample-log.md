@@ -15,6 +15,7 @@
 - Dec 5 scheduled run (~8–9 AM CT): finished CCP-218, 219, 220 and 221 v1, 0 credits. CCP-219 photos hotlink a host that was 503 all run (fallbacks in place); brief queue empty, older blocks unchanged.
 
 ## Open items
+in progress — CCP-219 v2 (Dec 5 11:04 AM CT, scheduled run)
 done — CCP-218 v1 (Dec 5 scheduled run; 0 credits; ready1a2468bef04907cd SENT to Tyler only; photo-free, real logo hotlinked, symptom picker + 53-town checker)
 done — CCP-219 v1 (Dec 5 scheduled run; 0 credits; ready1a2468e487043003 SENT to Tyler only; fleet/vintage/logo hotlinked but their host was 503 all run, graceful fallbacks; tank tool)
 done — CCP-221 v1 (Dec 5 scheduled run; 0 credits; ready1a246911e2726091 SENT to Tyler only; Wix renditions, equipment picker + location switcher; page name and club copy to confirm)
