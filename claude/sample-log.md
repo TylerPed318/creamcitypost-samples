@@ -6,7 +6,8 @@
 
 **Keep this file short (Tyler, Dec 2).** Every run reads it, so long history makes every run, even an empty one, cost more. Keep only the newest 3 handoff lines under "Session handoff". When you add a 4th, move the oldest to the bottom of `claude/sample-log-archive.md` in the same commit. Keep handoff lines to one or two short sentences: no SHA256 hashes, no full QA narration. Never read the archive unless you are tracing an old problem.
 
-## Session handoff - Dec 4 scheduled run (~6–7 PM CT): finished CCP-216 and 217 v1, both photo-free (site/wsimg hosts blocked), 0 credits. Brief queue is empty; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
+## Session handoff (newest 3 only, newest at the bottom)
+
 
 - Dec 4 scheduled run (~7 PM CT): finished revisions CCP-207 v3 and CCP-214 v2, 0 credits; 214's photos and logo are hotlinked from their site. No briefs queued; CCP-186/189/190/192/193 and 198 still blocked as before.
 
