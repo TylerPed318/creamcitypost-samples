@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Arvo:wght@700&family=Josefin+Sans:wght@300;400&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
+:root{--mbar-h:62px;
   --gold:#FFCC66; --gold-dk:#E0A93A; --forest:#1E3324; --forest-2:#27432F; --charcoal:#24272A; --char-2:#33373B;
   --bark:#6B4A2F; --cream:#F7F3EA; --ink:#1B1E1C; --muted:#4D554F; --line:#DDD6C6;
   --slab:'Arvo',Georgia,serif; --thin:'Josefin Sans',system-ui,sans-serif; --body:'Work Sans',system-ui,sans-serif;
@@ -139,16 +139,21 @@ footer a{color:#fff}
 @media (max-width:600px){
   .logo .w1{font-size:1.45rem}.logo .w2{font-size:.72rem}
   .hbar .btn{padding:0 14px;font-size:.92rem}
-  .hero{min-height:600px}
-  .hero:before{background:linear-gradient(0deg,rgba(18,30,22,.96) 0,rgba(18,30,22,.82) 55%,rgba(18,30,22,.25) 100%)}
-  .hero .wrap{padding-top:160px;padding-bottom:50px}
+  /* v2: phone hero is a wide, short crop of the same fleet photo (about 390x300 CSS), text sits below it */
+  .hero{display:block;min-height:0}
+  .hero>img{position:relative;inset:auto;display:block;height:auto;aspect-ratio:390/300;object-position:50% 60%}
+  .hero:before{display:none}
+  .hero .credit{right:12px;top:12px}
+  .hero .wrap{padding-top:26px;padding-bottom:calc(var(--mbar-h) + 24px)}
+  .hero h1{font-size:clamp(2.1rem,9vw,2.6rem);margin:10px 0 12px}
+  .hero p{font-size:1.02rem;margin-bottom:20px}
   .proof li{padding:14px 12px;font-size:.88rem}
   .proof b{font-size:1.1rem}
   .fleet-grid{grid-template-columns:minmax(0,1fr)}
   .jobcard .body,.card{padding:24px 20px}
   .fire img{width:110px;height:84px}
-  body{padding-bottom:70px}
-  .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--charcoal);border-top:2px solid var(--gold)}
+  body{padding-bottom:calc(var(--mbar-h) + 16px + env(safe-area-inset-bottom))}
+  .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);position:fixed;left:0;right:0;bottom:0;padding-bottom:env(safe-area-inset-bottom);z-index:50;background:var(--charcoal);border-top:2px solid var(--gold)}
   .mbar a{min-height:60px;display:flex;align-items:center;justify-content:center;font-weight:700;text-decoration:none;color:#fff}
   .mbar a:first-child{background:var(--gold);color:var(--charcoal)}
 }
