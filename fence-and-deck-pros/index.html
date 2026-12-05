@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Fence and Deck Pros — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23204790'/%3E%3Cpath d='M12 52V22l6-8 6 8v30zM26 52V22l6-8 6 8v30zM40 52V22l6-8 6 8v30z' fill='%23fff'/%3E%3Crect x='8' y='30' width='48' height='5' fill='%23B07A45'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#204790; --blue-dk:#15315F; --blue-ink:#0E2142; --cedar:#B07A45; --cedar-dk:#8A5A2E; --cedar-lt:#E8D3BC;
+  --paper:#FAF7F2; --white:#fff; --ink:#1A1D24; --muted:#535866; --line:#DDD5C9;
+  --display:'Fraunces',Georgia,serif; --body:'Karla',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper)}
+a{color:inherit}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:99}
+:focus-visible{outline:3px solid var(--cedar);outline-offset:3px}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-b{background:var(--blue);color:#fff}.btn-b:hover{background:var(--blue-dk)}
+.btn-c{background:var(--cedar-dk);color:#fff}.btn-c:hover{background:#6F4722}
+.btn-o{border-color:var(--blue);color:var(--blue)}.btn-o:hover{background:var(--blue);color:#fff}
+.btn-ow{border-color:#fff;color:#fff}.btn-ow:hover{background:#fff;color:var(--blue)}
+/* picket edge motif */
+.pickets{height:28px;background:
+  linear-gradient(135deg,transparent 50%,var(--c,#fff) 50%) 0 0/22px 14px repeat-x,
+  linear-gradient(225deg,transparent 50%,var(--c,#fff) 50%) 0 0/22px 14px repeat-x,
+  linear-gradient(var(--c,#fff),var(--c,#fff)) 0 14px/100% 14px no-repeat}
+/* header */
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--blue)}
+.logo svg{width:44px;height:44px;flex:none}
+.logo b{font:800 20px/1 var(--display);letter-spacing:-.01em}
+.logo small{display:block;font:700 11px/1.4 var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--cedar-dk)}
+.hd nav{display:flex;align-items:center;gap:22px}
+.hd nav a.l{text-decoration:none;font-weight:700;font-size:15px;color:var(--blue-ink);padding:10px 0}
+.hd nav a.l:hover{color:var(--blue)}
+/* hero split */
+.hero{background:var(--blue);color:#fff;--c:var(--paper)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center;padding:76px 0 64px}
+.eyebrow{font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--cedar-lt)}
+h1{font:800 clamp(40px,6vw,76px)/1 var(--display);margin:12px 0 18px;letter-spacing:-.02em}
+h1 em{font-style:italic;color:var(--cedar-lt);padding-right:.08em}
+.hero p{font-size:19px;color:#E3E9F5;max-width:32em;margin:0 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.yard{position:relative;border-radius:18px;overflow:hidden;background:#2B5AAE;aspect-ratio:5/4;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.yard svg{display:block;width:100%;height:100%}
+.yard .lbl{position:absolute;left:16px;top:16px;background:rgba(14,33,66,.85);color:#fff;font-weight:700;font-size:13px;padding:8px 12px;border-radius:999px;letter-spacing:.06em}
+/* proof */
+.proof{background:var(--paper)}
+.proof ul{list-style:none;margin:0;padding:30px 0 10px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.proof li{border-top:4px solid var(--cedar);padding-top:12px;font-size:15px;color:var(--muted)}
+.proof b{display:block;font:800 22px/1.15 var(--display);color:var(--blue-ink)}
+/* planner */
+.plan{padding:76px 0 84px}
+h2{font:800 clamp(30px,4vw,50px)/1.05 var(--display);color:var(--blue-ink);margin:0 0 12px;letter-spacing:-.015em}
+.lede{color:var(--muted);max-width:40em;margin:0 0 30px}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:30px;align-items:start}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:16px}
+.step h3{font:700 14px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--cedar-dk);margin:0 0 14px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{min-height:44px;padding:10px 16px;border-radius:999px;border:2px solid var(--line);background:var(--paper);font:700 15px/1 var(--body);color:var(--blue-ink);cursor:pointer}
+.opts button:hover{border-color:var(--blue)}
+.opts button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.sum{position:sticky;top:96px;background:var(--blue-ink);color:#fff;border-radius:16px;overflow:hidden}
+.sum .pickets{--c:var(--cedar);height:22px}
+.sum .in{padding:26px}
+.sum h3{font:800 28px/1.1 var(--display);margin:0 0 10px}
+.sum p{color:#D6DEEE;margin:0 0 14px}
+.sum .town{background:rgba(255,255,255,.08);border-radius:10px;padding:12px 14px;font-size:15px;margin-bottom:18px}
+/* gallery stand-in */
+.work{background:#fff;padding:76px 0}
+.wgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:18px;margin-top:26px}
+.wcard{border-radius:16px;padding:26px;min-height:240px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;position:relative;overflow:hidden}
+.wcard svg{position:absolute;inset:0;width:100%;height:100%}
+.wcard *{position:relative}
+.wcard h3{font:800 26px/1.05 var(--display);margin:0 0 6px}
+.wcard p{margin:0;font-size:15px;color:#F2ECE4}
+.wcard a{color:#fff;font-weight:700;margin-top:10px;display:inline-block;padding:6px 0}
+.w1{background:var(--blue)}.w2{background:var(--cedar-dk)}.w3{background:var(--blue-ink)}
+/* reviews + contact */
+.rc{padding:84px 0}
+.rgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:34px}
+.quotes{display:grid;gap:16px}
+figure{margin:0;background:#fff;border-left:6px solid var(--cedar);border-radius:0 14px 14px 0;padding:20px 24px}
+figure blockquote{margin:0;font:600 20px/1.35 var(--display);color:var(--blue-ink)}
+figcaption{margin-top:8px;font-weight:700;font-size:14px;color:var(--muted)}
+.owner{margin-top:22px;color:var(--muted)}
+.card{background:var(--blue);color:#fff;border-radius:16px;padding:28px}
+.card h3{font:800 26px/1 var(--display);margin:0 0 16px}
+.card dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px}
+.card dt{color:var(--cedar-lt);font-weight:700}.card dd{margin:0;overflow-wrap:anywhere}
+.card a{color:#fff;font-weight:700}
+.card .cta{margin-top:22px}
+.closer{background:var(--cedar-dk);color:#fff;--c:var(--cedar-dk)}
+.closer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;padding:40px 0 56px}
+.closer h2{color:#fff;margin:0}
+footer{background:var(--blue-ink);color:#C9D2E4;font-size:14px;padding:26px 0 30px}
+footer a{color:#fff}
+.mbar{display:none}
+@media (max-width:900px){
+  .hero .wrap,.pgrid,.rgrid{grid-template-columns:minmax(0,1fr)}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wgrid{grid-template-columns:minmax(0,1fr)}
+  .sum{position:static}
+  .hd nav a.l{display:none}
+}
+@media (max-width:600px){
+  body{padding-bottom:72px}
+  .logo b{font-size:17px}.logo svg{width:38px;height:38px}
+  .hd .btn{padding:10px 18px;font-size:15px}
+  .hd .btn .num{display:none}
+  .hero .wrap{padding:44px 0 48px;gap:32px}
+  .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);position:fixed;left:0;right:0;bottom:0;z-index:30}
+  .mbar a{display:flex;align-items:center;justify-content:center;min-height:60px;font-weight:700;text-decoration:none}
+  .mbar a:first-child{background:var(--blue);color:#fff}.mbar a:last-child{background:var(--cedar-dk);color:#fff}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top" aria-label="Fence and Deck Pros, home">
+      <svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="10" fill="#204790"/><path d="M8 36V16l4-5 4 5v20zM18 36V16l4-5 4 5v20zM28 36V16l4-5 4 5v20z" fill="#fff"/><rect x="5" y="22" width="34" height="4" fill="#B07A45"/></svg>
+      <span><b>Fence and Deck Pros</b><small>Wauwatosa, WI</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a class="l" href="https://www.fenceanddeckpros.net/fences/">Fences</a>
+      <a class="l" href="https://www.fenceanddeckpros.net/decks-patios-pergolas/">Decks &amp; Pergolas</a>
+      <a class="l" href="https://www.fenceanddeckpros.net/about-us/">About</a>
+      <a class="btn btn-b" href="tel:+14143336633" aria-label="Call 414-333-6633">Call<span class="num">&nbsp;414-333-6633</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Fences · Decks · Porches · Pergolas</span>
+      <h1>The fence, the deck <em>and</em> the pergola, from one Wauwatosa crew.</h1>
+      <p>Residential, commercial, industrial and security fencing, plus decks, porches, pergolas and gazebos in treated or synthetic wood. Serving Wauwatosa, Mequon, Racine, Waukesha and Metro Milwaukee.</p>
+      <div class="cta">
+        <a class="btn btn-c" href="tel:+14143336633">Call 414-333-6633</a>
+        <a class="btn btn-ow" href="mailto:fencedeckpros@gmail.com?subject=Free%20estimate%20request">Email for an estimate</a>
+      </div>
+    </div>
+    <div class="yard" aria-hidden="true">
+      <svg viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice">
+        <rect width="500" height="400" fill="#2B5AAE"/>
+        <rect y="250" width="500" height="150" fill="#1C3E7C"/>
+        <!-- pergola -->
+        <g fill="#B07A45">
+          <rect x="250" y="90" width="16" height="170"/><rect x="430" y="90" width="16" height="170"/>
+          <rect x="226" y="84" width="244" height="14" rx="2"/>
+          <g fill="#C99566"><rect x="240" y="66" width="8" height="22"/><rect x="270" y="66" width="8" height="22"/><rect x="300" y="66" width="8" height="22"/><rect x="330" y="66" width="8" height="22"/><rect x="360" y="66" width="8" height="22"/><rect x="390" y="66" width="8" height="22"/><rect x="420" y="66" width="8" height="22"/><rect x="450" y="66" width="8" height="22"/></g>
+          <rect x="226" y="62" width="244" height="6" fill="#8A5A2E"/>
+        </g>
+        <!-- deck -->
+        <rect x="210" y="256" width="270" height="18" fill="#8A5A2E"/>
+        <g stroke="#B07A45" stroke-width="3"><line x1="226" y1="274" x2="226" y2="310"/><line x1="464" y1="274" x2="464" y2="310"/></g>
+        <!-- picket fence -->
+        <g fill="#fff">
+          <rect x="0" y="292" width="500" height="10"/><rect x="0" y="336" width="500" height="10"/>
+        </g>
+        <g fill="#F4F1EC" id="pk">
+          <path d="M14 400V284l10-12 10 12v116z"/><path d="M48 400V284l10-12 10 12v116z"/><path d="M82 400V284l10-12 10 12v116z"/><path d="M116 400V284l10-12 10 12v116z"/><path d="M150 400V284l10-12 10 12v116z"/><path d="M184 400V284l10-12 10 12v116z"/><path d="M218 400V284l10-12 10 12v116z"/><path d="M252 400V284l10-12 10 12v116z"/><path d="M286 400V284l10-12 10 12v116z"/><path d="M320 400V284l10-12 10 12v116z"/><path d="M354 400V284l10-12 10 12v116z"/><path d="M388 400V284l10-12 10 12v116z"/><path d="M422 400V284l10-12 10 12v116z"/><path d="M456 400V284l10-12 10 12v116z"/>
+        </g>
+        <circle cx="90" cy="90" r="34" fill="#E8D3BC" opacity=".9"/>
+      </svg>
+      <span class="lbl">Fence + deck + pergola</span>
+    </div>
+  </div>
+  <div class="pickets" aria-hidden="true"></div>
+</section>
+
+<section class="proof" aria-label="At a glance">
+  <div class="wrap">
+    <ul>
+      <li><b>Owner-led</b>John Devlin, started in Milwaukee County</li>
+      <li><b>Fences + decks</b>porches, pergolas, gazebos</li>
+      <li><b>6 fence materials</b>wood, cedar, vinyl, aluminum, iron, chain link</li>
+      <li><b>Home to industrial</b>residential, commercial, industrial, security</li>
+    </ul>
+  </div>
+</section>
+
+<section class="plan" id="planner">
+  <div class="wrap">
+    <h2>Plan your project in three taps.</h2>
+    <p class="lede">Choose what you're building, the material and your town. We'll put it together so your call or email starts with the details.</p>
+    <div class="pgrid">
+      <div>
+        <div class="step"><h3>1 · What are you building?</h3><div class="opts" data-k="type"></div></div>
+        <div class="step"><h3>2 · Material</h3><div class="opts" data-k="mat"></div></div>
+        <div class="step"><h3>3 · Where?</h3><div class="opts" data-k="town"></div></div>
+      </div>
+      <aside class="sum" aria-live="polite">
+        <div class="pickets" aria-hidden="true"></div>
+        <div class="in">
+          <h3 id="s-h"></h3>
+          <p id="s-p"></p>
+          <div class="town" id="s-t"></div>
+          <div class="cta">
+            <a class="btn btn-c" href="tel:+14143336633">Call 414-333-6633</a>
+            <a class="btn btn-ow" id="s-m" href="mailto:fencedeckpros@gmail.com">Email these details</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="work" aria-label="What they build">
+  <div class="wrap">
+    <h2>Three ways to finish a yard.</h2>
+    <div class="wgrid">
+      <div class="wcard w1">
+        <svg viewBox="0 0 300 240" preserveAspectRatio="none" aria-hidden="true"><g fill="#2B5AAE"><path d="M20 240V120l14-16 14 16v120z"/><path d="M70 240V120l14-16 14 16v120z"/><path d="M120 240V120l14-16 14 16v120z"/><path d="M170 240V120l14-16 14 16v120z"/><path d="M220 240V120l14-16 14 16v120z"/><path d="M270 240V120l14-16 14 16v120z"/></g></svg>
+        <h3>Fences &amp; gates</h3>
+        <p>Wood, cedar, vinyl, aluminum, iron and chain link, plus gates and railings.</p>
+        <a href="https://www.fenceanddeckpros.net/fences/">See fences →</a>
+      </div>
+      <div class="wcard w2">
+        <svg viewBox="0 0 300 240" preserveAspectRatio="none" aria-hidden="true"><g fill="#9C6A3A"><rect y="150" width="300" height="12"/><rect y="170" width="300" height="12"/><rect y="190" width="300" height="12"/><rect y="210" width="300" height="12"/></g></svg>
+        <h3>Decks &amp; porches</h3>
+        <p>Built in treated or synthetic wood.</p>
+        <a href="https://www.fenceanddeckpros.net/decks-patios-pergolas/">See decks →</a>
+      </div>
+      <div class="wcard w3">
+        <svg viewBox="0 0 300 240" preserveAspectRatio="none" aria-hidden="true"><g fill="#1E3A6E"><rect x="0" y="40" width="300" height="10"/><rect x="30" y="20" width="8" height="30"/><rect x="80" y="20" width="8" height="30"/><rect x="130" y="20" width="8" height="30"/><rect x="180" y="20" width="8" height="30"/><rect x="230" y="20" width="8" height="30"/><rect x="40" y="50" width="12" height="190"/><rect x="250" y="50" width="12" height="190"/></g></svg>
+        <h3>Pergolas &amp; gazebos</h3>
+        <p>Shade and structure over the deck or patio.</p>
+        <a href="https://www.fenceanddeckpros.net/decks-patios-pergolas/">See pergolas →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rc" id="contact">
+  <div class="wrap rgrid">
+    <div>
+      <h2>From their customers</h2>
+      <div class="quotes">
+        <figure><blockquote>“John and his crew jumped into action and were able to complete it within one week.”</blockquote><figcaption>Deadra P.</figcaption></figure>
+        <figure><blockquote>“Honest people, quality work and great prices. A breath of fresh air.”</blockquote><figcaption>Mandee C.</figcaption></figure>
+        <figure><blockquote>“John went above and beyond to get me exactly what I wanted.”</blockquote><figcaption>Jason T.</figcaption></figure>
+      </div>
+      <p class="owner">Testimonials as published on fenceanddeckpros.net.</p>
+    </div>
+    <div class="card">
+      <h3>Talk to John's team</h3>
+      <dl>
+        <dt>Phone</dt><dd><a href="tel:+14143336633">414-333-6633</a></dd>
+        <dt>Email</dt><dd><a href="mailto:fencedeckpros@gmail.com">fencedeckpros@gmail.com</a></dd>
+        <dt>Based in</dt><dd>Wauwatosa, WI</dd>
+        <dt>Serving</dt><dd>Wauwatosa, Mequon, Racine, Waukesha, Metro Milwaukee and surrounding counties</dd>
+      </dl>
+      <div class="cta"><a class="btn btn-c" href="tel:+14143336633">Call for an estimate</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="pickets" aria-hidden="true" style="--c:var(--cedar-dk);background-color:var(--paper)"></div>
+  <div class="wrap">
+    <h2>A first look at your new site.</h2>
+    <a class="btn btn-ow" href="tel:+14143336633">Call 414-333-6633</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Website by Cream City Post · Independent website concept, not the official Fence and Deck Pros site. Name typeset with a simple picket mark (logo file not reachable for this preview); services, towns, owner and testimonials from <a href="https://www.fenceanddeckpros.net/" rel="noopener">fenceanddeckpros.net</a>.</div>
+</footer>
+
+<nav class="mbar" aria-label="Quick contact">
+  <a href="tel:+14143336633">Call 414-333-6633</a>
+  <a href="mailto:fencedeckpros@gmail.com?subject=Free%20estimate%20request">Email</a>
+</nav>
+
+<script>
+(function(){
+  var D={
+    type:["Fence","Gate or railing","Deck","Porch","Pergola","Gazebo"],
+    town:["Wauwatosa","Mequon","Racine","Waukesha","Metro Milwaukee","Somewhere else nearby"]
+  };
+  var M={fence:["Wood","Cedar","Vinyl","Aluminum","Iron","Chain link"],deck:["Treated wood","Synthetic wood"]};
+  var S={type:"Fence",mat:"Cedar",town:"Wauwatosa"};
+  function kind(){return /Fence|Gate/.test(S.type)?"fence":"deck";}
+  function render(k,list){
+    var box=document.querySelector('.opts[data-k='+k+']');box.innerHTML="";
+    list.forEach(function(v){
+      var b=document.createElement('button');b.type="button";b.textContent=v;b.setAttribute('aria-pressed',v===S[k]?'true':'false');
+      b.addEventListener('click',function(){S[k]=v;if(k==='type'){var m=M[kind()];if(m.indexOf(S.mat)<0)S.mat=m[0];}all();});
+      box.appendChild(b);
+    });
+  }
+  function all(){
+    render('type',D.type);render('mat',M[kind()]);render('town',D.town);
+    var art=/^[AEIOU]/.test(S.mat)?"An ":"A ";
+    document.getElementById('s-h').textContent=art+S.mat.toLowerCase()+" "+S.type.toLowerCase();
+    document.getElementById('s-p').textContent=kind()==="fence"
+      ?"Fencing for homes, businesses, industrial and security sites, with gates and railings to match."
+      :"Decks, porches, pergolas and gazebos in treated or synthetic wood.";
+    document.getElementById('s-t').textContent=S.town==="Somewhere else nearby"
+      ?"They also list the surrounding counties. Call and ask about your town."
+      :S.town+" is on their service list.";
+    document.getElementById('s-m').href="mailto:fencedeckpros@gmail.com?subject="+encodeURIComponent("Estimate: "+S.mat+" "+S.type.toLowerCase()+" in "+S.town);
+  }
+  all();
+})();
+</script>
+</body>
+</html>
