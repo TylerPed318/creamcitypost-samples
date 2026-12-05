@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Stanley Walter Septic Tank Cleaning LLC — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23002038'/%3E%3Cpath d='M8 38c8-6 16 6 24 0s16 6 24 0v18H8z' fill='%236EBACA'/%3E%3Ctext x='32' y='30' font-family='Georgia' font-size='22' font-weight='700' fill='%23fff' text-anchor='middle'%3ESW%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#002038; --navy-2:#0A3352; --aqua:#6EBACA; --aqua-soft:#DDF0F4; --aqua-ink:#1E6E80;
+  --sand:#F6F3EC; --white:#fff; --ink:#0B1B29; --muted:#45596A; --line:#D7E2E7;
+  --serif:'Bitter',Georgia,serif; --sans:'Work Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--sand);line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--aqua-ink);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:99}
+
+header{position:sticky;top:0;z-index:40;background:#fff;border-bottom:4px solid var(--aqua)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:74px}
+.logo{display:flex;align-items:center;min-height:44px;text-decoration:none}
+.logo img{height:36px;width:auto}
+.logo .fb{display:none;font-family:var(--serif);font-weight:800;color:var(--navy);font-size:1.15rem;line-height:1.1}
+.logo .fb small{display:block;font-family:var(--sans);font-weight:600;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--aqua-ink)}
+.logo.noimg img{display:none}.logo.noimg .fb{display:block}
+nav.main{display:flex;gap:22px;font-weight:600;color:var(--navy)}
+nav.main a{text-decoration:none;padding:12px 0}
+nav.main a:hover{text-decoration:underline;text-decoration-color:var(--aqua);text-decoration-thickness:3px;text-underline-offset:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s;font-family:var(--sans);font-size:1rem;cursor:pointer}
+.btn:hover{transform:translateY(-1px)}
+.btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--navy-2)}
+.btn-aqua{background:var(--aqua);color:var(--navy)}.btn-aqua:hover{background:#86C8D5}
+.btn-line{border-color:currentColor;color:inherit;background:transparent}
+.hcall{white-space:nowrap}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:44px;align-items:center;padding-top:64px;padding-bottom:96px;position:relative;z-index:2}
+.since{display:inline-flex;align-items:center;gap:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;font-size:.8rem;color:var(--aqua)}
+.since:before{content:"";width:34px;height:2px;background:var(--aqua)}
+.hero h1{font-family:var(--serif);font-weight:800;font-size:clamp(2.4rem,5.4vw,4.4rem);line-height:1.02;margin:.3em 0 .35em;letter-spacing:-.01em}
+.hero h1 span{color:var(--aqua)}
+.hero p.sub{font-size:1.14rem;color:#CFE0EA;max-width:32em;margin:0 0 28px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .ctas .btn-line{color:#fff}
+.photo{position:relative}
+.photo figure{margin:0;border-radius:18px;overflow:hidden;border:6px solid #fff;box-shadow:0 30px 60px rgba(0,0,0,.35);aspect-ratio:1860/1008;background:var(--navy-2)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo figcaption{position:absolute;left:18px;bottom:-22px;background:var(--aqua);color:var(--navy);font-weight:700;padding:10px 16px;border-radius:10px;font-size:.92rem}
+.seal{position:absolute;right:-14px;top:-26px;width:116px;height:116px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;text-align:center;font-family:var(--serif);box-shadow:0 10px 24px rgba(0,0,0,.25);border:3px dashed var(--aqua)}
+.seal b{display:block;font-size:1.7rem;line-height:1}
+.seal span{font-family:var(--sans);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--aqua-ink)}
+/* water line motif */
+.waves{position:absolute;left:0;right:0;bottom:-1px;height:90px;z-index:1}
+.waves path{animation:drift 9s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(-60px)}}
+
+/* proof */
+.proof{background:var(--sand)}
+.proof ul{list-style:none;margin:0 auto;padding:22px 24px 6px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.proof li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;border-left:6px solid var(--aqua)}
+.proof b{display:block;font-family:var(--serif);font-size:1.2rem;color:var(--navy);line-height:1.2}
+.proof span{font-size:.9rem;color:var(--muted)}
+
+section{padding:80px 0}
+.sh{max-width:720px;margin-bottom:34px}
+.sh .since{color:var(--aqua-ink)}.sh .since:before{background:var(--aqua-ink)}
+.sh h2{font-family:var(--serif);font-size:clamp(1.8rem,3.6vw,2.7rem);line-height:1.08;margin:.3em 0 .3em;color:var(--navy)}
+.sh p{margin:0;color:var(--muted);font-size:1.05rem}
+
+/* tank tool */
+.tool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;align-items:stretch}
+.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px}
+.panel h3{font-family:var(--serif);margin:0 0 14px;color:var(--navy);font-size:1.25rem}
+.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.chips button{all:unset;box-sizing:border-box;min-height:64px;padding:12px 14px;border:2px solid var(--line);border-radius:12px;cursor:pointer;font-weight:600;display:flex;flex-direction:column;justify-content:center;line-height:1.25}
+.chips button small{font-weight:500;color:var(--muted);font-size:.82rem}
+.chips button:hover{border-color:var(--aqua-ink)}
+.chips button:focus-visible{outline:3px solid var(--aqua-ink);outline-offset:3px}
+.chips button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.chips button[aria-pressed="true"] small{color:var(--aqua)}
+.yr{margin-top:22px}
+.yr label{font-weight:700;display:block;margin-bottom:8px}
+.yr select{width:100%;min-height:50px;border:2px solid var(--line);border-radius:12px;padding:0 14px;font:inherit;background:#fff;color:var(--ink)}
+.yr select:focus{border-color:var(--aqua-ink);outline:none;box-shadow:0 0 0 4px rgba(110,186,202,.35)}
+.out{background:var(--navy);color:#fff;border-radius:20px;padding:28px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.tank{width:100%;max-width:340px;height:auto;margin:0 0 18px}
+.tank .fill{transition:transform .6s ease}
+.out .lbl{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--aqua);font-weight:700}
+.out h3{font-family:var(--serif);font-size:clamp(1.4rem,2.6vw,1.9rem);margin:.25em 0 .3em;line-height:1.15}
+.out p{color:#CFE0EA;margin:0 0 10px}
+.out .due{background:rgba(110,186,202,.16);border:1px solid rgba(110,186,202,.5);border-radius:12px;padding:12px 14px;margin:6px 0 18px;font-weight:600}
+.out .ctas{margin-top:auto}
+.out .btn-line{color:#fff}
+
+/* heritage */
+.heritage{background:#fff}
+.heritage .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:48px;align-items:center}
+.vint{position:relative;max-width:260px}
+.vint img{border-radius:14px;width:100%;filter:sepia(.15);border:6px solid var(--sand);box-shadow:10px 10px 0 var(--aqua)}
+.vint span{position:absolute;left:-10px;top:16px;background:var(--navy);color:#fff;font-family:var(--serif);font-weight:700;padding:6px 12px;border-radius:8px;font-size:.95rem}
+.divs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}
+.divs div{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--sand)}
+.divs b{display:block;font-family:var(--serif);color:var(--navy)}
+.divs small{display:block;color:var(--muted)}
+.divs a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--aqua-ink)}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:26px}
+.big{background:var(--aqua);color:var(--navy);border-radius:20px;padding:34px;position:relative;overflow:hidden}
+.big .num{font-family:var(--serif);font-size:clamp(4rem,10vw,7rem);font-weight:800;line-height:.9}
+.big p{font-size:1.15rem;font-weight:600;max-width:22em;margin:.4em 0 0}
+.big ul{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.big li{padding-left:28px;position:relative;font-weight:500}
+.big li:before{content:"";position:absolute;left:0;top:.45em;width:14px;height:8px;border-left:3px solid var(--navy);border-bottom:3px solid var(--navy);transform:rotate(-45deg)}
+.card{background:var(--navy);color:#fff;border-radius:20px;padding:30px}
+.card h3{font-family:var(--serif);margin:0 0 16px;font-size:1.4rem}
+.card dl{margin:0 0 20px;display:grid;gap:12px}
+.card dt{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--aqua);font-weight:700}
+.card dd{margin:0;font-weight:600}
+.card .btn{width:100%;margin-top:8px}
+.card .btn-line{color:#fff}
+
+.closer{background:var(--navy-2);color:#fff;padding:64px 0}
+.closer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.closer h2{font-family:var(--serif);margin:0;font-size:clamp(1.6rem,3.2vw,2.3rem);max-width:20em;line-height:1.15}
+footer{background:var(--navy);color:#A9BFCC;font-size:.88rem;padding:26px 0 96px}
+footer b{color:#fff}
+footer p{margin:0;max-width:62em}
+
+.mbar{display:none}
+@media (max-width:900px){
+  nav.main{display:none}
+  .hero .wrap,.tool,.heritage .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .seal{right:6px;width:96px;height:96px}
+  .seal b{font-size:1.4rem}
+}
+@media (max-width:600px){
+  .wrap{padding:0 18px}
+  section{padding:58px 0}
+  .hcall{display:none}
+  .logo img{height:28px}
+  .hero .wrap{padding-top:40px;padding-bottom:84px}
+  .proof ul{padding:18px 18px 0}
+  .chips,.divs{grid-template-columns:minmax(0,1fr)}
+  .seal{display:none}
+  .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--navy);box-shadow:0 -4px 18px rgba(0,0,0,.25)}
+  .mbar a{min-height:48px;padding:0 10px;font-size:.95rem}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="#top" aria-label="Stanley Walter Septic Tank Cleaning, home">
+      <img src="https://www.stanleywalterseptic.com/Content/images/HeaderLogo.png" alt="Stanley Walter Septic Tank Cleaning, LLC" width="242" height="36" onerror="this.parentNode.classList.add('noimg')">
+      <span class="fb">Stanley Walter<small>Septic Tank Cleaning, LLC</small></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#tank">Services</a>
+      <a href="#family">Since 1953</a>
+      <a href="#contact">Contact</a>
+      <a href="https://stanley-walter.equickpayment.com/Pay">Pay bill</a>
+    </nav>
+    <a class="btn btn-navy hcall" href="tel:+12626791383">Call 262-679-1383</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+  <div class="wrap">
+    <div>
+      <div class="since">Family owned since 1953 · Waukesha</div>
+      <h1>Septic pumping, <span>done right</span> since 1953.</h1>
+      <p class="sub">Septic tank, mound system and holding tank pumping, water jetting and grease trap cleaning for residential, commercial and municipal customers across Southeast Wisconsin.</p>
+      <div class="ctas">
+        <a class="btn btn-aqua" href="tel:+12626791383">Call 262-679-1383</a>
+        <a class="btn btn-line" href="#tank">When am I due?</a>
+      </div>
+    </div>
+    <div class="photo">
+      <figure><img src="https://www.stanleywalterseptic.com/Content/files/HomeBottomImg.jpg" alt="Stanley Walter Septic pump trucks lined up" width="1860" height="1008" fetchpriority="high"></figure>
+      <figcaption>The Stanley Walter fleet</figcaption>
+      <div class="seal" aria-hidden="true"><div><span>Family owned</span><b>1953</b><span>Waukesha</span></div></div>
+    </div>
+  </div>
+  <svg class="waves" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 40c120-30 240 30 360 0s240-30 360 0 240 30 360 0 240-30 360 0 240 30 360 0V90H0z" fill="#6EBACA" opacity=".35"/>
+    <path d="M0 58c120-24 240 24 360 0s240-24 360 0 240 24 360 0 240-24 360 0 240 24 360 0V90H0z" fill="#F6F3EC"/>
+  </svg>
+</section>
+
+<div class="proof">
+  <ul class="wrap">
+    <li><b>Since 1953</b><span>Family owned</span></li>
+    <li><b>90% repeat</b><span>of their clientele</span></li>
+    <li><b>24 hours</b><span>Holding tanks pumped</span></li>
+    <li><b>Licensed &amp; bonded</b><span>Locally owned</span></li>
+  </ul>
+</div>
+
+<section id="tank">
+  <div class="wrap">
+    <div class="sh">
+      <div class="since">Your tank, your timeline</div>
+      <h2>Pick your system. See how fast we come and when you're due next.</h2>
+      <p>Built from Stanley Walter's own scheduling and pumping guidance.</p>
+    </div>
+    <div class="tool">
+      <div class="panel">
+        <h3>What do you have?</h3>
+        <div class="chips" role="group" aria-label="System type">
+          <button type="button" data-k="septic" aria-pressed="true">Septic tank<small>Residential</small></button>
+          <button type="button" data-k="mound" aria-pressed="false">Mound system<small>Residential</small></button>
+          <button type="button" data-k="holding" aria-pressed="false">Holding tank<small>No septic system</small></button>
+          <button type="button" data-k="grease" aria-pressed="false">Grease trap / catch basin<small>Commercial &amp; municipal</small></button>
+        </div>
+        <div class="yr" id="yrWrap">
+          <label for="yr">When was it last pumped?</label>
+          <select id="yr"></select>
+        </div>
+      </div>
+      <div class="out" aria-live="polite">
+        <svg class="tank" viewBox="0 0 340 120" aria-hidden="true">
+          <defs><clipPath id="tc"><rect x="10" y="20" width="320" height="90" rx="40"/></clipPath></defs>
+          <rect x="140" y="2" width="60" height="22" rx="4" fill="#0A3352" stroke="#6EBACA" stroke-width="2"/>
+          <g clip-path="url(#tc)"><rect class="fill" id="lvl" x="10" y="20" width="320" height="90" fill="#6EBACA" style="transform:translateY(40px)"/></g>
+          <rect x="10" y="20" width="320" height="90" rx="40" fill="none" stroke="#6EBACA" stroke-width="3"/>
+        </svg>
+        <div class="lbl" id="oLbl">Septic tank pumping</div>
+        <h3 id="oHead">Scheduled within 5–8 business days.</h3>
+        <p id="oBody">Stanley Walter pumps septic tanks and mound systems. Wisconsin's SPS 383 calls for pumping every 3 years.</p>
+        <div class="due" id="oDue">Last pumped 2024: next pumping due in 2027.</div>
+        <div class="ctas">
+          <a class="btn btn-aqua" href="tel:+12626791383">Schedule: 262-679-1383</a>
+          <a class="btn btn-line" href="https://stanley-walter.equickpayment.com/Pay">Pay a bill</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="heritage" id="family">
+  <div class="wrap">
+    <div class="vint">
+      <span>Then</span>
+      <img src="https://www.stanleywalterseptic.com/Content/images/HeroVintagePhotos.png" alt="Vintage Stanley Walter septic trucks" width="431" height="402" loading="lazy">
+    </div>
+    <div>
+      <div class="sh" style="margin:0">
+        <div class="since">Three names, one family business</div>
+        <h2>Family owned since 1953, with divisions in Eagle and East Troy.</h2>
+        <p>A locally owned, full-service, licensed and bonded company serving Waukesha, Milwaukee, Northern Racine County, Eastern Jefferson County and Eastern Walworth County.</p>
+      </div>
+      <div class="divs">
+        <div><b>Stanley Walter</b><small>Waukesha</small><a href="tel:+12626791383">262-679-1383</a></div>
+        <div><b>Murphy's Septic</b><small>Eagle · a division</small><a href="tel:+12625942888">262-594-2888</a></div>
+        <div><b>East Troy Septic</b><small>East Troy · a division</small><a href="tel:+12626425364">262-642-5364</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="big">
+      <div class="num">90%</div>
+      <p>of Stanley Walter's clientele are repeat customers.</p>
+      <ul>
+        <li>Septic, mound and holding tank pumping</li>
+        <li>Water jetting and grease trap cleaning</li>
+        <li>Catch basins, effluent filters, baffles, risers and covers</li>
+      </ul>
+    </div>
+    <aside class="card">
+      <h3>Stanley Walter Septic Tank Cleaning, LLC</h3>
+      <dl>
+        <div><dt>Schedule service</dt><dd><a href="tel:+12626791383">262-679-1383</a></dd></div>
+        <div><dt>Fax</dt><dd>262-679-0732</dd></div>
+        <div><dt>Office</dt><dd>S65 W22175 National Avenue<br>Waukesha, WI 53189</dd></div>
+        <div><dt>Timing</dt><dd>Holding tanks within 24 hours of your call; most other services within 5–8 business days</dd></div>
+      </dl>
+      <a class="btn btn-aqua" href="tel:+12626791383">Call 262-679-1383</a>
+      <a class="btn btn-line" href="https://stanley-walter.equickpayment.com/Pay">Pay your bill online</a>
+    </aside>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site: seventy years of trucks, one clear phone number.</h2>
+    <a class="btn btn-aqua" href="tel:+12626791383">Call 262-679-1383</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Website by Cream City Post</b> · Independent website concept, not the official Stanley Walter Septic Tank Cleaning LLC site. Logo and photos from stanleywalterseptic.com; services, counties, divisions and scheduling times from stanleywalterseptic.com.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-aqua" href="tel:+12626791383">Call 262-679-1383</a>
+  <a class="btn btn-line" style="color:#fff" href="https://stanley-walter.equickpayment.com/Pay">Pay bill</a>
+</div>
+
+<script>
+(function(){
+  var now=new Date().getFullYear(),sel=document.getElementById('yr');
+  for(var y=now;y>=now-8;y--){var o=document.createElement('option');o.value=y;o.textContent=y;if(y===now-2)o.selected=true;sel.appendChild(o)}
+  var o2=document.createElement('option');o2.value='x';o2.textContent='Not sure / never';sel.appendChild(o2);
+  var D={
+    septic:{l:'Septic tank pumping',h:'Scheduled within 5–8 business days.',b:'Stanley Walter pumps septic tanks and mound systems. Wisconsin’s SPS 383 calls for pumping every 3 years.',due:true},
+    mound:{l:'Mound system pumping',h:'Scheduled within 5–8 business days.',b:'Mound system tanks are pumped on the same 3-year cycle that SPS 383 sets for septic systems.',due:true},
+    holding:{l:'Holding tank pumping',h:'Pumped within 24 hours of your call.',b:'For properties without a septic system. Full holding tanks are a priority, and Stanley Walter follows state codes.',due:false},
+    grease:{l:'Grease traps & catch basins',h:'Commercial and municipal service.',b:'Grease trap cleaning, catch basin cleaning and water jetting. Most services are scheduled within 5–8 business days.',due:false}
+  };
+  var cur='septic',btns=document.querySelectorAll('.chips button'),lvl=document.getElementById('lvl');
+  function render(){
+    var d=D[cur];
+    document.getElementById('oLbl').textContent=d.l;
+    document.getElementById('oHead').textContent=d.h;
+    document.getElementById('oBody').textContent=d.b;
+    document.getElementById('yrWrap').style.display=d.due?'':'none';
+    var due=document.getElementById('oDue'),v=sel.value,fill=40;
+    if(!d.due){due.textContent=cur==='holding'?'Tank full? Call now: holding tanks are pumped within 24 hours of your call.':'Call to set up service for your business or municipality.';fill=cur==='holding'?2:30}
+    else if(v==='x'){due.textContent='Not sure when it was last pumped? Call and get it on the schedule.';fill=6}
+    else{var n=+v+3,left=n-now;fill=Math.max(4,Math.min(80,80-(now-v)*25));
+      due.textContent=left<=0?'Last pumped '+v+': you were due in '+n+'. Time to call.':'Last pumped '+v+': next pumping due in '+n+'.'}
+    lvl.style.transform='translateY('+fill+'px)';
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');cur=b.dataset.k;render()})});
+  sel.addEventListener('change',render);render();
+})();
+</script>
+</body>
+</html>
