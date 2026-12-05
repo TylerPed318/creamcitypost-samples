@@ -94,11 +94,9 @@ nav.main a:hover{color:var(--gold)}
 .fleet h2{font-size:clamp(1.9rem,3.6vw,2.8rem);max-width:15em}
 .fleet h2 span{color:var(--gold)}
 .fleet-head p{max-width:28em;color:#CFDCD2;margin:0}
-.fleet-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,.75fr);gap:18px}
+.fleet-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
 .fleet figure{margin:0;background:var(--forest-2);border-radius:14px;overflow:hidden}
 .fleet .ph{aspect-ratio:4/3;overflow:hidden}
-.fleet figure:last-child .ph{aspect-ratio:auto;height:100%}
-.fleet figure:last-child{display:grid;grid-template-rows:1fr auto}
 .fleet .ph img{width:100%;height:100%;object-fit:cover}
 .fleet figcaption{padding:14px 18px;font-weight:600}
 .fleet figcaption span{display:block;font-weight:400;font-size:.9rem;color:#C2D1C6}
@@ -137,9 +135,6 @@ footer a{color:#fff}
   .proof li:nth-child(3){border-left:0}
   .proof li:nth-child(n+3){border-top:1px solid rgba(36,39,42,.25)}
   .jobgrid,.contact-grid{grid-template-columns:minmax(0,1fr)}
-  .fleet-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-  .fleet figure:last-child{grid-column:1/-1;grid-template-rows:auto auto}
-  .fleet figure:last-child .ph{aspect-ratio:16/9;height:auto}
 }
 @media (max-width:600px){
   .logo .w1{font-size:1.45rem}.logo .w2{font-size:.72rem}
@@ -237,12 +232,11 @@ footer a{color:#fff}
   <div class="wrap">
     <div class="fleet-head">
       <h2 id="fleet-h">State-of-the-art equipment <span>makes it safer and more affordable.</span></h2>
-      <p>Bark River's own bucket trucks, mulcher and loaders, straight from their equipment gallery.</p>
+      <p>Bark River's own mulcher and loader, straight from their equipment gallery.</p>
     </div>
     <div class="fleet-grid">
       <figure><div class="ph"><img loading="lazy" src="https://le-cdn.hibuwebsites.com/a87a3aaecf9e427eaf030fa8a2c747b1/dms3rep/multi/opt/eq2-960w.jpeg" width="960" height="720" alt="A tracked forestry mulcher with a red mulching head beside a tracked loader with a grapple"></div><figcaption>Forestry mulcher<span>Tracked equipment for clearing brush and lots.</span></figcaption></figure>
       <figure><div class="ph"><img loading="lazy" src="https://le-cdn.hibuwebsites.com/a87a3aaecf9e427eaf030fa8a2c747b1/dms3rep/multi/opt/eq3-960w.jpeg" width="960" height="720" alt="A yellow wheel loader with a log grapple parked in front of a dump truck and bucket truck"></div><figcaption>Grapple loader<span>Moves logs and brush off the site.</span></figcaption></figure>
-      <figure><div class="ph"><img loading="lazy" src="https://le-cdn.hibuwebsites.com/a87a3aaecf9e427eaf030fa8a2c747b1/dms3rep/multi/opt/SCi5upJZSwOXOOLh21Ky_PXL_20210916_190621607.v2.0000000-960w.jpg" width="960" height="1707" alt="A crane line lowering a section of trunk beside a house and white fence"></div><figcaption>Crane removal<span>Lifting a trunk clear of a home.</span></figcaption></figure>
     </div>
   </div>
 </section>
