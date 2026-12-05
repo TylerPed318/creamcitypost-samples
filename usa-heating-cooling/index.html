@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>USA Heating, Cooling and Plumbing — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2316215F'/%3E%3Cpath d='M8 40h48M8 48h48M8 56h48' stroke='%23C21B1B' stroke-width='4'/%3E%3Cpath d='M32 8l4.7 9.6 10.6 1.5-7.7 7.5 1.8 10.5L32 32.2l-9.4 4.9 1.8-10.5-7.7-7.5 10.6-1.5z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600;800;900&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#16215F; --navy-deep:#0D1540; --red:#A41616; --red-hi:#C21B1B; --white:#fff; --paper:#F4F5F9;
+  --ink:#0F1533; --muted:#4A5175; --line:#DADDEA; --star:#E9ECF7;
+  --slab:'Roboto Slab',Georgia,serif; --sans:'Public Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--red-hi);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:99}
+
+header{position:sticky;top:0;z-index:40;background:#fff;box-shadow:0 1px 0 var(--line)}
+header:after{content:"";display:block;height:6px;background:repeating-linear-gradient(90deg,var(--red) 0 60px,#fff 60px 72px)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+.logo{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;color:var(--navy)}
+.logo img{height:54px;width:auto}
+.logo b{font-family:var(--slab);font-weight:900;font-size:1.35rem;line-height:1;letter-spacing:.01em}
+.logo b small{display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--red);font-weight:800;margin-top:3px}
+nav.main{display:flex;gap:22px;font-weight:700;color:var(--navy);font-size:.95rem}
+nav.main a{text-decoration:none;padding:12px 0}
+nav.main a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:4px;font-weight:800;text-decoration:none;border:2px solid transparent;font-family:var(--sans);font-size:1rem;transition:transform .15s,background .15s;letter-spacing:.01em}
+.btn:hover{transform:translateY(-1px)}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:#871212}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-line{border-color:currentColor;color:inherit}
+.btn-white{background:#fff;color:var(--navy)}
+.hcall{white-space:nowrap}
+
+/* hero: full-bleed fleet with navy canton */
+.hero{position:relative;min-height:600px;display:flex;align-items:stretch;color:#fff;background:var(--navy-deep)}
+.hero .bgimg{position:absolute;inset:0}
+.hero .bgimg img{width:100%;height:100%;object-fit:cover;object-position:60% 62%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,21,64,.96) 0%,rgba(13,21,64,.9) 38%,rgba(13,21,64,.2) 70%,rgba(13,21,64,0) 100%)}
+.hero .wrap{position:relative;z-index:2;display:flex;align-items:center;width:100%;padding-top:64px;padding-bottom:64px}
+.canton{max-width:600px}
+.stars{display:flex;gap:8px;margin-bottom:16px}
+.stars svg{width:20px;height:20px;fill:#fff}
+.stars svg:nth-child(2n){fill:#F0B1B1}
+.hero h1{font-family:var(--slab);font-weight:900;font-size:clamp(2.4rem,5.4vw,4.3rem);line-height:1.02;margin:0 0 .35em}
+.hero h1 span{display:inline-block;background:var(--red);padding:0 .18em;margin-top:.08em}
+.hero p.sub{font-size:1.14rem;color:#DDE1F3;margin:0 0 26px;max-width:32em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn-line{color:#fff}
+
+/* proof */
+.proof{background:var(--navy);color:#fff}
+.proof ul{list-style:none;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:20px 18px;border-right:1px solid rgba(255,255,255,.14);display:flex;gap:12px;align-items:center}
+.proof li:last-child{border-right:0}
+.proof svg{flex:none;width:22px;height:22px;fill:var(--red-hi)}
+.proof b{display:block;font-family:var(--slab);font-size:1.12rem;line-height:1.15}
+.proof span{font-size:.88rem;color:#C5CAE6}
+
+section{padding:84px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+.kick{font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.8rem;color:var(--red)}
+.sh h2{font-family:var(--slab);font-weight:900;font-size:clamp(1.9rem,3.8vw,2.9rem);line-height:1.05;margin:.2em 0 0;color:var(--navy);max-width:15em}
+.sh p{margin:0;max-width:28em;color:var(--muted)}
+
+/* equipment picker */
+.picker{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+.eq{background:var(--navy);padding:14px;display:flex;flex-direction:column;gap:6px}
+.eq button{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:56px;padding:12px 16px;border-radius:6px;color:#DDE1F3;font-weight:700;cursor:pointer;border-left:4px solid transparent}
+.eq button:hover{background:rgba(255,255,255,.07);color:#fff}
+.eq button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.eq button[aria-selected="true"]{background:#fff;color:var(--navy);border-left-color:var(--red)}
+.eq button small{font-weight:600;font-size:.78rem;opacity:.75}
+.det{padding:30px 32px;display:flex;flex-direction:column}
+.det .tag{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--red)}
+.det h3{font-family:var(--slab);font-size:clamp(1.5rem,2.6vw,2rem);color:var(--navy);margin:.2em 0 .5em;line-height:1.1}
+.svc{list-style:none;margin:0 0 20px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.svc li{border:1px solid var(--line);border-radius:6px;padding:14px 14px 14px 40px;font-weight:700;position:relative;background:var(--paper)}
+.svc li:before{content:"";position:absolute;left:14px;top:50%;width:14px;height:14px;margin-top:-7px;background:var(--red);clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+.aud{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
+.aud span{font-size:.82rem;font-weight:700;border-radius:999px;padding:6px 12px;background:var(--star);color:var(--navy)}
+.det .ctas{margin-top:auto}
+.det .btn-line{color:var(--navy)}
+
+/* club band */
+.club{background:var(--red);color:#fff;position:relative;overflow:hidden;padding:70px 0}
+.club:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.07) 0 26px,transparent 26px 52px)}
+.club .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.club h2{font-family:var(--slab);font-weight:900;font-size:clamp(2rem,4vw,3rem);line-height:1.02;margin:.15em 0 .3em}
+.club .kick{color:#FFD9D9}
+.club p{font-size:1.1rem;color:#FFE7E7;margin:0 0 20px}
+.trip{display:flex;flex-wrap:wrap;gap:10px}
+.trip span{background:var(--navy);padding:10px 16px;border-radius:4px;font-weight:800;font-family:var(--slab)}
+.club .photo{border:6px solid #fff;border-radius:6px;overflow:hidden;aspect-ratio:4/3;box-shadow:12px 12px 0 var(--navy)}
+.club .photo img{width:100%;height:100%;object-fit:cover}
+
+/* photo row */
+.row3{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:14px}
+.row3 figure{margin:0}
+.row3 .im{aspect-ratio:4/3;overflow:hidden;border-radius:6px;background:var(--navy)}
+.row3 img{width:100%;height:100%;object-fit:cover}
+.row3 figcaption{font-size:.88rem;color:var(--muted);margin-top:8px}
+
+/* reviews + locations */
+.rl .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.q{background:#fff;border-left:6px solid var(--red);border-radius:6px;padding:20px 22px;margin:0 0 12px}
+.q blockquote{margin:0 0 8px;font-family:var(--slab);font-weight:600;font-size:1.12rem;color:var(--navy);line-height:1.35}
+.q cite{font-style:normal;font-size:.88rem;color:var(--muted);font-weight:700}
+.loc{background:var(--navy);color:#fff;border-radius:10px;padding:26px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:rgba(255,255,255,.08);padding:6px;border-radius:8px;margin-bottom:20px}
+.tabs button{all:unset;box-sizing:border-box;text-align:center;min-height:46px;border-radius:6px;font-weight:800;cursor:pointer;color:#C5CAE6;display:flex;align-items:center;justify-content:center}
+.tabs button[aria-selected="true"]{background:#fff;color:var(--navy)}
+.tabs button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.loc h3{font-family:var(--slab);margin:0 0 4px;font-size:1.5rem}
+.loc .area{color:#C5CAE6;margin:0 0 16px}
+.loc dl{display:grid;gap:12px;margin:0 0 20px}
+.loc dt{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:#F0B1B1;font-weight:800}
+.loc dd{margin:0;font-weight:700}
+.loc .btn{width:100%;margin-top:8px}
+.loc .btn-line{color:#fff}
+
+.closer{background:var(--navy-deep);color:#fff;padding:64px 0}
+.closer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.closer h2{font-family:var(--slab);margin:0;font-size:clamp(1.6rem,3.3vw,2.4rem);line-height:1.1;max-width:19em}
+footer{background:#080D2B;color:#AEB4D6;font-size:.88rem;padding:26px 0 96px}
+footer b{color:#fff}
+footer p{margin:0;max-width:62em}
+
+.mbar{display:none}
+@media (max-width:900px){
+  nav.main{display:none}
+  .picker,.club .wrap,.rl .wrap{grid-template-columns:minmax(0,1fr)}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof li:nth-child(2){border-right:0}
+  .row3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .row3 figure:first-child{grid-column:1/-1}
+  .hero:after{background:linear-gradient(180deg,rgba(13,21,64,.55) 0%,rgba(13,21,64,.92) 55%,rgba(13,21,64,.97) 100%)}
+  .hero{min-height:0}
+}
+@media (max-width:600px){
+  .wrap{padding:0 18px}
+  section{padding:58px 0}
+  .hcall{display:none}
+  .logo img{height:44px}
+  .logo b{font-size:1.12rem}
+  .hero .wrap{padding-top:200px;padding-bottom:44px}
+  .hero .bgimg img{object-position:62% 30%;height:300px}
+  .hero:after{background:linear-gradient(180deg,rgba(13,21,64,0) 0,rgba(13,21,64,.2) 150px,rgba(13,21,64,.97) 290px)}
+  .proof ul{padding:0 18px}
+  .proof li{padding:16px 8px}
+  .svc{grid-template-columns:minmax(0,1fr)}
+  .det{padding:24px 20px}
+  .row3{grid-template-columns:minmax(0,1fr)}
+  .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--navy-deep);box-shadow:0 -4px 18px rgba(0,0,0,.25)}
+  .mbar a{min-height:48px;padding:0 10px;font-size:.95rem}
+  .mbar .btn-line{color:#fff}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="#top" aria-label="USA Heating &amp; Cooling, home">
+      <img src="https://static.wixstatic.com/media/7f7ebb_06b25f3f484a42bba23026b3cb9d4eb6~mv2.png/v1/fill/w_260,h_221,al_c,q_90,enc_auto/logo.png" alt="" width="64" height="54">
+      <b>USA<small>Heating &amp; Cooling</small></b>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#club">Stars &amp; Stripes Club</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#locations">Locations</a>
+    </nav>
+    <a class="btn btn-red hcall" href="tel:+12626622626">Call (262) 662-2626</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+  <div class="bgimg"><img src="https://static.wixstatic.com/media/0261ed_f730eba9643245b08cd89ae83640373f~mv2.jpg/v1/fill/w_2000,h_1333,al_c,q_80,enc_auto/fleet.jpg" alt="USA Heating &amp; Cooling vans with the eagle and stripes logo parked outside the shop" width="2000" height="1333" fetchpriority="high"></div>
+  <div class="wrap">
+    <div class="canton">
+      <div class="stars" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.2 6.8.8-5 4.6 1.3 6.7L12 17l-6 3.3 1.3-6.7-5-4.6 6.8-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.2 6.8.8-5 4.6 1.3 6.7L12 17l-6 3.3 1.3-6.7-5-4.6 6.8-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.2 6.8.8-5 4.6 1.3 6.7L12 17l-6 3.3 1.3-6.7-5-4.6 6.8-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.2 6.8.8-5 4.6 1.3 6.7L12 17l-6 3.3 1.3-6.7-5-4.6 6.8-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.2 6.8.8-5 4.6 1.3 6.7L12 17l-6 3.3 1.3-6.7-5-4.6 6.8-.8z"/></svg>
+      </div>
+      <h1>Heating &amp; cooling for Greater Milwaukee, <span>from Big Bend.</span></h1>
+      <p class="sub">Trusted local residential and commercial heating and cooling, backed by 20+ years of experience. Same-day HVAC service for homes and businesses.</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="tel:+12626622626">Call (262) 662-2626</a>
+        <a class="btn btn-line" href="https://www.usaheatingcooling.com/schedule-service">Schedule service</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="proof">
+  <ul class="wrap">
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.2 6.8.8-5 4.6 1.3 6.7L12 17l-6 3.3 1.3-6.7-5-4.6 6.8-.8z"/></svg><div><b>20+ years</b><span>of HVAC experience</span></div></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.2 6.8.8-5 4.6 1.3 6.7L12 17l-6 3.3 1.3-6.7-5-4.6 6.8-.8z"/></svg><div><b>Same-day service</b><span>For urgent HVAC issues</span></div></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.2 6.8.8-5 4.6 1.3 6.7L12 17l-6 3.3 1.3-6.7-5-4.6 6.8-.8z"/></svg><div><b>Homes &amp; businesses</b><span>Builders and contractors too</span></div></li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.2 6.8.8-5 4.6 1.3 6.7L12 17l-6 3.3 1.3-6.7-5-4.6 6.8-.8z"/></svg><div><b>Two locations</b><span>Big Bend · Green Bay</span></div></li>
+  </ul>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sh">
+      <div><div class="kick">Find your fix</div><h2>Pick the equipment. See what USA does for it.</h2></div>
+      <p>Each list comes straight from USA Heating &amp; Cooling's own service pages.</p>
+    </div>
+    <div class="picker">
+      <div class="eq" role="tablist" aria-label="Equipment">
+        <button role="tab" type="button" data-k="furnace" aria-selected="true">Furnace <small>Heating</small></button>
+        <button role="tab" type="button" data-k="ac" aria-selected="false">Air conditioner <small>Cooling</small></button>
+        <button role="tab" type="button" data-k="hp" aria-selected="false">Heat pump <small>Both</small></button>
+        <button role="tab" type="button" data-k="ms" aria-selected="false">Mini-split <small>Ductless</small></button>
+        <button role="tab" type="button" data-k="air" aria-selected="false">Ducts &amp; air quality <small>Indoor air</small></button>
+      </div>
+      <div class="det" role="tabpanel" aria-live="polite">
+        <div class="tag" id="dTag">Heating</div>
+        <h3 id="dHead">Furnace service</h3>
+        <ul class="svc" id="dList"></ul>
+        <div class="aud" id="dAud"></div>
+        <div class="ctas">
+          <a class="btn btn-red" href="tel:+12626622626">Call (262) 662-2626</a>
+          <a class="btn btn-line" href="https://www.usaheatingcooling.com/heating" id="dLink">See heating services</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="club" id="club">
+  <div class="wrap">
+    <div>
+      <div class="kick">Membership</div>
+      <h2>Join the Stars &amp; Stripes Club.</h2>
+      <p>USA's maintenance membership includes two tune-ups a year and priority scheduling when the weather turns extreme. Ask about it when you call.</p>
+      <div class="trip"><span>More value</span><span>More convenience</span><span>More comfort</span></div>
+      <div class="ctas" style="margin-top:22px">
+        <a class="btn btn-white" href="tel:+12626622626">Ask about the club</a>
+        <a class="btn btn-line" href="https://www.usaheatingcooling.com/stars-and-stripes-club">Club details</a>
+      </div>
+    </div>
+    <div class="photo"><img src="https://static.wixstatic.com/media/0261ed_aa3aa03b76c2499abc9e4825b4e00c19~mv2.jpg/v1/fill/w_1200,h_900,al_c,q_80,enc_auto/fleet2.jpg" alt="A row of USA Heating &amp; Cooling service trucks and vans outside the shop" width="1200" height="900" loading="lazy"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sh"><div><div class="kick">Residential &amp; commercial</div><h2>From basements to new builds.</h2></div><p>Dependable HVAC for homeowners, businesses, builders and general contractors.</p></div>
+    <div class="row3">
+      <figure><div class="im"><img src="https://static.wixstatic.com/media/7f7ebb_be19d52d2cb94d929b5a0768bdfc0b0f~mv2.jpeg/v1/fill/w_1200,h_900,al_c,q_80,enc_auto/duct.jpg" alt="Commercial ductwork and units hung in an open steel-framed ceiling" width="1200" height="900" loading="lazy"></div><figcaption>Commercial ductwork, framed ceiling</figcaption></figure>
+      <figure><div class="im"><img src="https://static.wixstatic.com/media/7f7ebb_6c4010c88d51496d97f91be53f19332b~mv2.png/v1/fill/w_900,h_675,al_c,q_80,enc_auto/site.jpg" alt="USA Heating &amp; Cooling van with a job sign at an apartment construction site" width="900" height="675" loading="lazy"></div><figcaption>On site at a new apartment build</figcaption></figure>
+      <figure><div class="im"><img src="https://static.wixstatic.com/media/0261ed_f730eba9643245b08cd89ae83640373f~mv2.jpg/v1/fill/w_900,h_675,al_c,q_80,enc_auto/vans.jpg" alt="USA Heating &amp; Cooling vans with ladders, ready to roll" width="900" height="675" loading="lazy" style="object-position:70% 60%"></div><figcaption>Vans loaded and ready</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="rl" id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <div>
+      <div class="sh" style="margin-bottom:20px"><div><div class="kick">What customers say</div><h2>Fair prices. Same-day help.</h2></div></div>
+      <figure class="q"><blockquote>&ldquo;USA was almost half the price and no pushy sales tactics.&rdquo;</blockquote><cite>Kris W.</cite></figure>
+      <figure class="q"><blockquote>&ldquo;Fast same day service, professional techs, quick diagnostic and repair, and great prices!&rdquo;</blockquote><cite>Brian</cite></figure>
+      <figure class="q"><blockquote>&ldquo;Adam is hardworking, knowledgeable, and courteous. Was able to come out same day when AC broke. Highly recommend!&rdquo;</blockquote><cite>Linda M.</cite></figure>
+    </div>
+    <aside class="loc" id="locations">
+      <div class="tabs" role="tablist" aria-label="Locations">
+        <button role="tab" type="button" data-l="mke" aria-selected="true">Milwaukee / Big Bend</button>
+        <button role="tab" type="button" data-l="gb" aria-selected="false">Green Bay</button>
+      </div>
+      <h3 id="lName">Milwaukee / Big Bend</h3>
+      <p class="area" id="lArea">Serving homeowners and businesses throughout Greater Milwaukee and the surrounding communities.</p>
+      <dl>
+        <div><dt>Phone</dt><dd><a id="lTel" href="tel:+12626622626">(262) 662-2626</a></dd></div>
+        <div><dt>Address</dt><dd id="lAddr">W228 S6942 Enterprise Dr<br>Big Bend, WI 53103</dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:info@usaheatingcooling.com">info@usaheatingcooling.com</a></dd></div>
+      </dl>
+      <a class="btn btn-red" id="lCall" href="tel:+12626622626">Call (262) 662-2626</a>
+      <a class="btn btn-line" href="https://www.usaheatingcooling.com/schedule-service">Schedule service</a>
+    </aside>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site: the fleet, the club and the reviews, all on the homepage.</h2>
+    <a class="btn btn-red" href="tel:+12626622626">Call (262) 662-2626</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Website by Cream City Post</b> · Independent website concept, not the official USA Heating &amp; Cooling site. Logo mark, photos, services, locations and customer reviews from usaheatingcooling.com.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-red" href="tel:+12626622626">Call (262) 662-2626</a>
+  <a class="btn btn-line" href="https://www.usaheatingcooling.com/schedule-service">Schedule</a>
+</div>
+
+<script>
+(function(){
+  var B='https://www.usaheatingcooling.com/';
+  var E={
+    furnace:['Heating','Furnace service',['Furnace Repair','Furnace Installation & Replacement','Furnace Maintenance','Commercial Heating'],'heating','See heating services'],
+    ac:['Cooling','Air conditioner service',['AC Repair','AC Installation & Replacement','AC Maintenance','Commercial Cooling'],'cooling','See cooling services'],
+    hp:['Heat pumps','Heat pump service',['Heat Pump Repair','Heat Pump Replacement','Heat Pump Installation','Heat Pump Maintenance'],'heat-pumps','See heat pump services'],
+    ms:['Mini splits','Mini-split service',['Mini-Split Repair','Mini-Split Installation','Mini-Split Maintenance'],'mini-splits','See mini-split services'],
+    air:['Air quality & duct cleaning','Cleaner air at home or work',['Duct Cleaning','Air Filtration','Airflow Improvements'],'air-quality-duct-cleaning','See air quality services']
+  };
+  var tabs=document.querySelectorAll('.eq button');
+  function show(k){var d=E[k];
+    document.getElementById('dTag').textContent=d[0];
+    document.getElementById('dHead').textContent=d[1];
+    document.getElementById('dList').innerHTML=d[2].map(function(s){return '<li>'+s.replace('&','&amp;')+'</li>'}).join('');
+    document.getElementById('dAud').innerHTML='<span>Homes</span><span>Businesses</span><span>Same-day service for urgent issues</span>';
+    var l=document.getElementById('dLink');l.href=B+d[3];l.textContent=d[4];
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(x){x.setAttribute('aria-selected','false')});t.setAttribute('aria-selected','true');show(t.dataset.k)})});
+  show('furnace');
+  var L={
+    mke:['Milwaukee / Big Bend','Serving homeowners and businesses throughout Greater Milwaukee and the surrounding communities.','(262) 662-2626','+12626622626','W228 S6942 Enterprise Dr<br>Big Bend, WI 53103'],
+    gb:['Green Bay / Fox Cities','Serving Northeast Wisconsin from the Green Bay shop.','(920) 336-0110','+19203360110','2944 Holmgren Wy<br>Green Bay, WI 54304']
+  };
+  var lt=document.querySelectorAll('.tabs button');
+  lt.forEach(function(t){t.addEventListener('click',function(){
+    lt.forEach(function(x){x.setAttribute('aria-selected','false')});t.setAttribute('aria-selected','true');
+    var d=L[t.dataset.l];
+    document.getElementById('lName').textContent=d[0];document.getElementById('lArea').textContent=d[1];
+    var a=document.getElementById('lTel');a.textContent=d[2];a.href='tel:'+d[3];
+    document.getElementById('lAddr').innerHTML=d[4];
+    var c=document.getElementById('lCall');c.textContent='Call '+d[2];c.href='tel:'+d[3];
+  })});
+})();
+</script>
+</body>
+</html>
