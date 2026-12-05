@@ -6,6 +6,7 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Neighborhood Plumbing — Website concept by Cream City Post</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23003A73'/%3E%3Cpath d='M14 34 32 18l18 16v16H14z' fill='none' stroke='%2376CF72' stroke-width='5' stroke-linejoin='round'/%3E%3Cpath d='M32 30c-4 5-6 8-6 11a6 6 0 0 0 12 0c0-3-2-6-6-11z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="https://neighborhood-plumber.com/np/hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -35,32 +36,29 @@ h2{font-size:clamp(2rem,4.4vw,3.1rem);font-weight:900}
 header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
 .hbar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy)}
+.brand img{display:block;height:52px;width:auto}
 .brand b{font-family:var(--display);font-weight:900;font-size:1.3rem;line-height:1;letter-spacing:-.01em}
 .brand b span{display:block;font-weight:700;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--green-ink);margin-top:4px}
 nav.main{display:flex;gap:24px;font-weight:600;font-size:.98rem}
 nav.main a{text-decoration:none;color:var(--navy);padding:12px 0}
 nav.main a:hover{text-decoration:underline;text-decoration-color:var(--green);text-decoration-thickness:3px;text-underline-offset:6px}
 
-/* hero */
-.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:end;padding:76px 0 0}
-.pill{display:inline-flex;align-items:center;gap:10px;background:rgba(118,207,114,.16);color:var(--green);border:1px solid rgba(118,207,114,.45);padding:7px 14px;border-radius:999px;font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase}
+/* hero: their own bathroom photo, full-bleed */
+.hero{position:relative;color:#fff;overflow:hidden;min-height:min(88vh,780px);display:flex;flex-direction:column;justify-content:flex-end;background:#00284F url("https://neighborhood-plumber.com/np/hero.jpg") center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,40,79,.84) 0%,rgba(0,58,115,.7) 45%,rgba(0,58,115,.42) 100%),linear-gradient(0deg,rgba(0,27,54,.55),rgba(0,27,54,0) 45%)}
+.hero>*{position:relative}
+.hero-grid{padding:72px 0 44px}
+.hero-grid>div{max-width:760px}
+.pill{display:inline-flex;align-items:center;gap:10px;background:rgba(0,40,79,.6);color:var(--green);border:1px solid rgba(118,207,114,.6);padding:7px 14px;border-radius:999px;font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase}
 .pill i{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(118,207,114,.7);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(118,207,114,0)}100%{box-shadow:0 0 0 0 rgba(118,207,114,0)}}
-h1{font-size:clamp(2.7rem,6.6vw,5.4rem);font-weight:900;margin:22px 0 18px}
+h1{font-size:clamp(2.5rem,6vw,5rem);font-weight:900;margin:20px 0 16px;text-shadow:0 2px 18px rgba(0,20,40,.35)}
 h1 em{font-style:normal;color:var(--green)}
-.hero .sub{font-size:1.18rem;color:#d4e0ee;max-width:32em;margin:0 0 28px}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;padding-bottom:76px}
-/* house street motif */
-.street{align-self:end;position:relative}
-.street svg{width:100%;height:auto;display:block}
-.pipe{position:relative;height:16px;background:var(--green)}
-.pipe::before,.pipe::after{content:"";position:absolute;top:-5px;width:26px;height:26px;border-radius:5px;background:#5fb85b}
-.pipe::before{left:18%}.pipe::after{left:64%}
-
+.hero .sub{font-size:1.18rem;color:#e3ecf6;max-width:32em;margin:0 0 26px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
 /* proof */
-.proof{background:var(--navy-deep);color:#fff}
-.proof ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof{background:rgba(0,27,54,.78);color:#fff;border-top:4px solid var(--green);backdrop-filter:blur(2px)}
+.proof ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
 .proof li{padding:22px 20px 24px;border-left:1px solid rgba(255,255,255,.14)}
 .proof li:first-child{border-left:0}
 .proof b{display:block;font-family:var(--display);font-weight:900;font-size:1.7rem;color:var(--green);line-height:1.1}
@@ -103,6 +101,8 @@ h1 em{font-style:normal;color:var(--green)}
 .towns li a,.towns li span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--cream);color:var(--navy);font-weight:600;text-decoration:none;border:1px solid var(--line)}
 .towns li a:hover{border-color:var(--green-ink)}
 
+.workshot{margin:0 0 28px;grid-column:1/-1}
+.workshot img{display:block;width:100%;height:clamp(240px,36vw,460px);object-fit:cover;object-position:center 60%;border-radius:18px;border-bottom:8px solid var(--green)}
 /* reviews + contact */
 .reviews{background:var(--navy-deep);color:#fff;padding:88px 0}
 .rgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.9fr);gap:22px;align-items:stretch}
@@ -125,8 +125,6 @@ footer.site a{color:#fff}
 @media (max-width:960px){
   nav.main{display:none}
   .hero-grid,.pk,.tgrid{grid-template-columns:minmax(0,1fr)}
-  .street{max-width:520px}
-  .ctas{padding-bottom:12px}
   .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
   .proof li:nth-child(3){border-left:0}
   .proof li:nth-child(n+3){border-top:1px solid rgba(255,255,255,.14)}
@@ -135,7 +133,12 @@ footer.site a{color:#fff}
 @media (max-width:600px){
   body{padding-bottom:76px}
   .hdr-call{display:none}
-  .hero-grid{padding-top:48px}
+  .hero{min-height:calc(100svh - 72px - 72px)}
+  .hero::before{background:linear-gradient(180deg,rgba(0,40,79,.72),rgba(0,40,79,.82))}
+  .hero-grid{padding:24px 0 28px}
+  .hero .sub{font-size:1.05rem;margin-bottom:20px}
+  .hero .sub .more{display:none}
+  .ctas .btn{flex:1 1 100%}
   .opts{grid-template-columns:minmax(0,1fr)}
   .panel,.lic,.map{padding:24px 20px}
   .lic dl{grid-template-columns:minmax(0,1fr)}
@@ -147,8 +150,7 @@ footer.site a{color:#fff}
 <header>
   <div class="wrap hbar">
     <a class="brand" href="#top" aria-label="Neighborhood Plumbing, home">
-      <svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#003A73"/><path d="M14 34 32 18l18 16v16H14z" fill="none" stroke="#76CF72" stroke-width="5" stroke-linejoin="round"/><path d="M32 30c-4 5-6 8-6 11a6 6 0 0 0 12 0c0-3-2-6-6-11z" fill="#fff"/></svg>
-      <b>Neighborhood<span>Plumbing</span></b>
+      <img src="https://neighborhood-plumber.com/np/logo-wordmark.png" width="207" height="56" alt="Neighborhood Plumbing">
     </a>
     <nav class="main" aria-label="Main">
       <a href="https://neighborhood-plumber.com/services/repairs-installations">Services</a>
@@ -166,36 +168,24 @@ footer.site a{color:#fff}
     <div>
       <span class="pill"><i aria-hidden="true"></i>Open 24/7, nights, weekends &amp; holidays</span>
       <h1>Your 24/7 home plumber in <em>Milwaukee &amp; Waukesha</em></h1>
-      <p class="sub">Residential plumbing repairs and installations, from water heaters and sump pumps to drains, gas lines and bathroom remodels.</p>
+      <p class="sub">Residential plumbing repairs and installations<span class="more">, from water heaters and sump pumps to drains, gas lines and bathroom remodels</span>.</p>
       <div class="ctas">
         <a class="btn btn-green" href="tel:+14148405110">Call 414-840-5110</a>
         <a class="btn btn-line" href="#picker">See typical prices</a>
       </div>
     </div>
-    <div class="street" aria-hidden="true">
-      <svg viewBox="0 0 440 220">
-        <g fill="none" stroke="#76CF72" stroke-width="5" stroke-linejoin="round">
-          <path d="M20 220V130l55-48 55 48v90"/>
-          <path d="M150 220V110l70-62 70 62v110" stroke="#fff"/>
-          <path d="M310 220V138l50-44 50 44v82"/>
-        </g>
-        <g fill="#00284F"><rect x="60" y="160" width="30" height="60"/><rect x="200" y="150" width="40" height="70"/><rect x="345" y="165" width="30" height="55"/></g>
-        <g fill="#76CF72"><rect x="38" y="142" width="18" height="18"/><rect x="94" y="142" width="18" height="18"/><rect x="170" y="128" width="20" height="20"/><rect x="250" y="128" width="20" height="20"/><rect x="326" y="150" width="16" height="16"/><rect x="378" y="150" width="16" height="16"/></g>
-        <path d="M220 70c-9 11-14 18-14 25a14 14 0 0 0 28 0c0-7-5-14-14-25z" fill="#fff"/>
-      </svg>
-    </div>
   </div>
-  <div class="pipe" aria-hidden="true"></div>
-</section>
-
-<section class="proof" aria-label="Quick facts">
+<div class="proof" role="region" aria-label="Quick facts">
   <ul class="wrap">
     <li><b>3,000+</b><span>homes serviced</span></li>
     <li><b>20+ years</b><span>of experience</span></li>
     <li><b>24/7</b><span>including holidays</span></li>
     <li><b>MP 669292</b><span>WI Master Plumber License</span></li>
   </ul>
+</div>
 </section>
+
+
 
 <section class="picker" id="picker" aria-labelledby="pkH">
   <div class="wrap">
@@ -223,6 +213,7 @@ footer.site a{color:#fff}
 
 <section class="trust">
   <div class="wrap tgrid">
+    <figure class="workshot"><img src="https://neighborhood-plumber.com/np/about-band.jpg" width="1824" height="1566" loading="lazy" alt="Under-sink plumbing work completed in a residential kitchen"></figure>
     <div class="lic">
       <h2>Licensed, insured, warrantied</h2>
       <dl>
@@ -283,7 +274,7 @@ footer.site a{color:#fff}
 </main>
 
 <footer class="site">
-  <div class="wrap">Website by Cream City Post · Independent website concept, not the official Neighborhood Plumbing site. Name set in type with a simple house mark; services, prices, license, warranty, service area, hours and testimonials from <a href="https://neighborhood-plumber.com/">neighborhood-plumber.com</a>.</div>
+  <div class="wrap">Website by Cream City Post · Independent website concept, not the official Neighborhood Plumbing site. Logo and photos from their site; services, prices, license, warranty, service area, hours and testimonials from <a href="https://neighborhood-plumber.com/">neighborhood-plumber.com</a>.</div>
 </footer>
 
 <div class="callbar">
