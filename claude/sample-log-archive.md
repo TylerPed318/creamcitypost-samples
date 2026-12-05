@@ -212,3 +212,5 @@ Old handoff and "done" lines moved out of `sample-log.md` on Dec 2, 2026 so each
 - Dec 4 scheduled run (~5–6 PM CT): finished revisions CCP-200, 207 and 204 v2, 0 credits. Next up CCP-216 and 217 v1; earlier blocks unchanged.
 
 - Dec 4 scheduled run (~6–7 PM CT): finished CCP-216 and 217 v1, both photo-free (site/wsimg hosts blocked), 0 credits. Brief queue is empty; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
+
+- Dec 4 scheduled run (~7 PM CT): finished revisions CCP-207 v3 and CCP-214 v2, 0 credits; 214's photos and logo are hotlinked from their site. No briefs queued; CCP-186/189/190/192/193 and 198 still blocked as before.
