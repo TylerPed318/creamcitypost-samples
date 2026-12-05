@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Upgrades Electric — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2334685C'/%3E%3Cpath d='M36 6 14 36h14l-4 22 24-32H34z' fill='%23FF6102'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#D51F0C; --red-dark:#B01A0A; --orange:#FF6102; --green:#34685C; --green-deep:#1F433B; --green-ink:#142B26;
+  --cream:#FBF7F1; --white:#fff; --ink:#1B1F1E; --muted:#4D5A57; --line:#E4DED4; --steel:#C9CFCC;
+  --cond:'Saira Condensed',Impact,sans-serif; --sans:'Manrope',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:99}
+
+header{position:sticky;top:0;z-index:40;background:var(--green-ink);color:#fff}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+.logo{display:flex;align-items:center;min-height:44px;text-decoration:none;gap:10px}
+.logo img{height:52px;width:auto}
+.logo .fb{display:none;font-family:var(--cond);font-weight:800;font-size:1.5rem;letter-spacing:.02em}
+.logo.noimg img{display:none}.logo.noimg .fb{display:block}
+nav.main{display:flex;gap:24px;font-weight:600;font-size:.95rem}
+nav.main a{text-decoration:none;padding:12px 0;opacity:.9}
+nav.main a:hover{opacity:1;color:var(--orange)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:6px;font-weight:800;text-decoration:none;border:2px solid transparent;font-family:var(--sans);font-size:1rem;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-dark)}
+.btn-line{border-color:currentColor;color:inherit}
+.btn-cream{background:var(--cream);color:var(--green-ink)}
+.hcall{white-space:nowrap}
+
+/* hero */
+.hero{background:var(--green-deep);color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(255,255,255,.035) 46px 48px)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:center;padding-top:60px;padding-bottom:70px}
+.kicker{font-family:var(--cond);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);font-size:1rem}
+.hero h1{font-family:var(--cond);font-weight:800;font-size:clamp(2.8rem,6.4vw,5.4rem);line-height:.92;margin:.2em 0 .3em;text-transform:uppercase;letter-spacing:.005em}
+.hero h1 .bolt{color:var(--orange)}
+.hero p.sub{font-size:1.12rem;color:#D8E6E1;max-width:33em;margin:0 0 26px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn-line{color:#fff}
+.shot{position:relative;justify-self:end;width:100%;max-width:500px}
+.shot figure{margin:0;aspect-ratio:4/5;border-radius:10px;overflow:hidden;border:3px solid var(--orange);transform:rotate(1.5deg);box-shadow:-16px 16px 0 var(--red)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+.tagcard{position:absolute;left:-28px;bottom:28px;background:var(--cream);color:var(--green-ink);border-radius:8px;padding:12px 16px;box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:250px;border-left:6px solid var(--orange)}
+.tagcard b{display:block;font-family:var(--cond);font-size:1.25rem;text-transform:uppercase;line-height:1.1}
+.tagcard span{font-size:.88rem;color:var(--muted)}
+.wire{position:absolute;left:0;right:0;bottom:0;height:8px;background:repeating-linear-gradient(90deg,var(--red) 0 40px,var(--orange) 40px 80px,var(--green) 80px 120px)}
+
+/* proof */
+.proof ul{list-style:none;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:22px 18px;border-right:1px dashed var(--steel)}
+.proof li:last-child{border-right:0}
+.proof b{display:block;font-family:var(--cond);font-size:1.45rem;text-transform:uppercase;line-height:1.05;color:var(--green-ink)}
+.proof span{font-size:.9rem;color:var(--muted)}
+
+section{padding:84px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.sh h2{font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:clamp(2rem,4vw,3.1rem);line-height:.98;margin:.15em 0 0;color:var(--green-ink);max-width:14em}
+.sh p{margin:0;max-width:28em;color:var(--muted)}
+
+/* breaker panel */
+.panelwrap{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:28px;align-items:stretch}
+.box{background:linear-gradient(#5B625F,#454B48);border-radius:14px;padding:22px 20px 26px;box-shadow:inset 0 0 0 4px #6E7672,0 18px 40px rgba(0,0,0,.18);color:#fff}
+.box .lab{font-family:var(--cond);letter-spacing:.14em;text-transform:uppercase;font-size:.9rem;color:#DDE3E0;display:flex;justify-content:space-between;margin-bottom:14px}
+.box .lab span{color:var(--orange)}
+.rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px}
+.brk{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:12px;min-height:54px;padding:8px 10px;background:#2E3331;border-radius:6px;cursor:pointer;border:2px solid transparent;transition:border-color .15s}
+.brk:hover{border-color:#8C9591}
+.brk:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.sw{flex:none;width:34px;height:38px;border-radius:4px;background:#1B1E1D;position:relative;box-shadow:inset 0 0 0 2px #555}
+.sw:after{content:"";position:absolute;left:6px;right:6px;top:5px;height:14px;border-radius:3px;background:#C9CFCC;transition:transform .2s,background .2s}
+.brk[aria-pressed="true"]{border-color:var(--orange)}
+.brk[aria-pressed="true"] .sw:after{transform:translateY(14px);background:var(--orange)}
+.brk .t{font-weight:700;font-size:.92rem;line-height:1.2}
+.brk .n{font-family:var(--cond);font-size:.8rem;color:#AEB6B2;display:block;letter-spacing:.06em}
+.readout{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.readout .ph{aspect-ratio:16/9;background:var(--green-deep);overflow:hidden}
+.readout .ph img{width:100%;height:100%;object-fit:cover}
+.readout .body{padding:24px 26px;display:flex;flex-direction:column}
+.readout .tag{font-family:var(--cond);letter-spacing:.12em;text-transform:uppercase;color:var(--red);font-weight:700}
+.readout h3{font-family:var(--cond);font-size:clamp(1.6rem,2.6vw,2.1rem);text-transform:uppercase;line-height:1;margin:.15em 0 .35em;color:var(--green-ink)}
+.readout p{margin:0 0 16px;color:var(--muted)}
+.readout .ctas{margin-top:auto}
+.readout .btn-line{color:var(--green-ink)}
+
+/* meet dave + photos */
+.dave{background:var(--green-ink);color:#fff}
+.dave .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.dave h2{font-family:var(--cond);text-transform:uppercase;font-size:clamp(2rem,4vw,3.1rem);line-height:.98;margin:.15em 0 .4em}
+.dave p{color:#D3E1DC;font-size:1.06rem}
+.dave .kicker{color:var(--orange)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.trio figure{margin:0}
+.trio .im{aspect-ratio:3/4;border-radius:8px;overflow:hidden;background:var(--green-deep)}
+.trio img{width:100%;height:100%;object-fit:cover}
+.trio figcaption{font-size:.82rem;color:#B9CBC5;margin-top:8px;line-height:1.35}
+.trio figure:nth-child(2){transform:translateY(26px)}
+
+/* reviews + contact */
+.rc .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px;align-items:start}
+.quotes{display:grid;gap:14px}
+.q{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px 24px;position:relative}
+.q:before{content:"\201C";position:absolute;right:18px;top:-6px;font-family:Georgia,serif;font-size:4.5rem;color:var(--orange);opacity:.35;line-height:1}
+.q blockquote{margin:0 0 10px;font-size:1.1rem;font-weight:600;color:var(--green-ink)}
+.q cite{font-style:normal;font-size:.88rem;color:var(--muted)}
+.card{background:var(--red);color:#fff;border-radius:14px;padding:28px}
+.card h3{font-family:var(--cond);text-transform:uppercase;font-size:1.9rem;line-height:1;margin:0 0 6px}
+.status{display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.2);border-radius:999px;padding:6px 12px;font-weight:700;font-size:.88rem;margin:6px 0 18px}
+.status i{width:10px;height:10px;border-radius:50%;background:#FFD2B8}
+.status.open i{background:#7CF0A6;box-shadow:0 0 0 4px rgba(124,240,166,.25)}
+.card dl{margin:0 0 20px;display:grid;gap:12px}
+.card dt{font-family:var(--cond);letter-spacing:.12em;text-transform:uppercase;font-size:.85rem;opacity:.9}
+.card dd{margin:0;font-weight:700}
+.card .btn{width:100%;margin-top:8px}
+.card .btn-line{color:#fff}
+.towns{font-size:.92rem;line-height:1.5;font-weight:600}
+
+.closer{background:var(--orange);color:var(--green-ink);padding:60px 0}
+.closer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.closer h2{font-family:var(--cond);text-transform:uppercase;font-size:clamp(1.8rem,3.6vw,2.7rem);line-height:1;margin:0;max-width:18em}
+.closer .btn{background:var(--green-ink);color:#fff}
+footer{background:var(--green-ink);color:#B9CBC5;font-size:.88rem;padding:26px 0 96px}
+footer b{color:#fff}
+footer p{margin:0;max-width:62em}
+
+.mbar{display:none}
+@media (max-width:900px){
+  nav.main{display:none}
+  .hero .wrap,.panelwrap,.dave .wrap,.rc .wrap{grid-template-columns:minmax(0,1fr)}
+  .shot{justify-self:center;max-width:420px}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof li:nth-child(2){border-right:0}
+}
+@media (max-width:600px){
+  .wrap{padding:0 18px}
+  section{padding:58px 0}
+  .hcall{display:none}
+  .logo img{height:42px}
+  .hero .wrap{padding-top:36px}
+  .tagcard{left:8px;bottom:14px}
+  .shot figure{box-shadow:-10px 10px 0 var(--red)}
+  .rows{grid-template-columns:minmax(0,1fr)}
+  .proof ul{padding:0 18px}
+  .trio figure:nth-child(2){transform:none}
+  .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--green-ink);box-shadow:0 -4px 18px rgba(0,0,0,.25)}
+  .mbar a{min-height:48px;padding:0 10px;font-size:.95rem}
+  .mbar .btn-line{color:#fff}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="#top" aria-label="Upgrades Electric, home">
+      <img src="https://upgradeselectric.com/wp-content/uploads/2023/08/UpgradesElectricLogoWhite.png" alt="Upgrades Electric" height="52" onerror="this.parentNode.classList.add('noimg')">
+      <span class="fb">UPGRADES ELECTRIC</span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#panel">Services</a>
+      <a href="#dave">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-red hcall" href="tel:+12622690103">Call 262-269-0103</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Palmyra, Wisconsin · Master Electrician</div>
+      <h1>Your master electrician in Palmyra<span class="bolt">.</span> No trip charge within 30 miles<span class="bolt">.</span></h1>
+      <p class="sub">Panel upgrades, electrical repairs, EV chargers and generator hookups from a husband and wife owned shop. Free estimates.</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="tel:+12622690103">Call 262-269-0103</a>
+        <a class="btn btn-line" href="mailto:UpgradesElectric@gmail.com?subject=Free%20estimate%20request">Request a free estimate</a>
+      </div>
+    </div>
+    <div class="shot">
+      <figure><img src="https://i0.wp.com/upgradeselectric.com/wp-content/uploads/2023/10/IMG_7086.jpeg?w=1600&amp;quality=75" alt="Dave of Upgrades Electric working inside an open electrical panel" width="1600" height="1200" fetchpriority="high"></figure>
+      <div class="tagcard"><b>David Hofer</b><span>Wisconsin licensed Master Electrician</span></div>
+    </div>
+  </div>
+  <div class="wire" aria-hidden="true"></div>
+</section>
+
+<div class="proof">
+  <ul class="wrap">
+    <li><b>Free estimates</b><span>On every job</span></li>
+    <li><b>No trip charge</b><span>Within 30 miles of Palmyra</span></li>
+    <li><b>Master Electrician</b><span>Wisconsin licensed</span></li>
+    <li><b>Husband &amp; wife</b><span>Owned and operated</span></li>
+  </ul>
+</div>
+
+<section id="panel">
+  <div class="wrap">
+    <div class="sh">
+      <div>
+        <div class="kicker">Flip a breaker</div>
+        <h2>What does your house need?</h2>
+      </div>
+      <p>Every switch below is a real Upgrades Electric service. Flip one to see what Dave does.</p>
+    </div>
+    <div class="panelwrap">
+      <div class="box">
+        <div class="lab">Upgrades Electric <span>Main 200A</span></div>
+        <div class="rows" role="group" aria-label="Services">
+          <button class="brk" type="button" data-k="0" aria-pressed="true"><span class="sw"></span><span class="t"><span class="n">01</span>Panel upgrades</span></button>
+          <button class="brk" type="button" data-k="1" aria-pressed="false"><span class="sw"></span><span class="t"><span class="n">02</span>Electrical repairs</span></button>
+          <button class="brk" type="button" data-k="2" aria-pressed="false"><span class="sw"></span><span class="t"><span class="n">03</span>EV charger installation</span></button>
+          <button class="brk" type="button" data-k="3" aria-pressed="false"><span class="sw"></span><span class="t"><span class="n">04</span>Generator hookup</span></button>
+          <button class="brk" type="button" data-k="4" aria-pressed="false"><span class="sw"></span><span class="t"><span class="n">05</span>Whole home surge protectors</span></button>
+          <button class="brk" type="button" data-k="5" aria-pressed="false"><span class="sw"></span><span class="t"><span class="n">06</span>Bathroom &amp; ceiling fans</span></button>
+          <button class="brk" type="button" data-k="6" aria-pressed="false"><span class="sw"></span><span class="t"><span class="n">07</span>Flexible gas pipe bonding</span></button>
+          <button class="brk" type="button" data-k="7" aria-pressed="false"><span class="sw"></span><span class="t"><span class="n">08</span>Tamper resistant outlets</span></button>
+        </div>
+      </div>
+      <div class="readout" aria-live="polite">
+        <div class="ph"><img id="rImg" src="https://i0.wp.com/upgradeselectric.com/wp-content/uploads/2023/10/IMG_7075.jpeg?w=1100&amp;quality=75" alt="Dave holding an electrical panel cover" width="1100" height="824" loading="lazy" style="object-position:50% 35%"></div>
+        <div class="body">
+          <div class="tag" id="rTag">Circuit 01</div>
+          <h3 id="rHead">Panel upgrades</h3>
+          <p id="rBody">New panels, sub-panels, bigger panels and 100-200-400 amp panel upgrades. Free inspection and estimates.</p>
+          <div class="ctas">
+            <a class="btn btn-red" href="tel:+12622690103">Call 262-269-0103</a>
+            <a class="btn btn-line" href="mailto:UpgradesElectric@gmail.com">Email Dave</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dave" id="dave">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Meet Dave</div>
+      <h2>Proudly owned and operated by a husband and wife duo.</h2>
+      <p>David Hofer is a Wisconsin licensed Master Electrician with 9 years of experience. Upgrades Electric is located in Palmyra and serves the southern Kettle Moraine area, with free estimates and no trip charges within a 30 mile radius of the shop.</p>
+    </div>
+    <div class="trio">
+      <figure><div class="im"><img src="https://i0.wp.com/upgradeselectric.com/wp-content/uploads/2023/11/72107085650__79B15DA5-A2A4-4607-8D71-EB472FD932F1-2.jpg?w=900&amp;quality=75" alt="Dave wiring a ceiling during a stud-wall remodel" width="900" height="587" loading="lazy" style="object-position:38% 50%"></div><figcaption>Remodel wiring, studs open</figcaption></figure>
+      <figure><div class="im"><img src="https://i0.wp.com/upgradeselectric.com/wp-content/uploads/2023/10/Exhaust-Fan-Installation-edited.jpg?w=900&amp;quality=75" alt="Dave installing an exterior vent cover on blue siding" width="900" height="675" loading="lazy" style="object-position:35% 50%"></div><figcaption>Exhaust fan install, outside wall</figcaption></figure>
+      <figure><div class="im"><img src="https://i0.wp.com/upgradeselectric.com/wp-content/uploads/2023/10/IMG_0442-2-edited.jpeg?w=900&amp;quality=75" alt="Dave kneeling on a lawn with his tools" width="900" height="900" loading="lazy"></div><figcaption>Dave, on the job</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="rc" id="reviews">
+  <div class="wrap">
+    <div>
+      <div class="sh" style="margin-bottom:22px"><div><div class="kicker">From their customers</div><h2>Neighbors call Dave back.</h2></div></div>
+      <div class="quotes">
+        <figure class="q"><blockquote>&ldquo;Great service! Updated my 1960s fuse panel to a modern day circuit breaker one.&rdquo;</blockquote><cite>Dmitriy Boldyrev, Whitewater, Wisconsin</cite></figure>
+        <figure class="q"><blockquote>&ldquo;Highly recommended; knowledgeable, friendly, reliable, competent.&rdquo;</blockquote><cite>Randy Reddemann, Eagle, Wisconsin</cite></figure>
+        <figure class="q"><blockquote>&ldquo;Knowledgeable, friendly and down to earth Electrician!&rdquo;</blockquote><cite>Becca Gulliver, Waukesha, Wisconsin</cite></figure>
+      </div>
+    </div>
+    <aside class="card" id="contact">
+      <h3>Upgrades Electric</h3>
+      <div class="status" id="status"><i></i><span>Office hours: Mon–Fri 9:00 am – 5:00 pm</span></div>
+      <dl>
+        <div><dt>Phone</dt><dd><a href="tel:+12622690103">262-269-0103</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:UpgradesElectric@gmail.com">UpgradesElectric@gmail.com</a></dd></div>
+        <div><dt>Hours</dt><dd>Monday–Friday 9:00 am – 5:00 pm<br>Saturday &amp; Sunday closed</dd></div>
+        <div><dt>Towns they name</dt><dd class="towns">Palmyra · Blue Spring Lake · Whitewater · Hebron · Eagle · Sullivan · North Prairie · East Troy · Lauderdale Lakes · Rome · Fort Atkinson · Jefferson · Elkhorn · Mukwonago</dd></div>
+      </dl>
+      <a class="btn btn-cream" href="tel:+12622690103">Call 262-269-0103</a>
+      <a class="btn btn-line" href="mailto:UpgradesElectric@gmail.com?subject=Free%20estimate%20request">Request a free estimate</a>
+    </aside>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site, Dave. Free estimates up front, where they belong.</h2>
+    <a class="btn" href="tel:+12622690103">Call 262-269-0103</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Website by Cream City Post</b> · Independent website concept, not the official Upgrades Electric site. Logo, photos, services, hours, towns and testimonials from upgradeselectric.com.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-red" href="tel:+12622690103">Call 262-269-0103</a>
+  <a class="btn btn-line" href="mailto:UpgradesElectric@gmail.com?subject=Free%20estimate%20request">Free estimate</a>
+</div>
+
+<script>
+(function(){
+  var W='https://i0.wp.com/upgradeselectric.com/wp-content/uploads/';
+  var D=[
+    ['Panel upgrades','New panels, sub-panels, bigger panels and 100-200-400 amp panel upgrades. Free inspection and estimates.','2023/10/IMG_7075.jpeg','Dave holding an electrical panel cover','50% 35%'],
+    ['Electrical repairs','Outlets, switches, dimming switches, whole home surge protectors, adding outlets, addition work, ceiling fans, bath fans, lighting, fixture replacement and troubleshooting.','2023/10/IMG_7086.jpeg','Dave working inside an open electrical panel','60% 40%'],
+    ['EV charger installation','Dave wires and installs all types and amperages of car chargers, plus the associated wiring the manufacturer requires. Free inspection and estimates.',null],
+    ['Generator hookup','Hookups for portable generators to critical outlets and furnaces, and whole home generator installs as well. Free estimates for generator solutions.',null],
+    ['Whole home surge protectors','Installed in your existing main electrical panel to suppress surges and protect expensive electronics and appliances.','2023/10/IMG_7086.jpeg','Dave working inside an open electrical panel','60% 40%'],
+    ['Bathroom & ceiling fans','Replacement, repair and new installs. Electric heaters, towel heaters and bidet outlets too.','2023/10/Exhaust-Fan-Installation-edited.jpg','Dave installing an exterior vent cover on blue siding','35% 50%'],
+    ['Flexible gas pipe bonding','Yellow flexible gas pipe in the basement? Bonding it to the panel’s grounding system increases the safety of the home and brings it to code.',null],
+    ['Tamper resistant outlets','Homes built before 2008 don’t have tamper resistant outlets. Dave handles convenient outlet replacement.',null]
+  ];
+  var btns=document.querySelectorAll('.brk'),img=document.getElementById('rImg'),last=D[0];
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    btns.forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');
+    var i=+b.dataset.k,d=D[i];
+    document.getElementById('rTag').textContent='Circuit 0'+(i+1);
+    document.getElementById('rHead').textContent=d[0];
+    document.getElementById('rBody').textContent=d[1];
+    if(d[2]){img.src=W+d[2]+'?w=1100&quality=75';img.alt=d[3];img.style.objectPosition=d[4]}
+  })});
+  // office open now (America/Chicago), Mon-Fri 9-5
+  try{
+    var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',hour12:false}).formatToParts(new Date());
+    var wd=p.find(function(x){return x.type==='weekday'}).value,h=+p.find(function(x){return x.type==='hour'}).value%24;
+    var open=['Mon','Tue','Wed','Thu','Fri'].indexOf(wd)>-1&&h>=9&&h<17,s=document.getElementById('status');
+    s.classList.toggle('open',open);
+    s.querySelector('span').textContent=open?'Office open now · until 5:00 pm':'Office closed now · Mon–Fri 9:00 am – 5:00 pm';
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
