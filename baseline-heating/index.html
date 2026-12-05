@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Baseline Heating &amp; Air Conditioning — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232D3194'/%3E%3Cpath d='M8 40h14l6-16 8 26 6-10h14' fill='none' stroke='%23fff' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='28' cy='24' r='4' fill='%23F01725'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#2D3194; --navy-deep:#1B1E5E; --ink:#12143A; --red:#F01725; --red-dark:#C50F1B;
+  --paper:#F5F6FB; --white:#fff; --line:#D9DBEC; --muted:#4A4E7A;
+  --display:'Archivo',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--display);color:var(--ink);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:0}.skip:focus{left:12px;top:12px;background:#fff;padding:10px 14px;z-index:99}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:var(--navy-deep);color:#fff;box-shadow:0 2px 0 var(--red)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.logo{display:flex;align-items:center;min-height:44px;text-decoration:none}
+.logo img{height:34px;width:auto}
+.logo .fallback{display:none;font-weight:900;letter-spacing:.02em;font-size:1.15rem}
+.logo.noimg img{display:none}.logo.noimg .fallback{display:block}
+nav.main{display:flex;gap:22px;font-weight:600;font-size:.95rem}
+nav.main a{text-decoration:none;opacity:.88;padding:12px 0}
+nav.main a:hover{opacity:1;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s;font-size:1rem;cursor:pointer;font-family:inherit}
+.btn:hover{transform:translateY(-1px)}
+.btn-red{background:var(--red-dark);color:#fff}.btn-red:hover{background:#A80D17}
+.btn-ghost{border-color:currentColor;background:transparent;color:inherit}
+.btn-white{background:#fff;color:var(--navy-deep)}
+.hcall{white-space:nowrap}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:72px;padding-bottom:0}
+.eyebrow{font-family:var(--mono);font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:#C9CBF2}
+.hero h1{font-size:clamp(2.3rem,5.6vw,4.6rem);line-height:.98;margin:.35em 0 .3em;font-weight:900;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:#fff;background:linear-gradient(transparent 62%,var(--red) 62%,var(--red) 88%,transparent 88%)}
+.hero p.sub{font-size:1.15rem;max-width:34em;color:#E4E5FA;margin:0 0 28px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .ctas{padding-bottom:40px}
+/* readout card */
+.readout{background:var(--navy-deep);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:26px;box-shadow:12px 12px 0 var(--red);margin-bottom:56px}
+.readout .row{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px dashed rgba(255,255,255,.18);padding:12px 0;font-family:var(--mono);font-size:.92rem;gap:12px}
+.readout .row:last-child{border-bottom:0}
+.readout .row b{font-family:var(--display);font-size:1.05rem;text-align:right}
+.readout h2{margin:0 0 6px;font-size:1.05rem;font-family:var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#C9CBF2}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#3CE07A;margin-right:8px;box-shadow:0 0 0 4px rgba(60,224,122,.18)}
+/* baseline motif */
+.trace{display:block;width:100%;height:120px}
+.trace path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.trace .base{stroke:rgba(255,255,255,.25);stroke-width:2;stroke-dasharray:6 8}
+.trace .line{stroke:#fff;stroke-width:4;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 1.4s ease-out .1s forwards}
+.trace .hot{fill:var(--red)}
+@keyframes draw{to{stroke-dashoffset:0}}
+
+/* proof strip */
+.proof{background:#fff;border-bottom:1px solid var(--line)}
+.proof ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:22px 18px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:2px}
+.proof li:last-child{border-right:0}
+.proof .k{font-family:var(--mono);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.proof .v{font-weight:800;font-size:1.08rem}
+
+section{padding:84px 0}
+.sec-h{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:34px;flex-wrap:wrap}
+.sec-h h2{font-size:clamp(1.8rem,3.6vw,2.8rem);line-height:1.05;margin:0;font-weight:900;letter-spacing:-.015em;max-width:16em}
+.sec-h p{margin:0;max-width:30em;color:var(--muted)}
+
+/* diagnosis picker */
+.picker{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px}
+.symptoms{display:flex;flex-direction:column;gap:10px}
+.symptoms button{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:14px;min-height:60px;padding:14px 18px;background:#fff;border:2px solid var(--line);border-radius:14px;cursor:pointer;font-weight:700;font-size:1.02rem;transition:border-color .15s,transform .15s}
+.symptoms button:hover{border-color:var(--navy)}
+.symptoms button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.symptoms button[aria-pressed="true"]{border-color:var(--navy);background:var(--navy);color:#fff;transform:translateX(6px)}
+.symptoms .ico{width:34px;height:34px;flex:none;border-radius:10px;display:grid;place-items:center;background:var(--paper);color:var(--navy);font-family:var(--mono);font-weight:600}
+.symptoms button[aria-pressed="true"] .ico{background:var(--red);color:#fff}
+.answer{background:var(--ink);color:#fff;border-radius:20px;padding:34px;position:relative;overflow:hidden;min-height:340px;display:flex;flex-direction:column}
+.answer .tag{font-family:var(--mono);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#FF8E95}
+.answer h3{font-size:clamp(1.5rem,2.8vw,2.1rem);margin:.3em 0 .4em;line-height:1.1}
+.answer p{color:#D6D8F2;margin:0 0 14px}
+.answer ul{margin:0 0 22px;padding-left:1.1em;color:#D6D8F2}
+.answer .ctas{margin-top:auto}
+.answer svg.bg{position:absolute;right:-20px;bottom:-10px;width:260px;opacity:.12;pointer-events:none}
+
+/* jacob band */
+.owner{background:var(--navy-deep);color:#fff}
+.owner .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:center}
+.mono-card{aspect-ratio:1/1;max-width:340px;border-radius:24px;background:var(--navy);display:grid;place-items:center;position:relative;box-shadow:14px 14px 0 var(--red)}
+.mono-card span{font-size:clamp(5rem,12vw,8rem);font-weight:900;letter-spacing:-.04em}
+.mono-card small{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-family:var(--mono);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:#C9CBF2}
+.owner h2{font-size:clamp(1.8rem,3.6vw,2.7rem);line-height:1.05;margin:0 0 16px;font-weight:900}
+.owner p{color:#DADCF6;font-size:1.08rem;max-width:36em}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}
+.tiles div{border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:16px}
+.tiles b{display:block;font-size:1rem}
+.tiles span{font-size:.9rem;color:#C9CBF2}
+
+/* town checker + contact */
+.duo{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px;align-items:start}
+.checker{background:#fff;border:2px solid var(--line);border-radius:20px;padding:30px}
+.checker label{font-weight:800;display:block;margin-bottom:10px;font-size:1.1rem}
+.field{display:flex;gap:10px;flex-wrap:wrap}
+.field input{flex:1 1 220px;min-height:52px;border:2px solid var(--line);border-radius:12px;padding:0 16px;font:inherit;font-size:1.05rem;color:var(--ink)}
+.field input:focus{border-color:var(--navy);outline:none;box-shadow:0 0 0 4px rgba(45,49,148,.18)}
+.result{margin-top:16px;min-height:56px;padding:14px 16px;border-radius:12px;background:var(--paper);font-weight:700}
+.result.yes{background:#E8F7EE;color:#0B5A2B}
+.result.no{background:#FFF1F2;color:#8A0E16}
+.towns{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px;max-height:170px;overflow:auto;padding-right:4px}
+.towns button{all:unset;cursor:pointer;font-size:.86rem;padding:6px 10px;border-radius:999px;background:var(--paper);border:1px solid var(--line);min-height:30px;box-sizing:border-box}
+.towns button:hover,.towns button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.towns button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.counties{font-family:var(--mono);font-size:.8rem;color:var(--muted);margin-top:12px;letter-spacing:.04em}
+.contact{background:var(--red-dark);color:#fff;border-radius:20px;padding:30px}
+.contact h3{margin:0 0 14px;font-size:1.6rem;line-height:1.1}
+.contact dl{margin:0 0 22px;display:grid;gap:12px}
+.contact dt{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.contact dd{margin:0;font-weight:700}
+.contact a{text-decoration-thickness:1px;text-underline-offset:3px}
+.contact .btn-white{color:var(--red-dark);width:100%}
+.fin{margin-top:16px;font-size:.95rem;opacity:.95}
+
+/* closer */
+.closer{background:var(--navy);color:#fff;text-align:left;padding:72px 0}
+.closer .wrap{display:flex;justify-content:space-between;gap:28px;align-items:center;flex-wrap:wrap}
+.closer h2{margin:0;font-size:clamp(1.7rem,3.4vw,2.5rem);font-weight:900;max-width:18em;line-height:1.08}
+footer{background:var(--ink);color:#B9BBDD;font-size:.88rem;padding:28px 0 96px}
+footer p{margin:0;max-width:60em}
+footer b{color:#fff}
+
+.mbar{display:none}
+@media (max-width:900px){
+  nav.main{display:none}
+  .hero .wrap,.picker,.owner .wrap,.duo{grid-template-columns:minmax(0,1fr)}
+  .hero .wrap{padding-top:48px}
+  .readout{margin-bottom:48px}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof li:nth-child(2){border-right:0}
+  .proof li:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .mono-card{max-width:220px}
+}
+@media (max-width:600px){
+  .wrap{padding:0 18px}
+  section{padding:60px 0}
+  .hcall{display:none}
+  .logo img{height:26px}
+  .tiles{grid-template-columns:minmax(0,1fr)}
+  .answer{padding:26px}
+  .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--navy-deep);box-shadow:0 -4px 18px rgba(0,0,0,.25)}
+  .mbar a{min-height:48px;padding:0 10px;font-size:.95rem}
+  .mbar .btn-ghost{color:#fff}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.trace .line{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="#top" aria-label="Baseline Heating &amp; Air Conditioning, home">
+      <img src="https://baselineheating.com/wp-content/uploads/2022/12/Baseline_logo_FINAL-07-1.webp" alt="Baseline Heating &amp; Air Conditioning" width="200" height="34" onerror="this.parentNode.classList.add('noimg')">
+      <span class="fallback">BASELINE <span style="color:#FF8E95">HEATING &amp; AIR</span></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#help">Services</a>
+      <a href="#jacob">About</a>
+      <a href="#area">Service area</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-red hcall" href="tel:+12629932101">Call (262) 993-2101</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Residential HVAC · Menomonee Falls, WI</div>
+      <h1>Heat and cool, back to <em>baseline.</em></h1>
+      <p class="sub">Furnace and air conditioner repair, replacement and maintenance plans for homes across Waukesha, Washington and Milwaukee counties. We are available 24/7.</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="tel:+12629932101">Call (262) 993-2101</a>
+        <a class="btn btn-ghost" href="#help">What's going on at home?</a>
+      </div>
+    </div>
+    <aside class="readout" aria-label="At a glance">
+      <h2>System check</h2>
+      <svg class="trace" viewBox="0 0 400 120" aria-hidden="true">
+        <path class="base" d="M0 80H400"/>
+        <path class="line" d="M0 80H90l18-50 22 78 20-28h80l16-36 18 52 14-16H400"/>
+        <circle class="hot" cx="108" cy="30" r="6"/>
+      </svg>
+      <div class="row"><span>Phone</span><b><span class="dot"></span>Available 24/7</b></div>
+      <div class="row"><span>Shop</span><b>Menomonee Falls</b></div>
+      <div class="row"><span>Serving</span><b>53 towns, 3 counties</b></div>
+      <div class="row"><span>Established</span><b>July 2021</b></div>
+    </aside>
+  </div>
+</section>
+
+<div class="proof">
+  <ul class="wrap">
+    <li><span class="k">Owner-operated</span><span class="v">Jacob Huron</span></li>
+    <li><span class="k">Availability</span><span class="v">24/7 by phone</span></li>
+    <li><span class="k">Service area</span><span class="v">Waukesha · Washington · Milwaukee</span></li>
+    <li><span class="k">Paying for it</span><span class="v">Financing offered</span></li>
+  </ul>
+</div>
+
+<section id="help">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2>Tell us what's off. We'll tell you what we do about it.</h2>
+      <p>Pick the closest match. Every path ends with a call to Jacob's line, not a form.</p>
+    </div>
+    <div class="picker">
+      <div class="symptoms" role="group" aria-label="What's going on">
+        <button type="button" data-k="heat" aria-pressed="true"><span class="ico">01</span>The furnace isn't keeping up</button>
+        <button type="button" data-k="cool" aria-pressed="false"><span class="ico">02</span>The AC isn't cooling</button>
+        <button type="button" data-k="old" aria-pressed="false"><span class="ico">03</span>My equipment is getting old</button>
+        <button type="button" data-k="tune" aria-pressed="false"><span class="ico">04</span>I want to stay ahead of breakdowns</button>
+        <button type="button" data-k="air" aria-pressed="false"><span class="ico">05</span>The air feels too dry, damp or stuffy</button>
+      </div>
+      <div class="answer" aria-live="polite">
+        <svg class="bg" viewBox="0 0 200 200" aria-hidden="true"><path d="M10 120h40l14-60 20 100 18-40h88" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div class="tag" id="aTag">Furnace repair</div>
+        <h3 id="aHead">Get the heat back on.</h3>
+        <p id="aBody">Baseline repairs furnaces for homes across Waukesha, Washington and Milwaukee counties.</p>
+        <ul id="aList"><li>Furnace repair</li><li>Furnace replacement when repair doesn't make sense</li><li>Call anytime: we are available 24/7</li></ul>
+        <div class="ctas">
+          <a class="btn btn-red" href="tel:+12629932101">Call (262) 993-2101</a>
+          <a class="btn btn-ghost" href="mailto:jacobh@baselineheating.com">Email Jacob</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="owner" id="jacob">
+  <div class="wrap">
+    <div class="mono-card" aria-hidden="true"><span>JH</span><small>Owner &amp; operator</small></div>
+    <div>
+      <div class="eyebrow">Meet the owner</div>
+      <h2>Call Baseline and you're calling Jacob.</h2>
+      <p>Owner and operator Jacob Huron established Baseline Heating &amp; Air Conditioning in July 2021. He comes from a family that has served Waukesha, Washington and Milwaukee counties in the trades for years; his brothers own and operate a plumbing and electrical company.</p>
+      <div class="tiles">
+        <div><b>Repair</b><span>Furnaces &amp; central air</span></div>
+        <div><b>Replace</b><span>Outdated HVAC equipment</span></div>
+        <div><b>Maintain</b><span>HVAC maintenance plans</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2>Is your town on Jacob's route?</h2>
+      <p>Baseline lists 53 communities across three counties in Southeastern Wisconsin.</p>
+    </div>
+    <div class="duo">
+      <div class="checker">
+        <label for="town">Type your town</label>
+        <div class="field">
+          <input id="town" type="text" autocomplete="off" placeholder="e.g. Sussex" aria-describedby="res">
+        </div>
+        <div class="result" id="res" role="status">Start typing, or tap a town below.</div>
+        <div class="towns" id="towns" aria-label="Towns Baseline serves"></div>
+        <div class="counties">Counties: Waukesha · Washington · Milwaukee</div>
+      </div>
+      <aside class="contact" id="contact">
+        <h3>Baseline Heating &amp; Air Conditioning</h3>
+        <dl>
+          <div><dt>Phone (available 24/7)</dt><dd><a href="tel:+12629932101">(262) 993-2101</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:jacobh@baselineheating.com">jacobh@baselineheating.com</a></dd></div>
+          <div><dt>Shop</dt><dd>N87W14873 Fond Du Lac Ave<br>Menomonee Falls, WI 53051</dd></div>
+        </dl>
+        <a class="btn btn-white" href="tel:+12629932101">Call Baseline now</a>
+        <p class="fin">Need financing? Baseline offers financing through reliable financial companies. Ask when you call.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site, Baseline. Built around Jacob's phone line.</h2>
+    <a class="btn btn-white" href="tel:+12629932101">Call (262) 993-2101</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Website by Cream City Post</b> · Independent website concept, not the official Baseline Heating &amp; Air Conditioning site. Logo from baselineheating.com; services, towns, contact details and owner story from baselineheating.com. No job photos are used because the current site has none of its own.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-red" href="tel:+12629932101">Call (262) 993-2101</a>
+  <a class="btn btn-ghost" href="#area">My town?</a>
+</div>
+
+<script>
+(function(){
+  var data={
+    heat:{tag:'Furnace repair',h:'Get the heat back on.',b:'Baseline repairs furnaces for homes across Waukesha, Washington and Milwaukee counties.',l:['Furnace repair','Furnace replacement when repair doesn’t make sense','Call anytime: we are available 24/7']},
+    cool:{tag:'Air conditioner repair',h:'Bring the cool air back.',b:'Central air not keeping the house comfortable? Baseline handles air conditioner repair.',l:['Air conditioner repair','Central air systems','Ductless air for rooms the ducts don’t reach']},
+    old:{tag:'Replacement',h:'Replace outdated equipment.',b:'When a furnace or air conditioner is past its prime, Baseline replaces outdated HVAC equipment.',l:['Furnaces','Central air','Ductless air','Financing through reliable financial companies']},
+    tune:{tag:'Maintenance plans',h:'Stay ahead of the breakdown.',b:'Baseline offers HVAC maintenance service plans so your system gets looked after before it quits.',l:['HVAC maintenance service plans','Heating and cooling checkups','One call to Jacob to set it up']},
+    air:{tag:'Indoor air quality',h:'Fix the air you breathe at home.',b:'Baseline carries humidifiers, dehumidifiers and indoor air quality products.',l:['Humidifiers &amp; dehumidifiers','Indoor air quality products','Ask which fits your home when you call']}
+  };
+  var btns=document.querySelectorAll('.symptoms button');
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    btns.forEach(function(x){x.setAttribute('aria-pressed','false')});
+    b.setAttribute('aria-pressed','true');
+    var d=data[b.dataset.k];
+    document.getElementById('aTag').textContent=d.tag;
+    document.getElementById('aHead').textContent=d.h;
+    document.getElementById('aBody').textContent=d.b;
+    document.getElementById('aList').innerHTML=d.l.map(function(i){return '<li>'+i+'</li>'}).join('');
+  })});
+
+  var towns=["Ashippun","Big Bend","Brookfield","Brookfield (Town)","Brown Deer","Butler","Cedarburg","Concord","Cudahy","Delafield","Dousman","Eagle","Elm Grove","Fox Point","Franklin","Genesee","Glendale","Greendale","Greenfield","Hales Corners","Hartland","Ixonia","Lannon","Lisbon","Menomonee Falls","Merton","Merton (Town)","Milwaukee","Mukwonago","Muskego","Nashotah","New Berlin","North Prairie","Oak Creek","Oconomowoc","Okauchee Lake","Pewaukee","Racine","River Hills","Shorewood","Slinger","South Milwaukee","Sussex","Vernon","Wales","Waterford","Watertown","Waukesha","Wauwatosa","West Allis","West Bend","West Milwaukee","Whitefish Bay"];
+  var box=document.getElementById('towns'),inp=document.getElementById('town'),res=document.getElementById('res');
+  towns.forEach(function(t){var b=document.createElement('button');b.type='button';b.textContent=t;b.addEventListener('click',function(){inp.value=t;check()});box.appendChild(b)});
+  function norm(s){return s.toLowerCase().replace(/\(town\)/,'').replace(/[^a-z]/g,'')}
+  function check(){
+    var q=norm(inp.value);
+    box.querySelectorAll('button').forEach(function(b){b.classList.toggle('on',q.length>1&&norm(b.textContent).indexOf(q)===0)});
+    if(q.length<2){res.className='result';res.textContent='Start typing, or tap a town below.';return}
+    var hit=towns.filter(function(t){return norm(t)===q});
+    var part=towns.filter(function(t){return norm(t).indexOf(q)===0});
+    if(hit.length){res.className='result yes';res.textContent='Yes, '+hit[0].replace(' (Town)','')+' is on Baseline’s list. Call (262) 993-2101.'}
+    else if(part.length){res.className='result';res.textContent='Did you mean '+part.slice(0,3).join(', ')+'?'}
+    else{res.className='result no';res.textContent='That town isn’t on the posted list. Call (262) 993-2101 and ask Jacob.'}
+  }
+  inp.addEventListener('input',check);
+})();
+</script>
+</body>
+</html>
