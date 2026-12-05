@@ -48,6 +48,7 @@ nav.main a:hover{color:var(--gold)}
 .hero .kicker{color:var(--gold)}
 .hero h1{font-size:clamp(2.5rem,5.6vw,4.8rem);margin:14px 0 18px;max-width:11em}
 .hero h1 span{color:var(--gold)}
+.hero p.short{display:none}
 .hero p{font-size:1.15rem;max-width:33em;color:#E6EBE6;margin:0 0 26px}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px}
 .seal{justify-self:end;width:230px;aspect-ratio:1;position:relative}
@@ -146,7 +147,11 @@ footer a{color:#fff}
   .hero .credit{right:12px;top:12px}
   .hero .wrap{padding-top:26px;padding-bottom:calc(var(--mbar-h) + 24px)}
   .hero h1{font-size:clamp(2.1rem,9vw,2.6rem);margin:10px 0 12px}
-  .hero p{font-size:1.02rem;margin-bottom:20px}
+  .hero .kicker{font-size:.7rem;letter-spacing:.12em}
+  .hero p.long{display:none}
+  .hero p.short{display:block;margin-bottom:18px}
+  .hero .cta-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+  .hero .cta-row .btn{min-height:56px;padding:6px 10px;font-size:.9rem;line-height:1.2;text-align:center;justify-content:center;white-space:normal}
   .proof li{padding:14px 12px;font-size:.88rem}
   .proof b{font-size:1.1rem}
   .fleet-grid{grid-template-columns:minmax(0,1fr)}
@@ -184,7 +189,8 @@ footer a{color:#fff}
     <div>
       <span class="kicker">Waukesha County &amp; surrounding areas</span>
       <h1>Big trees, down safely. <span>Family-owned since 1984.</span></h1>
-      <p>Hazardous removal of large dead and dying trees, stump grinding, pruning, land clearing and woodland restoration, handled by a trained arborist crew with state-of-the-art equipment.</p>
+      <p class="short">Hazardous tree removal, stump grinding, pruning and land clearing.</p>
+      <p class="long">Hazardous removal of large dead and dying trees, stump grinding, pruning, land clearing and woodland restoration, handled by a trained arborist crew with state-of-the-art equipment.</p>
       <div class="cta-row">
         <a class="btn btn-gold" href="tel:+12626463735">Call (262) 646-3735</a>
         <a class="btn btn-line" href="https://www.barkrivertree.com/request-service-form">Request a free estimate</a>
