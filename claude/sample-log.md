@@ -17,6 +17,7 @@
 ## Open items
 in progress — CCP-218 (Dec 5 8:05 AM CT, scheduled run)
 in progress — CCP-219 (Dec 5 8:20 AM CT, scheduled run)
+in progress — CCP-220 (Dec 5 8:40 AM CT, scheduled run)
 done — CCP-214 v2 (Dec 4 scheduled run; 0 credits; ready1a243be4777bc413 SENT to Tyler only; their hero/logo/kitchen photos hotlinked from neighborhood-plumber.com since the host is blocked here)
 done — CCP-207 v3 (Dec 4 scheduled run; 0 credits; ready1a243be45e803f74 SENT to Tyler only; footer placeholder note removed)
 done — CCP-217 v1 (Dec 4 scheduled run; 0 credits; ready1a2438926990f1e2 SENT to Tyler only; photo-free, picket mark + typeset name, project planner)
