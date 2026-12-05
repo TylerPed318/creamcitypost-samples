@@ -8,17 +8,17 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 4 scheduled run (~5–6 PM CT): finished revisions CCP-200, 207 and 204 v2, 0 credits. Next up CCP-216 and 217 v1; earlier blocks unchanged.
-
 - Dec 4 scheduled run (~6–7 PM CT): finished CCP-216 and 217 v1, both photo-free (site/wsimg hosts blocked), 0 credits. Brief queue is empty; CCP-186/189/190/192/193 still blocked on the generated-hero question and CCP-198 on the phone mismatch.
 
 - Dec 4 scheduled run (~7 PM CT): finished revisions CCP-207 v3 and CCP-214 v2, 0 credits; 214's photos and logo are hotlinked from their site. No briefs queued; CCP-186/189/190/192/193 and 198 still blocked as before.
 
+- Dec 5 scheduled run (~8–9 AM CT): finished CCP-218, 219, 220 and 221 v1, 0 credits. CCP-219 photos hotlink a host that was 503 all run (fallbacks in place); brief queue empty, older blocks unchanged.
+
 ## Open items
 done — CCP-218 v1 (Dec 5 scheduled run; 0 credits; ready1a2468bef04907cd SENT to Tyler only; photo-free, real logo hotlinked, symptom picker + 53-town checker)
 done — CCP-219 v1 (Dec 5 scheduled run; 0 credits; ready1a2468e487043003 SENT to Tyler only; fleet/vintage/logo hotlinked but their host was 503 all run, graceful fallbacks; tank tool)
-in progress — CCP-221 (Dec 5 8:50 AM CT, scheduled run)
-in progress — CCP-220 (Dec 5 8:40 AM CT, scheduled run)
+done — CCP-221 v1 (Dec 5 scheduled run; 0 credits; ready1a246911e2726091 SENT to Tyler only; Wix renditions, equipment picker + location switcher; page name and club copy to confirm)
+done — CCP-220 v1 (Dec 5 scheduled run; 0 credits; ready1a24690d29fd0c60 SENT to Tyler only; real photos via i0.wp.com 1600px, breaker-panel picker + open-now card)
 done — CCP-214 v2 (Dec 4 scheduled run; 0 credits; ready1a243be4777bc413 SENT to Tyler only; their hero/logo/kitchen photos hotlinked from neighborhood-plumber.com since the host is blocked here)
 done — CCP-207 v3 (Dec 4 scheduled run; 0 credits; ready1a243be45e803f74 SENT to Tyler only; footer placeholder note removed)
 done — CCP-217 v1 (Dec 4 scheduled run; 0 credits; ready1a2438926990f1e2 SENT to Tyler only; photo-free, picket mark + typeset name, project planner)
@@ -49,6 +49,8 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-221 brief1a24650bec5c8f2f handled; v1 ready1a246911e2726091 SENT, 0 credits.
+CCP-220 brief1a246508a971686c handled; v1 ready1a24690d29fd0c60 SENT, 0 credits.
 CCP-219 brief1a24650616fb1c58 handled; v1 ready1a2468e487043003 SENT, 0 credits.
 CCP-218 brief1a2465033b2969d1 handled; v1 ready1a2468bef04907cd SENT, 0 credits, photo-free.
 CCP-214 v1 revision1a2439032bd62856 handled; v2 ready1a243be4777bc413 SENT, 0 credits.
@@ -306,6 +308,8 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-217 | Fence and Deck Pros | Fences/decks, Wauwatosa | brief 1a24279a8ec09f67 | v1 | fence-and-deck-pros/ | Live cbac8d5; ready1a2438926990f1e2 SENT Dec 4; 0 credits; photo-free. |
 | CCP-218 | Baseline Heating & Air Conditioning | HVAC, Menomonee Falls | brief 1a2465033b2969d1 | v1 | baseline-heating/ | Ready emailed Dec 5; symptom picker + 53-town checker, photo-free, 0 credits |
 | CCP-219 | Stanley Walter Septic Tank Cleaning LLC | Septic, Waukesha | brief 1a24650616fb1c58 | v1 | stanley-walter-septic/ | Ready emailed Dec 5; tank tool (timing + 3-year due date), hotlinked photos with fallbacks, 0 credits |
+| CCP-220 | Upgrades Electric | Electrical, Palmyra | brief 1a246508a971686c | v1 | upgrades-electric/ | Ready emailed Dec 5; breaker-panel service picker + open-now card, real photos, 0 credits |
+| CCP-221 | USA Heating, Cooling and Plumbing | HVAC, Big Bend/Green Bay | brief 1a24650bec5c8f2f | v1 | usa-heating-cooling/ | Ready emailed Dec 5; equipment picker + location switcher, real photos, 0 credits |
 
 **On hold, no brief yet:** CCP-115 Friendly Junk, 116 Royal Chimney, 117 Sun Lake Cleaning, 118 Klink's Karpets, 119 A&L Appliance, 120 Duct Works. New briefs from Design Research get built in the order they arrive.
 
