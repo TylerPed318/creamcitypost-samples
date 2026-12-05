@@ -54,6 +54,11 @@ nav.main a:hover{text-decoration:underline;text-decoration-color:var(--aqua);tex
 .photo{position:relative}
 .photo figure{margin:0;border-radius:18px;overflow:hidden;border:6px solid #fff;box-shadow:0 30px 60px rgba(0,0,0,.35);aspect-ratio:1860/1008;background:var(--navy-2)}
 .photo img{width:100%;height:100%;object-fit:cover}
+.photo .ph{display:none;height:100%;flex-direction:column;justify-content:center;padding:28px;background:repeating-linear-gradient(0deg,rgba(110,186,202,.12) 0 2px,transparent 2px 22px),var(--navy-2)}
+.photo .ph b{font-family:var(--serif);font-size:clamp(2.4rem,5vw,4rem);line-height:1;color:var(--aqua)}
+.photo .ph span{color:#CFE0EA;font-weight:600;margin-top:10px}
+.photo figure.noimg img{display:none}.photo figure.noimg .ph{display:flex}
+.vint.gone{display:none}.heritage .wrap:has(.vint.gone){grid-template-columns:minmax(0,1fr)}
 .photo figcaption{position:absolute;left:18px;bottom:-22px;background:var(--aqua);color:var(--navy);font-weight:700;padding:10px 16px;border-radius:10px;font-size:.92rem}
 .seal{position:absolute;right:-14px;top:-26px;width:116px;height:116px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;text-align:center;font-family:var(--serif);box-shadow:0 10px 24px rgba(0,0,0,.25);border:3px dashed var(--aqua)}
 .seal b{display:block;font-size:1.7rem;line-height:1}
@@ -190,7 +195,7 @@ footer p{margin:0;max-width:62em}
       </div>
     </div>
     <div class="photo">
-      <figure><img src="https://www.stanleywalterseptic.com/Content/files/HomeBottomImg.jpg" alt="Stanley Walter Septic pump trucks lined up" width="1860" height="1008" fetchpriority="high"></figure>
+      <figure id="heroFig"><img src="https://www.stanleywalterseptic.com/Content/files/HomeBottomImg.jpg" alt="Stanley Walter Septic pump trucks lined up" width="1860" height="1008" fetchpriority="high" onerror="document.getElementById('heroFig').classList.add('noimg')"><div class="ph" aria-hidden="true"><b>Since 1953</b><span>Septic · Mound · Holding tanks · Grease traps</span></div></figure>
       <figcaption>The Stanley Walter fleet</figcaption>
       <div class="seal" aria-hidden="true"><div><span>Family owned</span><b>1953</b><span>Waukesha</span></div></div>
     </div>
@@ -255,7 +260,7 @@ footer p{margin:0;max-width:62em}
   <div class="wrap">
     <div class="vint">
       <span>Then</span>
-      <img src="https://www.stanleywalterseptic.com/Content/images/HeroVintagePhotos.png" alt="Vintage Stanley Walter septic trucks" width="431" height="402" loading="lazy">
+      <img src="https://www.stanleywalterseptic.com/Content/images/HeroVintagePhotos.png" alt="Vintage Stanley Walter septic trucks" width="431" height="402" loading="lazy" onerror="this.closest('.vint').classList.add('gone')">
     </div>
     <div>
       <div class="sh" style="margin:0">
