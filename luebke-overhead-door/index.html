@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Luebke Overhead Door — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M6 26L32 8l26 18v32H6z' fill='%2314284B'/%3E%3Cg fill='%23fff'%3E%3Crect x='14' y='30' width='36' height='6'/%3E%3Crect x='14' y='39' width='36' height='6'/%3E%3Crect x='14' y='48' width='36' height='6'/%3E%3C/g%3E%3Cpath d='M6 26L32 8l26 18' fill='none' stroke='%23C8102E' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#14284B; --navy-dk:#0B1A33; --navy-2:#1F3A68; --red:#C8102E; --red-dk:#A00D25; --white:#fff; --steel:#E8ECF2; --steel-2:#D3DAE5;
+  --ink:#0F1A2E; --muted:#4A5770;
+  --disp:'Oswald','Arial Narrow',sans-serif; --body:'Source Sans 3',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:#fff;line-height:1.6;font-size:1.04rem}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:99}
+h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:1.05;margin:0;text-transform:uppercase;letter-spacing:.01em}
+.eyebrow{font-weight:800;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+
+header{position:sticky;top:0;z-index:40;background:#fff;border-bottom:4px solid var(--red)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px;color:var(--navy)}
+.logo svg{width:46px;height:46px;flex:0 0 auto}
+.logo b{font-family:var(--disp);font-weight:700;font-size:1.45rem;line-height:1;text-transform:uppercase;letter-spacing:.02em}
+.logo b small{display:block;font-family:var(--body);font-weight:700;font-size:.68rem;letter-spacing:.16em;color:var(--red);margin-top:4px}
+nav.main{display:flex;gap:22px;font-weight:700;font-size:.95rem}
+nav.main a{text-decoration:none;padding:12px 0;color:var(--navy)}
+nav.main a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:3px;font-weight:800;text-decoration:none;border:2px solid transparent;font-size:1rem;letter-spacing:.02em;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-dk)}
+.btn-white{background:#fff;color:var(--navy)}.btn-white:hover{background:var(--steel)}
+.btn-line{border-color:rgba(255,255,255,.75);color:#fff}.btn-line:hover{background:rgba(255,255,255,.08)}
+.btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--navy-2)}
+
+/* hero: a sectional door that rolls up */
+.hero{background:var(--navy-dk);color:#fff;overflow:hidden;position:relative}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center;padding-top:70px;padding-bottom:80px}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.7rem);margin:14px 0 18px}
+.hero h1 span{color:#FF8A9B}
+.hero .eyebrow{color:#FF8A9B}
+.hero p{color:#D4DCEA;font-size:1.15rem;max-width:32em;margin:0 0 28px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.garage{position:relative;aspect-ratio:1/1;max-width:440px;justify-self:end;width:100%}
+.garage .frame{position:absolute;inset:0;background:var(--navy);clip-path:polygon(0 24%,50% 0,100% 24%,100% 100%,0 100%)}
+.garage .roof{position:absolute;inset:0;clip-path:polygon(0 24%,50% 0,100% 24%,100% 31%,50% 7%,0 31%);background:var(--red)}
+.garage .opening{position:absolute;left:12%;right:12%;top:36%;bottom:0;background:#060E1C;overflow:hidden}
+.garage .inside{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:12px}
+.garage .inside b{font-family:var(--disp);font-size:clamp(1.3rem,2.6vw,2rem);text-transform:uppercase;line-height:1.05}
+.garage .inside span{color:#B9C5DA;font-weight:600;font-size:.95rem}
+.garage .door{position:absolute;left:0;right:0;top:0;height:100%;display:grid;grid-template-rows:repeat(4,1fr);gap:3px;background:#0B1A33;animation:rollup 2.6s cubic-bezier(.6,.05,.3,1) .6s forwards}
+.garage .door i{display:block;background:linear-gradient(#F4F6FA,#C9D2E0);box-shadow:inset 0 -6px 0 rgba(20,40,75,.12)}
+.garage .door i:nth-child(2){background:linear-gradient(#F4F6FA,#C9D2E0),repeating-linear-gradient(90deg,transparent 0 18%,var(--navy-2) 18% 20%)}
+.garage .handle{position:absolute;left:50%;bottom:8px;width:36px;height:6px;margin-left:-18px;background:var(--navy);border-radius:3px}
+@keyframes rollup{to{transform:translateY(-62%)}}
+
+.proof{background:var(--red);color:#fff}
+.proof ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:18px 18px;border-left:1px solid rgba(255,255,255,.3);font-weight:600;font-size:.95rem}
+.proof li:first-child{border-left:0}
+.proof b{display:block;font-family:var(--disp);font-size:1.3rem;text-transform:uppercase;line-height:1.1}
+
+/* troubleshooter */
+.fix{padding:84px 0;background:var(--steel)}
+.fix-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:end;margin-bottom:30px}
+.fix h2{font-size:clamp(2.1rem,4.2vw,3.3rem);color:var(--navy);margin-top:8px}
+.fix-head p{color:var(--muted);margin:0}
+.fix-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:26px;align-items:start}
+.symptoms{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.sym{min-height:96px;display:flex;flex-direction:column;justify-content:center;gap:2px;text-align:left;padding:16px 18px 16px 22px;border:0;background:#fff;font:inherit;color:var(--ink);cursor:pointer;position:relative;box-shadow:0 1px 0 var(--steel-2),0 6px 18px rgba(20,40,75,.06);transition:transform .15s,background .15s}
+.sym:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--steel-2)}
+.sym:hover{transform:translateY(-2px)}
+.sym b{font-family:var(--disp);font-size:1.25rem;text-transform:uppercase;color:var(--navy);line-height:1.1}
+.sym span{color:var(--muted);font-size:.93rem}
+.sym[aria-checked="true"]{background:var(--navy)}
+.sym[aria-checked="true"]:before{background:var(--red)}
+.sym[aria-checked="true"] b{color:#fff}
+.sym[aria-checked="true"] span{color:#C6D0E2}
+.ticket{background:#fff;border-top:8px solid var(--red);padding:30px;position:sticky;top:100px;box-shadow:0 18px 40px rgba(20,40,75,.12)}
+.ticket .no{font-family:var(--disp);color:var(--red);font-size:.9rem;letter-spacing:.16em;text-transform:uppercase}
+.ticket h3{font-size:1.9rem;color:var(--navy);margin:6px 0 12px}
+.ticket p{color:var(--muted);margin:0 0 20px}
+.ticket .for{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px;padding:0;list-style:none}
+.ticket .for li{background:var(--steel);color:var(--navy);font-weight:700;font-size:.86rem;padding:4px 12px;border-radius:999px}
+
+/* products + reviews */
+.lines{padding:84px 0}
+.lines-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.lines h2{font-size:clamp(2rem,3.8vw,2.9rem);color:var(--navy);margin:8px 0 22px}
+.prod{list-style:none;margin:0;padding:0;border-top:2px solid var(--navy)}
+.prod li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 4px;border-bottom:1px solid var(--steel-2);font-family:var(--disp);font-size:1.35rem;text-transform:uppercase;color:var(--navy)}
+.prod li:after{content:"";width:34px;height:14px;flex:0 0 auto;background:repeating-linear-gradient(0deg,var(--red) 0 3px,transparent 3px 5px)}
+.prod a{text-decoration:none}
+.prod a:hover{color:var(--red)}
+.themes{display:grid;gap:14px}
+.theme{background:var(--steel);padding:20px 22px;border-left:6px solid var(--red)}
+.theme b{display:block;font-family:var(--disp);text-transform:uppercase;font-size:1.25rem;color:var(--navy)}
+.theme span{color:var(--muted)}
+.rev-note{font-size:.9rem;color:var(--muted);margin-top:12px}
+.rev-note a{color:var(--navy);font-weight:700}
+
+.contact{background:var(--navy);color:#fff;padding:80px 0}
+.c-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}
+.contact .eyebrow{color:#FF8A9B}
+.contact h2{font-size:clamp(2rem,3.8vw,3rem);margin:10px 0 14px}
+.contact p{color:#CDD6E6;max-width:30em}
+.card{background:#fff;color:var(--ink);padding:32px;border-top:8px solid var(--red)}
+.card h3{font-size:1.7rem;color:var(--navy);margin-bottom:16px}
+.card dl{margin:0 0 22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px}
+.card dt{font-weight:800;color:var(--red-dk);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;padding-top:3px}
+.card dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.card dd a{color:var(--navy)}
+.card .note{font-size:.9rem;color:var(--muted);margin:14px 0 0}
+.card .btn-line{border-color:var(--navy);color:var(--navy)}
+
+.closer{padding:52px 0;text-align:center;background:var(--steel)}
+.closer h2{font-size:clamp(1.8rem,3.2vw,2.5rem);color:var(--navy);margin-bottom:8px}
+.closer p{margin:0 auto 20px;max-width:34em;color:var(--muted)}
+.closer .cta-row{justify-content:center}
+footer{background:var(--navy-dk);color:#B9C5DA;font-size:.88rem;padding:26px 0 30px}
+footer a{color:#fff}
+
+.mbar{display:none}
+@media (max-width:900px){
+  nav.main{display:none}
+  .hero-grid{grid-template-columns:minmax(0,1fr);padding-top:40px;gap:30px}
+  .garage{justify-self:center;max-width:320px;order:-1}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof li:nth-child(3){border-left:0}
+  .proof li:nth-child(n+3){border-top:1px solid rgba(255,255,255,.3)}
+  .fix-head,.fix-grid,.lines-grid,.c-grid{grid-template-columns:minmax(0,1fr)}
+  .ticket{position:static}
+}
+@media (max-width:600px){
+  .logo b{font-size:1.12rem}.logo b small{font-size:.6rem}
+  .logo svg{width:38px;height:38px}
+  .hbar .btn{padding:0 12px;font-size:.92rem}
+  .garage{max-width:240px}
+  .symptoms{grid-template-columns:minmax(0,1fr)}
+  .sym{min-height:76px}
+  .proof li{padding:14px 12px;font-size:.88rem}
+  .ticket,.card{padding:24px 20px}
+  body{padding-bottom:70px}
+  .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:3px solid var(--red);box-shadow:0 -4px 16px rgba(0,0,0,.12)}
+  .mbar a{min-height:60px;display:flex;align-items:center;justify-content:center;font-weight:800;text-decoration:none;color:var(--navy)}
+  .mbar a:first-child{background:var(--red);color:#fff}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.garage .door{animation:none;transform:translateY(-62%)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="https://www.able-luebkedoors.com/" aria-label="Luebke Overhead Door home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 26L32 8l26 18v32H6z" fill="#14284B"/><g fill="#fff"><rect x="14" y="30" width="36" height="6"/><rect x="14" y="39" width="36" height="6"/><rect x="14" y="48" width="36" height="6"/></g><path d="M6 26L32 8l26 18" fill="none" stroke="#C8102E" stroke-width="5"/></svg>
+      <b>Luebke Overhead Doors<small>of Greater Milwaukee · Docks &amp; Doors</small></b>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="https://www.able-luebkedoors.com/service-and-repairs/">Service &amp; Repairs</a>
+      <a href="https://www.able-luebkedoors.com/products/">Products</a>
+      <a href="https://www.able-luebkedoors.com/about-us/">About</a>
+      <a href="https://www.able-luebkedoors.com/contact/">Contact</a>
+    </nav>
+    <a class="btn btn-red" href="tel:+14146451686">(414) 645-1686</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Milwaukee &amp; surrounding areas</span>
+      <h1>Overhead door repair <span>you can count on.</span></h1>
+      <p>Broken springs, snapped cables, worn rollers, damaged panels and tired openers, plus new door installs. Residential and commercial, from licensed professionals on South Howell Avenue.</p>
+      <div class="cta-row">
+        <a class="btn btn-red" href="tel:+14146451686">Call (414) 645-1686</a>
+        <a class="btn btn-line" href="#fix">What's wrong with my door?</a>
+      </div>
+    </div>
+    <div class="garage" aria-hidden="true">
+      <div class="frame"></div><div class="roof"></div>
+      <div class="opening">
+        <div class="inside"><b>Homes · Businesses<br>Docks &amp; Doors</b><span>Repair · Service · Installation</span></div>
+        <div class="door"><i></i><i></i><i></i><i></i><span class="handle"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="proof" aria-label="Quick facts">
+  <ul class="wrap">
+    <li><b>Residential &amp; commercial</b>Garage, entry and dock doors</li>
+    <li><b>Licensed professionals</b>Repair, service and installation</li>
+    <li><b>Milwaukee based</b>4170 South Howell Ave.</li>
+    <li><b>Honest &amp; dependable</b>Cost-effective, durable work</li>
+  </ul>
+</section>
+
+<section class="fix" id="fix" aria-labelledby="fix-h">
+  <div class="wrap">
+    <div class="fix-head">
+      <div><span class="eyebrow">Pick what's going on</span><h2 id="fix-h">What's wrong with your door?</h2></div>
+      <p>Tap the problem you're seeing. Each one matches a repair Luebke lists on its own site, so you'll know what to ask for when you call.</p>
+    </div>
+    <div class="fix-grid">
+      <div class="symptoms" role="radiogroup" aria-label="Door problem">
+        <button class="sym" role="radio" aria-checked="true" data-k="spring"><b>Spring or cable broke</b><span>Door won't lift, or a cable hangs loose</span></button>
+        <button class="sym" role="radio" aria-checked="false" tabindex="-1" data-k="roller"><b>Rough or noisy travel</b><span>Rollers worn, door sticks or grinds</span></button>
+        <button class="sym" role="radio" aria-checked="false" tabindex="-1" data-k="panel"><b>Dented or damaged panel</b><span>A section got hit or wore out</span></button>
+        <button class="sym" role="radio" aria-checked="false" tabindex="-1" data-k="opener"><b>Opener quit</b><span>Motor won't run or it's time to upgrade</span></button>
+        <button class="sym" role="radio" aria-checked="false" tabindex="-1" data-k="new"><b>Ready for a new door</b><span>Garage, entry or commercial door</span></button>
+        <button class="sym" role="radio" aria-checked="false" tabindex="-1" data-k="tune"><b>Just due for service</b><span>Keep it running smoothly</span></button>
+      </div>
+      <div class="ticket" aria-live="polite">
+        <div class="no">Service ticket</div>
+        <h3 id="t-h"></h3>
+        <p id="t-p"></p>
+        <ul class="for" id="t-for"></ul>
+        <div class="cta-row"><a class="btn btn-red" href="tel:+14146451686">Call (414) 645-1686</a><a class="btn btn-navy" id="t-link" href="https://www.able-luebkedoors.com/service-and-repairs/">Service details</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="lines" aria-labelledby="lines-h">
+  <div class="wrap lines-grid">
+    <div>
+      <span class="eyebrow">Products</span>
+      <h2 id="lines-h">Doors for every opening</h2>
+      <ul class="prod">
+        <li><a href="https://www.able-luebkedoors.com/products/">Garage doors</a></li>
+        <li><a href="https://www.able-luebkedoors.com/products/">Garage openers</a></li>
+        <li><a href="https://www.able-luebkedoors.com/products/">Entry doors</a></li>
+        <li><a href="https://www.able-luebkedoors.com/products/">Security solutions</a></li>
+        <li><a href="https://www.able-luebkedoors.com/products/">Doors &amp; docks</a></li>
+      </ul>
+    </div>
+    <div>
+      <span class="eyebrow">What customers mention</span>
+      <h2>Honest work, fast</h2>
+      <div class="themes">
+        <div class="theme"><b>Fair, honest pricing</b><span>Straight quotes without the upsell.</span></div>
+        <div class="theme"><b>Quick response</b><span>Crews that show up fast, even for business emergencies.</span></div>
+        <div class="theme"><b>Friendly, respectful techs</b><span>They explain the problem and leave the garage clean.</span></div>
+      </div>
+      <p class="rev-note">Themes from customer reviews shown on <a href="https://www.able-luebkedoors.com/#review">Luebke's own site</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap c-grid">
+    <div>
+      <span class="eyebrow">Overhead door solutions</span>
+      <h2 id="contact-h">Stuck door? Call Luebke.</h2>
+      <p>Commercial and residential overhead door repair, service and installation for Milwaukee and the surrounding areas.</p>
+    </div>
+    <div class="card">
+      <h3>Get your door moving</h3>
+      <dl>
+        <dt>Phone</dt><dd><a href="tel:+14146451686">(414) 645-1686</a></dd>
+        <dt>Email</dt><dd><a href="mailto:luebkeoverheaddoors@yahoo.com">luebkeoverheaddoors@yahoo.com</a></dd>
+        <dt>Shop</dt><dd>4170 South Howell Ave., Milwaukee, WI 53207</dd>
+      </dl>
+      <div class="cta-row"><a class="btn btn-red" href="tel:+14146451686">Call now</a><a class="btn btn-line" href="mailto:luebkeoverheaddoors@yahoo.com">Email</a></div>
+      <p class="note">Call for current hours and emergency availability.</p>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site</h2>
+    <p>Your repairs, your products and what customers say about you, built to get the phone ringing.</p>
+    <div class="cta-row"><a class="btn btn-red" href="tel:+14146451686">Call (414) 645-1686</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Website by Cream City Post · Independent website concept, not the official Luebke Overhead Door site. Logo typeset from their wordmark; services, products, contact details and review themes from <a href="https://www.able-luebkedoors.com/">able-luebkedoors.com</a>. Garage graphic is an illustration, not a photo.</div>
+</footer>
+
+<nav class="mbar" aria-label="Quick contact">
+  <a href="tel:+14146451686">Call (414) 645-1686</a>
+  <a href="#fix">Door problem?</a>
+</nav>
+
+<script>
+(function(){
+  var S='https://www.able-luebkedoors.com/';
+  var D={
+    spring:{h:'Broken spring & cable repair',p:'Luebke repairs broken springs and cables on overhead doors. Call and describe what you see.',f:['Garage doors','Commercial doors']},
+    roller:{h:'Roller repair',p:'Worn or damaged rollers are one of the repairs Luebke lists first. Call to have the door looked at.',f:['Garage doors','Commercial doors']},
+    panel:{h:'Panel replacement',p:'Luebke replaces worn or damaged door panels, so you may not need a whole new door.',f:['Garage doors','Commercial doors']},
+    opener:{h:'Opener replacement',p:'Garage door opener replacement, from the same crew that services the door.',f:['Garage openers']},
+    new:{h:'New door installation',p:'New overhead door installation, with garage doors, entry doors and doors & docks in the product line.',f:['Garage doors','Entry doors','Doors & docks'],l:S+'products/'},
+    tune:{h:'Routine maintenance',p:'Routine maintenance and servicing to keep your overhead door running.',f:['Residential','Commercial']}
+  };
+  var b=[].slice.call(document.querySelectorAll('.sym'));
+  function show(k){
+    var d=D[k];
+    b.forEach(function(x){var on=x.dataset.k===k;x.setAttribute('aria-checked',on);x.tabIndex=on?0:-1;});
+    document.getElementById('t-h').textContent=d.h;
+    document.getElementById('t-p').textContent=d.p;
+    document.getElementById('t-for').innerHTML=d.f.map(function(i){return '<li>'+i.replace('&','&amp;')+'</li>';}).join('');
+    var l=document.getElementById('t-link');l.href=d.l||S+'service-and-repairs/';l.textContent=d.l?'See products':'Service details';
+  }
+  b.forEach(function(x,i){
+    x.addEventListener('click',function(){show(x.dataset.k);});
+    x.addEventListener('keydown',function(e){
+      var n=null;
+      if(e.key==='ArrowDown'||e.key==='ArrowRight')n=(i+1)%b.length;
+      else if(e.key==='ArrowUp'||e.key==='ArrowLeft')n=(i-1+b.length)%b.length;
+      if(n!==null){e.preventDefault();b[n].focus();show(b[n].dataset.k);}
+    });
+  });
+  show('spring');
+})();
+</script>
+</body>
+</html>
