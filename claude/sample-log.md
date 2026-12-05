@@ -16,6 +16,7 @@
 - Dec 5 scheduled run (~11 AM CT): CCP-219 v2 revision blocked (their image host 503; Wayback transfer refused), status emailed to Tyler, 0 credits. Brief queue empty; older blocks unchanged.
 
 ## Open items
+in progress — CCP-222 (Dec 5 2:05 PM CT, scheduled run)
 blocked — CCP-219 v2 revision 1a246fe0f6fa09b1 open (Dec 5 scheduled run; 0 credits): their host still 503, Wayback copies exist but the sandbox transfer was refused by the permission check; status 1a2472b8064d3ee9 SENT to Tyler only; v1 unchanged.
 done — CCP-218 v1 (Dec 5 scheduled run; 0 credits; ready1a2468bef04907cd SENT to Tyler only; photo-free, real logo hotlinked, symptom picker + 53-town checker)
 done — CCP-219 v1 (Dec 5 scheduled run; 0 credits; ready1a2468e487043003 SENT to Tyler only; fleet/vintage/logo hotlinked but their host was 503 all run, graceful fallbacks; tank tool)
