@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Curley's Custom Care — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M14 6h36l12 13v26L50 58H14L2 45V19z' fill='%23fff' stroke='%23111' stroke-width='4'/%3E%3Cpath d='M6 22l10-12h32l10 12z' fill='%232E6488'/%3E%3Cpath d='M6 42h52l-10 12H16z' fill='%2347A27C'/%3E%3Ctext x='32' y='39' font-family='Arial Black,Arial' font-weight='900' font-size='17' text-anchor='middle' fill='%23111'%3ECC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;800;900&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#47A27C; --green-dk:#2D7356; --blue:#2E6488; --blue-dk:#1F4863; --mint:#D8E9E2; --mint-lt:#EEF6F2;
+  --ink:#121A17; --muted:#46524D; --white:#fff; --line:#C9DDD4;
+  --disp:'Saira Condensed','Arial Narrow',sans-serif; --body:'Nunito Sans',system-ui,sans-serif;
+  --hex:polygon(7% 0,93% 0,100% 50%,93% 100%,7% 100%,0 50%);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:#fff;line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:99}
+h1,h2,h3{font-family:var(--disp);line-height:1.02;margin:0;letter-spacing:.005em}
+.eyebrow{font-weight:800;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--green-dk)}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:78px}
+.logo{display:flex;align-items:center;min-height:44px}
+.logo img{height:60px;width:auto}
+nav.main{display:flex;gap:24px;font-weight:700;font-size:.95rem}
+nav.main a{text-decoration:none;padding:12px 0;color:var(--blue-dk)}
+nav.main a:hover{color:var(--green-dk)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;font-weight:800;text-decoration:none;font-family:var(--body);font-size:1rem;border:2px solid transparent;transition:transform .15s,background .15s;clip-path:var(--hex)}
+.btn:hover{transform:translateY(-1px)}
+.btn-blue{background:var(--blue);color:#fff}.btn-blue:hover{background:var(--blue-dk)}
+.btn-green{background:var(--green-dk);color:#fff}.btn-green:hover{background:#225A43}
+.btn-ghost{background:#fff;color:var(--blue-dk);box-shadow:inset 0 0 0 2px var(--blue)}
+.btn-ghost:hover{background:var(--mint-lt)}
+
+/* hero */
+.hero{position:relative;background:var(--ink);color:#fff;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:600px}
+.hero-copy{padding:72px 48px 90px 0;position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center}
+.hero .eyebrow{color:#9FD8BF}
+.hero h1{font-size:clamp(2.7rem,6.2vw,5.4rem);font-weight:900;text-transform:uppercase;margin:14px 0 18px}
+.hero h1 em{font-style:normal;color:#8FD3B4;display:block}
+.hero p.lead{font-size:1.15rem;max-width:34em;color:#DDE9E4;margin:0 0 28px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.hero-photo{position:relative;margin-right:calc(-1 * max(24px,(100vw - 1180px)/2 + 24px))}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-photo:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,var(--ink) 0,rgba(18,26,23,0) 28%)}
+.hero-photo figcaption{position:absolute;z-index:2;right:24px;bottom:62px;background:rgba(18,26,23,.82);padding:8px 14px;font-size:.85rem;font-weight:700}
+/* grass edge, from the logo */
+.grass{position:absolute;left:0;right:0;bottom:-1px;height:46px;z-index:3;color:#fff}
+.grass svg{width:100%;height:100%;display:block}
+
+/* proof */
+.proof{background:#fff;padding:8px 0 30px}
+.proof ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.proof li{background:var(--mint);clip-path:var(--hex);padding:16px 30px;text-align:center;font-weight:700;font-size:.95rem;color:var(--ink)}
+.proof b{display:block;font-family:var(--disp);font-size:1.45rem;line-height:1.05;color:var(--blue-dk);text-transform:uppercase}
+
+/* service picker */
+.picker{padding:70px 0 80px;background:linear-gradient(var(--mint-lt),#fff)}
+.picker-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px;flex-wrap:wrap}
+.picker h2{font-size:clamp(2.1rem,4.4vw,3.4rem);text-transform:uppercase;color:var(--blue-dk);max-width:14em}
+.picker-head p{max-width:26em;color:var(--muted);margin:0}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:22px}
+.tab{min-height:64px;border:0;cursor:pointer;font-family:var(--disp);font-weight:800;font-size:1.35rem;text-transform:uppercase;letter-spacing:.02em;background:#fff;color:var(--blue-dk);clip-path:var(--hex);box-shadow:inset 0 0 0 2px var(--line);transition:background .15s,color .15s}
+.tab:hover{background:var(--mint)}
+.tab[aria-selected="true"]{background:var(--blue);color:#fff}
+.panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:0;background:#fff;border:1px solid var(--line);box-shadow:14px 14px 0 var(--mint)}
+.panel-copy{padding:40px}
+.panel-copy h3{font-size:2.3rem;text-transform:uppercase;color:var(--ink);margin-bottom:8px}
+.panel-copy .sub{color:var(--muted);margin:0 0 20px}
+.panel-copy ul{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:10px}
+.panel-copy li{display:flex;gap:12px;align-items:center;font-weight:700;font-size:1.05rem}
+.panel-copy li:before{content:"";flex:0 0 18px;height:12px;background:var(--green);clip-path:var(--hex)}
+.panel-media{position:relative;min-height:380px;background:var(--blue-dk)}
+.panel-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.panel-media .cap{position:absolute;left:0;bottom:0;background:rgba(18,26,23,.85);color:#fff;font-size:.88rem;font-weight:700;padding:8px 14px}
+.snowcard{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;color:#fff;text-align:center;padding:30px;background:radial-gradient(circle at 30% 20%,#3B7BA5,var(--blue-dk))}
+.snowcard svg{width:96px;height:96px}
+.snowcard b{font-family:var(--disp);font-size:2rem;text-transform:uppercase;line-height:1}
+
+/* work */
+.work{padding:20px 0 80px}
+.work h2{font-size:clamp(2rem,4vw,3rem);text-transform:uppercase;color:var(--blue-dk);margin:6px 0 26px}
+.work-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start}
+.work figure{margin:0}
+.work .ph{aspect-ratio:3/4;overflow:hidden;background:var(--mint)}
+.work .ph img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.work figure:hover img{transform:scale(1.03)}
+.work figure:nth-child(2){margin-top:46px}
+.work figcaption{font-weight:700;padding:12px 2px 0;border-top:4px solid var(--green);margin-top:12px}
+.work figcaption span{display:block;font-weight:400;color:var(--muted);font-size:.92rem}
+
+/* contact */
+.contact{background:var(--blue-dk);color:#fff;padding:76px 0;position:relative}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
+.contact h2{font-size:clamp(2.2rem,4.6vw,3.6rem);text-transform:uppercase}
+.contact p{color:#D9E6EE;max-width:32em}
+.counties{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0;padding:0;list-style:none}
+.counties li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);padding:8px 18px;clip-path:var(--hex);font-weight:700}
+.card{background:#fff;color:var(--ink);padding:34px;box-shadow:12px 12px 0 var(--green)}
+.card h3{font-size:1.8rem;text-transform:uppercase;color:var(--blue-dk);margin-bottom:16px}
+.card dl{margin:0 0 22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px}
+.card dt{font-weight:800;color:var(--green-dk);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;padding-top:3px}
+.card dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.card dd a{color:var(--blue-dk)}
+.card .cta-row .btn{flex:1 1 200px}
+.note{font-size:.88rem;color:var(--muted);margin:14px 0 0}
+
+.closer{padding:56px 0;text-align:center;background:var(--mint-lt)}
+.closer h2{font-size:clamp(1.8rem,3.4vw,2.6rem);text-transform:uppercase;color:var(--blue-dk);margin-bottom:10px}
+.closer p{margin:0 auto 22px;max-width:36em;color:var(--muted)}
+.closer .cta-row{justify-content:center}
+footer{background:var(--ink);color:#C8D3CE;font-size:.88rem;padding:26px 0 30px}
+footer a{color:#fff}
+
+.mbar{display:none}
+@media (max-width:900px){
+  nav.main{display:none}
+  .hero-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-photo{order:-1;min-height:300px;margin:0 -24px}
+  .hero-photo:before{background:linear-gradient(0deg,var(--ink) 0,rgba(18,26,23,0) 40%)}
+  .hero-photo figcaption{bottom:14px;right:14px}
+  .hero-copy{padding:20px 0 80px}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .panel{grid-template-columns:minmax(0,1fr)}
+  .panel-media{min-height:300px;order:-1}
+  .contact-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:600px){
+  .logo img{height:48px}
+  .hbar .btn{padding:0 16px;font-size:.92rem}
+  .hbar .btn .long{display:none}
+  .proof li{padding:14px 22px;font-size:.88rem}
+  .panel-copy{padding:26px 22px}
+  .work-grid{grid-template-columns:minmax(0,1fr)}
+  .work figure:nth-child(2){margin-top:0}
+  .work .ph{aspect-ratio:4/3}
+  .card{padding:24px 20px;box-shadow:8px 8px 0 var(--green)}
+  body{padding-bottom:72px}
+  .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 18px rgba(0,0,0,.12)}
+  .mbar a{min-height:60px;display:flex;align-items:center;justify-content:center;font-weight:800;text-decoration:none}
+  .mbar a:first-child{background:var(--blue);color:#fff}
+  .mbar a:last-child{color:var(--blue-dk)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="https://www.curleyscc.com/" aria-label="Curley's Custom Care home"><img src="https://static.wixstatic.com/media/fb2b76_24017954b1e043da94ad86236daaf2cb~mv2.png/v1/fill/w_250,h_121,al_c,q_90,enc_auto/curleys-logo.png" width="124" height="60" alt="Curley's Custom Care — Full Service Property Maintenance logo"></a>
+    <nav class="main" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="https://www.curleyscc.com/about">About</a>
+      <a href="https://www.curleyscc.com/portfolio">Our Work</a>
+      <a href="https://www.curleyscc.com/contact">Contact</a>
+    </nav>
+    <a class="btn btn-blue" href="tel:+14148819716"><span class="long">Call&nbsp;</span>414-881-9716</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">Dousman, WI · Full service property maintenance</span>
+      <h1>Lawn, landscape <em>&amp; snow care</em></h1>
+      <p class="lead">Mowing, fertilization, mulch and plantings, patios, retaining walls and fire pits, then plowing and salting when winter hits. Owned and operated by Eric Loeffel, for homes and businesses across Southeastern Wisconsin.</p>
+      <div class="cta-row">
+        <a class="btn btn-green" href="tel:+14148819716">Call 414-881-9716</a>
+        <a class="btn btn-ghost" href="mailto:eric@curleyscc.com?subject=Estimate%20request">Email for an estimate</a>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="https://static.wixstatic.com/media/fb2b76_e0588ceac8b742e1b77ad4dfc8662b57~mv2.jpg/v1/fill/w_1800,h_1200,al_c,q_80,enc_auto/striped-lawn.jpg" width="1800" height="1200" alt="A freshly mowed lawn with crisp diagonal stripes in front of a row of houses">
+      <figcaption>Fresh stripes on a Curley's mow</figcaption>
+    </figure>
+  </div>
+  <div class="grass" aria-hidden="true"><svg viewBox="0 0 1200 46" preserveAspectRatio="none"><path fill="currentColor" d="M0 46V30l8-14 4 14 6-22 5 22 7-16 4 16 9-24 4 24 6-12 6 12 7-20 5 20 8-14 4 14 6-26 5 26 7-15 5 15 8-21 4 21 6-11 6 11 8-23 4 23 7-17 5 17 6-25 5 25 8-13 4 13 7-19 5 19 6-12 6 12 8-24 4 24 7-16 5 16 6-21 5 21 8-11 4 11 7-25 5 25 6-17 6 17 8-14 4 14 7-22 5 22 6-13 5 13 8-26 4 26 7-15 5 15 6-20 6 20 8-12 4 12 7-23 5 23 6-17 5 17 8-25 4 25 7-13 5 13 6-21 6 21 8-15 4 15 7-24 5 24 6-12 5 12 8-19 4 19 7-26 5 26 6-14 6 14 8-22 4 22 7-11 5 11 6-25 5 25 8-16 4 16 7-20 5 20 6-13 6 13 8-23 4 23 7-17 5 17 6-24 5 24 8-12 4 12 7-21 5 21 6-15 6 15 8-26 4 26 7-14 5 14 6-19 5 19 8-23 4 23 7-12 5 12 6-25 6 25 8-16 4 16 7-21 5 21 6-13 5 13 8-24 4 24 7-17 5 17 6-22 6 22 8-11 4 11 7-25 5 25 6-15 5 15 8-20 4 20 7-13 5 13 6-24 6 24 8-17 4 17 7-22 5 22 6-12 5 12 8-26 4 26 7-15 5 15 6-21 6 21 8-14 4 14 7-23 5 23 6-11 5 11 8-25 4 25 7-16 5 16 6-20 6 20 8-13 4 13 7-24 5 24 6-17 5 17 8-22 4 22 7-12 5 12 6-26 6 26 8-15 4 15 7-21 5 21 6-14 5 14 8-23 4 23 7-11 5 11 6-25 6 25 8-16 4 16 7-20 5 20 8-13 4 13 V46z"/></svg></div>
+</section>
+
+<section class="proof" aria-label="Quick facts">
+  <div class="wrap">
+    <ul>
+      <li><b>4 counties</b>Waukesha · Jefferson · Walworth · Washington</li>
+      <li><b>Homes &amp; businesses</b>Residential and commercial</li>
+      <li><b>Four seasons</b>Lawn, landscape, hardscape, snow</li>
+      <li><b>Locally owned</b>Owned and operated by Eric Loeffel</li>
+    </ul>
+  </div>
+</section>
+
+<section class="picker" id="services">
+  <div class="wrap">
+    <div class="picker-head">
+      <div><span class="eyebrow">What does your property need?</span><h2>One crew for the whole yard, all year</h2></div>
+      <p>Pick a category to see what Curley's handles. Every service listed here comes straight from curleyscc.com.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Service categories">
+      <button class="tab" role="tab" id="t-lawn" aria-controls="panel" aria-selected="true">Lawn care</button>
+      <button class="tab" role="tab" id="t-land" aria-controls="panel" aria-selected="false" tabindex="-1">Landscaping</button>
+      <button class="tab" role="tab" id="t-hard" aria-controls="panel" aria-selected="false" tabindex="-1">Hardscapes</button>
+      <button class="tab" role="tab" id="t-snow" aria-controls="panel" aria-selected="false" tabindex="-1">Snow removal</button>
+    </div>
+    <div class="panel" id="panel" role="tabpanel" aria-labelledby="t-lawn" aria-live="polite">
+      <div class="panel-copy">
+        <h3 id="p-title">Lawn care</h3>
+        <p class="sub" id="p-sub"></p>
+        <ul id="p-list"></ul>
+        <a class="btn btn-blue" id="p-cta" href="tel:+14148819716">Call about lawn care</a>
+      </div>
+      <div class="panel-media" id="p-media"></div>
+    </div>
+  </div>
+</section>
+
+<section class="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <span class="eyebrow">Recent work</span>
+    <h2 id="work-h">Patios, fire pits and fresh beds</h2>
+    <div class="work-grid">
+      <figure><div class="ph"><img loading="lazy" src="https://static.wixstatic.com/media/fb2b76_9aa74acb60594542a9ed8a9b8e743026~mv2.jpg/v1/fill/w_960,h_1280,al_c,q_78,enc_auto/fire-pit.jpg" width="960" height="1280" alt="Round stone fire pit set in a red mulch ring beside a wooded backyard deck"></div><figcaption>Fire pit &amp; mulch ring<span>Stone fire pit set in a fresh red mulch circle.</span></figcaption></figure>
+      <figure><div class="ph"><img loading="lazy" src="https://static.wixstatic.com/media/fb2b76_7f2f9b983d854039b9eb6f365e67ad7e~mv2.jpg/v1/fill/w_768,h_768,al_c,q_78,enc_auto/patio.jpg" width="768" height="768" alt="Curved paver patio with a round fire pit, edged by a white stone bed and young shrubs"></div><figcaption>Paver patio &amp; fire pit<span>Curved pavers framed by a stone bed and new plantings.</span></figcaption></figure>
+      <figure><div class="ph"><img loading="lazy" src="https://static.wixstatic.com/media/fb2b76_27c683bbd07e470796fbe63df54b0764~mv2.jpg/v1/fill/w_960,h_1280,al_c,q_78,enc_auto/rock-bed.jpg" width="960" height="1280" alt="White rock landscape bed with small plants and a lamp post in front of a newly built gray house"></div><figcaption>New-build rock bed<span>Front bed with stone, plantings and a lamp post.</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap contact-grid">
+    <div>
+      <span class="eyebrow" style="color:#9FD8BF">Service area</span>
+      <h2 id="contact-h">Serving Southeastern Wisconsin from Dousman</h2>
+      <p>Curley's Custom Care keeps homes and businesses clean, healthy and well maintained through the season, then clears the snow once it falls.</p>
+      <ul class="counties" aria-label="Counties served"><li>Waukesha</li><li>Jefferson</li><li>Walworth</li><li>Washington</li></ul>
+    </div>
+    <div class="card">
+      <h3>Get in touch</h3>
+      <dl>
+        <dt>Phone</dt><dd><a href="tel:+14148819716">414-881-9716</a></dd>
+        <dt>Email</dt><dd><a href="mailto:eric@curleyscc.com">eric@curleyscc.com</a></dd>
+        <dt>Address</dt><dd>167 W Ottawa Ave, Dousman, WI 53118</dd>
+      </dl>
+      <div class="cta-row">
+        <a class="btn btn-blue" href="tel:+14148819716">Call Eric</a>
+        <a class="btn btn-ghost" href="mailto:eric@curleyscc.com?subject=Estimate%20request">Email</a>
+      </div>
+      <p class="note">Hours aren't posted online; call or email to set up a visit.</p>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site</h2>
+    <p>Your real services, real work and real contact details in a layout built to turn visitors into calls.</p>
+    <div class="cta-row"><a class="btn btn-green" href="tel:+14148819716">Call 414-881-9716</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Website by Cream City Post · Independent website concept, not the official Curley's Custom Care site. Logo, services, service area, contact details and photos from <a href="https://www.curleyscc.com/">curleyscc.com</a>.</div>
+</footer>
+
+<nav class="mbar" aria-label="Quick contact">
+  <a href="tel:+14148819716">Call 414-881-9716</a>
+  <a href="mailto:eric@curleyscc.com?subject=Estimate%20request">Email</a>
+</nav>
+
+<script>
+(function(){
+  var W='https://static.wixstatic.com/media/';
+  var data={
+    't-lawn':{title:'Lawn care',sub:'Regular care that keeps the grass thick, green and sharp.',items:['Mowing','Fertilization & weed control','Grass seeding & hydro seeding','Leaf pickup'],img:W+'fb2b76_e0588ceac8b742e1b77ad4dfc8662b57~mv2.jpg/v1/fill/w_1200,h_900,al_c,q_80,enc_auto/lawn.jpg',alt:'Striped, freshly mowed lawn',cap:'Striped lawn, freshly mowed',cta:'Call about lawn care'},
+    't-land':{title:'Landscaping',sub:'Beds and plantings that finish the yard.',items:['Planting: perennials, shrubs and trees','Mulch installation'],img:W+'fb2b76_27c683bbd07e470796fbe63df54b0764~mv2.jpg/v1/fill/w_960,h_1080,al_c,q_80,enc_auto/bed.jpg',alt:'White rock bed with plantings in front of a new house',cap:'New-build front bed',cta:'Call about landscaping'},
+    't-hard':{title:'Hardscapes',sub:'Outdoor living built to last.',items:['Patios','Retaining walls','Fire pits'],img:W+'fb2b76_7f2f9b983d854039b9eb6f365e67ad7e~mv2.jpg',alt:'Paver patio with a round fire pit',cap:'Paver patio & fire pit',cta:'Call about a hardscape project'},
+    't-snow':{title:'Snow removal',sub:'Clear drives and safer walks after Wisconsin storms.',items:['Snow plowing','Driveway salting'],snow:true,cta:'Call about snow removal'}
+  };
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var panel=document.getElementById('panel');
+  function show(id){
+    var d=data[id];
+    tabs.forEach(function(t){var on=t.id===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;});
+    panel.setAttribute('aria-labelledby',id);
+    document.getElementById('p-title').textContent=d.title;
+    document.getElementById('p-sub').textContent=d.sub;
+    document.getElementById('p-list').innerHTML=d.items.map(function(i){return '<li>'+i.replace(/&/g,'&amp;')+'</li>';}).join('');
+    document.getElementById('p-cta').textContent=d.cta;
+    var m=document.getElementById('p-media');
+    m.innerHTML=d.snow?'<div class="snowcard"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M32 4v56M8 18l48 28M8 46l48-28M26 8l6 6 6-6M26 56l6-6 6 6"/></svg><b>Plowing &amp; salting</b><span>Ask how Curley\'s handles your driveway or lot this winter.</span></div>'
+      :'<img src="'+d.img+'" alt="'+d.alt+'"><span class="cap">'+d.cap+'</span>';
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t.id);});
+    t.addEventListener('keydown',function(e){
+      var k=e.key,n=null;
+      if(k==='ArrowRight')n=(i+1)%tabs.length;else if(k==='ArrowLeft')n=(i-1+tabs.length)%tabs.length;else if(k==='Home')n=0;else if(k==='End')n=tabs.length-1;
+      if(n!==null){e.preventDefault();tabs[n].focus();show(tabs[n].id);}
+    });
+  });
+  show('t-lawn');
+})();
+</script>
+</body>
+</html>
