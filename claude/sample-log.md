@@ -10,15 +10,16 @@
 
 
 
-- Dec 6 scheduled run (~8–9 AM CT): CCP-224, 229, 233 and 234 v1 shipped photo-free, 0 credits. Brief queue empty; CCP-219/228 v2 still blocked.
 
 - Dec 6 scheduled run (~11 AM CT): CCP-233 v2 shipped (new construction claims removed), 0 credits. Queues empty; CCP-219/228 v2 still blocked.
 
 - Dec 6 scheduled run (~2 PM CT): CCP-239, 244, 245, 246 v1 shipped, 0 credits (244 photo-free; 239 photos via i0.wp.com since their host is blocked). Queues empty; CCP-219/228 v2 still blocked.
 
+- Dec 6 scheduled run (~5 PM CT): CCP-239 and 245 v2 shipped (phone hero photo above the call bar), 0 credits; photos still hotlinked since both hosts are blocked here. Queues empty; CCP-219/228 v2 still blocked.
+
 ## Open items
-in progress — CCP-239 (Dec 6 ~5:05 PM CT, scheduled run)
-in progress — CCP-245 (Dec 6 ~5:05 PM CT, scheduled run)
+done — CCP-239 v2 (Dec 6 scheduled run; 0 credits; ready1a24d9f7bd3f65d2 SENT to Tyler only; rooftop photo above phone call bar; photos still hotlinked via i0.wp.com full-size since their host is unreachable, open until Tyler adds files to berres-hvac-electric/img/)
+done — CCP-245 v2 (Dec 6 scheduled run; 0 credits; ready1a24d9f7a493ce06 SENT to Tyler only; kitchen photo above phone call bar; Squarespace originals hotlinked, open until Tyler adds files to essentially-for-you/img/)
 done — CCP-239 v1 (Dec 6 scheduled run; 0 credits; ready1a24d00d4e5b0d80 SENT to Tyler only; photos via i0.wp.com, trade problem picker + town checker + open-now card)
 done — CCP-244 v1 (Dec 6 scheduled run; 0 credits; ready1a24d00d730842c9 SENT to Tyler only; photo-free, one-hour dial + cleaning-day planner; Angie's badge left out)
 done — CCP-245 v1 (Dec 6 scheduled run; 0 credits; ready1a24d00d80f77cc7 SENT to Tyler only; Squarespace kitchens hotlinked, à la carte quote builder + open-now card; name typeset)
@@ -69,6 +70,8 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-239 v1 revision1a24d67ccbce7123 handled; v2 ready1a24d9f7bd3f65d2 SENT, 0 credits.
+CCP-245 v1 revision1a24d67cefc93c36 handled; v2 ready1a24d9f7a493ce06 SENT, 0 credits.
 CCP-239 brief1a24cc1b8bbe788e handled; v1 ready1a24d00d4e5b0d80 SENT, 0 credits.
 CCP-244 brief1a24cc1f539b5ea9 handled; v1 ready1a24d00d730842c9 SENT, 0 credits, photo-free.
 CCP-245 brief1a24cc21c16e098b handled; v1 ready1a24d00d80f77cc7 SENT, 0 credits.
@@ -354,9 +357,9 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-229 | Graf's Garage Door Company | Garage doors, Milwaukee | brief 1a24b798151a8342 | v1 | grafs-garage-door/ | Ready emailed Dec 6; open-now card + spring price picker, photo-free, 0 credits |
 | CCP-233 | Grezinski Plumbing LLC | Plumbing/remodel, New Berlin (Facebook only) | brief 1a24b79a6504e8a3 | v1 | grezinski-plumbing/ | Ready emailed Dec 6; job picker, photo-free (van photo not downloadable), 0 credits |
 | CCP-234 | Fennig Plumbing & Heating, Inc. | Plumbing/heating, West Allis | brief 1a24b79d01e485de | v1 | fennig-plumbing/ | Ready emailed Dec 6; 1913–1995 timeline, photo-free, 0 credits |
-| CCP-239 | Berres HVAC & Electric LLC | HVAC/electrical, Nashotah | brief 1a24cc1b8bbe788e | v1 | berres-hvac-electric/ | Ready emailed Dec 6; trade problem picker + town checker, real photos via i0.wp.com, 0 credits |
+| CCP-239 | Berres HVAC & Electric LLC | HVAC/electrical, Nashotah | brief 1a24cc1b8bbe788e | v2 | berres-hvac-electric/ | v2 ready 1a24d9f7bd3f65d2 SENT Dec 6; rooftop photo above phone bar, full-size i0.wp.com hotlinks, 0 credits |
 | CCP-244 | All Clean Carpet Cleaners (All Clean of Wisconsin) | Carpet cleaning, Pewaukee | brief 1a24cc1f539b5ea9 | v1 | all-clean-carpet/ | Ready emailed Dec 6; cleaning-day planner, photo-free, 0 credits |
-| CCP-245 | Essentially For You | Cleaning, Pewaukee | brief 1a24cc21c16e098b | v1 | essentially-for-you/ | Ready emailed Dec 6; à la carte quote builder, real kitchens, 0 credits |
+| CCP-245 | Essentially For You | Cleaning, Pewaukee | brief 1a24cc21c16e098b | v2 | essentially-for-you/ | v2 ready 1a24d9f7a493ce06 SENT Dec 6; kitchen photo above phone bar, Squarespace originals hotlinked, 0 credits |
 | CCP-246 | Angel Window Cleaning LLC | Windows/pressure washing, Waukesha | brief 1a24cc2487625e84 | v1 | angel-window-cleaning/ | Ready emailed Dec 6; two before/after sliders + town checker, 0 credits |
 
 **On hold, no brief yet:** CCP-115 Friendly Junk, 116 Royal Chimney, 117 Sun Lake Cleaning, 118 Klink's Karpets, 119 A&L Appliance, 120 Duct Works. New briefs from Design Research get built in the order they arrive.

@@ -157,3 +157,7 @@ Approved as final so far: CCP-005 v3, CCP-007 v3, CCP-008 v3, CCP-009 v3, CCP-01
 - CCP-233 v2 (Dec 6): a parked/pay-per-call domain is not the business's site. When the lead's domain is parked, take services only from their Facebook intro (or an archived copy of the old site), and don't infer extra services like new construction.
 
 - Dec 6 (CCP-239): when a prospect host is blocked from the build container and sandbox, Jetpack Photon still serves it even for non-WordPress sites: https://i0.wp.com/<host>/<path>?w=900 returns a light, EXIF-rotated JPEG. Hotlink that instead of the multi-MB original.
+
+## Dec 6 — CCP-239 v2 / CCP-245 v2 (phone first screen)
+- Every phone first screen needs its real-photo hook fully above the sticky call bar (bar top ~773–776px at 390×844). Pattern that works: compact h1 (~34px), CTAs side by side with `flex:1;white-space:nowrap`, hide or move the intro paragraph and chips below the photo, and crop the hero wide (4:3) at full width. Measure photo bottom vs `.mbar` top with Playwright before emailing.
+- "Host photos in the repo" requests: the container proxy blocks most prospect/CDN hosts and moving bytes through the sandbox isn't practical, so use Tyler's fallback (hotlink full-size originals with a srcset ≥3× the phone CSS width) and say so in the email.
