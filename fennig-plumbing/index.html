@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Fennig Plumbing &amp; Heating, Inc. — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%231B2A4A'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-weight='700' font-size='32' fill='%23B87333' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1B2A4A;--navy-dk:#111C33;--copper:#B87333;--copper-dk:#8A5523;--copper-lt:#E2B48A;--cream:#F5F0E6;--paper:#FBF8F2;--ink:#1B2A4A;--muted:#55607A;--line:#E3D9C6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Work Sans",system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.04;margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:4px;font-weight:700;text-decoration:none;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-c{background:var(--copper);color:#fff}.btn-c:hover{background:var(--copper-dk)}
+.btn-n{background:var(--navy);color:#fff}
+.btn-o{border:2px solid var(--copper-lt);color:#fff}
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;border-bottom:3px solid var(--copper)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:72px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo b{font-family:"DM Serif Display";font-weight:400;font-size:26px;line-height:1}
+.logo small{display:block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--copper-lt)}
+nav{display:flex;gap:24px;font-weight:500}nav a{text-decoration:none;padding:12px 0}nav a:hover{color:var(--copper-lt)}
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center;padding-top:clamp(56px,8vw,110px);padding-bottom:clamp(56px,8vw,110px)}
+.since{font-family:"DM Serif Display";font-style:italic;color:var(--copper-lt);font-size:22px}
+.hero h1{font-size:clamp(46px,6.8vw,92px);margin:10px 0 20px}
+.hero h1 em{color:var(--copper-lt)}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:#DCE2EE;max-width:32em;margin:0 0 28px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.seal{width:100%;max-width:360px;justify-self:center}
+.seal .ring{fill:none;stroke:var(--copper);stroke-width:3}
+.seal text{fill:var(--copper-lt);font-family:"Work Sans";font-weight:700;letter-spacing:.3em;font-size:15px}
+.seal .yr{font-family:"DM Serif Display";fill:#fff;font-size:78px;letter-spacing:0;font-weight:400}
+/* pipe strip */
+.pipe{height:22px;background:linear-gradient(180deg,#D99A62,#B87333 45%,#7E4B1E);position:relative}
+.pipe:before,.pipe:after{content:"";position:absolute;top:-5px;bottom:-5px;width:34px;background:linear-gradient(180deg,#E2B48A,#A0642A 50%,#6E4119);border-radius:3px}
+.pipe:before{left:18%}.pipe:after{right:22%}
+/* proof */
+.proof ul{list-style:none;margin:0;padding:22px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.proof li{border-left:3px solid var(--copper);padding-left:14px;font-weight:500}
+.proof li b{display:block;font-family:"DM Serif Display";font-weight:400;font-size:26px;line-height:1.1}
+/* timeline */
+.story{background:var(--paper);padding:clamp(56px,8vw,100px) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.story h2{font-size:clamp(36px,4.8vw,60px)}
+.story .lead{color:var(--muted);max-width:38em;margin:12px 0 34px}
+.tl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px;align-items:start}
+.years{position:relative;display:flex;flex-direction:column;gap:6px;padding-left:34px}
+.years:before{content:"";position:absolute;left:12px;top:10px;bottom:10px;width:10px;border-radius:5px;background:linear-gradient(90deg,#D99A62,#B87333 50%,#7E4B1E)}
+.years button{all:unset;box-sizing:border-box;cursor:pointer;position:relative;min-height:48px;display:flex;align-items:center;gap:16px;padding:6px 14px;border-radius:6px;font-weight:500}
+.years button:before{content:"";position:absolute;left:-30px;width:18px;height:18px;border-radius:50%;background:var(--cream);border:3px solid var(--copper)}
+.years button b{font-family:"DM Serif Display";font-weight:400;font-size:28px;min-width:2.4em}
+.years button:hover{background:#F1E7D6}
+.years button[aria-selected=true]{background:var(--navy);color:#fff}
+.years button[aria-selected=true]:before{background:var(--copper)}
+.years button:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+.card{background:var(--navy);color:#fff;border-radius:8px;padding:clamp(24px,3vw,36px);position:sticky;top:96px;box-shadow:12px 12px 0 var(--copper)}
+.card .y{font-family:"DM Serif Display";font-size:clamp(60px,7vw,96px);color:var(--copper-lt);line-height:1}
+.card h3{font-size:clamp(24px,2.6vw,32px);margin:8px 0 12px}
+.card p{margin:0;color:#DCE2EE}
+/* services */
+.svc{padding:clamp(56px,8vw,100px) 0}
+.svc h2{font-size:clamp(34px,4.4vw,54px);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.s{background:#fff;border:1px solid var(--line);border-top:6px solid var(--copper);border-radius:6px;padding:24px}
+.s h3{font-size:26px;margin:10px 0 8px}
+.s p{margin:0;color:var(--muted);font-size:16px}
+.s svg{color:var(--copper-dk)}
+.rheem{margin-top:22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;background:var(--navy);color:#fff;border-radius:6px;padding:18px 22px}
+.rheem b{font-family:"DM Serif Display";font-weight:400;font-size:24px;color:var(--copper-lt)}
+/* contact */
+.contact{background:var(--navy-dk);color:#fff;padding:clamp(56px,8vw,96px) 0}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.contact h2{font-size:clamp(36px,4.6vw,58px)}.contact h2 em{color:var(--copper-lt)}
+.contact p{color:#DCE2EE}
+.cc{background:var(--cream);color:var(--ink);border-radius:8px;padding:28px}
+.cc dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px}
+.cc dt{font-weight:700;color:var(--copper-dk)}.cc dd{margin:0;overflow-wrap:anywhere}
+.cc .btn{width:100%;margin-top:20px}
+.closer{background:var(--copper);color:#fff;text-align:center;padding:38px 0}
+.closer h2{font-size:clamp(28px,4vw,44px)}
+footer{background:#0B1325;color:#B9C2D6;font-size:14px;padding:26px 0 100px}
+footer p{margin:0;max-width:62em}
+.mbar{display:none}
+@media (max-width:900px){nav{display:none}.hero .wrap,.tl,.contact .wrap{grid-template-columns:minmax(0,1fr)}.seal{max-width:240px}.grid,.proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}.card{position:static}}
+@media (max-width:600px){
+ .hcall span{display:none}.logo b{font-size:21px}
+ .grid{grid-template-columns:minmax(0,1fr)}
+ .seal{display:none}
+ .mbar{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px;background:var(--navy);border-top:3px solid var(--copper)}
+ .mbar a{min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:4px;font-weight:700;text-decoration:none}
+ .mbar a:first-child{background:var(--copper);color:#fff}.mbar a:last-child{border:2px solid var(--copper-lt);color:#fff}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap hd">
+ <a class="logo" href="#top" aria-label="Fennig Plumbing and Heating home">
+  <svg width="42" height="42" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#B87333"/><circle cx="32" cy="32" r="26" fill="#1B2A4A"/><text x="32" y="43" font-family="Georgia,serif" font-weight="700" font-size="30" fill="#E2B48A" text-anchor="middle">F</text></svg>
+  <span><b>Fennig</b><small>Plumbing &amp; Heating, Inc.</small></span>
+ </a>
+ <nav aria-label="Main"><a href="#story">Since 1913</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+ <a class="btn btn-c hcall" href="tel:+14147717744" aria-label="Call (414) 771-7744"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.6 3.6a1 1 0 0 1-.25 1z"/></svg><span>&nbsp;(414) 771-7744</span></a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+ <div>
+  <div class="since">A family business since 1913</div>
+  <h1>West Allis plumbing &amp; heating, <em>three generations</em> deep.</h1>
+  <p>Plumbing, heating and air conditioning from Louie Fennig, Master Plumber, at 68th and Mitchell since 1990.</p>
+  <div class="ctas"><a class="btn btn-c" href="tel:+14147717744">Call (414) 771-7744</a><a class="btn btn-o" href="#story">Our story since 1913</a></div>
+ </div>
+ <svg class="seal" viewBox="0 0 300 300" role="img" aria-label="Seal: Fennig, est. 1913, West Allis">
+  <defs><path id="arc" d="M150 150m-112 0a112 112 0 1 1 224 0a112 112 0 1 1-224 0"/></defs>
+  <circle class="ring" cx="150" cy="150" r="140"/><circle class="ring" cx="150" cy="150" r="92"/>
+  <text><textPath href="#arc" startOffset="0">FENNIG · PLUMBING &amp; HEATING · WEST ALLIS ·</textPath></text>
+  <text class="yr" x="150" y="170" text-anchor="middle">1913</text>
+ </svg>
+</div></section>
+<div class="pipe" aria-hidden="true"></div>
+
+<section class="proof" aria-label="Quick facts"><div class="wrap"><ul>
+ <li><b>Since 1913</b>Founded by Charles Fennig</li>
+ <li><b>3rd generation</b>Louie Fennig, Master Plumber</li>
+ <li><b>Rheem Team</b>Top Contractor, services all brands</li>
+ <li><b>68th &amp; Mitchell</b>West Allis shop since 1990</li>
+</ul></div></section>
+
+<section class="story" id="story"><div class="wrap">
+ <h2>More than a century on Milwaukee's south side and West Allis</h2>
+ <p class="lead">Tap a year to follow the Fennig family from a basement shop to 68th and Mitchell.</p>
+ <div class="tl">
+  <div class="years" role="tablist" aria-label="Fennig history" aria-orientation="vertical"></div>
+  <div class="card" role="tabpanel" id="tp" aria-live="polite"><div class="y" id="ty"></div><h3 id="th"></h3><p id="tx"></p></div>
+ </div>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap">
+ <h2>Plumbing, heating &amp; cooling</h2>
+ <div class="grid">
+  <article class="s"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h6v6h6v10"/><path d="M13 20h6"/></svg><h3>Plumbing</h3><p>Fixtures, new homes, additions and bath remodels.</p></article>
+  <article class="s"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M10 17h4"/></svg><h3>Water heaters</h3><p>Rheem Pro-Club extends the water heater warranty from 6 to 8 years.</p></article>
+  <article class="s"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3c3 4 5 6 5 9a5 5 0 0 1-10 0c0-3 2-5 5-9z"/></svg><h3>Heating</h3><p>Heating service from a Rheem Team Top Contractor that services all brands.</p></article>
+  <article class="s"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v20M4 6l16 12M20 6 4 18"/></svg><h3>Air conditioning</h3><p>Air conditioning, added by Louie to the family's plumbing and heating work.</p></article>
+ </div>
+ <div class="rheem"><b>Rheem Team Top Contractor</b><span>Services all brands.</span></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+ <div>
+  <h2>Call the family that's been <em>fixing pipes since 1913.</em></h2>
+  <p>Plumbing, heating and air conditioning from a third-generation Master Plumber who runs the business himself.</p>
+ </div>
+ <div class="cc">
+  <dl>
+   <dt>Call</dt><dd><a href="tel:+14147717744">(414) 771-7744</a></dd>
+   <dt>Email</dt><dd><a href="mailto:louie@fennigphc.com">louie@fennigphc.com</a></dd>
+   <dt>Shop</dt><dd>1701 S. 68th Street<br>West Allis, WI 53214</dd>
+   <dt>Mail</dt><dd>5090 S. Small Road<br>New Berlin, WI 53151</dd>
+  </dl>
+  <a class="btn btn-n" href="tel:+14147717744">Call (414) 771-7744</a>
+ </div>
+</div></section>
+
+<section class="closer"><div class="wrap"><h2>A first look at your new site</h2></div></section>
+</main>
+<footer><div class="wrap"><p>Website by Cream City Post · Independent website concept, not the official Fennig Plumbing &amp; Heating, Inc. site. Name set in type (no logo file used); history, services, Rheem details and contact info from fennigphc.com.</p></div></footer>
+<div class="mbar"><a href="tel:+14147717744">Call (414) 771-7744</a><a href="mailto:louie@fennigphc.com">Email Louie</a></div>
+<script>
+const T=[
+["1913","A basement start","Charles Fennig founds the business in the basement of his father's funeral home at 5th and Lincoln in Milwaukee."],
+["1915","13th and Lincoln","The shop moves to 13th and Lincoln on Milwaukee's south side, its home for the next 75 years."],
+["1962","Oliver joins","Charles's son Oliver joins the business."],
+["1968","Ted joins","Oliver's older brother Ted joins the family business."],
+["1982","Louie starts","Charles's grandson Louis begins as an apprentice."],
+["1990","68th and Mitchell","Fennig moves to 68th and Mitchell in West Allis, with a home office in New Berlin."],
+["1995","Louie takes over","Oliver and Ted retire, and Louie runs the business. He later adds air conditioning to the company's services."]];
+const box=document.querySelector('.years');
+T.forEach((t,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.id='y'+t[0];b.setAttribute('aria-controls','tp');b.innerHTML='<b>'+t[0]+'</b>'+t[1];b.onclick=()=>sel(i);
+ b.onkeydown=e=>{const k={ArrowDown:1,ArrowUp:-1,ArrowRight:1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();const n=(i+k+T.length)%T.length;sel(n);box.children[n].focus()}};box.appendChild(b)});
+function sel(i){[...box.children].forEach((b,j)=>{b.setAttribute('aria-selected',i===j);b.tabIndex=i===j?0:-1});
+ document.getElementById('ty').textContent=T[i][0];document.getElementById('th').textContent=T[i][1];document.getElementById('tx').textContent=T[i][2];document.getElementById('tp').setAttribute('aria-labelledby','y'+T[i][0]);}
+sel(0);
+</script>
+</body>
+</html>
