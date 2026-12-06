@@ -117,7 +117,19 @@ footer{background:var(--black);color:#bbb;font-size:14px;padding:26px 0 100px}
  body{font-size:16px}
  .logo{width:118px}
  .hcall{font-size:14px;padding:0 12px}
- .hero{padding:36px 0 48px}
+ .hero{padding:14px 0 36px}
+ .hero .wrap{display:flex;flex-direction:column;gap:0}
+ .hero .wrap>div{display:contents}
+ .kick{order:1;font-size:12px}
+ .hero h1{order:2;font-size:clamp(30px,8.6vw,36px);line-height:1.02;margin:8px 0 12px}
+ .hero .cta{order:3;flex-wrap:nowrap;gap:8px}
+ .hero .cta .btn{flex:1 1 0;min-height:48px;padding:0 10px;font-size:15px;white-space:nowrap}
+ .frame{order:4;width:100%;margin:16px 0 0}
+ .frame img{aspect-ratio:16/10;object-position:50% 42%;clip-path:polygon(0 0,88% 0,100% 16%,100% 100%,0 100%)}
+ .frame::before{inset:8px -6px -8px 8px;clip-path:polygon(0 0,88% 0,100% 16%,100% 100%,0 100%)}
+ .frame figcaption{left:0;bottom:10px;font-size:13px;padding:6px 10px}
+ .trio{order:5;margin-top:22px}
+ .hero p.sub{order:6;font-size:17px;margin:18px 0 0}
  .trio{flex-wrap:wrap}
  .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px;background:var(--black);border-top:3px solid var(--orange)}
  .mbar a{min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:6px;font-weight:700;text-decoration:none}
@@ -152,7 +164,7 @@ footer{background:var(--black);color:#bbb;font-size:14px;padding:26px 0 100px}
    <div class="trio" aria-label="Three trades"><span><svg><use href="#i-snow"/></svg>Cooling</span><span><svg><use href="#i-flame"/></svg>Heating</span><span><svg><use href="#i-bulb"/></svg>Electrical</span></div>
   </div>
   <figure class="frame">
-   <img src="https://i0.wp.com/berreshvacandelectric.com/photos_hvac-electrical/photos_hvac-electrical_files/vlb_images1/20191106_120243.jpg?w=700" srcset="https://i0.wp.com/berreshvacandelectric.com/photos_hvac-electrical/photos_hvac-electrical_files/vlb_images1/20191106_120243.jpg?w=700 700w, https://i0.wp.com/berreshvacandelectric.com/photos_hvac-electrical/photos_hvac-electrical_files/vlb_images1/20191106_120243.jpg?w=1100 1100w" sizes="(max-width:860px) 92vw, 420px" width="700" height="933" alt="Commercial rooftop heating and cooling unit installed on a snowy roof">
+   <img src="https://i0.wp.com/berreshvacandelectric.com/photos_hvac-electrical/photos_hvac-electrical_files/vlb_images1/20191106_120243.jpg?w=1600" srcset="https://i0.wp.com/berreshvacandelectric.com/photos_hvac-electrical/photos_hvac-electrical_files/vlb_images1/20191106_120243.jpg?w=1600 1600w, https://i0.wp.com/berreshvacandelectric.com/photos_hvac-electrical/photos_hvac-electrical_files/vlb_images1/20191106_120243.jpg 3024w" sizes="(max-width:600px) 100vw, (max-width:860px) 92vw, 420px" width="3024" height="4032" fetchpriority="high" alt="Commercial rooftop heating and cooling unit installed on a snowy roof">
    <figcaption>Rooftop unit, commercial job</figcaption>
   </figure>
  </div>
@@ -197,8 +209,8 @@ footer{background:var(--black);color:#bbb;font-size:14px;padding:26px 0 100px}
  <div class="wrap">
   <h2>Real Berres installs</h2>
   <div class="grid3">
-   <figure><img loading="lazy" src="https://i0.wp.com/berreshvacandelectric.com/photos_hvac-electrical/photos_hvac-electrical_files/vlb_images1/20180929_175125.jpg?w=760" width="760" height="1013" alt="New Amana air conditioning condenser beside a home with gray siding"><figcaption>New A/C condenser, residential</figcaption></figure>
-   <figure><img loading="lazy" src="https://i0.wp.com/berreshvacandelectric.com/photos_hvac-electrical/photos_hvac-electrical_files/vlb_images1/20191205_084521.jpg?w=760" width="760" height="1013" alt="Furnace with its front panel open during service in a basement"><figcaption>Furnace service in a basement</figcaption></figure>
+   <figure><img loading="lazy" src="https://i0.wp.com/berreshvacandelectric.com/photos_hvac-electrical/photos_hvac-electrical_files/vlb_images1/20180929_175125.jpg?w=1200" srcset="https://i0.wp.com/berreshvacandelectric.com/photos_hvac-electrical/photos_hvac-electrical_files/vlb_images1/20180929_175125.jpg?w=1200 1200w, https://i0.wp.com/berreshvacandelectric.com/photos_hvac-electrical/photos_hvac-electrical_files/vlb_images1/20180929_175125.jpg 3024w" sizes="(max-width:860px) 100vw, 380px" width="3024" height="4032" alt="New Amana air conditioning condenser beside a home with gray siding"><figcaption>New A/C condenser, residential</figcaption></figure>
+   <figure><img loading="lazy" src="https://i0.wp.com/berreshvacandelectric.com/photos_hvac-electrical/photos_hvac-electrical_files/vlb_images1/20191205_084521.jpg?w=1200" srcset="https://i0.wp.com/berreshvacandelectric.com/photos_hvac-electrical/photos_hvac-electrical_files/vlb_images1/20191205_084521.jpg?w=1200 1200w, https://i0.wp.com/berreshvacandelectric.com/photos_hvac-electrical/photos_hvac-electrical_files/vlb_images1/20191205_084521.jpg 3024w" sizes="(max-width:860px) 100vw, 380px" width="3024" height="4032" alt="Furnace with its front panel open during service in a basement"><figcaption>Furnace service in a basement</figcaption></figure>
    <figure class="etile"><svg aria-hidden="true"><use href="#i-bulb"/></svg><div><h3>Electrical too</h3><p>Residential and commercial electrical work by licensed electricians, from the same crew that keeps your heat and A/C running.</p></div></figure>
   </div>
  </div>
