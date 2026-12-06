@@ -49,7 +49,7 @@ nav{display:flex;gap:22px;font-weight:700}nav a{text-decoration:none;padding:12p
 .jobs{padding:clamp(48px,7vw,90px) 0}
 .jobs h2{font-size:clamp(38px,5.4vw,66px);color:var(--royal)}
 .jobs .lead{max-width:38em;color:var(--muted);margin:10px 0 28px}
-.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .tabs button{all:unset;box-sizing:border-box;cursor:pointer;border-radius:var(--r);padding:20px;min-height:110px;background:var(--sky-lt);color:var(--royal-dk);display:flex;flex-direction:column;gap:8px;transition:background .15s,transform .15s}
 .tabs button:hover{transform:translateY(-2px)}
 .tabs button b{font-family:Anton;font-weight:400;font-size:clamp(22px,2.6vw,32px);text-transform:uppercase;line-height:1}
@@ -104,10 +104,10 @@ footer p{margin:0;max-width:62em}
 <section class="hero"><div class="wrap">
  <span class="badge">New Berlin, WI</span>
  <h1>New Berlin plumber. <span>Call Mike.</span></h1>
- <p>Plumbing repairs, bathroom and kitchen remodels, and new construction from Grezinski Plumbing.</p>
+ <p>Plumbing repairs and bathroom and kitchen remodels from Grezinski Plumbing.</p>
  <div class="ctas"><a class="btn btn-w" href="tel:+14148524259">Call (414) 852-4259</a><a class="btn btn-o" href="#jobs">What's the job?</a></div>
 </div></section>
-<div class="wrapline" aria-label="Repairs, Remodeling, New Construction">Repairs<span>·</span>Remodeling<span>·</span>New Construction</div>
+<div class="wrapline" aria-label="Repairs, Remodeling">Repairs<span>·</span>Remodeling</div>
 
 <section class="proof" aria-label="Quick facts"><div class="wrap"><ul>
  <li><svg width="22" height="22" viewBox="0 0 24 24" fill="#1F3C8F" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>Based in New Berlin</li>
@@ -118,11 +118,10 @@ footer p{margin:0;max-width:62em}
 
 <section class="jobs" id="jobs"><div class="wrap">
  <h2>What's the job?</h2>
- <p class="lead">Grezinski Plumbing covers three kinds of work. Pick yours and see what to have handy when you call Mike.</p>
+ <p class="lead">Grezinski Plumbing covers two kinds of work. Pick yours and see what to have handy when you call Mike.</p>
  <div class="tabs" role="tablist" aria-label="Job type">
   <button role="tab" id="t-r" aria-controls="pane" aria-selected="true" data-k="r"><b>Repairs</b><small>Something's leaking, clogged or not working.</small></button>
   <button role="tab" id="t-m" aria-controls="pane" aria-selected="false" tabindex="-1" data-k="m"><b>Bath &amp; kitchen remodel</b><small>Planning a new bathroom or kitchen.</small></button>
-  <button role="tab" id="t-n" aria-controls="pane" aria-selected="false" tabindex="-1" data-k="n"><b>New construction</b><small>Building new and need a plumber.</small></button>
  </div>
  <div class="pane" id="pane" role="tabpanel" aria-labelledby="t-r" aria-live="polite">
   <div><h3 id="p-h">Plumbing repairs</h3><ol id="p-l"></ol></div>
@@ -153,8 +152,7 @@ footer p{margin:0;max-width:62em}
 <div class="mbar"><a href="tel:+14148524259">Call (414) 852-4259</a><a href="mailto:grezinskiplumbingllc@yahoo.com">Email</a></div>
 <script>
 const J={r:{h:"Plumbing repairs",l:["Where it is: kitchen, bath, basement, outside","What you're seeing: leak, clog, no water, no hot water","When it started and whether water is shut off"],s:"“Hi Mike, I've got a plumbing problem in my ___ and I'd like to get it looked at.”"},
-m:{h:"Bathroom & kitchen remodels",l:["Which room, and roughly how big","What's moving or changing: sink, tub, shower, toilet","Photos of the space, if you have them"],s:"“Hi Mike, we're planning a ___ remodel and need a plumber for it.”"},
-n:{h:"New construction plumbing",l:["Where the build is","Where it's at: plans, framing, rough-in","Who your builder or contact is"],s:"“Hi Mike, I'm building new in ___ and looking for a plumber.”"}};
+m:{h:"Bathroom & kitchen remodels",l:["Which room, and roughly how big","What's moving or changing: sink, tub, shower, toilet","Photos of the space, if you have them"],s:"“Hi Mike, we're planning a ___ remodel and need a plumber for it.”"}};
 const tabs=[...document.querySelectorAll('[role=tab]')],pane=document.getElementById('pane');
 function show(t){tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1});const d=J[t.dataset.k];
  document.getElementById('p-h').textContent=d.h;document.getElementById('p-l').innerHTML=d.l.map(i=>'<li>'+i+'</li>').join('');document.getElementById('p-s').textContent=d.s;pane.setAttribute('aria-labelledby',t.id);}
