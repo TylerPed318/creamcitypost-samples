@@ -218,3 +218,4 @@ Old handoff and "done" lines moved out of `sample-log.md` on Dec 2, 2026 so each
 - Dec 5 scheduled run (~8–9 AM CT): finished CCP-218, 219, 220 and 221 v1, 0 credits. CCP-219 photos hotlink a host that was 503 all run (fallbacks in place); brief queue empty, older blocks unchanged.
 
 - Dec 5 scheduled run (~11 AM CT): CCP-219 v2 revision blocked (their image host 503; Wayback transfer refused), status emailed to Tyler, 0 credits. Brief queue empty; older blocks unchanged.
+- Dec 5 scheduled run (~2–3 PM CT): finished CCP-222, 223, 225 and 228 v1, 0 credits. 228 is photo-free (generated hero skipped, same as 186/189/190/192/193); brief queue empty, CCP-219 v2 still blocked.

@@ -9,14 +9,14 @@
 ## Session handoff (newest 3 only, newest at the bottom)
 
 
-- Dec 5 scheduled run (~2–3 PM CT): finished CCP-222, 223, 225 and 228 v1, 0 credits. 228 is photo-free (generated hero skipped, same as 186/189/190/192/193); brief queue empty, CCP-219 v2 still blocked.
-
 - Dec 5 scheduled run (~5 PM CT): CCP-223 v2 shipped (phone hero crop + CTA clearance), 0 credits. CCP-228 v2 blocked like CCP-219 v2 (photos must be copied in, download refused); brief queue empty.
 
 - Dec 6 scheduled run (~8–9 AM CT): CCP-224, 229, 233 and 234 v1 shipped photo-free, 0 credits. Brief queue empty; CCP-219/228 v2 still blocked.
 
+- Dec 6 scheduled run (~11 AM CT): CCP-233 v2 shipped (new construction claims removed), 0 credits. Queues empty; CCP-219/228 v2 still blocked.
+
 ## Open items
-in progress — CCP-233 v2 (11:05 AM CT Dec 6, scheduled run)
+done — CCP-233 v2 (Dec 6 scheduled run; 0 credits; ready1a24c51cd11d4a7a SENT to Tyler only; new construction removed from hero, wrap line and job picker; no grezinskiplumbing.com links)
 done — CCP-224 v1 (Dec 6 scheduled run; 0 credits; ready1a24bb3503b959bd SENT to Tyler only; photo-free, breaker-panel division picker; site unfetchable, brief facts only)
 done — CCP-229 v1 (Dec 6 scheduled run; 0 credits; ready1a24bb353b65c3e0 SENT to Tyler only; photo-free, open-now card + spring price picker; posted $125/$155 shown per brief, asked Tyler to confirm)
 done — CCP-233 v1 (Dec 6 scheduled run; 0 credits; ready1a24bb35588ffb27 SENT to Tyler only; photo-free, FB van photo not downloadable; job picker)
@@ -62,6 +62,7 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-233 v1 revision1a24c1c5aae635e6 handled; v2 ready1a24c51cd11d4a7a SENT, 0 credits.
 CCP-224 brief1a24b794f94df9c2 handled; v1 ready1a24bb3503b959bd SENT, 0 credits, photo-free.
 CCP-229 brief1a24b798151a8342 handled; v1 ready1a24bb353b65c3e0 SENT, 0 credits, photo-free.
 CCP-233 brief1a24b79a6504e8a3 handled; v1 ready1a24bb35588ffb27 SENT, 0 credits, photo-free.

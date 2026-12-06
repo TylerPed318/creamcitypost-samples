@@ -153,3 +153,5 @@ Approved as final so far: CCP-005 v3, CCP-007 v3, CCP-008 v3, CCP-009 v3, CCP-01
 - Dec 5 (CCP-220/221): when original photos are multi-MB and the host is blocked from the container, hotlink the host CDN rendition instead (WordPress/Jetpack `https://i0.wp.com/<domain>/wp-content/uploads/...?w=1600&quality=75`, Wix `.../media/<id>/v1/fill/w_1800,h_1200,al_c,q_80,enc_auto/x.jpg`). ~200-260 KB, passes sharpness math, and loads in the live check. If the prospect host is flaky (CCP-219, 503s), give each hotlinked image an onerror fallback panel.
 
 - CCP-223 v1 (Dec 5): a full-bleed 4:3 hero with object-fit:cover on a tall phone hero rendered at 0.62x and the sticky call bar clipped the second CTA. On phones, show the hero photo as a wide short block (~390x300) with text below, size body/hero bottom padding from the bar's real height, and check that every hero CTA ends above the bar on a 390x844 first screen.
+
+- CCP-233 v2 (Dec 6): a parked/pay-per-call domain is not the business's site. When the lead's domain is parked, take services only from their Facebook intro (or an archived copy of the old site), and don't infer extra services like new construction.
