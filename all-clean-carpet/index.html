@@ -40,8 +40,8 @@ nav{display:flex;gap:22px;font-weight:600;font-size:15px}nav a{text-decoration:n
 .dial .lbl{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .dial .lbl b{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(64px,8vw,96px);line-height:.9}
 .dial .lbl span{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:14px;color:#dfe4f7}
-.hand{transform-origin:170px 170px;animation:sweep 6s linear infinite}
-@keyframes sweep{to{transform:rotate(360deg)}}
+.arc{animation:fill 2.4s ease-out both}
+@keyframes fill{from{stroke-dashoffset:942}to{stroke-dashoffset:0}}
 /* guarantee band */
 .guar{background:var(--orange-dk);color:#fff}
 .guar .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:22px;align-items:center;padding:22px 0}
@@ -112,7 +112,7 @@ footer{background:var(--ink);color:#c5cbe6;font-size:14px;padding:26px 0 100px}
  .mbar a{min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:40px;font-weight:700;text-decoration:none}
  .mbar a:first-child{background:var(--orange-dk);color:#fff}.mbar a:last-child{border:2px solid #fff;color:#fff}
 }
-@media(prefers-reduced-motion:reduce){.hand{animation:none}*{transition:none!important;scroll-behavior:auto!important}}
+@media(prefers-reduced-motion:reduce){.arc{animation:none}*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
@@ -133,7 +133,7 @@ footer{background:var(--ink);color:#c5cbe6;font-size:14px;padding:26px 0 100px}
    <div class="cta"><a class="btn btn-o" href="tel:+12627812337">Call (262) 781-2337</a><a class="btn btn-w" href="#plan">Plan my cleaning</a></div>
   </div>
   <div class="dial" aria-hidden="true">
-   <svg viewBox="0 0 340 340"><circle cx="170" cy="170" r="150" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="18"/><circle cx="170" cy="170" r="150" fill="none" stroke="#F56734" stroke-width="18" stroke-dasharray="942" stroke-dashoffset="0" stroke-linecap="round" transform="rotate(-90 170 170)"/><g stroke="#fff" stroke-width="3" opacity=".6"><path d="M170 34v14M170 292v14M34 170h14M292 170h14"/></g><path class="hand" d="M170 170V54" stroke="#fff" stroke-width="6" stroke-linecap="round"/><circle cx="170" cy="170" r="9" fill="#fff"/></svg>
+   <svg viewBox="0 0 340 340"><circle cx="170" cy="170" r="150" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="18"/><circle cx="170" cy="170" r="150" fill="none" stroke="#F56734" stroke-width="18" class="arc" stroke-dasharray="942" stroke-dashoffset="0" stroke-linecap="round" transform="rotate(-90 170 170)"/><g stroke="#fff" stroke-width="3" opacity=".6"><path d="M170 34v14M170 292v14M34 170h14M292 170h14"/></g></svg>
    <div class="lbl"><b>1 hr</b><span>to full use of the room</span></div>
   </div>
  </div>
