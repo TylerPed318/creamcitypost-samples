@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Berres HVAC &amp; Electric LLC — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111111'/%3E%3Ctext x='32' y='46' font-family='Arial Black,Arial' font-weight='900' font-size='40' text-anchor='middle' fill='%23F3E9D2'%3EB%3C/text%3E%3Crect x='8' y='52' width='48' height='5' fill='%23F36523'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--orange:#F36523;--orange-dk:#C2470F;--black:#111111;--ink:#1d1d1d;--gray:#969696;--gray-dk:#5c5c5c;--cream:#F3E9D2;--white:#ffffff;--paper:#FAF7F0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Barlow,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;font-size:17px}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;line-height:1.02;margin:0}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:.7em 1.3em;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-o{background:var(--orange-dk);color:#fff}.btn-o:hover{background:#a63c0c}
+.btn-k{border-color:var(--black);color:var(--black);background:transparent}.btn-k:hover{background:var(--black);color:#fff}
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--black);color:#fff;border-bottom:4px solid var(--orange)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.logo{display:block;width:150px;height:auto}
+nav{display:flex;gap:22px;font-weight:600;font-size:15px}
+nav a{text-decoration:none;opacity:.88;padding:12px 0}nav a:hover{opacity:1;color:var(--orange)}
+.hcall{background:var(--orange-dk);color:#fff;text-decoration:none;font-weight:700;min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:6px;white-space:nowrap}
+@media(max-width:900px){nav{display:none}}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:56px 0 64px;background:linear-gradient(90deg,var(--paper) 0 62%,var(--cream) 62%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center}
+.kick{display:inline-flex;gap:10px;align-items:center;font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:13px;color:var(--orange-dk)}
+.kick i{display:inline-block;width:34px;height:4px;background:var(--orange)}
+.hero h1{font-size:clamp(44px,6.6vw,92px);text-transform:uppercase;margin:14px 0 18px}
+.hero h1 span{color:var(--orange-dk)}
+.hero p.sub{font-size:20px;max-width:34ch;margin:0 0 26px;color:#333}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.frame{position:relative;justify-self:end;width:min(420px,100%)}
+.frame img{width:100%;aspect-ratio:4/5;object-fit:cover;clip-path:polygon(0 0,82% 0,100% 12%,100% 100%,0 100%);border:0}
+.frame::before{content:"";position:absolute;inset:18px -18px -18px 18px;background:var(--orange);clip-path:polygon(0 0,82% 0,100% 12%,100% 100%,0 100%);z-index:-1}
+.frame figcaption{position:absolute;left:-14px;bottom:22px;background:var(--black);color:#fff;font-size:14px;font-weight:600;padding:8px 12px}
+.trio{display:flex;gap:10px;margin-top:28px}
+.trio span{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.08em;background:#fff;border:2px solid var(--black);padding:6px 12px;border-radius:40px}
+.trio svg{width:20px;height:20px}
+/* proof */
+.proof{background:var(--black);color:#fff}
+.proof ul{list-style:none;margin:0;padding:22px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.proof li{border-left:4px solid var(--orange);padding-left:14px;font-size:15px;color:#ddd}
+.proof b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:24px;color:#fff;letter-spacing:.02em}
+/* tool */
+.tool{padding:80px 0;background:var(--paper)}
+.tool .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px}
+.tool h2{font-size:clamp(36px,4.6vw,60px);text-transform:uppercase}
+.tool p.lead{font-size:18px;color:#333;max-width:40ch}
+.tabs{display:flex;gap:8px;margin:0 0 18px;flex-wrap:wrap}
+.tabs button{font:inherit;font-weight:700;min-height:48px;padding:0 18px;border:2px solid var(--black);background:#fff;border-radius:6px;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.tabs button svg{width:20px;height:20px}
+.tabs button[aria-selected=true]{background:var(--black);color:#fff}
+.panel{background:#fff;border:2px solid var(--black);box-shadow:10px 10px 0 var(--orange);padding:26px;border-radius:4px}
+.panel h3{font-size:30px;text-transform:uppercase}
+.syms{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.syms button{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border-radius:40px;border:1.5px solid var(--gray-dk);background:var(--paper);cursor:pointer}
+.syms button[aria-pressed=true]{background:var(--orange-dk);border-color:var(--orange-dk);color:#fff}
+.ans{background:var(--cream);padding:14px 16px;border-left:5px solid var(--orange);min-height:72px}
+.towns{margin-top:30px}
+.towns label{font-weight:700;display:block;margin-bottom:8px}
+.trow{display:flex;gap:8px}
+.trow input{flex:1;min-width:0;font:inherit;min-height:48px;padding:0 14px;border:2px solid var(--black);border-radius:6px}
+#tout{margin:10px 0 0;font-weight:600;min-height:1.5em}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chips span{font-size:13px;background:#eee;padding:4px 10px;border-radius:30px}
+/* photos */
+.work{background:var(--cream);padding:72px 0}
+.work h2{font-size:clamp(32px,4vw,52px);text-transform:uppercase;margin-bottom:26px}
+.grid3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:20px}
+.grid3 figure{margin:0;background:#fff;border:2px solid var(--black)}
+.grid3 img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.grid3 figcaption{padding:12px 14px;font-weight:600;font-size:15px}
+.etile{display:flex;flex-direction:column;justify-content:space-between;background:var(--black)!important;color:#fff;padding:26px}
+.etile svg{width:72px;height:72px}
+.etile h3{font-size:34px;text-transform:uppercase;margin-top:auto}
+.etile p{color:#ddd;margin:.4em 0 0}
+/* contact */
+.contact{padding:80px 0;background:var(--paper)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.contact h2{font-size:clamp(34px,4.4vw,56px);text-transform:uppercase}
+.why{list-style:none;padding:0;margin:20px 0 0}
+.why li{padding:12px 0;border-bottom:1px solid #ddd;font-size:18px}
+.why li::before{content:"";display:inline-block;width:10px;height:10px;background:var(--orange);margin-right:12px;transform:rotate(45deg)}
+.card{background:var(--black);color:#fff;padding:30px;border-radius:6px;position:relative}
+.card .open{display:inline-flex;align-items:center;gap:8px;font-weight:700;padding:6px 12px;border-radius:30px;background:#2a2a2a;font-size:14px}
+.card .dot{width:10px;height:10px;border-radius:50%;background:var(--gray)}
+.card.is-open .dot{background:#3ddc84}
+.card h3{font-size:34px;margin:16px 0 4px}
+.card a.big{display:block;font-family:Anton,sans-serif;font-size:clamp(30px,4vw,40px);color:var(--orange);text-decoration:none;margin:8px 0 14px}
+.card dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:0 0 20px;color:#ddd}
+.card dt{font-weight:700;color:#fff}.card dd{margin:0}
+.card .btn-o{width:100%}
+.closer{background:var(--orange-dk);color:#fff;text-align:center;padding:44px 0}
+.closer h2{font-size:clamp(30px,4vw,48px);text-transform:uppercase}
+.closer p{margin:.6em 0 0;font-size:18px}
+footer{background:var(--black);color:#bbb;font-size:14px;padding:26px 0 100px}
+@media(min-width:601px){footer{padding-bottom:26px}}
+.mbar{display:none}
+@media(max-width:860px){
+ .hero{background:var(--paper)}
+ .hero .wrap,.tool .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .frame{justify-self:start;width:min(360px,92%)}
+ .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .grid3{grid-template-columns:minmax(0,1fr)}
+ .grid3 img{aspect-ratio:4/3}
+}
+@media(max-width:600px){
+ body{font-size:16px}
+ .logo{width:118px}
+ .hcall{font-size:14px;padding:0 12px}
+ .hero{padding:36px 0 48px}
+ .trio{flex-wrap:wrap}
+ .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px;background:var(--black);border-top:3px solid var(--orange)}
+ .mbar a{min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:6px;font-weight:700;text-decoration:none}
+ .mbar a:first-child{background:var(--orange-dk);color:#fff}.mbar a:last-child{border:2px solid #fff;color:#fff}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-flame" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#F36523"/><path d="M12 4c1 3 4 4.5 4 8.5a4 4 0 0 1-8 0c0-2 1-3 2-4 0 1.5.6 2.4 1.5 2.7C11 9 11.4 6.5 12 4z" fill="#fff"/></symbol>
+ <symbol id="i-bulb" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#F2C230"/><path d="M12 5a5 5 0 0 0-3 9c.6.5 1 1.2 1 2h4c0-.8.4-1.5 1-2a5 5 0 0 0-3-9zM10 17h4v1.5h-4z" fill="#111"/></symbol>
+ <symbol id="i-snow" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#1E9BD7"/><path d="M12 4v16M5.1 8l13.8 8M5.1 16l13.8-8" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></symbol>
+</svg>
+<header>
+ <div class="wrap">
+  <a href="#top" aria-label="Berres HVAC &amp; Electric home">
+   <svg class="logo" viewBox="0 0 290 140" role="img" aria-label="Berres HVAC &amp; Electric logo"><path d="M10 4h236c20 0 40 10 40 30v92a10 10 0 0 1-10 10H14A10 10 0 0 1 4 126V10a6 6 0 0 1 6-6z" fill="#F3E9D2"/><path d="M8 72h276v40H8z" fill="#111"/><text x="18" y="66" font-family="Anton,Impact,sans-serif" font-size="66" fill="#111" letter-spacing="2">BERRES</text><text x="20" y="102" font-family="Barlow,Arial,sans-serif" font-weight="700" font-size="24" fill="#F3E9D2">HVAC <tspan fill="#F36523">&amp;</tspan> ELECTRIC</text><use href="#i-flame" x="186" y="78" width="28" height="28"/><use href="#i-bulb" x="218" y="78" width="28" height="28"/><use href="#i-snow" x="250" y="78" width="28" height="28"/><path d="M8 114h276v14a8 8 0 0 1-8 8H16a8 8 0 0 1-8-8z" fill="#F36523"/><text x="96" y="131" font-family="Barlow,Arial,sans-serif" font-weight="700" font-size="13" fill="#111" letter-spacing="2" text-anchor="middle">RESIDENTIAL • COMMERCIAL</text></svg>
+  </a>
+  <nav aria-label="Main"><a href="https://berreshvacandelectric.com/hvac-contractors.html">HVAC Services</a><a href="https://berreshvacandelectric.com/boiler-contractors.html">Boilers</a><a href="https://berreshvacandelectric.com/electricians-electric-services.html">Electric Services</a><a href="https://berreshvacandelectric.com/photo-gallery.html">Gallery</a></nav>
+  <a class="hcall" href="tel:+12622691528">Call (262) 269-1528</a>
+ </div>
+</header>
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <span class="kick"><i></i>Nashotah · Lake Country</span>
+   <h1>Heating, cooling <span>&amp; electrical.</span> One family-owned call.</h1>
+   <p class="sub">A/C, furnaces, boilers and residential or commercial electrical work, on all makes and models, without upselling.</p>
+   <div class="cta"><a class="btn btn-o" href="tel:+12622691528">Call (262) 269-1528</a><a class="btn btn-k" href="#fix">What needs fixing?</a></div>
+   <div class="trio" aria-label="Three trades"><span><svg><use href="#i-snow"/></svg>Cooling</span><span><svg><use href="#i-flame"/></svg>Heating</span><span><svg><use href="#i-bulb"/></svg>Electrical</span></div>
+  </div>
+  <figure class="frame">
+   <img src="https://i0.wp.com/berreshvacandelectric.com/photos_hvac-electrical/photos_hvac-electrical_files/vlb_images1/20191106_120243.jpg?w=700" srcset="https://i0.wp.com/berreshvacandelectric.com/photos_hvac-electrical/photos_hvac-electrical_files/vlb_images1/20191106_120243.jpg?w=700 700w, https://i0.wp.com/berreshvacandelectric.com/photos_hvac-electrical/photos_hvac-electrical_files/vlb_images1/20191106_120243.jpg?w=1100 1100w" sizes="(max-width:860px) 92vw, 420px" width="700" height="933" alt="Commercial rooftop heating and cooling unit installed on a snowy roof">
+   <figcaption>Rooftop unit, commercial job</figcaption>
+  </figure>
+ </div>
+</section>
+<section class="proof" aria-label="Quick facts">
+ <div class="wrap"><ul>
+  <li><b>Family-owned</b>and operated</li>
+  <li><b>Licensed</b>electricians on staff</li>
+  <li><b>All makes</b>and models serviced</li>
+  <li><b>10 towns</b>across Lake Country</li>
+ </ul></div>
+</section>
+<section class="tool" id="fix">
+ <div class="wrap">
+  <div>
+   <span class="kick"><i></i>Pick your trade</span>
+   <h2>What needs fixing?</h2>
+   <p class="lead">Heat, cool or power: tap what's going on and see which Berres service covers it. One number handles all three.</p>
+   <div class="towns">
+    <label for="town">Do they come to my town?</label>
+    <div class="trow"><input id="town" list="tl" placeholder="Type your town, e.g. Hartland" autocomplete="off"><datalist id="tl"></datalist></div>
+    <p id="tout" aria-live="polite"></p>
+    <div class="chips" id="chips"></div>
+   </div>
+  </div>
+  <div>
+   <div class="tabs" role="tablist" aria-label="Trade">
+    <button role="tab" aria-selected="true" data-t="cool"><svg><use href="#i-snow"/></svg>Cooling</button>
+    <button role="tab" aria-selected="false" data-t="heat"><svg><use href="#i-flame"/></svg>Heating &amp; Boilers</button>
+    <button role="tab" aria-selected="false" data-t="elec"><svg><use href="#i-bulb"/></svg>Electrical</button>
+   </div>
+   <div class="panel" role="tabpanel">
+    <h3 id="ph">Cooling</h3>
+    <div class="syms" id="syms"></div>
+    <div class="ans" id="ans" aria-live="polite">Tap a problem above.</div>
+    <p style="margin:16px 0 0"><a class="btn btn-o" href="tel:+12622691528">Call about this: (262) 269-1528</a></p>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="work">
+ <div class="wrap">
+  <h2>Real Berres installs</h2>
+  <div class="grid3">
+   <figure><img loading="lazy" src="https://i0.wp.com/berreshvacandelectric.com/photos_hvac-electrical/photos_hvac-electrical_files/vlb_images1/20180929_175125.jpg?w=760" width="760" height="1013" alt="New Amana air conditioning condenser beside a home with gray siding"><figcaption>New A/C condenser, residential</figcaption></figure>
+   <figure><img loading="lazy" src="https://i0.wp.com/berreshvacandelectric.com/photos_hvac-electrical/photos_hvac-electrical_files/vlb_images1/20191205_084521.jpg?w=760" width="760" height="1013" alt="Furnace with its front panel open during service in a basement"><figcaption>Furnace service in a basement</figcaption></figure>
+   <figure class="etile"><svg aria-hidden="true"><use href="#i-bulb"/></svg><div><h3>Electrical too</h3><p>Residential and commercial electrical work by licensed electricians, from the same crew that keeps your heat and A/C running.</p></div></figure>
+  </div>
+ </div>
+</section>
+<section class="contact">
+ <div class="wrap">
+  <div>
+   <span class="kick"><i></i>Why Berres</span>
+   <h2>One shop for heat, A/C and power</h2>
+   <ul class="why">
+    <li>Family-owned and operated</li>
+    <li>All makes and models, without upselling</li>
+    <li>Boilers, furnaces, A/C and electrical under one roof</li>
+    <li>Homes and businesses across Lake Country</li>
+   </ul>
+  </div>
+  <div class="card" id="card">
+   <span class="open"><span class="dot"></span><span id="ostat">Office hours</span></span>
+   <h3>Berres HVAC &amp; Electric</h3>
+   <a class="big" href="tel:+12622691528">(262) 269-1528</a>
+   <dl><dt>Hours</dt><dd>Mon–Fri 7 AM–5 PM</dd><dt>Shop</dt><dd>N55 W33342 Terrace Dr, Nashotah, WI 53058</dd><dt>Online</dt><dd><a href="https://berreshvacandelectric.com/contact-us.html">Contact form on their site</a></dd></dl>
+   <a class="btn btn-o" href="tel:+12622691528">Call now</a>
+  </div>
+ </div>
+</section>
+<section class="closer"><div class="wrap"><h2>A first look at your new site</h2><p>Built around your real installs and all three trades.</p></div></section>
+</main>
+<footer><div class="wrap"><p>Website by Cream City Post · Independent website concept, not the official Berres HVAC &amp; Electric LLC site. Logo redrawn; services, towns, hours, address and photos from berreshvacandelectric.com.</p></div></footer>
+<div class="mbar"><a href="tel:+12622691528">Call (262) 269-1528</a><a href="#fix">What needs fixing?</a></div>
+<script>
+const D={cool:{h:"Cooling",s:[["A/C won't turn on","A/C repair: Berres works on all makes and models."],["Blowing warm air","A/C repair: call and describe what the system is doing."],["Old unit, time to replace","A/C installation: new central air for homes and businesses."],["Rooftop unit at the business","Commercial HVAC: rooftop and commercial systems are part of the work."]]},
+heat:{h:"Heating & Boilers",s:[["No heat","Heating repair: furnaces and heating systems, all makes and models."],["Furnace is getting old","Heating installation: replacement furnaces and heating systems."],["Boiler trouble","Boilers: Berres installs and repairs boilers."],["Pre-season tune-up","Maintenance: keep the system running its best."]]},
+elec:{h:"Electrical",s:[["Outlet or circuit problem","Electrical service by licensed electricians."],["Remodel or addition wiring","Residential electrical work for your home."],["Business electrical","Commercial electrical service."],["HVAC needs new wiring","One call: the HVAC and electrical work are handled by the same company."]]}};
+const syms=document.getElementById('syms'),ans=document.getElementById('ans'),ph=document.getElementById('ph');
+function show(t){ph.textContent=D[t].h;syms.innerHTML='';ans.textContent='Tap a problem above.';D[t].s.forEach(([q,a])=>{const b=document.createElement('button');b.type='button';b.textContent=q;b.setAttribute('aria-pressed','false');b.onclick=()=>{syms.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');ans.textContent=a};syms.appendChild(b)})}
+document.querySelectorAll('[role=tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[role=tab]').forEach(x=>x.setAttribute('aria-selected','false'));b.setAttribute('aria-selected','true');show(b.dataset.t)});show('cool');
+const T=["Brookfield","Delafield","Dousman","Hartland","Merton","Oconomowoc","Pewaukee","Sussex","Wales","Waukesha"];
+document.getElementById('tl').innerHTML=T.map(t=>`<option value="${t}">`).join('');document.getElementById('chips').innerHTML=T.map(t=>`<span>${t}</span>`).join('');
+const ti=document.getElementById('town'),to=document.getElementById('tout');
+ti.addEventListener('input',()=>{const v=ti.value.trim().toLowerCase();if(!v){to.textContent='';return}const m=T.find(t=>t.toLowerCase()===v);const p=T.filter(t=>t.toLowerCase().startsWith(v));to.textContent=m?`Yes, ${m} is on the Berres service list.`:p.length?`Keep typing: ${p.join(', ')}`:"Not on the listed towns. Call to ask: (262) 269-1528."});
+(function(){const n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));const d=n.getDay(),h=n.getHours()+n.getMinutes()/60;const o=d>=1&&d<=5&&h>=7&&h<17;document.getElementById('ostat').textContent=o?'Open now, until 5 PM':'Closed now · opens Mon–Fri 7 AM';if(o)document.getElementById('card').classList.add('is-open')})();
+</script>
+</body>
+</html>

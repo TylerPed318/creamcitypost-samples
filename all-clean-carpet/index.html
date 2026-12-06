@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>All Clean Carpet Cleaners — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232E4099'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23fff' stroke-width='5'/%3E%3Cpath d='M32 32V18' stroke='%23F56734' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#2E4099;--deep:#233177;--ink:#151c40;--orange:#F56734;--orange-dk:#B83F12;--white:#fff;--mist:#EEF1FA;--line:#c9d0ea}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Figtree,system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.55;font-size:17px}
+a{color:inherit}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;line-height:1.02;margin:0;letter-spacing:-.02em}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7em 1.3em;border-radius:40px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-o{background:var(--orange-dk);color:#fff}.btn-o:hover{background:#9a330c}
+.btn-w{border-color:#fff;color:#fff}.btn-w:hover{background:#fff;color:var(--deep)}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px}
+.logo{width:170px;height:auto;display:block}
+nav{display:flex;gap:22px;font-weight:600;font-size:15px}nav a{text-decoration:none;padding:12px 0}nav a:hover{color:var(--orange-dk)}
+.hcall{background:var(--navy);color:#fff;text-decoration:none;font-weight:700;min-height:44px;padding:0 18px;border-radius:40px;display:inline-flex;align-items:center;white-space:nowrap}
+@media(max-width:920px){nav{display:none}}
+/* hero */
+.hero{background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(255,255,255,.045) 46px 92px);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center;padding:64px 0 72px}
+.tag{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);padding:6px 14px;border-radius:40px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(44px,6.4vw,86px);margin:18px 0}
+.hero h1 em{font-style:normal;color:#FF9A70}
+.hero p{font-size:20px;max-width:36ch;color:#dfe4f7;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.dial{justify-self:center;width:min(340px,80vw);aspect-ratio:1;position:relative}
+.dial svg{width:100%;height:100%}
+.dial .lbl{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.dial .lbl b{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(64px,8vw,96px);line-height:.9}
+.dial .lbl span{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:14px;color:#dfe4f7}
+.hand{transform-origin:170px 170px;animation:sweep 6s linear infinite}
+@keyframes sweep{to{transform:rotate(360deg)}}
+/* guarantee band */
+.guar{background:var(--orange-dk);color:#fff}
+.guar .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:22px;align-items:center;padding:22px 0}
+.guar svg{width:54px;height:54px}
+.guar h2{font-size:clamp(22px,2.6vw,30px)}
+.guar p{margin:4px 0 0;color:#ffe3d6}
+.guar .yrs{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:15px;text-align:right}
+.guar .yrs b{display:block;font-size:36px;line-height:1}
+/* planner */
+.plan{padding:84px 0;background:var(--mist)}
+.plan .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:center}
+.plan h2{font-size:clamp(34px,4.4vw,56px);color:var(--deep)}
+.plan p.lead{font-size:18px;max-width:40ch}
+.pbox{background:#fff;border-radius:22px;padding:28px;box-shadow:0 18px 50px rgba(35,49,119,.14)}
+.pbox label{font-weight:700;display:block;margin-bottom:10px}
+.pbox input[type=range]{width:100%;accent-color:var(--orange-dk);height:44px}
+.rooms{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
+.rooms button{font:inherit;min-height:44px;padding:0 16px;border-radius:40px;border:2px solid var(--line);background:#fff;cursor:pointer;font-weight:600}
+.rooms button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.tl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:8px;border-radius:14px;overflow:hidden;border:2px solid var(--deep)}
+.tl div{padding:14px 12px;text-align:center}
+.tl div:nth-child(1){background:var(--mist)}.tl div:nth-child(2){background:#dfe4f7}.tl div:nth-child(3){background:var(--deep);color:#fff}
+.tl small{display:block;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;opacity:.85}
+.tl b{font-family:"Bricolage Grotesque",sans-serif;font-size:26px}
+#pout{margin:16px 0 0;font-weight:600;min-height:3em}
+.fine{font-size:13px;color:#4a5280;margin-top:10px}
+/* services */
+.svc{padding:84px 0}
+.svc h2{font-size:clamp(32px,4vw,52px);color:var(--deep);max-width:18ch}
+.sgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto;gap:18px;margin-top:30px}
+.s{border-radius:22px;padding:26px;border:2px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.s h3{font-size:26px}
+.s p{margin:0}
+.s svg{width:46px;height:46px}
+.s.big{grid-row:span 2;background:var(--navy);color:#fff;border-color:var(--navy);justify-content:flex-end}
+.s.big h3{font-size:clamp(30px,3.4vw,42px)}
+.s.big p{color:#dfe4f7}
+/* reviews + contact */
+.rc{padding:0 0 84px}
+.rc .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.quote{background:var(--mist);border-radius:22px;padding:34px;position:relative}
+.quote blockquote{margin:0;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(28px,3.4vw,40px);color:var(--deep);line-height:1.1}
+.quote p{margin:16px 0 0;color:#3c4470}
+.quote ul{margin:20px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.quote li{background:#fff;border-radius:30px;padding:6px 14px;font-weight:600;font-size:14px}
+.card{background:var(--deep);color:#fff;border-radius:22px;padding:34px}
+.card h3{font-size:30px}
+.card a.big{display:block;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(30px,3.6vw,40px);color:#FF9A70;text-decoration:none;margin:10px 0}
+.card dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:12px 0 22px;color:#dfe4f7}
+.card dt{font-weight:700;color:#fff}.card dd{margin:0;overflow-wrap:anywhere}
+.closer{text-align:center;padding:56px 0;background:var(--mist)}
+.closer h2{font-size:clamp(30px,4vw,46px);color:var(--deep)}
+.closer p{margin:.6em 0 0}
+footer{background:var(--ink);color:#c5cbe6;font-size:14px;padding:26px 0 100px}
+@media(min-width:601px){footer{padding-bottom:26px}}
+.mbar{display:none}
+@media(max-width:860px){
+ .hero .wrap,.plan .wrap,.rc .wrap{grid-template-columns:minmax(0,1fr)}
+ .dial{width:min(240px,64vw)}
+ .sgrid{grid-template-columns:minmax(0,1fr)}.s.big{grid-row:auto}
+ .guar .wrap{grid-template-columns:auto minmax(0,1fr)}.guar .yrs{grid-column:1/-1;text-align:left}
+}
+@media(max-width:600px){
+ body{font-size:16px}.logo{width:132px}.hcall{font-size:14px;padding:0 12px}
+ .hero .wrap{padding:40px 0 52px}
+ .tl b{font-size:20px}
+ .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px;background:var(--deep)}
+ .mbar a{min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:40px;font-weight:700;text-decoration:none}
+ .mbar a:first-child{background:var(--orange-dk);color:#fff}.mbar a:last-child{border:2px solid #fff;color:#fff}
+}
+@media(prefers-reduced-motion:reduce){.hand{animation:none}*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a href="#top" aria-label="All Clean of Wisconsin home"><svg class="logo" viewBox="0 0 353 104" role="img" aria-label="All Clean, Carpet Dry Cleaners logo"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#233177"/><stop offset=".55" stop-color="#2E4099"/><stop offset="1" stop-color="#8b2a3a"/></linearGradient></defs><rect width="353" height="104" rx="4" fill="url(#g)"/><g fill="#fff" opacity=".22"><path d="M30 18l3 7 7 .5-5.5 4.5 2 7-6.5-4-6.5 4 2-7L20 25.5l7-.5z"/><path d="M70 12l2.4 5.6 6 .4-4.6 3.8 1.6 5.8-5.4-3.4-5.4 3.4 1.6-5.8L63.6 18l6-.4z"/><path d="M300 16l2.4 5.6 6 .4-4.6 3.8 1.6 5.8-5.4-3.4-5.4 3.4 1.6-5.8-4.6-3.8 6-.4z"/></g><text x="176" y="62" text-anchor="middle" font-family="Bricolage Grotesque,Arial Black,sans-serif" font-weight="800" font-size="54" fill="#fff" stroke="#151c40" stroke-width="1.5" letter-spacing="-1">All Clean</text><text x="176" y="90" text-anchor="middle" font-family="Figtree,Arial,sans-serif" font-weight="700" font-size="15" fill="#fff" letter-spacing="3.5">CARPET DRY CLEANERS</text></svg></a>
+  <nav aria-label="Main"><a href="https://www.allcleanofwi.com/all-clean-difference.html">All Clean Difference</a><a href="https://www.allcleanofwi.com/upholstery-cleaning.html">Upholstery</a><a href="https://www.allcleanofwi.com/stain-removal.html">Stain Removal</a><a href="https://www.allcleanofwi.com/our-guarantee.html">Our Guarantee</a></nav>
+  <a class="hcall" href="tel:+12627812337">Call (262) 781-2337</a>
+ </div>
+</header>
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <span class="tag">All Clean of Wisconsin · Pewaukee &amp; Brookfield</span>
+   <h1>Clean carpets you can walk on <em>in an hour.</em></h1>
+   <p>The low-moisture All Clean system: full use of your rooms within one hour of cleaning. Homes and businesses across the Milwaukee area.</p>
+   <div class="cta"><a class="btn btn-o" href="tel:+12627812337">Call (262) 781-2337</a><a class="btn btn-w" href="#plan">Plan my cleaning</a></div>
+  </div>
+  <div class="dial" aria-hidden="true">
+   <svg viewBox="0 0 340 340"><circle cx="170" cy="170" r="150" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="18"/><circle cx="170" cy="170" r="150" fill="none" stroke="#F56734" stroke-width="18" stroke-dasharray="942" stroke-dashoffset="0" stroke-linecap="round" transform="rotate(-90 170 170)"/><g stroke="#fff" stroke-width="3" opacity=".6"><path d="M170 34v14M170 292v14M34 170h14M292 170h14"/></g><path class="hand" d="M170 170V54" stroke="#fff" stroke-width="6" stroke-linecap="round"/><circle cx="170" cy="170" r="9" fill="#fff"/></svg>
+   <div class="lbl"><b>1 hr</b><span>to full use of the room</span></div>
+  </div>
+ </div>
+</section>
+<section class="guar" aria-label="Guarantee">
+ <div class="wrap">
+  <svg viewBox="0 0 54 54" aria-hidden="true"><path d="M27 3l20 8v14c0 13-8.5 22-20 26C15.5 47 7 38 7 25V11z" fill="#fff"/><path d="M18 27l6 6 12-13" fill="none" stroke="#B83F12" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div><h2>Guaranteed most thorough carpet cleaning or it's FREE</h2><p>Backed by a 100 percent money back guarantee.</p></div>
+  <div class="yrs"><b>Since 1994</b>in carpet &amp; upholstery cleaning</div>
+ </div>
+</section>
+<section class="plan" id="plan">
+ <div class="wrap">
+  <div>
+   <h2>Plan your cleaning day</h2>
+   <p class="lead">Pick your rooms and when the crew finishes a room. With the All Clean system you get full use of a room within one hour of cleaning, so you can plan around dinner, guests or the office opening.</p>
+   <p class="fine">Planner for illustration only; the crew confirms timing when you book.</p>
+  </div>
+  <div class="pbox">
+   <span style="font-weight:700;display:block">Which rooms?</span>
+   <div class="rooms" id="rooms"></div>
+   <label for="st">A room is finished at <span id="stv">9:00 AM</span></label>
+   <input type="range" id="st" min="14" max="36" value="18" step="1" aria-describedby="pout">
+   <div class="tl" aria-hidden="true"><div><small>Room cleaned</small><b id="t1">9:00</b></div><div><small>Drying</small><b>≤ 1 hr</b></div><div><small>Full use by</small><b id="t3">10:00</b></div></div>
+   <p id="pout" aria-live="polite"></p>
+   <div class="cta"><a class="btn btn-o" href="tel:+12627812337">Book it: (262) 781-2337</a><a class="btn" id="mail" style="border-color:#2E4099;color:#2E4099" href="mailto:contact@allcleanofwi.com">Email my room list</a></div>
+  </div>
+ </div>
+</section>
+<section class="svc">
+ <div class="wrap">
+  <h2>Carpet, upholstery and the stains in between</h2>
+  <div class="sgrid">
+   <div class="s big"><svg viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="21" fill="none" stroke="#fff" stroke-width="3"/><path d="M23 23V9" stroke="#F56734" stroke-width="4" stroke-linecap="round"/></svg><h3>The All Clean system</h3><p>Low-moisture encapsulation and dry extraction for carpets in homes and businesses. No soaked floors, no fans for days.</p></div>
+   <div class="s"><h3>Upholstery</h3><p>Von Schrader dry-foam upholstery cleaning for sofas and chairs.</p></div>
+   <div class="s"><h3>Stain removal</h3><p>Spot and stain treatment as part of a thorough clean.</p></div>
+   <div class="s"><h3>Odor neutralizer</h3><p>A long-lasting odor neutralizer for rooms that need it.</p></div>
+   <div class="s"><h3>Carpet Guard &amp; plans</h3><p>Optional Carpet Guard protection and a maintenance plan to keep it clean.</p></div>
+  </div>
+ </div>
+</section>
+<section class="rc">
+ <div class="wrap">
+  <div class="quote">
+   <blockquote>“A house with dry carpet in 3 hours not 3 days!”</blockquote>
+   <p>Customer testimonial, allcleanofwi.com</p>
+   <ul aria-label="What customers mention"><li>Fast drying</li><li>Thorough cleaning</li><li>Residential &amp; commercial</li></ul>
+  </div>
+  <div class="card">
+   <h3>All Clean of Wisconsin</h3>
+   <a class="big" href="tel:+12627812337">(262) 781-2337</a>
+   <dl><dt>Email</dt><dd><a href="mailto:contact@allcleanofwi.com">contact@allcleanofwi.com</a></dd><dt>Mail</dt><dd>1256 Capitol Dr., Suite 700-166, Pewaukee, WI 53072</dd><dt>Serving</dt><dd>Brookfield and the greater Milwaukee area</dd></dl>
+   <a class="btn btn-o" href="mailto:contact@allcleanofwi.com?subject=Carpet%20cleaning%20quote">Email for a quote</a>
+  </div>
+ </div>
+</section>
+<section class="closer"><div class="wrap"><h2>A first look at your new site</h2><p>Your one-hour dry time and your guarantee, front and center.</p></div></section>
+</main>
+<footer><div class="wrap"><p>Website by Cream City Post · Independent website concept, not the official All Clean Carpet Cleaners site. Logo redrawn; services, guarantee, history, testimonial and contact details from allcleanofwi.com. No photos used: the current site has no real job photos.</p></div></footer>
+<div class="mbar"><a href="tel:+12627812337">Call (262) 781-2337</a><a href="mailto:contact@allcleanofwi.com">Email</a></div>
+<script>
+const R=["Living room","Bedrooms","Stairs & hall","Family room","Sofa (upholstery)","Office space"];
+const box=document.getElementById('rooms');const on=new Set([0,1]);
+R.forEach((n,i)=>{const b=document.createElement('button');b.type='button';b.textContent=n;b.setAttribute('aria-pressed',on.has(i));b.onclick=()=>{on.has(i)?on.delete(i):on.add(i);b.setAttribute('aria-pressed',on.has(i));calc()};box.appendChild(b)});
+const st=document.getElementById('st');st.oninput=calc;
+function f(m){m=((m%1440)+1440)%1440;let h=Math.floor(m/60),mm=m%60,ap=h>=12?'PM':'AM';h=h%12||12;return h+':'+String(mm).padStart(2,'0')+' '+ap}
+function calc(){const s=st.value*30;document.getElementById('stv').textContent=f(s);document.getElementById('t1').textContent=f(s).replace(/ (AM|PM)/,'');document.getElementById('t3').textContent=f(s+60).replace(/ (AM|PM)/,'');
+ const list=[...on].map(i=>R[i]);const o=document.getElementById('pout');
+ o.textContent=list.length?`${list.join(', ')}: each one is back in use within an hour of being cleaned. A room finished at ${f(s)} is ready by ${f(s+60)}.`:'Pick at least one room.';
+ document.getElementById('mail').href='mailto:contact@allcleanofwi.com?subject='+encodeURIComponent('Carpet cleaning quote')+'&body='+encodeURIComponent('Rooms to clean: '+(list.join(', ')||'(not picked yet)'))}
+calc();
+</script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Angel Window Cleaning LLC — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111111'/%3E%3Crect x='14' y='14' width='16' height='16' fill='%2331CDCF'/%3E%3Crect x='34' y='14' width='16' height='16' fill='%2331CDCF'/%3E%3Crect x='14' y='34' width='16' height='16' fill='%2331CDCF'/%3E%3Crect x='34' y='34' width='16' height='16' fill='%2331CDCF'/%3E%3Cpath d='M10 54L54 10' stroke='%23fff' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--black:#111111;--coal:#1b1b1b;--aqua:#31CDCF;--aqua-dk:#0E7C7E;--ice:#E9FAFA;--white:#fff;--gray:#b9c4c4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Manrope,system-ui,sans-serif;color:var(--black);background:#fff;line-height:1.55;font-size:17px}
+img{max-width:100%;height:auto;display:block}a{color:inherit}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:Unbounded,sans-serif;font-weight:800;line-height:1.05;margin:0;letter-spacing:-.02em}
+:focus-visible{outline:3px solid var(--aqua);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7em 1.3em;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-a{background:var(--aqua);color:var(--black)}.btn-a:hover{background:#5fe0e1}
+.btn-l{border-color:#fff;color:#fff}.btn-l:hover{background:#fff;color:var(--black)}
+header{position:sticky;top:0;z-index:20;background:var(--black);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+.logo{width:92px;height:auto}
+nav{display:flex;gap:22px;font-weight:600;font-size:15px}nav a{text-decoration:none;padding:12px 0;opacity:.88}nav a:hover{opacity:1;color:var(--aqua)}
+.hcall{background:var(--aqua);color:var(--black);text-decoration:none;font-weight:800;min-height:44px;padding:0 16px;border-radius:999px;display:inline-flex;align-items:center;white-space:nowrap}
+@media(max-width:900px){nav{display:none}}
+/* hero */
+.hero{background:var(--black);color:#fff;position:relative;overflow:hidden;padding:64px 0 80px}
+.panes{position:absolute;right:-40px;top:40px;width:min(520px,60vw);aspect-ratio:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:14px;opacity:.9}
+.panes span{border:2px solid rgba(49,205,207,.45);border-radius:6px;background:linear-gradient(135deg,rgba(49,205,207,.10),rgba(49,205,207,0) 60%)}
+.streak{position:absolute;right:-80px;top:120px;width:min(700px,90vw);height:90px;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.22) 40%,rgba(255,255,255,0));transform:rotate(-24deg);animation:wipe 5s ease-in-out infinite}
+@keyframes wipe{0%,100%{transform:translateX(-60px) rotate(-24deg)}50%{transform:translateX(60px) rotate(-24deg)}}
+.hero .wrap{position:relative;z-index:1}
+.hero .tag{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(255,255,255,.3);padding:6px 14px;border-radius:999px;font-size:14px;font-weight:600}
+.hero .tag i{width:8px;height:8px;border-radius:50%;background:var(--aqua)}
+.hero h1{font-size:clamp(36px,5.6vw,74px);margin:20px 0;max-width:15ch}
+.hero h1 span{color:var(--aqua)}
+.hero p{font-size:20px;max-width:38ch;color:#d9e3e3;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.svcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:52px;max-width:760px}
+.svcs div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:16px 18px}
+.svcs b{font-family:Unbounded,sans-serif;font-size:16px;display:block;color:var(--aqua)}
+.svcs small{color:#cfd8d8;font-size:14px}
+/* proof */
+.proof{background:var(--aqua)}
+.proof ul{list-style:none;margin:0;padding:20px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;font-weight:600;font-size:15px}
+.proof b{font-family:Unbounded,sans-serif;display:block;font-size:20px}
+/* ba */
+.ba{padding:84px 0;background:var(--ice)}
+.ba h2{font-size:clamp(30px,4vw,50px);max-width:20ch}
+.ba p.lead{max-width:52ch;font-size:18px}
+.bagrid{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;margin-top:32px;align-items:start}
+.cmp{position:relative;overflow:hidden;border-radius:16px;border:3px solid var(--black);touch-action:pan-y;background:#ddd}
+.cmp img{width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-drag:none}
+.cmp .after{position:absolute;inset:0;clip-path:inset(0 0 0 50%)}
+.cmp .bar{position:absolute;top:0;bottom:0;left:50%;width:4px;background:#fff;transform:translateX(-2px);pointer-events:none;box-shadow:0 0 0 1px rgba(0,0,0,.3)}
+.cmp .bar::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:var(--aqua);color:var(--black);font-weight:800;display:flex;align-items:center;justify-content:center;border:3px solid #fff}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cmp .lb{position:absolute;top:10px;padding:4px 10px;border-radius:999px;font-size:13px;font-weight:800;background:rgba(17,17,17,.8);color:#fff;pointer-events:none}
+.cmp .lb.l{left:10px}.cmp .lb.r{right:10px;background:var(--aqua);color:var(--black)}
+.win{width:260px;aspect-ratio:393/780}
+.pw{width:min(386px,100%);aspect-ratio:579/294}
+.cap{font-size:15px;margin:10px 0 0;font-weight:600}
+.towns{margin-top:28px;background:#fff;border-radius:16px;padding:22px;border:2px solid var(--black)}
+.towns h3{font-size:20px;margin-bottom:12px}
+.tgrid{display:flex;flex-wrap:wrap;gap:8px}
+.tgrid button{font:inherit;font-weight:600;min-height:44px;padding:0 14px;border-radius:999px;border:2px solid var(--black);background:#fff;cursor:pointer}
+.tgrid button[aria-pressed=true]{background:var(--black);color:var(--aqua)}
+#tout{margin:14px 0 0;font-weight:700;min-height:1.5em}
+/* reviews */
+.rv{padding:84px 0}
+.rv .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:stretch}
+.q{border-radius:18px;padding:28px;background:var(--black);color:#fff;display:flex;flex-direction:column;justify-content:space-between}
+.q blockquote{margin:0;font-size:18px;line-height:1.5}
+.q blockquote::before{content:"“";display:block;font-family:Unbounded,sans-serif;font-size:60px;line-height:.6;color:var(--aqua);margin-bottom:10px}
+.q p{margin:16px 0 0;font-weight:800;color:var(--aqua)}
+.card{border-radius:18px;padding:28px;border:3px solid var(--black)}
+.card h3{font-size:22px}
+.card a.big{display:block;font-family:Unbounded,sans-serif;font-weight:800;font-size:clamp(24px,2.6vw,30px);color:var(--aqua-dk);text-decoration:none;margin:12px 0}
+.card dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;margin:0 0 20px}
+.card dt{font-weight:800}.card dd{margin:0}
+.card .btn-a{width:100%}
+.closer{background:var(--black);color:#fff;text-align:center;padding:52px 0}
+.closer h2{font-size:clamp(26px,3.6vw,42px)}.closer h2 span{color:var(--aqua)}
+.closer p{margin:.6em 0 0;color:#cfd8d8}
+footer{background:var(--coal);color:#b9c4c4;font-size:14px;padding:26px 0 100px}
+@media(min-width:601px){footer{padding-bottom:26px}}
+.mbar{display:none}
+@media(max-width:860px){
+ .svcs{grid-template-columns:minmax(0,1fr)}
+ .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .bagrid{grid-template-columns:minmax(0,1fr)}
+ .rv .wrap{grid-template-columns:minmax(0,1fr)}
+ .panes{opacity:.35}
+}
+@media(max-width:600px){
+ body{font-size:16px}.logo{width:72px}.hcall{font-size:14px;padding:0 12px}
+ .hero{padding:40px 0 56px}
+ .win{width:min(220px,70vw)}
+ .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px;background:var(--black);border-top:3px solid var(--aqua)}
+ .mbar a{min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:999px;font-weight:800;text-decoration:none}
+ .mbar a:first-child{background:var(--aqua);color:var(--black)}.mbar a:last-child{border:2px solid #fff;color:#fff}
+}
+@media(prefers-reduced-motion:reduce){.streak{animation:none}*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a href="#top"><img class="logo" src="https://angelwindowcleaningllc.com/wp-content/uploads/2025/08/AWC-Logo.png" width="300" height="214" alt="AWC Angel Window Cleaning &amp; Pressure Washing logo"></a>
+  <nav aria-label="Main"><a href="#results">Before &amp; after</a><a href="#reviews">Reviews</a><a href="https://www.facebook.com/p/Angel-Window-Cleaning-LLC-61578387855472/">Facebook</a><a href="https://nextdoor.com/pages/angel-window-cleaning-llc/">Nextdoor</a></nav>
+  <a class="hcall" href="tel:+14144697609">Call (414) 469-7609</a>
+ </div>
+</header>
+<main id="top">
+<section class="hero">
+ <div class="panes" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+ <div class="streak" aria-hidden="true"></div>
+ <div class="wrap">
+  <span class="tag"><i></i>Angel Window Cleaning &amp; Pressure Washing</span>
+  <h1>Waukesha windows, gutters &amp; pressure washing. <span>Family-owned since 2017.</span></h1>
+  <p>Windows inside and out, gutters cleared and driveways, sidewalks, siding and decks washed. Homes and businesses from Waukesha to West Allis.</p>
+  <div class="cta"><a class="btn btn-a" href="tel:+14144697609">Call (414) 469-7609</a><a class="btn btn-l" href="#results">Drag the before &amp; after</a></div>
+  <div class="svcs">
+   <div><b>Windows</b><small>Residential &amp; commercial</small></div>
+   <div><b>Pressure washing</b><small>Driveways, sidewalks, siding, decks</small></div>
+   <div><b>Gutters</b><small>Gutter cleaning</small></div>
+  </div>
+ </div>
+</section>
+<section class="proof" aria-label="Quick facts">
+ <div class="wrap"><ul>
+  <li><b>Since 2017</b>family-owned</li>
+  <li><b>3 services</b>one visit</li>
+  <li><b>10 towns</b>on their list</li>
+  <li><b>Homes</b>&amp; businesses</li>
+ </ul></div>
+</section>
+<section class="ba" id="results">
+ <div class="wrap">
+  <h2>Drag to see the difference</h2>
+  <p class="lead">Real before-and-after pairs from Angel Window Cleaning jobs. Slide the handle, or focus it and use the arrow keys.</p>
+  <div class="bagrid">
+   <div>
+    <div class="cmp win" data-ba>
+     <img src="https://angelwindowcleaningllc.com/wp-content/uploads/2025/08/window-cleaning-B_01.jpg" width="393" height="780" alt="Before: window looking out over a backyard">
+     <img class="after" src="https://angelwindowcleaningllc.com/wp-content/uploads/2025/08/window-cleaning-A_01.jpg" width="393" height="780" alt="After: the same window after cleaning">
+     <span class="lb l">Before</span><span class="lb r">After</span><span class="bar"></span>
+     <input type="range" min="0" max="100" value="50" aria-label="Window cleaning before and after comparison">
+    </div>
+    <p class="cap">Window cleaning, same window</p>
+   </div>
+   <div>
+    <div class="cmp pw" data-ba>
+     <img src="https://angelwindowcleaningllc.com/wp-content/uploads/2025/08/pressure-washing-B_01.jpg" width="579" height="294" alt="Before: stone pillar and low wall being pressure washed, spray visible">
+     <img class="after" src="https://angelwindowcleaningllc.com/wp-content/uploads/2025/08/pressure-washing-A_01.jpg" width="579" height="294" alt="After: the same stone pillar and wall, cleaned">
+     <span class="lb l">Before</span><span class="lb r">After</span><span class="bar"></span>
+     <input type="range" min="0" max="100" value="50" aria-label="Pressure washing before and after comparison">
+    </div>
+    <p class="cap">Pressure washing, stone pillar and wall (camera angle shifts slightly)</p>
+    <div class="towns">
+     <h3>Do they serve my town?</h3>
+     <div class="tgrid" id="tgrid"></div>
+     <p id="tout" aria-live="polite">Tap your town.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="rv" id="reviews">
+ <div class="wrap">
+  <div class="q"><blockquote>Angel's Window Cleaning is the best and reasonable. Eddie takes a lot of pride into his work. Includes screens, sills, channels, doors with windows.</blockquote><p>Joe</p></div>
+  <div class="q"><blockquote>Just outstanding work! I have a large 120+ year old home with old windows that hadn't been cleaned in years...</blockquote><p>Doris</p></div>
+  <div class="card">
+   <h3>Get on the schedule</h3>
+   <a class="big" href="tel:+14144697609">(414) 469-7609</a>
+   <dl><dt>Serving</dt><dd>Waukesha, Muskego, Pewaukee, Delafield, Mukwonago, Wales, Hartland, West Allis, Greenfield, Dousman</dd><dt>Social</dt><dd><a href="https://www.facebook.com/p/Angel-Window-Cleaning-LLC-61578387855472/">Facebook</a> · <a href="https://nextdoor.com/pages/angel-window-cleaning-llc/">Nextdoor</a></dd></dl>
+   <a class="btn btn-a" href="tel:+14144697609">Call now</a>
+  </div>
+ </div>
+</section>
+<section class="closer"><div class="wrap"><h2>A first look at <span>your new site</span></h2><p>One name, your real results and a one-tap call.</p></div></section>
+</main>
+<footer><div class="wrap"><p>Website by Cream City Post · Independent website concept, not the official Angel Window Cleaning LLC site. Logo, services, towns, reviews and before/after photos from angelwindowcleaningllc.com.</p></div></footer>
+<div class="mbar"><a href="tel:+14144697609">Call (414) 469-7609</a><a href="#results">Before &amp; after</a></div>
+<script>
+document.querySelectorAll('[data-ba]').forEach(c=>{const r=c.querySelector('input'),a=c.querySelector('.after'),b=c.querySelector('.bar');const u=()=>{a.style.clipPath=`inset(0 0 0 ${r.value}%)`;b.style.left=r.value+'%'};r.addEventListener('input',u);u()});
+const T=["Waukesha","Muskego","Pewaukee","Delafield","Mukwonago","Wales","Hartland","West Allis","Greenfield","Dousman"];
+const g=document.getElementById('tgrid'),o=document.getElementById('tout');
+T.forEach(t=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.setAttribute('aria-pressed','false');b.onclick=()=>{g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');o.textContent=`Yes, ${t} is on their service list. Call (414) 469-7609 for a quote.`};g.appendChild(b)});
+const n=document.createElement('button');n.type='button';n.textContent='Somewhere else';n.setAttribute('aria-pressed','false');n.onclick=()=>{g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));n.setAttribute('aria-pressed','true');o.textContent='Not on the listed towns. Call (414) 469-7609 to ask.'};g.appendChild(n);
+</script>
+</body>
+</html>

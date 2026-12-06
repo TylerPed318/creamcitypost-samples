@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Essentially For You — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%232A4C31'/%3E%3Cpath d='M32 12c9 12 14 19 14 26a14 14 0 0 1-28 0c0-7 5-14 14-26z' fill='%23F0523D'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#2A4C31;--green-2:#3d6a46;--coral:#F0523D;--coral-dk:#C4321F;--char:#272727;--off:#F6F6F6;--cream:#FBF5EE;--line:#dcd6cc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Outfit,system-ui,sans-serif;color:var(--char);background:var(--off);line-height:1.6;font-size:17px}
+img{max-width:100%;height:auto;display:block}a{color:inherit}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.05;margin:0;letter-spacing:-.01em}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7em 1.4em;border-radius:12px;font-weight:600;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-c{background:var(--coral-dk);color:#fff}.btn-c:hover{background:#a52818}
+.btn-g{border-color:var(--green);color:var(--green)}.btn-g:hover{background:var(--green);color:#fff}
+header{position:sticky;top:0;z-index:20;background:rgba(246,246,246,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:40px;height:40px}
+.brand b{font-family:Fraunces,serif;font-size:22px;color:var(--green);line-height:1}
+.brand small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#555;font-weight:600}
+nav{display:flex;gap:22px;font-weight:500;font-size:15px}nav a{text-decoration:none;padding:12px 0}nav a:hover{color:var(--coral-dk)}
+.hcall{background:var(--green);color:#fff;text-decoration:none;font-weight:600;min-height:44px;padding:0 16px;border-radius:12px;display:inline-flex;align-items:center;white-space:nowrap}
+@media(max-width:940px){nav{display:none}}
+/* hero */
+.hero{padding:56px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.eyebrow{font-weight:600;color:var(--coral-dk);letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+.hero h1{font-size:clamp(42px,5.8vw,78px);color:var(--green);margin:14px 0 18px}
+.hero h1 i{font-style:italic;color:var(--coral-dk);font-weight:500}
+.hero p{font-size:20px;max-width:34ch;margin:0 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.arch{position:relative;justify-self:center;width:min(440px,100%)}
+.arch img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:220px 220px 18px 18px}
+.arch::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:2px solid var(--green);border-radius:230px 230px 22px 22px;z-index:-1}
+.arch .drop{position:absolute;right:-12px;bottom:40px;background:var(--coral-dk);color:#fff;border-radius:50% 50% 50% 4px;width:120px;height:120px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:600;font-size:13px;line-height:1.2;transform:rotate(-8deg)}
+.arch .drop b{font-family:Fraunces,serif;font-size:30px}
+/* strip */
+.strip{background:var(--green);color:#fff}
+.strip ul{list-style:none;margin:0;padding:22px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.strip li{font-size:15px;color:#dbe7dc}
+.strip b{display:block;font-family:Fraunces,serif;font-size:22px;color:#fff}
+/* builder */
+.build{padding:84px 0;background:var(--cream)}
+.build .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px}
+.build h2{font-size:clamp(34px,4.4vw,54px);color:var(--green)}
+.build p.lead{font-size:18px;max-width:40ch}
+.svc{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.svc button{font:inherit;font-weight:600;min-height:44px;padding:0 16px;border-radius:12px;border:2px solid var(--green);background:transparent;color:var(--green);cursor:pointer}
+.svc button[aria-pressed=true]{background:var(--green);color:#fff}
+.sheet{background:#fff;border-radius:20px;padding:26px;box-shadow:0 20px 50px rgba(42,76,49,.12)}
+.sheet h3{font-size:24px;color:var(--green);margin-bottom:12px}
+.rm{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line)}
+.step{display:flex;align-items:center;gap:6px}
+.step button{width:44px;height:44px;border-radius:50%;border:2px solid var(--green);background:#fff;color:var(--green);font:inherit;font-size:22px;font-weight:700;cursor:pointer;line-height:1}
+.step output{min-width:2ch;text-align:center;font-weight:700;font-size:18px}
+.opt{display:flex;gap:10px;margin:18px 0 6px;flex-wrap:wrap}
+.opt label{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:12px;background:var(--off);cursor:pointer;font-weight:500}
+.opt input{width:20px;height:20px;accent-color:var(--coral-dk)}
+#sum{margin:14px 0;font-weight:600;min-height:3em}
+/* photos */
+.photos{padding:80px 0}
+.photos h2{font-size:clamp(32px,4vw,50px);color:var(--green);margin-bottom:26px}
+.pg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.9fr);gap:20px;align-items:stretch}
+.pg figure{margin:0}
+.pg img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px}
+.pg figcaption{font-size:15px;margin-top:8px;color:#444}
+.story{background:var(--green);color:#fff;border-radius:18px;padding:28px;display:flex;flex-direction:column;justify-content:center}
+.story .yr{font-family:Fraunces,serif;font-size:64px;line-height:1;color:#ffb3a8}
+.story h3{font-size:26px;margin:10px 0}
+.story p{margin:0;color:#dbe7dc}
+/* contact */
+.rc{padding:0 0 84px}
+.rc .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px}
+.quote{background:#fff;border-radius:20px;padding:36px;border:1px solid var(--line)}
+.quote blockquote{margin:0;font-family:Fraunces,serif;font-size:clamp(24px,2.8vw,32px);line-height:1.25;color:var(--green)}
+.quote p{margin:16px 0 0;font-weight:600}
+.quote ul{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.quote li{background:var(--cream);border-radius:30px;padding:6px 14px;font-size:14px;font-weight:600}
+.card{background:var(--char);color:#fff;border-radius:20px;padding:32px}
+.card .st{display:inline-flex;align-items:center;gap:8px;background:#3a3a3a;border-radius:30px;padding:6px 12px;font-weight:600;font-size:14px}
+.card .dot{width:10px;height:10px;border-radius:50%;background:#999}.card.is-open .dot{background:#6fdc8c}
+.card a.big{display:block;font-family:Fraunces,serif;font-size:clamp(30px,3.6vw,40px);color:#ffb3a8;text-decoration:none;margin:14px 0 10px}
+.card dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:0 0 22px;color:#ddd}
+.card dt{font-weight:700;color:#fff}.card dd{margin:0;overflow-wrap:anywhere}
+.closer{text-align:center;padding:56px 0;background:var(--cream)}
+.closer h2{font-size:clamp(30px,4vw,46px);color:var(--green)}.closer p{margin:.5em 0 0}
+footer{background:var(--green);color:#dbe7dc;font-size:14px;padding:26px 0 100px}
+@media(min-width:601px){footer{padding-bottom:26px}}
+.mbar{display:none}
+@media(max-width:860px){
+ .hero .wrap,.build .wrap,.rc .wrap{grid-template-columns:minmax(0,1fr)}
+ .arch{width:min(360px,88%)}
+ .strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pg{grid-template-columns:minmax(0,1fr)}.pg img{aspect-ratio:4/3}
+}
+@media(max-width:600px){
+ body{font-size:16px}.brand b{font-size:18px}.brand svg{width:34px;height:34px}.hcall{font-size:14px;padding:0 12px}
+ .hero{padding:32px 0 52px}
+ .arch .drop{width:96px;height:96px;right:-4px}.arch .drop b{font-size:24px}
+ .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px;background:var(--green)}
+ .mbar a{min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:12px;font-weight:600;text-decoration:none}
+ .mbar a:first-child{background:var(--coral-dk);color:#fff}.mbar a:last-child{border:2px solid #fff;color:#fff}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a class="brand" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#2A4C31"/><path d="M20 7c6 8 9 12.5 9 17a9 9 0 0 1-18 0c0-4.5 3-9 9-17z" fill="#F0523D"/></svg><span><b>Essentially For You</b><small>Cleaning · Pewaukee</small></span></a>
+  <nav aria-label="Main"><a href="https://www.essentiallyforyoucleaning.com/residential">Residential</a><a href="https://www.essentiallyforyoucleaning.com/commercial">Commercial</a><a href="https://www.essentiallyforyoucleaning.com/the-efy-story-so-far">The EFY Story</a><a href="https://www.essentiallyforyoucleaning.com/gallery">Gallery</a></nav>
+  <a class="hcall" href="tel:+12624418584">Call (262) 441-8584</a>
+ </div>
+</header>
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <span class="eyebrow">Residential · Commercial · New construction</span>
+   <h1>Pewaukee cleaning, <i>priced by the room.</i></h1>
+   <p>Pick the rooms you want done, à la carte, with optional essential oils or green products. Homes, businesses, new builds and laundry service.</p>
+   <div class="cta"><a class="btn btn-c" href="#build">Build my quick quote</a><a class="btn btn-g" href="tel:+12624418584">Call (262) 441-8584</a></div>
+  </div>
+  <figure class="arch" style="margin:0">
+   <img src="https://images.squarespace-cdn.com/content/v1/5b85d599365f0285dbb17cb4/1660703048025-804B2I0R52TWKKHHLOUL/Facetune_01-08-2022-12-02-46.jpeg?format=1000w" srcset="https://images.squarespace-cdn.com/content/v1/5b85d599365f0285dbb17cb4/1660703048025-804B2I0R52TWKKHHLOUL/Facetune_01-08-2022-12-02-46.jpeg?format=750w 750w, https://images.squarespace-cdn.com/content/v1/5b85d599365f0285dbb17cb4/1660703048025-804B2I0R52TWKKHHLOUL/Facetune_01-08-2022-12-02-46.jpeg?format=1000w 1000w" sizes="(max-width:860px) 88vw, 440px" width="1000" height="1333" alt="Freshly cleaned modern kitchen with a white stone island, wood-look cabinets and stainless appliances">
+   <div class="drop"><b>2018</b>founded in Waukesha</div>
+  </figure>
+ </div>
+</section>
+<section class="strip" aria-label="Quick facts">
+ <div class="wrap"><ul>
+  <li><b>Since 2018</b>founded Aug 20 in Waukesha</li>
+  <li><b>4 services</b>home, business, new build, laundry</li>
+  <li><b>À la carte</b>pay by the room</li>
+  <li><b>SE Wisconsin</b>plus Dane County</li>
+ </ul></div>
+</section>
+<section class="build" id="build">
+ <div class="wrap">
+  <div>
+   <span class="eyebrow">Quick quote builder</span>
+   <h2>Only pay for the rooms you need</h2>
+   <p class="lead">Choose a service, count your rooms and pick your products. We'll put it into an email to Essentially For You so they can send back your quote.</p>
+   <div class="svc" role="group" aria-label="Service" id="svc"></div>
+  </div>
+  <div class="sheet">
+   <h3>Your rooms</h3>
+   <div id="rms"></div>
+   <div class="opt"><label><input type="checkbox" id="oil"> Essential oils</label><label><input type="checkbox" id="grn"> Green products</label></div>
+   <p id="sum" aria-live="polite"></p>
+   <div class="cta"><a class="btn btn-c" id="send" href="mailto:rt@essentiallyforyoucleaning.com">Email this list for a quote</a><a class="btn btn-g" href="tel:+12624418584">Or call</a></div>
+  </div>
+ </div>
+</section>
+<section class="photos">
+ <div class="wrap">
+  <h2>Real kitchens, really clean</h2>
+  <div class="pg">
+   <figure><img loading="lazy" src="https://images.squarespace-cdn.com/content/v1/5b85d599365f0285dbb17cb4/1660703052364-JVPN1GS07ROAZV7Y6FV9/IMG_1271.jpeg?format=750w" width="750" height="952" alt="Kitchen with sage green cabinets, glass-front uppers and a white subway tile backsplash"><figcaption>Sage cabinet kitchen, from their gallery</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.squarespace-cdn.com/content/v1/5b85d599365f0285dbb17cb4/1666816897239-F3PYFWN9TI6M7RHG6ARQ/IMG_1947.jpeg?format=750w" width="750" height="1090" alt="Bright white kitchen with a marble island, pendant lights and woven counter stools"><figcaption>White marble island, from their gallery</figcaption></figure>
+   <div class="story"><span class="yr">2018</span><h3>Started solo, right after high school</h3><p>Essentially For You began on August 20, 2018 in Waukesha, when the owner started cleaning on their own. Today Essentially For You covers homes, businesses and new construction.</p><p style="margin-top:14px"><a href="https://www.essentiallyforyoucleaning.com/the-efy-story-so-far" style="color:#fff;font-weight:600">Read the EFY story</a></p></div>
+  </div>
+ </div>
+</section>
+<section class="rc">
+ <div class="wrap">
+  <div class="quote">
+   <blockquote>“Thorough cleaning was executed perfectly. Very pleased with all aspects and would definitely recommend them to friends and family.”</blockquote>
+   <p>Cynthia T.</p>
+   <ul aria-label="What the service offers"><li>Pay by the room</li><li>Oils or green products</li><li>Weekday arrival slots</li></ul>
+  </div>
+  <div class="card" id="card">
+   <span class="st"><span class="dot"></span><span id="ostat">Office hours</span></span>
+   <a class="big" href="tel:+12624418584">(262) 441-8584</a>
+   <dl><dt>Email</dt><dd><a href="mailto:rt@essentiallyforyoucleaning.com">rt@essentiallyforyoucleaning.com</a></dd><dt>Office</dt><dd>Monday – Friday: 8:00AM – 4:00PM</dd><dt>Main office</dt><dd>2345 Silvernail Rd, Pewaukee, WI 53072</dd></dl>
+   <a class="btn btn-c" style="width:100%" href="tel:+12624418584">Call now</a>
+  </div>
+ </div>
+</section>
+<section class="closer"><div class="wrap"><h2>A first look at your new site</h2><p>Your real kitchens and your story up front, with the quote path one tap away.</p></div></section>
+</main>
+<footer><div class="wrap"><p>Website by Cream City Post · Independent website concept, not the official Essentially For You site. Name set in type with a simple droplet mark; services, story, hours, review and photos from essentiallyforyoucleaning.com.</p></div></footer>
+<div class="mbar"><a href="tel:+12624418584">Call (262) 441-8584</a><a href="#build">Quick quote</a></div>
+<script>
+const S={"Residential":["Kitchen","Bathroom","Bedroom","Living room","Laundry room"],"Commercial":["Office","Restroom","Break room","Entry / lobby"],"New construction":["Kitchen","Bathroom","Bedroom","Living area","Other areas"],"Laundry service":["Loads of laundry"]};
+const sv=document.getElementById('svc'),rms=document.getElementById('rms');let cur="Residential";const cnt={};
+Object.keys(S).forEach(k=>{const b=document.createElement('button');b.type='button';b.textContent=k;b.setAttribute('aria-pressed',k===cur);b.onclick=()=>{cur=k;sv.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.textContent===k));draw()};sv.appendChild(b)});
+function draw(){rms.innerHTML='';S[cur].forEach(r=>{const id=cur+r;cnt[id]=cnt[id]||0;const d=document.createElement('div');d.className='rm';d.innerHTML=`<span>${r}</span><span class="step"><button type="button" aria-label="Fewer ${r}">−</button><output aria-live="polite">${cnt[id]}</output><button type="button" aria-label="More ${r}">+</button></span>`;const [m,p]=d.querySelectorAll('button'),o=d.querySelector('output');m.onclick=()=>{cnt[id]=Math.max(0,cnt[id]-1);o.textContent=cnt[id];sum()};p.onclick=()=>{cnt[id]=Math.min(9,cnt[id]+1);o.textContent=cnt[id];sum()};rms.appendChild(d)});sum()}
+function sum(){const items=S[cur].filter(r=>cnt[cur+r]>0).map(r=>cnt[cur+r]+' × '+r);const ex=[document.getElementById('oil').checked?'essential oils':'',document.getElementById('grn').checked?'green products':''].filter(Boolean);
+ const t=items.length?`${cur}: ${items.join(', ')}${ex.length?' · with '+ex.join(' and '):''}`:'Tap + to add rooms.';document.getElementById('sum').textContent=t;
+ document.getElementById('send').href='mailto:rt@essentiallyforyoucleaning.com?subject='+encodeURIComponent('Quick quote request')+'&body='+encodeURIComponent('Hi! I would like a quote for: '+(items.length?t:'(rooms to be discussed)'))}
+document.getElementById('oil').onchange=sum;document.getElementById('grn').onchange=sum;draw();
+(function(){const n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));const d=n.getDay(),h=n.getHours()+n.getMinutes()/60;const o=d>=1&&d<=5&&h>=8&&h<16;document.getElementById('ostat').textContent=o?'Office open now, until 4 PM':'Office closed now · Mon–Fri 8 AM–4 PM';if(o)document.getElementById('card').classList.add('is-open')})();
+</script>
+</body>
+</html>
