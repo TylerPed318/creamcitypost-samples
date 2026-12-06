@@ -16,6 +16,10 @@
 - Dec 5 scheduled run (~5 PM CT): CCP-223 v2 shipped (phone hero crop + CTA clearance), 0 credits. CCP-228 v2 blocked like CCP-219 v2 (photos must be copied in, download refused); brief queue empty.
 
 ## Open items
+in progress — CCP-224 (Dec 6 8:05 AM CT, scheduled run)
+in progress — CCP-229 (Dec 6 8:05 AM CT, scheduled run)
+in progress — CCP-233 (Dec 6 8:05 AM CT, scheduled run)
+in progress — CCP-234 (Dec 6 8:05 AM CT, scheduled run)
 done — CCP-223 v2 (Dec 5 scheduled run; 0 credits; ready1a248771b1e12bed SENT to Tyler only; phone hero 390x300 crop, CTAs side by side above call bar, short phone subhead)
 blocked — CCP-228 v2 revision 1a24851a6fce1c7f open (Dec 5 scheduled run; 0 credits): must copy their 4 webp photos into repo, host blocked here and sandbox download refused; hotlinks forbidden by the revision; status 1a248771c30554a4 SENT to Tyler only; v1 unchanged.
 done — CCP-228 v1 (Dec 5 scheduled run; 0 credits; ready1a247e0499e38a7f SENT to Tyler only; photo-free, branded Luebke Overhead Doors, troubleshooter; generated hero skipped, hours conflict omitted)
