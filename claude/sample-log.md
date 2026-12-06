@@ -16,6 +16,7 @@
 - Dec 6 scheduled run (~8–9 AM CT): CCP-224, 229, 233 and 234 v1 shipped photo-free, 0 credits. Brief queue empty; CCP-219/228 v2 still blocked.
 
 ## Open items
+in progress — CCP-233 v2 (11:05 AM CT Dec 6, scheduled run)
 done — CCP-224 v1 (Dec 6 scheduled run; 0 credits; ready1a24bb3503b959bd SENT to Tyler only; photo-free, breaker-panel division picker; site unfetchable, brief facts only)
 done — CCP-229 v1 (Dec 6 scheduled run; 0 credits; ready1a24bb353b65c3e0 SENT to Tyler only; photo-free, open-now card + spring price picker; posted $125/$155 shown per brief, asked Tyler to confirm)
 done — CCP-233 v1 (Dec 6 scheduled run; 0 credits; ready1a24bb35588ffb27 SENT to Tyler only; photo-free, FB van photo not downloadable; job picker)
