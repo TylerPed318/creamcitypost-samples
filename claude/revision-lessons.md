@@ -155,3 +155,5 @@ Approved as final so far: CCP-005 v3, CCP-007 v3, CCP-008 v3, CCP-009 v3, CCP-01
 - CCP-223 v1 (Dec 5): a full-bleed 4:3 hero with object-fit:cover on a tall phone hero rendered at 0.62x and the sticky call bar clipped the second CTA. On phones, show the hero photo as a wide short block (~390x300) with text below, size body/hero bottom padding from the bar's real height, and check that every hero CTA ends above the bar on a 390x844 first screen.
 
 - CCP-233 v2 (Dec 6): a parked/pay-per-call domain is not the business's site. When the lead's domain is parked, take services only from their Facebook intro (or an archived copy of the old site), and don't infer extra services like new construction.
+
+- Dec 6 (CCP-239): when a prospect host is blocked from the build container and sandbox, Jetpack Photon still serves it even for non-WordPress sites: https://i0.wp.com/<host>/<path>?w=900 returns a light, EXIF-rotated JPEG. Hotlink that instead of the multi-MB original.
