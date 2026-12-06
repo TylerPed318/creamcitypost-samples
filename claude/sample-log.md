@@ -16,6 +16,7 @@
 - Dec 6 scheduled run (~11 AM CT): CCP-233 v2 shipped (new construction claims removed), 0 credits. Queues empty; CCP-219/228 v2 still blocked.
 
 ## Open items
+in progress — CCP-239, CCP-244, CCP-245, CCP-246 (Dec 6, 2:10 PM CT, scheduled run)
 done — CCP-233 v2 (Dec 6 scheduled run; 0 credits; ready1a24c51cd11d4a7a SENT to Tyler, CC grokbot by mistake; new construction removed from hero, wrap line and job picker; no grezinskiplumbing.com links)
 done — CCP-224 v1 (Dec 6 scheduled run; 0 credits; ready1a24bb3503b959bd SENT to Tyler only; photo-free, breaker-panel division picker; site unfetchable, brief facts only)
 done — CCP-229 v1 (Dec 6 scheduled run; 0 credits; ready1a24bb353b65c3e0 SENT to Tyler only; photo-free, open-now card + spring price picker; posted $125/$155 shown per brief, asked Tyler to confirm)
