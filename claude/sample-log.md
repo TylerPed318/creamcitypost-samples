@@ -9,17 +9,17 @@
 ## Session handoff (newest 3 only, newest at the bottom)
 
 
-- Dec 5 scheduled run (~11 AM CT): CCP-219 v2 revision blocked (their image host 503; Wayback transfer refused), status emailed to Tyler, 0 credits. Brief queue empty; older blocks unchanged.
-
 - Dec 5 scheduled run (~2–3 PM CT): finished CCP-222, 223, 225 and 228 v1, 0 credits. 228 is photo-free (generated hero skipped, same as 186/189/190/192/193); brief queue empty, CCP-219 v2 still blocked.
 
 - Dec 5 scheduled run (~5 PM CT): CCP-223 v2 shipped (phone hero crop + CTA clearance), 0 credits. CCP-228 v2 blocked like CCP-219 v2 (photos must be copied in, download refused); brief queue empty.
 
+- Dec 6 scheduled run (~8–9 AM CT): CCP-224, 229, 233 and 234 v1 shipped photo-free, 0 credits. Brief queue empty; CCP-219/228 v2 still blocked.
+
 ## Open items
-in progress — CCP-224 (Dec 6 8:05 AM CT, scheduled run)
-in progress — CCP-229 (Dec 6 8:05 AM CT, scheduled run)
-in progress — CCP-233 (Dec 6 8:05 AM CT, scheduled run)
-in progress — CCP-234 (Dec 6 8:05 AM CT, scheduled run)
+done — CCP-224 v1 (Dec 6 scheduled run; 0 credits; ready1a24bb3503b959bd SENT to Tyler only; photo-free, breaker-panel division picker; site unfetchable, brief facts only)
+done — CCP-229 v1 (Dec 6 scheduled run; 0 credits; ready1a24bb353b65c3e0 SENT to Tyler only; photo-free, open-now card + spring price picker; posted $125/$155 shown per brief, asked Tyler to confirm)
+done — CCP-233 v1 (Dec 6 scheduled run; 0 credits; ready1a24bb35588ffb27 SENT to Tyler only; photo-free, FB van photo not downloadable; job picker)
+done — CCP-234 v1 (Dec 6 scheduled run; 0 credits; ready1a24bb3577ea736c SENT to Tyler only; photo-free, 1913–1995 pipe timeline from About page)
 done — CCP-223 v2 (Dec 5 scheduled run; 0 credits; ready1a248771b1e12bed SENT to Tyler only; phone hero 390x300 crop, CTAs side by side above call bar, short phone subhead)
 blocked — CCP-228 v2 revision 1a24851a6fce1c7f open (Dec 5 scheduled run; 0 credits): must copy their 4 webp photos into repo, host blocked here and sandbox download refused; hotlinks forbidden by the revision; status 1a248771c30554a4 SENT to Tyler only; v1 unchanged.
 done — CCP-228 v1 (Dec 5 scheduled run; 0 credits; ready1a247e0499e38a7f SENT to Tyler only; photo-free, branded Luebke Overhead Doors, troubleshooter; generated hero skipped, hours conflict omitted)
@@ -61,6 +61,10 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-224 brief1a24b794f94df9c2 handled; v1 ready1a24bb3503b959bd SENT, 0 credits, photo-free.
+CCP-229 brief1a24b798151a8342 handled; v1 ready1a24bb353b65c3e0 SENT, 0 credits, photo-free.
+CCP-233 brief1a24b79a6504e8a3 handled; v1 ready1a24bb35588ffb27 SENT, 0 credits, photo-free.
+CCP-234 brief1a24b79d01e485de handled; v1 ready1a24bb3577ea736c SENT, 0 credits, photo-free.
 CCP-223 v1 revision1a24851a60aa8f13 handled; v2 ready1a248771b1e12bed SENT, 0 credits.
 CCP-228 v1 revision1a24851a6fce1c7f BLOCKED (status 1a248771c30554a4 sent); reprocess only after Tyler adds the files to luebke-overhead-door/img/ or allows hotlinks.
 CCP-228 brief1a2479dc542e5572 handled; v1 ready1a247e0499e38a7f SENT, 0 credits, photo-free.
@@ -333,6 +337,10 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-223 | Bark River Tree Service | Tree service, Waukesha County | brief 1a2479d6e69789f0 | v2 | bark-river-tree/ | v2 ready emailed Dec 5 (phone hero crop, CTA above call bar); job picker, real fleet photos, 0 credits |
 | CCP-225 | Electrical Connections | Electrical, Wales | brief 1a2479d9c3134ffc | v1 | electrical-connections/ | Ready emailed Dec 5; breaker-panel picker, real photos, 0 credits |
 | CCP-228 | Able-Luebke Overhead Door (site brands Luebke Overhead Door) | Overhead doors, Milwaukee | brief 1a2479dc542e5572 | v1 | luebke-overhead-door/ | Ready emailed Dec 5; door troubleshooter, photo-free, 0 credits; v2 revision blocked (needs their photos copied in) |
+| CCP-224 | Simons Electrical Systems | Electrical/HVAC/cabling, Waukesha | brief 1a24b794f94df9c2 | v1 | simons-electrical/ | Ready emailed Dec 6; breaker-panel division picker, photo-free, 0 credits |
+| CCP-229 | Graf's Garage Door Company | Garage doors, Milwaukee | brief 1a24b798151a8342 | v1 | grafs-garage-door/ | Ready emailed Dec 6; open-now card + spring price picker, photo-free, 0 credits |
+| CCP-233 | Grezinski Plumbing LLC | Plumbing/remodel, New Berlin (Facebook only) | brief 1a24b79a6504e8a3 | v1 | grezinski-plumbing/ | Ready emailed Dec 6; job picker, photo-free (van photo not downloadable), 0 credits |
+| CCP-234 | Fennig Plumbing & Heating, Inc. | Plumbing/heating, West Allis | brief 1a24b79d01e485de | v1 | fennig-plumbing/ | Ready emailed Dec 6; 1913–1995 timeline, photo-free, 0 credits |
 
 **On hold, no brief yet:** CCP-115 Friendly Junk, 116 Royal Chimney, 117 Sun Lake Cleaning, 118 Klink's Karpets, 119 A&L Appliance, 120 Duct Works. New briefs from Design Research get built in the order they arrive.
 
