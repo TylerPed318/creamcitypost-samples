@@ -17,6 +17,8 @@
 - Dec 6 scheduled run (~2 PM CT): CCP-239, 244, 245, 246 v1 shipped, 0 credits (244 photo-free; 239 photos via i0.wp.com since their host is blocked). Queues empty; CCP-219/228 v2 still blocked.
 
 ## Open items
+in progress — CCP-239 (Dec 6 ~5:05 PM CT, scheduled run)
+in progress — CCP-245 (Dec 6 ~5:05 PM CT, scheduled run)
 done — CCP-239 v1 (Dec 6 scheduled run; 0 credits; ready1a24d00d4e5b0d80 SENT to Tyler only; photos via i0.wp.com, trade problem picker + town checker + open-now card)
 done — CCP-244 v1 (Dec 6 scheduled run; 0 credits; ready1a24d00d730842c9 SENT to Tyler only; photo-free, one-hour dial + cleaning-day planner; Angie's badge left out)
 done — CCP-245 v1 (Dec 6 scheduled run; 0 credits; ready1a24d00d80f77cc7 SENT to Tyler only; Squarespace kitchens hotlinked, à la carte quote builder + open-now card; name typeset)
