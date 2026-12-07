@@ -19,6 +19,7 @@
 - Dec 7 scheduled run (~8 AM CT): CCP-248 and 250 v1 shipped, 0 credits (248 Wix photo hotlinked; 250 photo-free; generated images in both briefs skipped). Queues empty; CCP-219/228 v2 still blocked.
 
 ## Open items
+in progress — CCP-251 (Dec 7 ~1:05 PM CT, scheduled run)
 done — CCP-248 v1 (Dec 7 scheduled run; 0 credits; ready1a250d85b53d346d SENT to Tyler only; Wix carpet photo hotlinked, service picker + 14-day guarantee planner; generated images skipped, name typeset)
 done — CCP-250 v1 (Dec 7 scheduled run; 0 credits; ready1a250d85c6e30f44 SENT to Tyler only; photo-free blueprint/copper pipe, open-now gauge; no license placeholder, generated images skipped)
 done — CCP-239 v2 (Dec 6 scheduled run; 0 credits; ready1a24d9f7bd3f65d2 SENT to Tyler only; rooftop photo above phone call bar; photos still hotlinked via i0.wp.com full-size since their host is unreachable, open until Tyler adds files to berres-hvac-electric/img/)
