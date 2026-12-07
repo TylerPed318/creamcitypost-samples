@@ -18,6 +18,8 @@
 - Dec 6 scheduled run (~5 PM CT): CCP-239 and 245 v2 shipped (phone hero photo above the call bar), 0 credits; photos still hotlinked since both hosts are blocked here. Queues empty; CCP-219/228 v2 still blocked.
 
 ## Open items
+in progress — CCP-248 (8:05 AM CT Dec 7, scheduled run)
+in progress — CCP-250 (8:05 AM CT Dec 7, scheduled run)
 done — CCP-239 v2 (Dec 6 scheduled run; 0 credits; ready1a24d9f7bd3f65d2 SENT to Tyler only; rooftop photo above phone call bar; photos still hotlinked via i0.wp.com full-size since their host is unreachable, open until Tyler adds files to berres-hvac-electric/img/)
 done — CCP-245 v2 (Dec 6 scheduled run; 0 credits; ready1a24d9f7a493ce06 SENT to Tyler only; kitchen photo above phone call bar; Squarespace originals hotlinked, open until Tyler adds files to essentially-for-you/img/)
 done — CCP-239 v1 (Dec 6 scheduled run; 0 credits; ready1a24d00d4e5b0d80 SENT to Tyler only; photos via i0.wp.com, trade problem picker + town checker + open-now card)
