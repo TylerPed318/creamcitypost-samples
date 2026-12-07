@@ -12,14 +12,14 @@
 
 
 
-- Dec 6 scheduled run (~2 PM CT): CCP-239, 244, 245, 246 v1 shipped, 0 credits (244 photo-free; 239 photos via i0.wp.com since their host is blocked). Queues empty; CCP-219/228 v2 still blocked.
-
 - Dec 6 scheduled run (~5 PM CT): CCP-239 and 245 v2 shipped (phone hero photo above the call bar), 0 credits; photos still hotlinked since both hosts are blocked here. Queues empty; CCP-219/228 v2 still blocked.
 
 - Dec 7 scheduled run (~8 AM CT): CCP-248 and 250 v1 shipped, 0 credits (248 Wix photo hotlinked; 250 photo-free; generated images in both briefs skipped). Queues empty; CCP-219/228 v2 still blocked.
 
+- Dec 7 scheduled run (~1 PM CT): CCP-251 v1 shipped, 0 credits (real logo and 2 Squarespace photos hotlinked; switch job picker + open-now card). Queues empty; CCP-219/228 v2 still blocked.
+
 ## Open items
-in progress — CCP-251 (Dec 7 ~1:05 PM CT, scheduled run)
+done — CCP-251 v1 (Dec 7 scheduled run; 0 credits; ready1a251ead3034c63e SENT to Tyler only; logo/photos hotlinked from Squarespace, owner photo cropped to Sam; 15 vs 20 years conflict noted, used 20)
 done — CCP-248 v1 (Dec 7 scheduled run; 0 credits; ready1a250d85b53d346d SENT to Tyler only; Wix carpet photo hotlinked, service picker + 14-day guarantee planner; generated images skipped, name typeset)
 done — CCP-250 v1 (Dec 7 scheduled run; 0 credits; ready1a250d85c6e30f44 SENT to Tyler only; photo-free blueprint/copper pipe, open-now gauge; no license placeholder, generated images skipped)
 done — CCP-239 v2 (Dec 6 scheduled run; 0 credits; ready1a24d9f7bd3f65d2 SENT to Tyler only; rooftop photo above phone call bar; photos still hotlinked via i0.wp.com full-size since their host is unreachable, open until Tyler adds files to berres-hvac-electric/img/)
@@ -74,6 +74,7 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-251 brief1a251e23dc4fb502 handled; v1 ready1a251ead3034c63e SENT, 0 credits.
 CCP-248 brief1a2509cdbc3d5e07 handled; v1 ready1a250d85b53d346d SENT, 0 credits.
 CCP-250 brief1a2509d134b0cc85 handled; v1 ready1a250d85c6e30f44 SENT, 0 credits, photo-free.
 CCP-239 v1 revision1a24d67ccbce7123 handled; v2 ready1a24d9f7bd3f65d2 SENT, 0 credits.
@@ -369,6 +370,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-246 | Angel Window Cleaning LLC | Windows/pressure washing, Waukesha | brief 1a24cc2487625e84 | v1 | angel-window-cleaning/ | Ready emailed Dec 6; two before/after sliders + town checker, 0 credits |
 | CCP-248 | Matt's Green Carpet and Upholstery Cleaning | Carpet cleaning (no area posted) | brief 1a2509cdbc3d5e07 | v1 | matts-green-carpet/ | Ready emailed Dec 7; service picker + 14-day guarantee planner, Wix photo hotlinked, 0 credits |
 | CCP-250 | Karl Mayer Plumbing | Plumbing, Brookfield | brief 1a2509d134b0cc85 | v1 | karl-mayer-plumbing/ | Ready emailed Dec 7; open-now gauge, photo-free, 0 credits |
+| CCP-251 | Hometown Electric | Electrical, Brookfield | brief 1a251e23dc4fb502 | v1 | hometown-electric/ | Ready emailed Dec 7; switch job picker + open-now card, real logo/photos hotlinked, 0 credits |
 
 **On hold, no brief yet:** CCP-115 Friendly Junk, 116 Royal Chimney, 117 Sun Lake Cleaning, 118 Klink's Karpets, 119 A&L Appliance, 120 Duct Works. New briefs from Design Research get built in the order they arrive.
 

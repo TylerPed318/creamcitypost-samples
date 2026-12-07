@@ -222,3 +222,4 @@ Old handoff and "done" lines moved out of `sample-log.md` on Dec 2, 2026 so each
 - Dec 5 scheduled run (~5 PM CT): CCP-223 v2 shipped (phone hero crop + CTA clearance), 0 credits. CCP-228 v2 blocked like CCP-219 v2 (photos must be copied in, download refused); brief queue empty.
 - Dec 6 scheduled run (~8–9 AM CT): CCP-224, 229, 233 and 234 v1 shipped photo-free, 0 credits. Brief queue empty; CCP-219/228 v2 still blocked.
 - Dec 6 scheduled run (~11 AM CT): CCP-233 v2 shipped (new construction claims removed), 0 credits. Queues empty; CCP-219/228 v2 still blocked.
+- Dec 6 scheduled run (~2 PM CT): CCP-239, 244, 245, 246 v1 shipped, 0 credits (244 photo-free; 239 photos via i0.wp.com since their host is blocked). Queues empty; CCP-219/228 v2 still blocked.
