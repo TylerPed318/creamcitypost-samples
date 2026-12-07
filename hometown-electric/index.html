@@ -54,7 +54,7 @@ h1 .scr{font-family:var(--script);text-transform:none;color:var(--red);font-weig
 .frame{position:relative;margin-left:auto;max-width:400px;border:2px solid var(--char);padding:14px;background:var(--ink-2);box-shadow:14px 14px 0 var(--red)}
 .frame img{width:100%;aspect-ratio:1/1;object-fit:cover;filter:contrast(1.05)}
 .frame figcaption{font-size:.85rem;color:var(--dim);padding-top:10px}
-.tag{position:absolute;left:-22px;top:28px;background:var(--red);color:var(--white);font-family:var(--disp);font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:6px 14px;font-size:1rem}
+.tag{position:absolute;z-index:2;left:-22px;top:28px;background:var(--red);color:var(--white);font-family:var(--disp);font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:6px 14px;font-size:1rem}
 /* proof */
 .proof{background:var(--red);color:var(--white)}
 .proof ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -87,7 +87,8 @@ h2{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:cl
 .sam{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .samgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:center}
 .portrait{position:relative;max-width:360px}
-.portrait img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:74% 30%;border:2px solid var(--ink)}
+.portrait .crop{aspect-ratio:3/4;overflow:hidden;border:2px solid var(--ink);background:var(--ink)}
+.portrait .crop img{width:200%;max-width:none;margin-left:-96%}
 .portrait::after{content:"";position:absolute;inset:18px -18px -18px 18px;border:2px solid var(--red);z-index:-1}
 .portrait{z-index:0}
 .sig{font-family:var(--script);color:var(--red);font-size:2rem;margin:10px 0 0}
@@ -220,8 +221,8 @@ footer p{margin:0;max-width:70em}
 
 <section class="sam" id="sam" aria-labelledby="samh">
   <div class="wrap samgrid">
-    <div class="portrait">
-      <img src="https://images.squarespace-cdn.com/content/v1/621564a0207426735b9ef397/4a8f4d4a-bcaf-4805-8ba7-e77891bc05f6/MVIMG_20191005_173418.jpg?format=1500w" width="1500" height="1500" loading="lazy" alt="Black-and-white portrait of owner Sam Capizzi smiling in a suit and tie">
+    <div class="portrait"><div class="crop">
+      <img src="https://images.squarespace-cdn.com/content/v1/621564a0207426735b9ef397/4a8f4d4a-bcaf-4805-8ba7-e77891bc05f6/MVIMG_20191005_173418.jpg?format=1500w" width="1500" height="1500" loading="lazy" alt="Black-and-white portrait of owner Sam Capizzi smiling in a suit and tie"></div>
     </div>
     <div>
       <span class="eyebrow" style="color:var(--muted)">Meet the owner</span>
