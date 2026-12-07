@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Matt's Green Carpet and Upholstery Cleaning — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23555555'/%3E%3Cpath d='M10 54 30 10h10L20 54z' fill='%235FB999'/%3E%3Cpath d='M28 54 48 10h6L34 54z' fill='%23A9DCC9'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#5FB999;      /* logo green */
+  --green-ink:#25735A;  /* AA text green on white */
+  --green-mist:#EAF6F1;
+  --char:#555555;       /* logo charcoal */
+  --char-deep:#2F3332;
+  --white:#FFFFFF;
+  --line:#D7E4DF;
+  --radius:22px;
+  --display:'Fraunces', Georgia, serif;
+  --body:'Nunito Sans', system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--char-deep);background:var(--white);line-height:1.6;font-size:17px}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--green-ink)}
+:focus-visible{outline:3px solid var(--green-ink);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:.75em 1.4em;border-radius:999px;font-weight:800;text-decoration:none;font-size:1rem;border:2px solid transparent;transition:transform .15s,background .15s,color .15s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-dark{background:var(--char-deep);color:#fff}
+.btn-dark:hover{background:#000}
+.btn-line{border-color:var(--char-deep);color:var(--char-deep);background:#fff}
+.btn-line:hover{background:var(--green-mist)}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--char)}
+.logo svg{flex:none}
+.logo b{display:block;font-family:var(--display);font-weight:800;font-size:1.3rem;line-height:1;color:var(--char)}
+.logo b span{color:var(--green-ink)}
+.logo small{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--char)}
+.hd nav{display:flex;gap:22px;align-items:center}
+.hd nav a.l{color:var(--char-deep);text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 2px}
+.hd nav a.l:hover{color:var(--green-ink)}
+
+/* groomed carpet motif */
+.groom{background:
+  repeating-linear-gradient(115deg, rgba(95,185,153,.16) 0 46px, rgba(95,185,153,.04) 46px 92px)}
+
+/* hero */
+.hero{position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center;padding:64px 0 72px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--green-ink);background:#fff;border:1px solid var(--line);padding:6px 14px;border-radius:999px}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2.3rem,5.4vw,4.3rem);line-height:1.02;margin:.35em 0 .3em;color:var(--char-deep);letter-spacing:-.01em}
+h1 em{font-style:normal;background:linear-gradient(transparent 62%,rgba(95,185,153,.55) 62%);padding:0 .06em}
+.sub{font-size:1.15rem;max-width:34em;margin:0 0 1.6em}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.photo{position:relative;justify-self:end;width:min(430px,100%)}
+.photo .frame{border-radius:200px 200px var(--radius) var(--radius);overflow:hidden;border:10px solid #fff;box-shadow:18px 18px 0 var(--green),0 20px 50px rgba(0,0,0,.12);aspect-ratio:3/4;background:var(--green-mist)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.photo figcaption{position:absolute;left:-28px;bottom:34px;background:var(--char-deep);color:#fff;font-weight:700;font-size:.88rem;padding:10px 16px;border-radius:14px;max-width:220px;line-height:1.35}
+.photo .fallback{display:none;height:100%;align-items:center;justify-content:center;text-align:center;padding:30px;font-family:var(--display);font-size:1.4rem;color:var(--green-ink)}
+
+/* proof strip */
+.proof{background:var(--char-deep);color:#fff}
+.proof ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:22px 20px;border-left:1px solid rgba(255,255,255,.14);font-weight:600;font-size:.98rem;line-height:1.35}
+.proof li:first-child{border-left:0}
+.proof li strong{display:block;color:#9FDCC5;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
+
+/* picker */
+section{padding:84px 0}
+.eyebrow{font-weight:800;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--green-ink)}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.08;margin:.2em 0 .5em;color:var(--char-deep)}
+.pick-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:start}
+.tabs{display:grid;gap:12px;margin-top:22px}
+.tab{display:flex;align-items:center;gap:16px;width:100%;min-height:64px;text-align:left;font:inherit;font-weight:800;font-size:1.08rem;color:var(--char-deep);background:#fff;border:2px solid var(--line);border-radius:16px;padding:12px 18px;cursor:pointer;transition:border-color .15s,background .15s}
+.tab:hover{border-color:var(--green)}
+.tab[aria-selected="true"]{border-color:var(--char-deep);background:var(--green-mist)}
+.tab .sw{flex:none;width:38px;height:38px;border-radius:10px;background:repeating-linear-gradient(115deg,var(--green) 0 8px,#A9DCC9 8px 16px)}
+.tab:nth-child(2) .sw{background:repeating-linear-gradient(0deg,var(--green) 0 6px,#A9DCC9 6px 12px)}
+.tab:nth-child(3) .sw{background:linear-gradient(var(--char) 0 0) 0 0/100% 100%,#fff;background:conic-gradient(#A9DCC9 0 25%,var(--green) 0 50%,#A9DCC9 0 75%,var(--green) 0) 0 0/19px 19px}
+.panel{background:#fff;border:2px solid var(--char-deep);border-radius:var(--radius);padding:34px;box-shadow:12px 12px 0 var(--green-mist);min-height:100%}
+.panel h3{font-family:var(--display);font-size:1.7rem;margin:0 0 .4em;line-height:1.15}
+.panel ul{padding-left:1.1em;margin:.6em 0 1.2em}
+.panel li{margin:.35em 0}
+.methods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0 18px}
+.methods div{background:var(--green-mist);border-radius:14px;padding:14px 16px;font-weight:700;line-height:1.35}
+.methods small{display:block;font-weight:600;color:var(--char);margin-top:2px}
+.panel .note{font-size:.95rem;color:var(--char)}
+
+/* guarantee */
+.guar{background:var(--green-mist);position:relative;overflow:hidden}
+.guar-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.big14{font-family:var(--display);font-weight:800;font-size:clamp(6rem,15vw,11rem);line-height:.85;color:var(--green-ink);margin:0}
+.big14 span{display:block;font-size:.22em;line-height:1.1;color:var(--char-deep);letter-spacing:.02em}
+.calc{background:#fff;border-radius:var(--radius);padding:30px;border:1px solid var(--line)}
+.calc label{display:block;font-weight:800;margin-bottom:8px}
+.calc input{font:inherit;font-weight:700;min-height:48px;padding:8px 14px;border:2px solid var(--char-deep);border-radius:12px;width:100%;max-width:260px;color:var(--char-deep);background:#fff}
+.out{margin-top:18px;font-size:1.1rem;line-height:1.45}
+.out strong{color:var(--green-ink)}
+.days{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px;margin-top:16px}
+.days i{height:22px;border-radius:5px;background:var(--green)}
+.days i:first-child{background:var(--char-deep)}
+.calc .fine{font-size:.88rem;color:var(--char);margin:14px 0 0}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:stretch}
+.promise{border-radius:var(--radius);padding:38px;color:#fff;background:var(--char-deep);position:relative;overflow:hidden}
+.promise::after{content:"";position:absolute;inset:auto -40px -40px auto;width:220px;height:220px;border-radius:50%;background:repeating-linear-gradient(115deg,rgba(95,185,153,.35) 0 18px,transparent 18px 36px)}
+.promise p.q{font-family:var(--display);font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.25;margin:0 0 .6em;position:relative;z-index:1}
+.promise .src{font-size:.9rem;color:#CFE9DF;position:relative;z-index:1}
+.card{border:2px solid var(--line);border-radius:var(--radius);padding:32px}
+.card h3{font-family:var(--display);font-size:1.5rem;margin:0 0 14px}
+.row{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}
+.row b{min-width:84px;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--char);padding-top:3px}
+.row a{font-weight:800;word-break:break-word;display:inline-block;min-height:44px;line-height:1.5;padding-top:2px}
+.card .btn{margin-top:16px;width:100%}
+
+/* closer + footer */
+.closer{text-align:center;padding:72px 0}
+.closer p{max-width:36em;margin:0 auto 1.4em;font-size:1.1rem}
+footer{background:#222524;color:#D9DEDC;padding:34px 0 40px;font-size:.92rem}
+footer a{color:#9FDCC5}
+
+/* mobile call bar */
+.mbar{display:none}
+@media (max-width:900px){
+  .hero-grid,.pick-grid,.guar-grid,.contact-grid{grid-template-columns:minmax(0,1fr)}
+  .photo{justify-self:center}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof li:nth-child(3){border-left:0}
+  .proof li{border-top:1px solid rgba(255,255,255,.14)}
+}
+@media (max-width:600px){
+  body{font-size:16px;padding-bottom:84px}
+  .hd nav a.l{display:none}
+  .hd nav .btn{padding:.6em 1em;font-size:.92rem}
+  .logo b{font-size:1.08rem}
+  .logo small{font-size:.62rem}
+  .hero-grid{padding:22px 0 44px;gap:22px}
+  .hero-copy{display:contents}
+  .kicker{order:1;justify-self:start}
+  h1{order:2;font-size:2.15rem;margin:.1em 0 0}
+  .ctas{order:3;flex-wrap:nowrap}
+  .ctas .btn{flex:1;padding:.7em .6em;font-size:.95rem}
+  .ctas .x{display:none}
+  .logo small{display:none}
+  .logo b{white-space:nowrap}
+  .photo{order:4;width:100%}
+  .photo .frame{aspect-ratio:4/3;border-radius:var(--radius);border-width:6px;box-shadow:8px 8px 0 var(--green)}
+  .photo figcaption{left:12px;bottom:12px;font-size:.8rem;padding:8px 12px}
+  .sub{order:5;margin:6px 0 0}
+  section{padding:56px 0}
+  .panel{padding:24px}
+  .methods{grid-template-columns:minmax(0,1fr)}
+  .promise,.card,.calc{padding:24px}
+  .mbar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+  .mbar .btn{flex:1;min-height:50px;padding:.6em .5em;font-size:.95rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top" aria-label="Matt's Green Carpet and Upholstery Cleaning, home">
+      <svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#555555"/><path d="M10 54 30 10h10L20 54z" fill="#5FB999"/><path d="M28 54 48 10h6L34 54z" fill="#A9DCC9"/></svg>
+      <span><b>Matt's <span>Green</span></b><small>Carpet &amp; Upholstery Cleaning</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a class="l" href="#services">Services</a>
+      <a class="l" href="#guarantee">14-day guarantee</a>
+      <a class="l" href="#contact">Contact</a>
+      <a class="btn btn-dark" href="tel:+12629557908">Call (262) 955-7908</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero groom">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="kicker">Environmentally friendly cleaning</span>
+        <h1>Green carpet &amp; upholstery cleaning, <em>safe for kids and pets.</em></h1>
+        <p class="sub">Low moisture and hot water extraction carpet cleaning, upholstery cleaning, and tile and grout cleaning, with products that contain no harsh chemicals.</p>
+        <div class="ctas">
+          <a class="btn btn-dark" href="tel:+12629557908">Call (262) 955-7908</a>
+          <a class="btn btn-line" href="mailto:mattsgreencarpetcleaning1@gmail.com?subject=Cleaning%20quote">Email<span class="x"> for a quote</span></a>
+        </div>
+      </div>
+      <figure class="photo" style="margin:0">
+        <div class="frame">
+          <img src="https://static.wixstatic.com/media/6fe85f_cbce45f0188d4691877781d0b8b2cd17~mv2.jpg/v1/fill/w_1050,h_1400,al_c,q_80,enc_auto/matts-carpet.jpg"
+               srcset="https://static.wixstatic.com/media/6fe85f_cbce45f0188d4691877781d0b8b2cd17~mv2.jpg/v1/fill/w_1050,h_1400,al_c,q_80,enc_auto/matts-carpet.jpg 1050w"
+               sizes="(max-width:600px) 100vw, 430px"
+               width="1050" height="1400"
+               alt="Freshly cleaned beige carpet in a bedroom doorway, showing even grooming lines"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+          <div class="fallback">Freshly groomed carpet</div>
+        </div>
+        <figcaption>Fresh grooming lines after a recent cleaning</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="proof">
+    <ul class="wrap">
+      <li><strong>Products</strong>No harsh chemicals</li>
+      <li><strong>Safe for</strong>Children and pets</li>
+      <li><strong>Guarantee</strong>14 days on all cleaning</li>
+      <li><strong>Cleans</strong>Carpet, upholstery, tile &amp; grout</li>
+    </ul>
+  </div>
+
+  <section id="services">
+    <div class="wrap pick-grid">
+      <div>
+        <span class="eyebrow">What needs cleaning?</span>
+        <h2>Pick a surface. See how Matt's cleans it.</h2>
+        <p>Three services, one environmentally friendly approach. Tap one to see what's involved, then call or email for a detailed pricing quote.</p>
+        <div class="tabs" role="tablist" aria-label="Services">
+          <button class="tab" role="tab" id="t-carpet" aria-controls="p-svc" aria-selected="true" data-k="carpet"><span class="sw" aria-hidden="true"></span>Carpet</button>
+          <button class="tab" role="tab" id="t-uph" aria-controls="p-svc" aria-selected="false" tabindex="-1" data-k="uph"><span class="sw" aria-hidden="true"></span>Upholstery</button>
+          <button class="tab" role="tab" id="t-tile" aria-controls="p-svc" aria-selected="false" tabindex="-1" data-k="tile"><span class="sw" aria-hidden="true"></span>Tile &amp; grout</button>
+        </div>
+      </div>
+      <div class="panel" id="p-svc" role="tabpanel" aria-live="polite" aria-labelledby="t-carpet"></div>
+    </div>
+  </section>
+
+  <section class="guar groom" id="guarantee">
+    <div class="wrap guar-grid">
+      <div>
+        <p class="big14">14<span>day guarantee on all cleaning</span></p>
+        <p style="font-size:1.1rem;max-width:30em">If you're not satisfied, Matt's will come back to address any concerns free of charge.</p>
+      </div>
+      <div class="calc">
+        <label for="cdate">When is your cleaning?</label>
+        <input type="date" id="cdate">
+        <div class="days" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="out" id="gout" aria-live="polite"></p>
+        <p class="fine">A quick planner for the posted 14-day guarantee. Confirm the details with Matt's when you book.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div class="promise">
+        <span class="eyebrow" style="color:#9FDCC5">Their promise</span>
+        <p class="q">Your satisfaction comes first, and every cleaning is covered for 14 days.</p>
+        <p class="src">From the guarantee on mattsgreencarpetcl.wixsite.com. No reviews are posted on the current site yet, so this concept leaves ratings out.</p>
+      </div>
+      <div class="card">
+        <h3>Get a pricing quote</h3>
+        <div class="row"><b>Call</b><a href="tel:+12629557908">(262) 955-7908</a></div>
+        <div class="row"><b>Email</b><a href="mailto:mattsgreencarpetcleaning1@gmail.com">mattsgreencarpetcleaning1@gmail.com</a></div>
+        <div class="row"><b>Social</b><a href="https://www.facebook.com/pages/category/Carpet-Cleaner/Matts-Green-Carpet-and-Upholstery-Cleaning-106287174863597/" rel="noopener" target="_blank">Facebook page</a></div>
+        <a class="btn btn-dark" href="tel:+12629557908">Call for a quote</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="closer groom">
+    <div class="wrap">
+      <h2>A first look at your new site</h2>
+      <p>A cleaner home online for Matt's Green Carpet and Upholstery Cleaning: your services, your guarantee and a tap-to-call button on every phone.</p>
+      <a class="btn btn-dark" href="tel:+12629557908">Call (262) 955-7908</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Website by Cream City Post · Independent website concept, not the official Matt's Green Carpet and Upholstery Cleaning site. Name set as clean text in place of the current watermarked logo; services, products, guarantee, phone, email and photo from <a href="https://mattsgreencarpetcl.wixsite.com/mattsgreencarpetandu" rel="noopener">mattsgreencarpetcl.wixsite.com</a>.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-dark" href="tel:+12629557908">Call (262) 955-7908</a>
+  <a class="btn btn-line" href="mailto:mattsgreencarpetcleaning1@gmail.com?subject=Cleaning%20quote">Email</a>
+</div>
+
+<script>
+(function(){
+  var data={
+    carpet:{h:"Carpet cleaning",p:"Two carpet cleaning methods, both with environmentally friendly products.",m:[["Low moisture","Carpet cleaning method"],["Hot water extraction","Also called steam cleaning"]],note:"Ask which method fits your carpet when you call."},
+    uph:{h:"Upholstery cleaning",p:"Upholstery cleaning with products that contain no harsh chemicals.",m:[["No harsh chemicals","Environmentally friendly products"],["Kids & pets","Products safe for children and pets"]],note:"Call or email with what you'd like cleaned for a detailed quote."},
+    tile:{h:"Tile & grout cleaning",p:"Tile and grout cleaning from the same team that cleans your carpet and upholstery.",m:[["Tile","Cleaned with environmentally friendly products"],["Grout lines","Part of the same service"]],note:"Every cleaning is covered by the 14-day guarantee."}
+  };
+  var panel=document.getElementById('p-svc'),tabs=[].slice.call(document.querySelectorAll('.tab'));
+  function show(k){
+    var d=data[k];
+    panel.innerHTML='<h3>'+d.h+'</h3><p>'+d.p+'</p><div class="methods">'+d.m.map(function(x){return '<div>'+x[0]+'<small>'+x[1]+'</small></div>'}).join('')+'</div><p class="note">'+d.note+'</p><a class="btn btn-dark" href="tel:+12629557908">Call about '+d.h.toLowerCase()+'</a>';
+    tabs.forEach(function(t){var on=t.dataset.k===k;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on)panel.setAttribute('aria-labelledby',t.id)});
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t.dataset.k)});
+    t.addEventListener('keydown',function(e){var n=null;if(e.key==='ArrowDown'||e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];if(e.key==='ArrowUp'||e.key==='ArrowLeft')n=tabs[(i+tabs.length-1)%tabs.length];if(n){e.preventDefault();n.focus();show(n.dataset.k)}});
+  });
+  show('carpet');
+
+  var inp=document.getElementById('cdate'),out=document.getElementById('gout');
+  function ymd(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+  var today=new Date();inp.value=ymd(today);
+  function calc(){
+    var v=inp.value;if(!v){out.textContent='';return}
+    var p=v.split('-'),d=new Date(+p[0],+p[1]-1,+p[2]),e=new Date(d);e.setDate(e.getDate()+14);
+    var f={weekday:'long',month:'long',day:'numeric'};
+    out.innerHTML='Cleaned on <strong>'+d.toLocaleDateString('en-US',f)+'</strong>? Your 14-day guarantee runs through <strong>'+e.toLocaleDateString('en-US',f)+'</strong>. Not happy before then? Call (262) 955-7908 and they come back free of charge.';
+  }
+  inp.addEventListener('input',calc);calc();
+})();
+</script>
+</body>
+</html>

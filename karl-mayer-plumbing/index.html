@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Karl Mayer Plumbing — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231F3A5F'/%3E%3Cpath d='M16 50V26a10 10 0 0 1 10-10h22' fill='none' stroke='%23B87333' stroke-width='8' stroke-linecap='round'/%3E%3Ccircle cx='48' cy='16' r='5' fill='%23E2A472'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500;62..125,800;62..125,900&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1F3A5F;
+  --navy-deep:#132840;
+  --copper:#B87333;
+  --copper-ink:#8E5420;   /* AA on white */
+  --copper-lite:#E2A472;  /* AA on navy */
+  --paper:#F6F3EE;
+  --white:#FFFFFF;
+  --grid:rgba(255,255,255,.07);
+  --radius:16px;
+  --display:'Archivo', 'Arial Narrow', sans-serif;
+  --body:'IBM Plex Sans', system-ui, sans-serif;
+  --mono:'IBM Plex Mono', ui-monospace, monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--navy-deep);background:var(--paper);line-height:1.6;font-size:17px}
+a{color:var(--copper-ink)}
+:focus-visible{outline:3px solid var(--copper);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:.75em 1.4em;border-radius:10px;font-weight:600;text-decoration:none;font-size:1rem;border:2px solid transparent;transition:transform .15s,background .15s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-cu{background:var(--copper-lite);color:var(--navy-deep)}
+.btn-cu:hover{background:#EDB98D}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-deep)}
+
+header{position:sticky;top:0;z-index:20;background:var(--navy-deep);color:#fff;border-bottom:3px solid var(--copper)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.logo b{display:block;font-family:var(--display);font-stretch:112%;font-weight:900;font-size:1.25rem;line-height:1;letter-spacing:.02em;text-transform:uppercase}
+.logo small{display:block;font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;color:var(--copper-lite);text-transform:uppercase;margin-top:3px}
+.hd nav{display:flex;gap:22px;align-items:center}
+.hd nav a.l{color:#fff;text-decoration:none;font-weight:500;font-size:.95rem;padding:10px 2px}
+.hd nav a.l:hover{color:var(--copper-lite)}
+
+/* hero: blueprint rough-in */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden;
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center;padding:72px 0 80px;position:relative;z-index:1}
+.tag{font-family:var(--mono);font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:var(--copper-lite)}
+h1{font-family:var(--display);font-stretch:118%;font-weight:900;text-transform:uppercase;font-size:clamp(2.6rem,5vw,4.3rem);line-height:.92;margin:.25em 0 .35em;letter-spacing:-.005em}
+h1 .cu{color:var(--copper-lite)}
+.sub{font-size:1.2rem;max-width:30em;margin:0 0 1.7em;color:#E4EAF2}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.pipe{width:100%;max-width:420px;justify-self:end}
+.pipe svg{width:100%;height:auto;display:block}
+@media (prefers-reduced-motion:no-preference){
+  .flow{stroke-dasharray:14 22;animation:flow 2.4s linear infinite}
+  @keyframes flow{to{stroke-dashoffset:-72}}
+}
+
+/* proof */
+.proof{background:var(--copper-lite);color:var(--navy-deep)}
+.proof ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:20px;border-left:2px solid rgba(19,40,64,.18);font-family:var(--display);font-weight:800;font-stretch:108%;text-transform:uppercase;font-size:1.02rem;line-height:1.2}
+.proof li:first-child{border-left:0}
+.proof li small{display:block;font-family:var(--mono);font-weight:500;font-size:.72rem;letter-spacing:.14em;margin-bottom:4px}
+
+section{padding:84px 0}
+.eyebrow{font-family:var(--mono);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--copper-ink)}
+h2{font-family:var(--display);font-stretch:112%;font-weight:900;text-transform:uppercase;font-size:clamp(2rem,4vw,3.2rem);line-height:.98;margin:.25em 0 .5em;color:var(--navy)}
+
+/* open-now gauge */
+.hours-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:center}
+.gauge{background:var(--white);border-radius:var(--radius);padding:30px;border:2px solid var(--navy);box-shadow:10px 10px 0 var(--copper)}
+.status{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:900;font-stretch:112%;text-transform:uppercase;font-size:clamp(1.6rem,3.4vw,2.3rem);line-height:1}
+.dot{width:18px;height:18px;border-radius:50%;background:#2E7D4F;box-shadow:0 0 0 6px rgba(46,125,79,.18);flex:none}
+.closed .dot{background:#A33A2A;box-shadow:0 0 0 6px rgba(163,58,42,.16)}
+.now{font-family:var(--mono);font-size:.9rem;margin:12px 0 18px;color:#3B4A5C}
+.bar{position:relative;height:46px;border-radius:10px;background:#E6E9EE;overflow:hidden}
+.bar .open{position:absolute;top:0;bottom:0;left:33.333%;width:37.5%;background:repeating-linear-gradient(90deg,var(--copper) 0 10px,#C98447 10px 20px)}
+.bar .needle{position:absolute;top:-4px;bottom:-4px;width:4px;background:var(--navy-deep);border-radius:2px;transform:translateX(-2px)}
+.ticks{position:relative;height:20px;font-family:var(--mono);font-size:.74rem;color:#3B4A5C;margin-top:6px}.ticks span{position:absolute;transform:translateX(-50%)}.ticks span:first-child{transform:none}.ticks span:last-child{transform:translateX(-100%)}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:22px}
+.week span{text-align:center;padding:10px 0 8px;border-radius:8px;background:var(--navy);color:#fff;font-family:var(--mono);font-size:.78rem;line-height:1.2}
+.week span em{display:block;font-style:normal;color:var(--copper-lite);font-size:.7rem}
+.week span.today{background:var(--copper-lite);color:var(--navy-deep)}
+.week span.today em{color:var(--navy-deep)}
+.posted{font-size:.9rem;color:#3B4A5C;margin:16px 0 0}
+
+/* two lines of work */
+.lines{background:var(--navy-deep);color:#fff;position:relative;overflow:hidden}
+.lanes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:12px;border:2px solid rgba(226,164,114,.5);border-radius:var(--radius);overflow:hidden}
+.lane{padding:40px 36px;position:relative}
+.lane + .lane{border-left:2px solid rgba(226,164,114,.5)}
+.lane .n{font-family:var(--mono);color:var(--copper-lite);font-size:.85rem;letter-spacing:.14em}
+.lane h3{font-family:var(--display);font-stretch:118%;font-weight:900;text-transform:uppercase;font-size:clamp(1.7rem,3vw,2.4rem);line-height:1;margin:.35em 0 .45em}
+.lane p{color:#D6DEE8;margin:0 0 1.4em;max-width:26em}
+.lane svg{display:block;margin-bottom:18px}
+.lines h2{color:#fff}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:stretch}
+.who{padding:8px 0}
+.who p{font-size:1.12rem;max-width:30em}
+.card{background:#fff;border-radius:var(--radius);padding:32px;border-top:6px solid var(--copper)}
+.card h3{font-family:var(--display);font-stretch:112%;font-weight:900;text-transform:uppercase;font-size:1.5rem;margin:0 0 12px;color:var(--navy)}
+.row{display:flex;gap:14px;align-items:baseline;padding:12px 0;border-top:1px solid #E3E6EA}
+.row:first-of-type{border-top:0}
+.row b{min-width:80px;font-family:var(--mono);font-weight:500;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:#3B4A5C}
+.row a{font-weight:600;display:inline-block;min-height:44px;line-height:44px;margin:-12px 0}
+.card .btn{margin-top:18px;width:100%}
+
+.closer{background:var(--paper);text-align:center;padding:24px 0 80px}
+.closer p{max-width:34em;margin:0 auto 1.4em;font-size:1.1rem}
+footer{background:var(--navy-deep);color:#D6DEE8;padding:32px 0 40px;font-size:.92rem}
+footer a{color:var(--copper-lite)}
+
+.mbar{display:none}
+@media (max-width:900px){
+  .hero-grid,.hours-grid,.contact-grid{grid-template-columns:minmax(0,1fr)}
+  .pipe{justify-self:start;max-width:320px}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof li:nth-child(3){border-left:0}
+  .proof li{border-top:2px solid rgba(19,40,64,.12)}
+  .lanes{grid-template-columns:minmax(0,1fr)}
+  .lane + .lane{border-left:0;border-top:2px solid rgba(226,164,114,.5)}
+}
+@media (max-width:600px){
+  body{font-size:16px;padding-bottom:84px}
+  .hd nav a.l{display:none}
+  .hd nav .btn{padding:.6em .9em;font-size:.92rem}
+  .logo b{font-size:1.02rem}
+  .logo small{font-size:.6rem}
+  .hero-grid{padding:34px 0 40px;gap:20px}
+  h1{font-size:2.1rem;font-stretch:100%}
+  .logo small{display:none}
+  .proof li{font-size:.92rem}
+  .ctas .btn{flex:1;padding:.7em .7em}
+  .pipe{display:none}
+  section{padding:56px 0}
+  .gauge,.card{padding:22px}
+  .lane{padding:28px 22px}
+  .week span{font-size:.7rem}
+  .mbar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--navy-deep);border-top:3px solid var(--copper)}
+  .mbar .btn{flex:1;min-height:50px;padding:.6em .5em;font-size:.95rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top" aria-label="Karl Mayer Plumbing, home">
+      <svg width="42" height="42" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#1F3A5F" stroke="#B87333" stroke-width="2"/><path d="M16 50V26a10 10 0 0 1 10-10h22" fill="none" stroke="#B87333" stroke-width="8" stroke-linecap="round"/><circle cx="48" cy="16" r="5" fill="#E2A472"/></svg>
+      <span><b>Karl Mayer</b><small>Plumbing · Brookfield, WI</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a class="l" href="#hours">Hours</a>
+      <a class="l" href="#work">Services</a>
+      <a class="l" href="#contact">Contact</a>
+      <a class="btn btn-cu" href="tel:+14147081708">Call 414-708-1708</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">Master plumber · Brookfield, Wisconsin</span>
+        <h1>New construction <span class="cu">&amp;</span> residential repair.</h1>
+        <p class="sub">Karl Mayer Plumbing is a master plumber in Brookfield, Wisconsin, open 8am to 5pm, Monday through Sunday.</p>
+        <div class="ctas">
+          <a class="btn btn-cu" href="tel:+14147081708">Call 414-708-1708</a>
+          <a class="btn btn-ghost" href="#hours">Open now?</a>
+        </div>
+      </div>
+      <div class="pipe" aria-hidden="true">
+        <svg viewBox="0 0 400 420">
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 60H230a40 40 0 0 1 40 40V230a40 40 0 0 0 40 40h70" stroke="#B87333" stroke-width="26"/>
+            <path d="M20 60H230a40 40 0 0 1 40 40V230a40 40 0 0 0 40 40h70" stroke="#E2A472" stroke-width="6" opacity=".55" transform="translate(-6,-6)"/>
+            <path class="flow" d="M20 60H230a40 40 0 0 1 40 40V230a40 40 0 0 0 40 40h70" stroke="#F6F3EE" stroke-width="4" opacity=".7"/>
+            <path d="M120 60V360" stroke="#B87333" stroke-width="18"/>
+            <path d="M60 360h120" stroke="#E2A472" stroke-width="6" stroke-dasharray="4 8"/>
+          </g>
+          <g fill="#8E5420"><rect x="104" y="40" width="32" height="40" rx="5"/><rect x="250" y="90" width="40" height="30" rx="5"/><rect x="250" y="210" width="40" height="30" rx="5"/><rect x="104" y="250" width="32" height="26" rx="5"/></g>
+          <g font-family="IBM Plex Mono, monospace" font-size="13" fill="#E2A472" letter-spacing="2">
+            <text x="140" y="34">ROUGH-IN</text><text x="300" y="306">REPAIR</text><text x="40" y="392">BROOKFIELD, WI</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="proof">
+    <ul class="wrap">
+      <li><small>Their title</small>Master plumber</li>
+      <li><small>Based in</small>Brookfield, WI</li>
+      <li><small>Builds</small>New construction</li>
+      <li><small>Open</small>7 days, 8am–5pm</li>
+    </ul>
+  </div>
+
+  <section id="hours">
+    <div class="wrap hours-grid">
+      <div>
+        <span class="eyebrow">Can I call right now?</span>
+        <h2>Open seven days a week.</h2>
+        <p>The gauge reads the current time in Brookfield and checks it against Karl Mayer Plumbing's posted hours. Weekend included.</p>
+      </div>
+      <div class="gauge" id="gauge" aria-live="polite">
+        <div class="status"><span class="dot" aria-hidden="true"></span><span id="st">Checking…</span></div>
+        <p class="now" id="nowtxt"></p>
+        <div class="bar" aria-hidden="true"><div class="open"></div><div class="needle" id="needle"></div></div>
+        <div class="ticks" aria-hidden="true"><span style="left:0">12a</span><span style="left:33.333%">8am</span><span style="left:70.833%">5pm</span><span style="left:100%">12a</span></div>
+        <div class="week" id="week"></div>
+        <p class="posted">Hours as posted: "8am - 5pm MON-SUN"</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="lines" id="work">
+    <div class="wrap">
+      <span class="eyebrow" style="color:#E2A472">Two lines of work, one name</span>
+      <h2>From rough-in to repair.</h2>
+      <div class="lanes">
+        <div class="lane">
+          <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 56V20l24-14 24 14v36" fill="none" stroke="#E2A472" stroke-width="4" stroke-linejoin="round"/><path d="M22 56V36h20v20" fill="none" stroke="#B87333" stroke-width="4"/></svg>
+          <span class="n">01</span>
+          <h3>New construction</h3>
+          <p>Plumbing for new construction from a Brookfield master plumber.</p>
+          <a class="btn btn-cu" href="tel:+14147081708">Call about a new build</a>
+        </div>
+        <div class="lane">
+          <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 22h20a8 8 0 0 1 8 8v26" fill="none" stroke="#B87333" stroke-width="8" stroke-linecap="round"/><path d="M38 12v8M30 8h16" stroke="#E2A472" stroke-width="4" stroke-linecap="round"/><circle cx="38" cy="58" r="3" fill="#E2A472"/></svg>
+          <span class="n">02</span>
+          <h3>Residential repair</h3>
+          <p>Residential repair services for homes, seven days a week during posted hours.</p>
+          <a class="btn btn-cu" href="tel:+14147081708">Call about a repair</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div class="who">
+        <span class="eyebrow">Brookfield, Wisconsin</span>
+        <h2>Call the master plumber.</h2>
+        <p>One number for new construction and residential repair: 414-708-1708, 8am to 5pm, Monday through Sunday.</p>
+      </div>
+      <div class="card">
+        <h3>Karl Mayer Plumbing</h3>
+        <div class="row"><b>Phone</b><a href="tel:+14147081708">414-708-1708</a></div>
+        <div class="row"><b>Hours</b><span>8am - 5pm MON-SUN</span></div>
+        <div class="row"><b>Based in</b><span>Brookfield, Wisconsin</span></div>
+        <a class="btn btn-navy" href="tel:+14147081708">Call 414-708-1708</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="closer">
+    <div class="wrap">
+      <h2>A first look at your new site</h2>
+      <p>A site that shows Brookfield what Karl Mayer Plumbing does, when you're open and how to reach you in one tap.</p>
+      <a class="btn btn-navy" href="tel:+14147081708">Call 414-708-1708</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Website by Cream City Post · Independent website concept, not the official Karl Mayer Plumbing site. Name set as text (no logo on the current site); services, hours, phone and location from <a href="https://www.karlmayerplumbing.com/" rel="noopener">karlmayerplumbing.com</a>. No photos were available, so the artwork is graphic only.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-cu" href="tel:+14147081708">Call 414-708-1708</a>
+  <a class="btn btn-ghost" href="#hours">Hours</a>
+</div>
+
+<script>
+(function(){
+  var OPEN=8*60, CLOSE=17*60, days=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  function ct(){
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'2-digit',hour12:false}).formatToParts(new Date());
+    var o={};parts.forEach(function(p){o[p.type]=p.value});
+    var h=+o.hour%24,m=+o.minute;return {day:o.weekday,mins:h*60+m,h:h,m:m};
+  }
+  function fmt(mins){var h=Math.floor(mins/60),m=mins%60,ap=h>=12?'pm':'am',hh=h%12||12;return hh+(m?':'+String(m).padStart(2,'0'):'')+ap}
+  function render(){
+    var t=ct(),g=document.getElementById('gauge'),open=t.mins>=OPEN&&t.mins<CLOSE,msg;
+    g.classList.toggle('closed',!open);
+    document.getElementById('st').textContent=open?'Open now':'Closed now';
+    if(open){msg='It’s '+fmt(t.mins)+' '+t.day+' in Brookfield. Open until 5pm today.'}
+    else if(t.mins<OPEN){msg='It’s '+fmt(t.mins)+' '+t.day+' in Brookfield. Opens at 8am today.'}
+    else{msg='It’s '+fmt(t.mins)+' '+t.day+' in Brookfield. Opens at 8am tomorrow.'}
+    document.getElementById('nowtxt').textContent=msg;
+    document.getElementById('needle').style.left=(t.mins/1440*100)+'%';
+    var w=document.getElementById('week');
+    w.innerHTML=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(function(d){return '<span class="'+(d===t.day?'today':'')+'">'+d+'<em>8–5</em></span>'}).join('');
+  }
+  render();setInterval(render,60000);
+})();
+</script>
+</body>
+</html>
