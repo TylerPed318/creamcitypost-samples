@@ -20,6 +20,7 @@
 - Dec 8 scheduled run (~2 PM CT): CCP-252, 257, 258, 259 v1 shipped, 0 credits (252/259 photos hotlinked; 257/258 photo-free, generated images skipped). Queues empty; CCP-219/228 v2 still blocked.
 
 ## Open items
+in progress — CCP-258 v2 (Dec 8, 5:05 PM CT, scheduled run)
 done — CCP-252 v1 (Dec 8 scheduled run; 0 credits; ready1a2574a66e196efb SENT to Tyler only; Wix logo/photos hotlinked, panel-brand replace-list checker + town checker; van man unnamed, no hours posted)
 done — CCP-257 v1 (Dec 8 scheduled run; 0 credits; ready1a2574a694d06aee SENT to Tyler only; photo-free, typeset name, repair-tag builder; pickup/delivery omitted, generated images skipped)
 done — CCP-258 v1 (Dec 8 scheduled run; 0 credits; ready1a2574a6a329ad23 SENT to Tyler only; photo-free, Coming Soon site so service tiles are placeholders to confirm; call-or-walk-in chooser)
