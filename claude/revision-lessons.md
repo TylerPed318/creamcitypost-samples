@@ -161,3 +161,6 @@ Approved as final so far: CCP-005 v3, CCP-007 v3, CCP-008 v3, CCP-009 v3, CCP-01
 ## Dec 6 — CCP-239 v2 / CCP-245 v2 (phone first screen)
 - Every phone first screen needs its real-photo hook fully above the sticky call bar (bar top ~773–776px at 390×844). Pattern that works: compact h1 (~34px), CTAs side by side with `flex:1;white-space:nowrap`, hide or move the intro paragraph and chips below the photo, and crop the hero wide (4:3) at full width. Measure photo bottom vs `.mbar` top with Playwright before emailing.
 - "Host photos in the repo" requests: the container proxy blocks most prospect/CDN hosts and moving bytes through the sandbox isn't practical, so use Tyler's fallback (hotlink full-size originals with a srcset ≥3× the phone CSS width) and say so in the email.
+
+## Dec 8 — CCP-258 v2 (services from a substitute source)
+- When the prospect's own site states no services (Coming Soon page), check their Yelp/Google listing before building service tiles: Acme Lock's Yelp says commercial/industrial only, no residential or automotive, so a generic Residential tile was a factual error. Never ship owner-facing build notes or "placeholder" wording on the page.
