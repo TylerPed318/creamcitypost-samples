@@ -19,6 +19,10 @@
 - Dec 7 scheduled run (~1 PM CT): CCP-251 v1 shipped, 0 credits (real logo and 2 Squarespace photos hotlinked; switch job picker + open-now card). Queues empty; CCP-219/228 v2 still blocked.
 
 ## Open items
+in progress — CCP-252 (2:05 PM CT Dec 8, scheduled run)
+in progress — CCP-257 (2:05 PM CT Dec 8, scheduled run)
+in progress — CCP-258 (2:05 PM CT Dec 8, scheduled run)
+in progress — CCP-259 (2:05 PM CT Dec 8, scheduled run)
 done — CCP-251 v1 (Dec 7 scheduled run; 0 credits; ready1a251ead3034c63e SENT to Tyler only; logo/photos hotlinked from Squarespace, owner photo cropped to Sam; 15 vs 20 years conflict noted, used 20)
 done — CCP-248 v1 (Dec 7 scheduled run; 0 credits; ready1a250d85b53d346d SENT to Tyler only; Wix carpet photo hotlinked, service picker + 14-day guarantee planner; generated images skipped, name typeset)
 done — CCP-250 v1 (Dec 7 scheduled run; 0 credits; ready1a250d85c6e30f44 SENT to Tyler only; photo-free blueprint/copper pipe, open-now gauge; no license placeholder, generated images skipped)
