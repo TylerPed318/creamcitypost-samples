@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ingersoll's Small Engine Repair — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111111'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%2300C050' stroke-width='6'/%3E%3Cpath d='M32 32 44 20' stroke='%23F0A000' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#00C050;--green-d:#007A33;--black:#111111;--char:#1E1F1C;--amber:#F0A000;--cream:#F6F3EA;--line:#DCD6C6;--muted:#55564F}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Work Sans",system-ui,sans-serif;font-size:17px;line-height:1.55;color:var(--black);background:var(--cream)}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;line-height:1;margin:0;letter-spacing:-.01em}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s;cursor:pointer;font-size:16px}
+.btn:hover{transform:translateY(-2px)}
+.btn-g{background:var(--green);color:var(--black)}.btn-g:hover{background:#18D466}
+.btn-a{background:var(--amber);color:var(--black)}
+.btn-o{border-color:currentColor;color:inherit;background:transparent}
+header{position:sticky;top:0;z-index:20;background:var(--black);color:#fff}
+header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:68px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:"Bricolage Grotesque";font-weight:800;font-size:1.3rem;line-height:1}
+.logo small{display:block;font-family:"Work Sans";font-weight:500;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-top:3px}
+/* hero */
+.hero{background:var(--black);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center;padding:56px 0 76px}
+.kick{color:var(--green);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px}
+.hero h1{font-size:clamp(2.6rem,6.6vw,5.4rem);margin:14px 0 18px}
+.hero h1 span{color:var(--amber)}
+.hero .sub{font-size:1.18rem;color:#D9D9D2;max-width:40ch;margin:0 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.gauge{position:relative;aspect-ratio:1;max-width:400px;width:100%;margin-left:auto}
+.gauge svg{width:100%;height:auto}
+#needle{transform-origin:200px 200px;transition:transform 1.4s cubic-bezier(.2,1.4,.4,1)}
+/* proof */
+.proof{background:var(--green);color:var(--black)}
+.proof ul{list-style:none;margin:0;padding:16px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;font-weight:700}
+.proof li{display:flex;gap:8px;align-items:center}
+.proof li:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--black);flex:none}
+/* tag builder */
+.sec{padding:76px 0}
+.sec h2{font-size:clamp(2rem,4.4vw,3.2rem)}
+.lede{color:var(--muted);max-width:60ch;margin:10px 0 0}
+.builder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:34px;margin-top:34px;align-items:start}
+.step{margin-bottom:22px}
+.step h3{font-size:1.2rem;margin-bottom:10px}
+.step h3 b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--black);color:var(--amber);font-size:.95rem;margin-right:8px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opts button{min-height:56px;border:2px solid var(--line);background:#fff;border-radius:12px;font:600 16px "Work Sans";text-align:left;padding:10px 14px;cursor:pointer;color:var(--black)}
+.opts button[aria-pressed=true]{border-color:var(--black);background:var(--black);color:#fff}
+.opts button[aria-pressed=true] small{color:var(--amber)}
+.opts small{display:block;font-weight:400;color:var(--muted);font-size:13px}
+.tag{position:relative;background:#FFF8E6;border:2px solid var(--black);border-radius:10px 10px 10px 10px;padding:30px 24px 24px;box-shadow:10px 10px 0 var(--amber)}
+.tag:before{content:"";position:absolute;top:16px;left:50%;width:18px;height:18px;margin-left:-9px;border-radius:50%;border:3px solid var(--black);background:var(--cream)}
+.tag .hd{text-align:center;font-family:"Bricolage Grotesque";font-weight:800;font-size:1.05rem;letter-spacing:.14em;text-transform:uppercase;margin:16px 0 14px;border-bottom:2px dashed var(--black);padding-bottom:12px}
+.tag dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px}
+.tag dt{font-weight:700;font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);padding-top:2px}
+.tag dd{margin:0;font-weight:600;border-bottom:1px solid #E2D7B8;padding-bottom:4px}
+.tag .acts{display:grid;gap:10px;margin-top:20px}
+/* services band */
+.band{background:var(--char);color:#fff}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.tile{border:1px solid #3A3B36;border-radius:14px;padding:24px;background:#252621}
+.tile svg{width:48px;height:48px;margin-bottom:12px}
+.tile h3{font-size:1.5rem;margin-bottom:8px;color:#fff}
+.tile p{margin:0;color:#CFCFC6}
+/* contact */
+.rc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:34px;align-items:start}
+.quote{background:#fff;border-left:6px solid var(--green);padding:22px;border-radius:0 12px 12px 0;margin-top:20px}
+.quote p{margin:0;font-size:1.15rem;font-weight:500}
+.quote small{display:block;margin-top:8px;color:var(--muted)}
+.card{background:var(--black);color:#fff;border-radius:16px;padding:26px}
+.card h3{font-size:1.6rem;margin-bottom:14px}
+.card dl{margin:0}.card dt{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--amber);font-weight:700;margin-top:14px}.card dd{margin:2px 0 0;word-break:break-word}
+.card a{color:#fff}
+.closer{padding:60px 0}
+.closer h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}
+footer{border-top:1px solid var(--line);padding:24px 0 100px;font-size:.88rem;color:var(--muted)}
+.mbar{display:none}
+@media (max-width:900px){.hero .wrap,.builder,.rc{grid-template-columns:minmax(0,1fr)}.gauge{margin:0 auto;max-width:300px}.tiles{grid-template-columns:minmax(0,1fr)}.proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){
+ .logo{font-size:1.05rem}header .btn{padding:0 14px;font-size:15px}
+ .hero .wrap{padding:38px 0 50px}
+ .opts{grid-template-columns:minmax(0,1fr)}
+ .sec{padding:54px 0}
+ .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;padding:10px 12px;background:var(--black);z-index:30}
+ .mbar .btn{padding:0 10px;font-size:15px}.mbar .btn-o{color:#fff}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="logo" href="#top" aria-label="Ingersoll's Small Engine Repair home">
+  <svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="22" fill="none" stroke="#00C050" stroke-width="6"/><path d="M32 32 46 18" stroke="#F0A000" stroke-width="6" stroke-linecap="round"/><circle cx="32" cy="32" r="5" fill="#fff"/></svg>
+  <span>Ingersoll's<small>Small Engine Repair &amp; Lawn Care</small></span>
+ </a>
+ <a class="btn btn-g" href="tel:+19202537274">Call (920) 253-7274</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+ <div>
+  <div class="kick">Sullivan, Wisconsin</div>
+  <h1>Sullivan small engine repair <span>&amp; lawn care</span></h1>
+  <p class="sub">Small engine repair, maintenance &amp; professional lawn mowing. From lawn mowers and snowblowers to handheld equipment, we keep your equipment running strong.</p>
+  <div class="cta"><a class="btn btn-g" href="tel:+19202537274">Call (920) 253-7274</a><a class="btn btn-o" href="#tag">Fill out a repair tag</a></div>
+ </div>
+ <div class="gauge" aria-hidden="true">
+  <svg viewBox="0 0 400 400">
+   <circle cx="200" cy="200" r="180" fill="#1E1F1C" stroke="#333" stroke-width="4"/>
+   <path d="M72 290 A150 150 0 1 1 328 290" fill="none" stroke="#2F302B" stroke-width="26" stroke-linecap="round"/>
+   <path d="M72 290 A150 150 0 0 1 120 85" fill="none" stroke="#B3261E" stroke-width="26" stroke-linecap="round" opacity=".85"/>
+   <path d="M120 85 A150 150 0 0 1 280 85" fill="none" stroke="#F0A000" stroke-width="26"/>
+   <path d="M280 85 A150 150 0 0 1 328 290" fill="none" stroke="#00C050" stroke-width="26" stroke-linecap="round"/>
+   <g font-family="Work Sans,Arial" font-weight="700" font-size="15" fill="#CFCFC6" text-anchor="middle"><text x="80" y="330">WON'T START</text><text x="320" y="330">RUNNING STRONG</text></g>
+   <g id="needle" style="transform:rotate(-120deg)"><path d="M196 200 L200 62 L204 200 Z" fill="#fff"/></g>
+   <circle cx="200" cy="200" r="16" fill="#F0A000"/>
+   <text x="200" y="262" text-anchor="middle" font-family="Bricolage Grotesque,Arial" font-weight="800" font-size="22" fill="#fff">INGERSOLL'S</text>
+  </svg>
+ </div>
+</div></section>
+
+<section class="proof" aria-label="Quick facts"><div class="wrap"><ul>
+ <li>Small engine repair</li><li>Maintenance &amp; tune-ups</li><li>Professional lawn mowing</li><li>N4872 Pioneer Rd, Sullivan</li>
+</ul></div></section>
+
+<section class="sec" id="tag"><div class="wrap">
+ <h2>Fill out your repair tag</h2>
+ <p class="lede">Pick the machine and what it needs. Your tag fills in, ready to call or send by email.</p>
+ <div class="builder">
+  <div>
+   <div class="step"><h3><b>1</b>What needs work?</h3><div class="opts" id="eq" role="group" aria-label="Equipment"></div></div>
+   <div class="step"><h3><b>2</b>What's it doing?</h3><div class="opts" id="is" role="group" aria-label="Problem"></div></div>
+  </div>
+  <div class="tag" aria-live="polite">
+   <div class="hd">Ingersoll's repair tag</div>
+   <dl><dt>Machine</dt><dd id="tEq">—</dd><dt>Needs</dt><dd id="tIs">—</dd><dt>Shop</dt><dd>Sullivan, WI</dd></dl>
+   <div class="acts"><a class="btn btn-g" href="tel:+19202537274">Call (920) 253-7274</a><a class="btn btn-o" id="mail" href="mailto:ingersollsmallenginerepair@yahoo.com">Email this tag</a></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="sec band"><div class="wrap">
+ <h2>Repair in the shop. Mowing on the lawn.</h2>
+ <div class="tiles">
+  <div class="tile"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="20" width="30" height="14" rx="3" fill="#00C050"/><circle cx="14" cy="38" r="5" fill="#F0A000"/><circle cx="32" cy="38" r="5" fill="#F0A000"/><path d="M36 22 44 8" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><h3>Repair &amp; tune-ups</h3><p>Repair and maintenance for lawn mowers and the rest of your small engines.</p></div>
+  <div class="tile"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="16" width="26" height="18" rx="3" fill="#F0A000"/><path d="M34 20h8v10h-8" fill="none" stroke="#fff" stroke-width="3"/><path d="M12 12 20 4M22 12l6-8" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="14" cy="38" r="5" fill="#00C050"/><circle cx="28" cy="38" r="5" fill="#00C050"/></svg><h3>Snowblowers</h3><p>Snowblower repair and maintenance, so it starts when the snow does.</p></div>
+  <div class="tile"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M2 40h44" stroke="#00C050" stroke-width="4"/><path d="M8 40V30M14 40V26M20 40V31M26 40V27M32 40V30M38 40V25M44 40V31" stroke="#00C050" stroke-width="3"/><circle cx="24" cy="14" r="8" fill="#F0A000"/></svg><h3>Lawn mowing</h3><p>Professional lawn mowing from the same local name that fixes the mowers.</p></div>
+ </div>
+</div></section>
+
+<section class="sec"><div class="wrap rc">
+ <div>
+  <h2>What customers mention</h2>
+  <div class="quote"><p>Quick turnaround on a lawn tractor repair, when other shops were quoting weeks.</p><small>Review theme from their Facebook page</small></div>
+  <p style="margin-top:18px"><a href="https://www.facebook.com/ingersollsmallengine" style="color:var(--green-d);font-weight:700">See Ingersoll's on Facebook</a></p>
+ </div>
+ <div class="card">
+  <h3>Get it running again</h3>
+  <a class="btn btn-g" style="width:100%" href="tel:+19202537274">Call (920) 253-7274</a>
+  <dl>
+   <dt>Email</dt><dd><a href="mailto:ingersollsmallenginerepair@yahoo.com">ingersollsmallenginerepair@yahoo.com</a></dd>
+   <dt>Shop</dt><dd>N4872 Pioneer Rd, Sullivan, WI</dd>
+  </dl>
+ </div>
+</div></section>
+
+<section class="closer"><div class="wrap">
+ <h2>A first look at your new site</h2>
+ <p class="lede">Repair and lawn care under one local name, with your phone number on every screen.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Ingersoll's Small Engine Repair site. Name typeset; services, address, email and review theme from the Ingersoll's Small Engine Repair &amp; Lawn Care Service Facebook page. No photos used.</div></footer>
+
+<div class="mbar"><a class="btn btn-g" href="tel:+19202537274">Call (920) 253-7274</a><a class="btn btn-o" href="mailto:ingersollsmallenginerepair@yahoo.com">Email</a></div>
+
+<script>
+const eq=[["Lawn mower","push or riding"],["Snowblower","single or two-stage"],["Handheld equipment","trimmers, blowers, saws"],["Lawn mowing","professional mowing service"]];
+const iss={def:[["Won't start",""],["Running rough",""],["Maintenance / tune-up",""],["Not sure",""]],mow:[["Regular mowing",""],["Ask about my yard",""]]};
+let E=null,I=null;
+const eqBox=document.getElementById('eq'),isBox=document.getElementById('is');
+function mk(box,list,cb){box.innerHTML='';list.forEach(([a,b],i)=>{const x=document.createElement('button');x.type='button';x.setAttribute('aria-pressed','false');x.innerHTML=a+(b?'<small>'+b+'</small>':'');x.onclick=()=>{box.querySelectorAll('button').forEach(y=>y.setAttribute('aria-pressed','false'));x.setAttribute('aria-pressed','true');cb(a)};box.appendChild(x)})}
+function upd(){document.getElementById('tEq').textContent=E||'—';document.getElementById('tIs').textContent=I||'—';
+ const n=document.getElementById('needle');n.style.transform='rotate('+(E&&I?110:(E?-10:-120))+'deg)';
+ const s=encodeURIComponent((E||'Equipment')+' — '+(I||'repair question'));
+ document.getElementById('mail').href='mailto:ingersollsmallenginerepair@yahoo.com?subject='+s;}
+mk(eqBox,eq,a=>{E=a;I=null;mk(isBox,a==='Lawn mowing'?iss.mow:iss.def,b=>{I=b;upd()});upd()});
+mk(isBox,iss.def,b=>{I=b;upd()});
+</script>
+</body>
+</html>

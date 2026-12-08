@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Preuss Electric — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237A2DB0'/%3E%3Cpath d='M36 6 16 36h13l-4 22 22-32H34z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Semi+Condensed:ital,wght@0,600;0,800;1,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--purple:#7A2DB0;--purple-d:#561E7E;--purple-l:#EFE4F8;--ink:#141218;--ink2:#2A2530;--paper:#FAF8FC;--line:#DCD3E6;--muted:#5B5363;--ok:#1E7A46;--warn:#B3261E}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;font-size:17px}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--purple-d)}
+h1,h2,h3{font-family:"Saira Semi Condensed",sans-serif;line-height:1.05;margin:0}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #F2C94C;outline-offset:3px}
+.btn-p{background:var(--purple);color:#fff}.btn-p:hover{background:var(--purple-d)}
+.btn-g{border-color:#fff;color:#fff}.btn-g:hover{background:rgba(255,255,255,.12)}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.logo img{width:190px}
+nav{display:flex;gap:18px;font-weight:600}
+nav a{text-decoration:none;color:var(--ink2);padding:12px 2px}
+nav a:hover{color:var(--purple)}
+/* hero */
+.hero{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(122,45,176,.16) 46px 48px);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:48px;padding:64px 0 72px;align-items:center}
+.eyebrow{font-family:"Saira Semi Condensed";font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#D7B6F0;font-size:15px}
+.hero h1{font-size:clamp(2.6rem,6vw,5rem);font-weight:800;font-style:italic;margin:14px 0 18px;text-transform:uppercase}
+.hero h1 .since{display:block;-webkit-text-stroke:2px #C89BEA;color:transparent}
+.hero p.sub{font-size:1.2rem;max-width:34ch;color:#E9E3EF;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.breakers{display:flex;gap:6px;margin-top:34px}
+.breakers span{width:22px;height:38px;border-radius:3px;background:#2E2836;border:1px solid #463E50;position:relative}
+.breakers span:after{content:"";position:absolute;left:5px;right:5px;top:6px;height:12px;border-radius:2px;background:#8C7AA0}
+.breakers span.on:after{top:20px;background:var(--purple)}
+.photo{position:relative}
+.photo img{aspect-ratio:3/4;object-fit:cover;width:100%;border-radius:8px;box-shadow:16px 16px 0 var(--purple)}
+.photo figcaption{font-size:.85rem;color:#CFC6DA;margin-top:22px}
+/* proof */
+.proof{background:var(--purple);color:#fff}
+.proof ul{list-style:none;margin:0;padding:18px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.proof li{font-weight:600;display:flex;gap:10px;align-items:center}
+.proof b{font-family:"Saira Semi Condensed";font-size:1.5rem;font-weight:800}
+/* panel checker */
+.sec{padding:80px 0}
+.sec h2{font-size:clamp(2rem,4vw,3rem);font-weight:800;text-transform:uppercase;font-style:italic}
+.lede{color:var(--muted);max-width:60ch;margin:10px 0 0}
+.tool{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:36px;margin-top:36px}
+.panelbox{background:#fff;border:2px solid var(--ink2);border-radius:10px;padding:22px;box-shadow:8px 8px 0 var(--purple-l)}
+.panelbox h3{font-size:1.4rem;margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips button{min-height:44px;padding:0 14px;border-radius:4px;border:1.5px solid var(--line);background:var(--paper);font:600 15px "Source Sans 3";cursor:pointer;color:var(--ink2)}
+.chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.verdict{margin-top:18px;padding:16px;border-radius:6px;background:var(--purple-l);min-height:84px}
+.verdict strong{display:block;font-size:1.05rem}
+.signs{background:var(--ink);color:#fff;border-radius:10px;padding:26px}
+.signs h3{font-size:1.4rem;margin-bottom:12px;color:#D7B6F0}
+.signs ul{margin:0;padding-left:20px}.signs li{margin:8px 0}
+.signs p{font-size:.9rem;color:#CFC6DA;margin:16px 0 0}
+/* photos */
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.row figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.row img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.row figcaption{padding:12px 14px;font-weight:600}
+.row figcaption span{display:block;font-weight:400;color:var(--muted);font-size:.92rem}
+/* reviews + contact */
+.dark{background:var(--ink2);color:#fff}
+.rc{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:36px}
+blockquote{margin:22px 0 0;padding:20px 22px;border-left:5px solid var(--purple);background:rgba(255,255,255,.06);border-radius:0 8px 8px 0;font-size:1.2rem}
+blockquote cite{display:block;margin-top:8px;font-size:.95rem;font-style:normal;color:#D7B6F0}
+.card{background:#fff;color:var(--ink);border-radius:10px;padding:26px}
+.card h3{font-size:1.5rem;margin-bottom:10px}
+.card dl{margin:0}.card dt{font-weight:700;margin-top:12px;font-size:.85rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}.card dd{margin:2px 0 0}
+.town{display:flex;gap:8px;margin-top:8px}
+.town input{flex:1;min-width:0;min-height:44px;border:1.5px solid var(--line);border-radius:4px;padding:0 12px;font:inherit}
+.town-out{min-height:24px;font-weight:600;margin-top:6px}
+.closer{padding:70px 0;text-align:left}
+.closer h2{font-size:clamp(1.8rem,3.5vw,2.6rem);font-style:italic;text-transform:uppercase}
+footer{border-top:1px solid var(--line);padding:26px 0 100px;font-size:.88rem;color:var(--muted)}
+.mbar{display:none}
+@media (max-width:900px){.hero .wrap,.tool,.rc{grid-template-columns:minmax(0,1fr)}.photo{max-width:420px}.proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}nav{display:none}}
+@media (max-width:600px){
+ .logo img{width:150px}header .btn{padding:0 14px}
+ .hero .wrap{padding:40px 0 48px;gap:30px}
+ .row{grid-template-columns:minmax(0,1fr)}
+ .sec{padding:56px 0}
+ .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;padding:10px 12px;background:#fff;border-top:1px solid var(--line);z-index:30}
+ .mbar .btn{padding:0 10px;font-size:15px}
+ .mbar .alt{border-color:var(--purple);color:var(--purple-d)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="logo" href="#top" aria-label="Preuss Electric home"><img src="https://static.wixstatic.com/media/58af76_874e44f189b54bf2808aeef1acb78d92~mv2.png" width="1339" height="378" alt="Preuss Electric logo — Wiring it right the first time"></a>
+ <nav aria-label="Main"><a href="https://www.preusselectric.com/page4">About</a><a href="https://www.preusselectric.com/services">Services</a><a href="https://www.preusselectric.com/testimonials">Testimonials</a><a href="https://www.preusselectric.com/form-map">Contact</a></nav>
+ <a class="btn btn-p" href="tel:+12627870000">Call (262) 787-0000</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+ <div>
+  <div class="eyebrow">Brookfield · Licensed Electrical Contractor</div>
+  <h1>Brookfield master electrician <span class="since">since 1981</span></h1>
+  <p class="sub">Specializing in service panels with generator back-ups — plus additions, remodeling and landscape lighting.</p>
+  <div class="cta"><a class="btn btn-p" href="tel:+12627870000">Call (262) 787-0000</a><a class="btn btn-g" href="#panel">Check your panel</a></div>
+  <div class="breakers" aria-hidden="true"><span class="on"></span><span class="on"></span><span></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span class="on"></span></div>
+ </div>
+ <figure class="photo" style="margin:0">
+  <img src="https://static.wixstatic.com/media/58af76_c8495c28c1e1498b9ea18d964c745155~mv2.jpg/v1/fill/w_1000,h_1333,al_c,q_80/preuss-van.jpg" width="1000" height="1333" alt="Smiling man in a purple shirt standing beside a white Preuss Electric work van">
+  <figcaption>Out with the work van — photo from preusselectric.com</figcaption>
+ </figure>
+</div></section>
+
+<section class="proof" aria-label="Quick facts"><div class="wrap"><ul>
+ <li><b>1981</b> doing this since</li>
+ <li><b>Master</b> Electrician License</li>
+ <li><b>200A</b> underground service specialty</li>
+ <li><b>9</b> towns, Brookfield to West Bend</li>
+</ul></div></section>
+
+<section class="sec" id="panel"><div class="wrap">
+ <h2>Is your panel on the replace list?</h2>
+ <p class="lede">Tap the brand on your panel's door label. These are the panels Preuss Electric lists as ones to look at on its service-panel page.</p>
+ <div class="tool">
+  <div class="panelbox">
+   <h3>What brand is your panel?</h3>
+   <div class="chips" id="brands" role="group" aria-label="Panel brand"></div>
+   <div class="verdict" id="verdict" aria-live="polite"><strong>Pick a brand above.</strong>Not sure? Snap a photo of the label and call Bryan.</div>
+  </div>
+  <div class="signs">
+   <h3>Other signs it's time</h3>
+   <ul>
+    <li>The panel is rusted, wet or corroded.</li>
+    <li>Lights flicker now and then.</li>
+    <li>Breakers that never trip.</li>
+    <li>Your insurer won't renew because of the panel.</li>
+   </ul>
+   <p>Upgrades include 200 amp underground service, Square D QO panels with generator back-up, circuit separation and grounding. Call for a free estimate.</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+ <h2>Recent work</h2>
+ <div class="row">
+  <figure><img src="https://static.wixstatic.com/media/58af76_0df8efa7093040308c56cb1adb0fbb5e~mv2.jpg/v1/fill/w_900,h_675,al_c,q_80/panels.jpg" width="900" height="675" loading="lazy" alt="Two open distribution panels with neatly dressed wiring and breakers"><figcaption>Service panels<span>Square D and Leviton equipment</span></figcaption></figure>
+  <figure><img src="https://static.wixstatic.com/media/58af76_2cfe44d6524a479080b76a60ce906649~mv2.jpg/v1/fill/w_900,h_675,al_c,q_80/panel2.jpg" width="900" height="675" loading="lazy" alt="Open residential breaker panel mounted on a block wall"><figcaption>Panel upgrades<span>Clean, labeled breaker layouts</span></figcaption></figure>
+  <figure><img src="https://static.wixstatic.com/media/58af76_8462a98136794aa1875a9d94d734ac6d~mv2.jpg/v1/fill/w_900,h_675,al_t,q_80/tree.jpg" width="900" height="675" loading="lazy" alt="Snow-covered tree lit from below at night by a landscape light"><figcaption>Landscape &amp; accent lighting<span>Up-lighting that works in a Wisconsin winter</span></figcaption></figure>
+ </div>
+</div></section>
+
+<section class="sec dark"><div class="wrap rc">
+ <div>
+  <h2>What customers say</h2>
+  <blockquote>“Bryan has been our trusted electrician for our large family for 29 years.”<cite>— Sharon</cite></blockquote>
+  <blockquote>“On a scale of 1 to 10, I would give him an 11.”<cite>— Greg, Milwaukee</cite></blockquote>
+  <p style="margin-top:18px"><a href="https://www.preusselectric.com/testimonials" style="color:#D7B6F0">Read more testimonials on preusselectric.com</a></p>
+ </div>
+ <div class="card">
+  <h3>Call Preuss Electric</h3>
+  <a class="btn btn-p" style="width:100%" href="tel:+12627870000">Call (262) 787-0000</a>
+  <dl>
+   <dt>Email</dt><dd><a href="mailto:preusselectric@gmail.com">preusselectric@gmail.com</a></dd>
+   <dt>Address</dt><dd>18875 Lothmoor Dr., Brookfield, WI 53045</dd>
+   <dt>Do you serve my town?</dt>
+   <dd><div class="town"><input id="townIn" type="text" list="towns" placeholder="e.g. Elm Grove" aria-label="Your town"><datalist id="towns"></datalist></div>
+   <div class="town-out" id="townOut" aria-live="polite"></div></dd>
+  </dl>
+ </div>
+</div></section>
+
+<section class="closer"><div class="wrap">
+ <h2>A first look at your new site</h2>
+ <p class="lede">Your since-1981 story, your license and your phone number, all on the first screen.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Preuss Electric site. Logo, photos, services, panel list, service area and testimonials from preusselectric.com.</div></footer>
+
+<div class="mbar"><a class="btn btn-p" href="tel:+12627870000">Call (262) 787-0000</a><a class="btn alt" href="mailto:preusselectric@gmail.com">Email</a></div>
+
+<script>
+const bad=["Federal Pacific / Stab-Lok","Zinsco","Pushmatic / Bulldog","XO","Challenger","ITE","Sylvania","Wadsworth","Gould / Siemens","Murray","Crouse Hinds","Bryant / Westinghouse","Arrow Hart","Fuse panel"];
+const opts=[...bad,"Square D","Something else"];
+const box=document.getElementById('brands'),v=document.getElementById('verdict');
+opts.forEach(n=>{const b=document.createElement('button');b.type='button';b.textContent=n;b.setAttribute('aria-pressed','false');
+ b.onclick=()=>{box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');
+ if(bad.includes(n)){v.innerHTML='<strong style="color:var(--warn)">'+n+' is on Preuss Electric\'s list.</strong>Call (262) 787-0000 for a free estimate on a replacement panel.'}
+ else if(n==='Square D'){v.innerHTML='<strong style="color:var(--ok)">Square D isn\'t on the list.</strong>Square D QO is the panel Bryan installs. Still seeing rust or flicker? Give him a call.'}
+ else{v.innerHTML='<strong>Not on the list above.</strong>Check the signs on the right, or call and describe the label.'}};box.appendChild(b)});
+const towns=["Brookfield","Elm Grove","Waukesha","Butler","Wauwatosa","Pewaukee","New Berlin","Oconomowoc","West Bend"];
+const dl=document.getElementById('towns');towns.forEach(t=>{const o=document.createElement('option');o.value=t;dl.appendChild(o)});
+const ti=document.getElementById('townIn'),to=document.getElementById('townOut');
+ti.addEventListener('input',()=>{const q=ti.value.trim().toLowerCase();if(!q){to.textContent='';return}
+ const hit=towns.find(t=>t.toLowerCase()===q);
+ if(hit){to.style.color='var(--ok)';to.textContent='Yes, '+hit+' is on the service-area list.'}
+ else if(q.length>2){to.style.color='var(--muted)';to.textContent='Not on the posted list ('+towns.join(', ')+'). Call to ask.'}});
+</script>
+</body>
+</html>

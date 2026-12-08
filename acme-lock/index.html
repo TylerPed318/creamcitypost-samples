@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>AAA Acme Lock Company Inc — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231C2B4A'/%3E%3Ccircle cx='22' cy='32' r='11' fill='none' stroke='%23C9A227' stroke-width='6'/%3E%3Cpath d='M33 32h22v7h-5v-4h-5v5h-5v-8' fill='%23C9A227'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=IBM+Plex+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1C2B4A;--navy-d:#121D33;--brass:#C9A227;--brass-l:#E9D9A0;--white:#FFFFFF;--paper:#F7F5EF;--ink:#16203A;--muted:#4F576A;--line:#DDD8CB}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper)}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+.mono{font-family:"IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:2px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-b{background:var(--brass);color:var(--navy-d)}.btn-b:hover{background:#D9B53E}
+.btn-o{border-color:currentColor;color:inherit}
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;border-bottom:1px solid #2C3D62}
+header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:70px;gap:12px}
+.logo{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+.logo b{font-family:"DM Serif Display";font-weight:400;font-size:1.45rem;line-height:1}
+.logo span span{display:block;color:var(--brass);margin-top:4px}
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:44px;align-items:center;padding:64px 0 86px}
+.hero h1{font-size:clamp(2.6rem,6vw,4.9rem);margin:16px 0 18px}
+.hero h1 em{color:var(--brass);font-style:normal}
+.hero .sub{font-size:1.15rem;color:#D3D8E4;max-width:40ch;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.keybox{position:relative}
+.keybox svg{width:100%;height:auto;display:block}
+#bitting{transition:d .6s}
+.keylabel{margin-top:12px;color:var(--brass-l);text-align:center}
+.cut{height:28px;background:var(--paper);clip-path:polygon(0 100%,0 40%,6% 40%,9% 0,13% 0,16% 55%,24% 55%,27% 15%,31% 15%,34% 70%,44% 70%,47% 25%,51% 25%,54% 50%,64% 50%,67% 5%,71% 5%,74% 60%,84% 60%,87% 30%,91% 30%,94% 45%,100% 45%,100% 100%);margin-top:-27px;position:relative}
+/* proof */
+.proof ul{list-style:none;margin:0;padding:22px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.proof li{border-left:3px solid var(--brass);padding-left:14px}
+.proof b{display:block;font-family:"DM Serif Display";font-weight:400;font-size:1.4rem}
+/* chooser */
+.sec{padding:72px 0}
+.sec h2{font-size:clamp(2rem,4.2vw,3.1rem)}
+.lede{color:var(--muted);max-width:62ch;margin:10px 0 0}
+.chooser{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px}
+.chooser button{min-height:140px;background:#fff;border:2px solid var(--line);border-radius:4px;text-align:left;padding:18px;cursor:pointer;font:inherit;color:var(--ink);display:flex;flex-direction:column;justify-content:space-between;gap:10px;transition:border-color .15s}
+.chooser button:hover{border-color:var(--navy)}
+.chooser button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.chooser svg{width:40px;height:40px}
+.chooser strong{font-family:"DM Serif Display";font-weight:400;font-size:1.45rem;line-height:1.1}
+.answer{margin-top:20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;background:#fff;border:2px solid var(--navy);border-left-width:10px;padding:20px 22px;border-radius:4px}
+.answer h3{font-size:1.5rem}
+.answer p{margin:6px 0 0;color:var(--muted)}
+.answer .acts{display:flex;flex-wrap:wrap;gap:10px}
+.answer .btn-o{color:var(--navy)}
+/* visit band */
+.visit{background:var(--navy-d);color:#fff}
+.vgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:36px;align-items:center}
+.visit h2{color:#fff}
+.street{position:relative;background:#0D1526;border:1px solid #2C3D62;border-radius:4px;aspect-ratio:16/10;overflow:hidden}
+.street svg{width:100%;height:100%;display:block}
+.addr{font-size:1.25rem;margin:16px 0 22px}
+.addr b{color:var(--brass)}
+/* contact */
+.rc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:34px;align-items:start}
+.note{background:#fff;border:1px dashed var(--brass);padding:20px;border-radius:4px;margin-top:18px}
+.card{background:var(--navy);color:#fff;border-radius:4px;padding:26px}
+.card h3{font-size:1.6rem;margin-bottom:14px}
+.card dl{margin:0}.card dt{color:var(--brass);margin-top:14px}.card dd{margin:2px 0 0}.card a{color:#fff}
+.closer{padding:60px 0}
+.closer h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}
+footer{border-top:1px solid var(--line);padding:24px 0 100px;font-size:.88rem;color:var(--muted)}
+.mbar{display:none}
+@media (max-width:900px){.hero .wrap,.vgrid,.rc{grid-template-columns:minmax(0,1fr)}.chooser{grid-template-columns:repeat(2,minmax(0,1fr))}.keybox{max-width:420px}}
+@media (max-width:600px){
+ .logo b{font-size:1.1rem}.logo svg{width:34px}header .btn{padding:0 12px;font-size:15px}
+ .hero .wrap{padding:40px 0 60px}
+ .proof ul{grid-template-columns:minmax(0,1fr)}
+ .chooser button{min-height:120px}
+ .answer{grid-template-columns:minmax(0,1fr)}
+ .sec{padding:54px 0}
+ .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;padding:10px 12px;background:var(--navy);z-index:30}
+ .mbar .btn{padding:0 10px;font-size:15px}.mbar .btn-o{color:#fff}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="logo" href="#top" aria-label="AAA Acme Lock Company home">
+  <svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><circle cx="22" cy="32" r="12" fill="none" stroke="#C9A227" stroke-width="6"/><path d="M34 29h24v7h-5v-4h-5v5h-5v-5h-9z" fill="#C9A227"/></svg>
+  <span><b>AAA Acme Lock</b><span class="mono">Company Inc · Milwaukee</span></span>
+ </a>
+ <a class="btn btn-b" href="tel:+14143421290">Call 414-342-1290</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+ <div>
+  <div class="mono" style="color:var(--brass)">1319 N. 12th St. · Milwaukee, WI 53205</div>
+  <h1>Milwaukee lock shop at <em>1319 N.&nbsp;12th&nbsp;St.</em></h1>
+  <p class="sub">Locks and keys from a shop with a real Milwaukee address. Call ahead, or stop in.</p>
+  <div class="cta"><a class="btn btn-b" href="tel:+14143421290">Call 414-342-1290</a><a class="btn btn-o" href="https://www.google.com/maps/dir/?api=1&amp;destination=1319+N+12th+St+Milwaukee+WI+53205">Get directions</a></div>
+ </div>
+ <div class="keybox" aria-hidden="true">
+  <svg viewBox="0 0 420 200">
+   <defs><linearGradient id="br" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9D9A0"/><stop offset=".5" stop-color="#C9A227"/><stop offset="1" stop-color="#9C7B14"/></linearGradient></defs>
+   <circle cx="80" cy="100" r="62" fill="url(#br)"/><circle cx="80" cy="100" r="22" fill="#1C2B4A"/>
+   <path id="bitting" d="M136 82 H404 V118 H380 L372 134 L360 118 L346 140 L334 118 L318 130 L306 118 L290 138 L278 118 L262 128 L250 118 H136 Z" fill="url(#br)"/>
+   <path d="M150 92 H396" stroke="#9C7B14" stroke-width="3"/>
+   <text x="80" y="185" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="13" fill="#E9D9A0" letter-spacing="2">AAA ACME</text>
+  </svg>
+  <div class="keylabel mono" id="keylabel">Pick a job below and the key re-cuts</div>
+ </div>
+</div><div class="cut" aria-hidden="true"></div></section>
+
+<section class="proof" aria-label="Quick facts"><div class="wrap"><ul>
+ <li><b>Walk-in address</b>1319 N. 12th St., Milwaukee</li>
+ <li><b>414-342-1290</b>Call the shop directly</li>
+ <li><b>Email</b>info@acme-lock.com</li>
+</ul></div></section>
+
+<section class="sec"><div class="wrap">
+ <h2>What do you need today?</h2>
+ <p class="lede">Tap the job. You'll see whether it's quicker to call or to bring it to the counter.</p>
+ <div class="chooser" id="chooser" role="group" aria-label="Lock job"></div>
+ <div class="answer" id="answer" aria-live="polite">
+  <div><h3 id="aH">Pick a job above</h3><p id="aP">Every option ends with a real phone number or the shop's address.</p></div>
+  <div class="acts" id="aActs"><a class="btn btn-b" href="tel:+14143421290">Call 414-342-1290</a></div>
+ </div>
+</div></section>
+
+<section class="sec visit"><div class="wrap vgrid">
+ <div>
+  <h2>Visit the shop</h2>
+  <p class="addr"><b>AAA Acme Lock Company Inc</b><br>1319 N. 12th St.<br>Milwaukee, WI 53205</p>
+  <div class="cta"><a class="btn btn-b" href="https://www.google.com/maps/dir/?api=1&amp;destination=1319+N+12th+St+Milwaukee+WI+53205">Directions in Google Maps</a><a class="btn btn-o" href="tel:+14143421290">Call before you come</a></div>
+ </div>
+ <div class="street" aria-hidden="true">
+  <svg viewBox="0 0 640 400">
+   <rect width="640" height="400" fill="#0D1526"/>
+   <g stroke="#22314F" stroke-width="2">
+    <path d="M0 80H640M0 200H640M0 320H640"/><path d="M110 0V400M260 0V400M420 0V400M560 0V400"/>
+   </g>
+   <path d="M260 0V400" stroke="#C9A227" stroke-width="10"/>
+   <g font-family="IBM Plex Mono,monospace" font-size="15" fill="#8E9AB4" letter-spacing="1">
+    <text x="272" y="30" fill="#E9D9A0">N. 12TH ST.</text>
+   </g>
+   <circle cx="260" cy="200" r="26" fill="#C9A227" opacity=".25"/><circle cx="260" cy="200" r="11" fill="#C9A227"/>
+   <rect x="282" y="184" width="74" height="32" rx="3" fill="#1C2B4A" stroke="#C9A227"/>
+   <text x="319" y="205" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="15" fill="#fff">1319</text>
+  </svg>
+ </div>
+</div></section>
+
+<section class="sec"><div class="wrap rc">
+ <div>
+  <h2>A lock shop you can find</h2>
+  <p class="lede">One phone number, one email and one street address, all on the first screen and all tappable.</p>
+  <div class="note"><strong>For the owner:</strong> tell us your services, hours and the brands you carry, and they go right into these tiles.</div>
+ </div>
+ <div class="card">
+  <h3>Contact the shop</h3>
+  <a class="btn btn-b" style="width:100%" href="tel:+14143421290">Call 414-342-1290</a>
+  <dl class="mono">
+   <dt>Email</dt><dd><a href="mailto:info@acme-lock.com">info@acme-lock.com</a></dd>
+   <dt>Address</dt><dd>1319 N. 12th St., Milwaukee, WI 53205</dd>
+  </dl>
+ </div>
+</div></section>
+
+<section class="closer"><div class="wrap">
+ <h2>A first look at your new site</h2>
+ <p class="lede">Replacing the "Coming Soon" page with one that says who you are and where to find you.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official AAA Acme Lock Company Inc site. Name, phone, email and address from acme-lock.com; service categories are placeholders for the owner to confirm. No logo or photos exist, so the key mark and street graphic are illustrations.</div></footer>
+
+<div class="mbar"><a class="btn btn-b" href="tel:+14143421290">Call 414-342-1290</a><a class="btn btn-o" href="https://www.google.com/maps/dir/?api=1&amp;destination=1319+N+12th+St+Milwaukee+WI+53205">Directions</a></div>
+
+<script>
+const jobs=[
+ {n:"Residential",s:"Home locks",ic:'<path d="M6 20 20 8l14 12v14H6z" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="20" cy="26" r="3" fill="currentColor"/>',h:"Home locks: call first",p:"Describe the door and the lock, and the shop can tell you what to bring in.",cut:"M136 82 H404 V118 H384 L374 138 L362 118 L344 132 L332 118 L314 140 L300 118 L284 126 L272 118 H136 Z"},
+ {n:"Commercial",s:"Business locks",ic:'<rect x="6" y="6" width="28" height="28" fill="none" stroke="currentColor" stroke-width="3"/><path d="M12 14h4M24 14h4M12 22h4M24 22h4" stroke="currentColor" stroke-width="3"/>',h:"Business locks: call the shop",p:"Talk through your doors and access needs on the phone.",cut:"M136 82 H404 V118 H378 L366 130 L356 118 L342 142 L328 118 L318 136 L304 118 L292 128 L280 118 H136 Z"},
+ {n:"Keys & rekeying",s:"Copies and new pins",ic:'<circle cx="12" cy="20" r="7" fill="none" stroke="currentColor" stroke-width="3"/><path d="M19 20h16v5h-3v-3h-3v3h-3v-3" fill="none" stroke="currentColor" stroke-width="3"/>',h:"Keys: bring them to the counter",p:"1319 N. 12th St., Milwaukee. Call ahead to check the shop is open.",cut:"M136 82 H404 V118 H386 L380 128 L368 118 L350 138 L338 118 L326 130 L310 118 L296 140 L284 118 H136 Z",visit:true},
+ {n:"Safes",s:"Safe service",ic:'<rect x="6" y="6" width="28" height="28" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="3"/>',h:"Safes: call to ask",p:"Ask what the shop can do for your safe before you move it.",cut:"M136 82 H404 V118 H376 L368 136 L356 118 L344 128 L330 118 L316 138 L302 118 L288 130 L276 118 H136 Z"}
+];
+const box=document.getElementById('chooser');
+jobs.forEach((j,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed','false');
+ b.innerHTML='<svg viewBox="0 0 40 40" aria-hidden="true">'+j.ic+'</svg><span><strong>'+j.n+'</strong><br><span class="mono">'+j.s+'</span></span>';
+ b.onclick=()=>{box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');
+  document.getElementById('aH').textContent=j.h;document.getElementById('aP').textContent=j.p;
+  document.getElementById('aActs').innerHTML='<a class="btn btn-b" href="tel:+14143421290">Call 414-342-1290</a>'+(j.visit?'<a class="btn btn-o" href="https://www.google.com/maps/dir/?api=1&destination=1319+N+12th+St+Milwaukee+WI+53205">Directions</a>':'');
+  document.getElementById('bitting').setAttribute('d',j.cut);document.getElementById('keylabel').textContent='Cut for: '+j.n};
+ box.appendChild(b)});
+</script>
+</body>
+</html>

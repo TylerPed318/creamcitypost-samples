@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Sons of Tun Pest Control — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231F2A4A'/%3E%3Ctext x='32' y='44' font-family='Arial Black,Arial' font-weight='900' font-size='30' text-anchor='middle' fill='%23F2C200'%3EST%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1F2A4A;--navy-d:#141C33;--yellow:#F2C200;--red:#C8102E;--red-d:#A00D25;--paper:#F5F3EE;--ink:#141826;--muted:#4D5568;--line:#D9D5CB;--ok:#1C7A44}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Barlow,system-ui,sans-serif;font-size:17px;line-height:1.55;color:var(--ink);background:var(--paper)}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.02em;line-height:1.02;margin:0;text-transform:uppercase}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+a:focus-visible,button:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:4px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-r{background:var(--red);color:#fff}.btn-r:hover{background:var(--red-d)}
+.btn-y{background:var(--yellow);color:var(--navy-d)}
+.btn-o{border-color:#fff;color:#fff}
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;border-bottom:4px solid var(--yellow)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:70px}
+.logo{display:flex;align-items:center;text-decoration:none}
+nav{display:flex;gap:20px;font-weight:600}nav a{color:#fff;text-decoration:none;padding:12px 2px}nav a:hover{color:var(--yellow)}
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;top:-60px;width:520px;height:520px;background:repeating-linear-gradient(-45deg,rgba(242,194,0,.09) 0 18px,transparent 18px 36px);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr);gap:48px;align-items:center;padding:60px 0 70px}
+.tag{display:inline-flex;align-items:center;gap:10px;background:var(--red);padding:6px 14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:14px}
+.chev{display:inline-block;width:18px;height:14px;background:linear-gradient(var(--yellow),var(--yellow)) top/100% 4px no-repeat;clip-path:polygon(0 30%,50% 0,100% 30%,100% 60%,50% 30%,0 60%)}
+.hero h1{font-size:clamp(2.7rem,6.4vw,5.4rem);margin:18px 0 14px}
+.hero h1 em{font-style:normal;color:var(--yellow)}
+.hero .sub{font-size:1.2rem;color:#DDE2EE;max-width:36ch;margin:0 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.tags{position:relative}
+.tags img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border:6px solid #fff;transform:rotate(2deg);box-shadow:-14px 14px 0 var(--red)}
+.dog{position:absolute;left:-22px;bottom:26px;background:linear-gradient(145deg,#E9ECF2,#B9C0CC);color:var(--navy-d);border-radius:14px 14px 40px 40px;padding:14px 20px 18px;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.35);transform:rotate(-4deg);font-size:15px;line-height:1.3}
+.dog:before{content:"";display:block;width:12px;height:12px;border-radius:50%;background:var(--navy);margin:0 auto 8px}
+/* proof */
+.proof{background:var(--yellow);color:var(--navy-d)}
+.proof ul{list-style:none;margin:0;padding:16px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;font-weight:700}
+.proof b{font-family:Anton;font-weight:400;font-size:1.45rem;display:block;line-height:1.1}
+/* planner */
+.sec{padding:78px 0}
+.sec h2{font-size:clamp(2rem,4.2vw,3.2rem);color:var(--navy)}
+.lede{color:var(--muted);max-width:62ch;margin:10px 0 0}
+.planner{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:30px;margin-top:34px}
+.pbox{background:#fff;border:2px solid var(--navy);border-radius:6px;padding:24px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:44px;padding:0 16px;border:2px solid var(--navy);background:#fff;color:var(--navy);font:700 15px Barlow;border-radius:3px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--navy);color:#fff}
+.visits{display:flex;align-items:baseline;gap:12px;margin:22px 0 6px}
+.visits b{font-family:Anton;font-size:3.4rem;color:var(--red);line-height:1}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px}
+.dots i{width:26px;height:26px;border-radius:50%;background:var(--yellow);border:2px solid var(--navy)}
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-top:6px}
+.months span{text-align:center;font-size:12px;font-weight:700;padding:8px 0;border-radius:3px;background:#ECEAE3;color:#5C6170}
+.months span.on{background:var(--navy);color:var(--yellow)}
+.pnote{font-size:.95rem;color:var(--muted);margin:12px 0 0}
+.side{background:var(--navy);color:#fff;border-radius:6px;padding:24px}
+.side h3{font-size:1.5rem;color:var(--yellow);margin-bottom:10px}
+.side ul{margin:0;padding-left:20px}.side li{margin:8px 0}
+.open{margin-top:20px;padding:16px;border-radius:4px;background:rgba(255,255,255,.08);border-left:5px solid var(--yellow)}
+.open strong{display:block;font-size:1.15rem}
+/* team */
+.team{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:30px}
+.mem{background:#fff;border:1px solid var(--line);border-top:6px solid var(--red);padding:22px;border-radius:4px}
+.mono{width:56px;height:56px;border-radius:50%;background:var(--navy);color:var(--yellow);display:grid;place-items:center;font-family:Anton;font-size:1.6rem;margin-bottom:12px}
+.mem h3{font-size:1.5rem;color:var(--navy)}
+.mem .role{font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:.08em;font-size:.85rem}
+.mem p{margin:8px 0 0}
+.shots{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:18px;margin-top:18px}
+.shots figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.shots img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.shots figcaption{padding:10px 14px;font-weight:600}
+/* reviews */
+.dark{background:var(--navy-d);color:#fff}
+.rc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:34px}
+.dark h2{color:#fff}
+.rating{font-family:Anton;font-size:2.6rem;color:var(--yellow);margin-top:16px}
+.rating a{color:#fff;font-family:Barlow;font-size:1rem;font-weight:600;margin-left:10px}
+.themes{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;padding:0;list-style:none}
+.themes li{border:2px solid var(--yellow);padding:8px 14px;border-radius:30px;font-weight:600}
+.card{background:#fff;color:var(--ink);border-radius:6px;padding:26px}
+.card h3{font-size:1.6rem;color:var(--navy);margin-bottom:12px}
+.card dl{margin:0}.card dt{font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:12px}.card dd{margin:2px 0 0}
+.card a{color:var(--navy)}
+.closer{padding:66px 0}
+.closer h2{color:var(--navy);font-size:clamp(1.8rem,3.6vw,2.6rem)}
+footer{border-top:1px solid var(--line);padding:24px 0 100px;font-size:.88rem;color:var(--muted)}
+.mbar{display:none}
+@media (max-width:900px){.hero .wrap,.planner,.rc{grid-template-columns:minmax(0,1fr)}.tags{max-width:380px;margin-left:22px}.proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}.team{grid-template-columns:minmax(0,1fr)}nav{display:none}}
+@media (max-width:600px){
+ .logo svg{width:150px}header .btn{padding:0 12px;font-size:15px}
+ .hero .wrap{padding:40px 0 50px}
+ .shots{grid-template-columns:minmax(0,1fr)}
+ .months{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .sec{padding:56px 0}
+ .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;padding:10px 12px;background:var(--navy);z-index:30}
+ .mbar .btn{padding:0 10px;font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="logo" href="#top" aria-label="Sons of Tun Pest Control home">
+  <svg width="190" height="48" viewBox="0 0 190 48" role="img" aria-label="Sons of Tun Pest Control">
+   <g font-family="Anton,Impact,sans-serif" stroke="#F2C200" stroke-width="1.4" paint-order="stroke" fill="#C8102E">
+    <text x="0" y="24" font-size="25">SONS</text><text x="56" y="24" font-size="18">OF</text><text x="84" y="24" font-size="25">TUN</text>
+   </g>
+   <text x="1" y="43" font-family="Barlow,Arial,sans-serif" font-weight="700" font-size="12.5" letter-spacing="3.2" fill="#F2C200">PEST CONTROL</text>
+  </svg>
+ </a>
+ <nav aria-label="Main"><a href="https://sonsoftunpestcontrol.com/meet-the-team">Meet the team</a><a href="https://sonsoftunpestcontrol.com/services">Services</a></nav>
+ <a class="btn btn-r" href="tel:+14142150682">Call (414) 215-0682</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+ <div>
+  <span class="tag"><span class="chev" aria-hidden="true"></span>Veteran-led · West Allis</span>
+  <h1>We take the fight <em>to the pest.</em></h1>
+  <p class="sub">West Allis pest control for homes, businesses and property managers, led by a proud Marine veteran.</p>
+  <div class="cta"><a class="btn btn-y" href="tel:+14142150682">Call (414) 215-0682</a><a class="btn btn-o" href="#plans">Compare plans</a></div>
+ </div>
+ <figure class="tags" style="margin:0">
+  <img src="https://img1.wsimg.com/isteam/ip/4a0c3f57-2869-4798-afe2-b7054f69a400/1000004923.jpg/:/rs=w:1200" width="1200" height="1601" alt="Portrait of a Sons of Tun team member in a blue company shirt with the red and yellow logo">
+  <div class="dog">Mon–Fri<br>8:00 am – 5:00 pm</div>
+ </figure>
+</div></section>
+
+<section class="proof" aria-label="Quick facts"><div class="wrap"><ul>
+ <li><b>4.9 ★</b>customer rating</li>
+ <li><b>30+ years</b>lead tech experience</li>
+ <li><b>AIB &amp; SQF</b>certified commercial provider</li>
+ <li><b>Price lock</b>on 12-month plans</li>
+</ul></div></section>
+
+<section class="sec" id="plans"><div class="wrap">
+ <h2>Pick your plan, see your year</h2>
+ <p class="lede">Every residential plan Sons of Tun offers, laid out by how often a technician comes back.</p>
+ <div class="planner">
+  <div class="pbox">
+   <div class="seg" role="group" aria-label="Residential plan" id="seg"></div>
+   <div class="visits" aria-live="polite"><b id="vNum">4</b><span id="vTxt">treatments a year</span></div>
+   <div class="dots" id="dots" aria-hidden="true"></div>
+   <div class="months" id="months" hidden></div>
+   <p class="pnote" id="pNote"></p>
+  </div>
+  <div class="side">
+   <h3>Beyond the house</h3>
+   <ul>
+    <li><strong>Commercial:</strong> an AIB International and SQF-certified provider.</li>
+    <li><strong>Property management:</strong> service for the properties you manage.</li>
+    <li><strong>12-month plans</strong> come with a price lock guarantee.</li>
+    <li><strong>Bee/Wasp treatments</strong> for homes.</li>
+   </ul>
+   <div class="open" id="open" aria-live="polite"><strong>Office hours</strong>Mon–Fri 8:00 am – 5:00 pm · Sat &amp; Sun closed</div>
+  </div>
+ </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+ <h2>Meet the team</h2>
+ <div class="team">
+  <div class="mem"><div class="mono" aria-hidden="true">A</div><div class="role">President</div><h3>Adrian</h3><p>A proud Marine veteran.</p></div>
+  <div class="mem"><div class="mono" aria-hidden="true">E</div><div class="role">Lead Technician</div><h3>Ed</h3><p>More than 30 years of pest control experience.</p></div>
+  <div class="mem"><div class="mono" aria-hidden="true">N</div><div class="role">Marketing</div><h3>Nicole</h3><p>Part of the West Allis team.</p></div>
+ </div>
+ <div class="shots">
+  <figure><img src="https://img1.wsimg.com/isteam/ip/4a0c3f57-2869-4798-afe2-b7054f69a400/thumbnails/thumbnail-67f41530-6548-458c-bbb9-665a9fb931a8.png" width="720" height="1280" loading="lazy" style="object-position:50% 8%" alt="Sons of Tun technician in a navy cap and uniform, gloved, holding a brush"><figcaption>On the job in uniform</figcaption></figure>
+  <figure><img src="https://img1.wsimg.com/isteam/ip/4a0c3f57-2869-4798-afe2-b7054f69a400/fb_2473335419564960_1072x1440.jpg" width="1072" height="1440" loading="lazy" style="object-position:50% 40%" alt="Technician in gloves treating along a basement wall"><figcaption>Treating along a foundation wall</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="sec dark"><div class="wrap rc">
+ <div>
+  <h2>What customers say</h2>
+  <div class="rating">4.9 ★ <a href="https://sonsoftunpestcontrol.com/">See reviews on their site</a></div>
+  <ul class="themes"><li>Great job</li><li>Friendly and efficient</li><li>Informative</li></ul>
+ </div>
+ <div class="card">
+  <h3>Get in touch</h3>
+  <a class="btn btn-r" style="width:100%" href="tel:+14142150682">Call (414) 215-0682</a>
+  <dl>
+   <dt>Email</dt><dd><a href="mailto:sonsoftun@gmail.com">sonsoftun@gmail.com</a></dd>
+   <dt>Office</dt><dd>10025 W Greenfield Ave Ste 210, West Allis, WI 53214</dd>
+   <dt>Hours</dt><dd>Mon–Fri 08:00 am – 05:00 pm<br>Sat–Sun Closed</dd>
+  </dl>
+ </div>
+</div></section>
+
+<section class="closer"><div class="wrap">
+ <h2>A first look at your new site</h2>
+ <p class="lede">Your veteran-led team, every plan and a call button on the first screen.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Sons of Tun Pest Control site. Logo typeset from the shirt logo; services, team, hours, rating and photos from sonsoftunpestcontrol.com.</div></footer>
+
+<div class="mbar"><a class="btn btn-y" href="tel:+14142150682">Call (414) 215-0682</a><a class="btn btn-o" href="mailto:sonsoftun@gmail.com">Email</a></div>
+
+<script>
+const plans=[
+ {n:"One-time",v:1,t:"treatment",note:"One visit, one treatment."},
+ {n:"Monthly",v:12,t:"treatments a year",note:"A technician every month of the year."},
+ {n:"Bi-monthly",v:6,t:"treatments a year",note:"A visit every other month."},
+ {n:"Quarterly",v:4,t:"treatments a year",note:"A visit each quarter."},
+ {n:"Seasonal",v:6,t:"treatments, April–September",note:"Six treatments through the warm months, April to September.",m:[3,4,5,6,7,8]}
+];
+const seg=document.getElementById('seg'),M="Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
+function show(i){const p=plans[i];seg.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+ document.getElementById('vNum').textContent=p.v;document.getElementById('vTxt').textContent=p.t;
+ document.getElementById('dots').innerHTML='<i></i>'.repeat(p.v);
+ const mo=document.getElementById('months');
+ if(p.m){mo.hidden=false;mo.innerHTML=M.map((x,k)=>'<span class="'+(p.m.includes(k)?'on':'')+'">'+x+'</span>').join('')}else{mo.hidden=true}
+ document.getElementById('pNote').textContent=p.note+(p.v>1?' 12-month plans include a price lock guarantee.':'')}
+plans.forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.textContent=p.n;b.onclick=()=>show(i);seg.appendChild(b)});
+show(3);
+// open now (America/Chicago)
+const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+const g=k=>parts.find(x=>x.type===k).value,day=g('weekday'),mins=(+g('hour')%24)*60+(+g('minute'));
+const wk=["Mon","Tue","Wed","Thu","Fri"].includes(day),isOpen=wk&&mins>=480&&mins<1020;
+document.getElementById('open').innerHTML='<strong style="color:'+(isOpen?'#7BE0A4':'#F2C200')+'">'+(isOpen?'Open now':'Closed now')+'</strong>Mon–Fri 8:00 am – 5:00 pm · Sat &amp; Sun closed'+(isOpen?'':'<br>Call (414) 215-0682 or email sonsoftun@gmail.com.');
+</script>
+</body>
+</html>
