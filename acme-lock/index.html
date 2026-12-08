@@ -161,7 +161,6 @@ footer{border-top:1px solid var(--line);padding:24px 0 100px;font-size:.88rem;co
  <div>
   <h2>A lock shop you can find</h2>
   <p class="lede">One phone number, one email and one street address, all on the first screen and all tappable.</p>
-  <div class="note"><strong>For the owner:</strong> tell us your services, hours and the brands you carry, and they go right into these tiles.</div>
  </div>
  <div class="card">
   <h3>Contact the shop</h3>
@@ -179,16 +178,16 @@ footer{border-top:1px solid var(--line);padding:24px 0 100px;font-size:.88rem;co
 </div></section>
 </main>
 
-<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official AAA Acme Lock Company Inc site. Name, phone, email and address from acme-lock.com; service categories are placeholders for the owner to confirm. No logo or photos exist, so the key mark and street graphic are illustrations.</div></footer>
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official AAA Acme Lock Company Inc site. Name, phone, email and address from acme-lock.com; service categories based on their Yelp listing. No logo or photos exist, so the key mark and street graphic are illustrations.</div></footer>
 
 <div class="mbar"><a class="btn btn-b" href="tel:+14143421290">Call 414-342-1290</a><a class="btn btn-o" href="https://www.google.com/maps/dir/?api=1&amp;destination=1319+N+12th+St+Milwaukee+WI+53205">Directions</a></div>
 
 <script>
 const jobs=[
- {n:"Residential",s:"Home locks",ic:'<path d="M6 20 20 8l14 12v14H6z" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="20" cy="26" r="3" fill="currentColor"/>',h:"Home locks: call first",p:"Describe the door and the lock, and the shop can tell you what to bring in.",cut:"M136 82 H404 V118 H384 L374 138 L362 118 L344 132 L332 118 L314 140 L300 118 L284 126 L272 118 H136 Z"},
  {n:"Commercial",s:"Business locks",ic:'<rect x="6" y="6" width="28" height="28" fill="none" stroke="currentColor" stroke-width="3"/><path d="M12 14h4M24 14h4M12 22h4M24 22h4" stroke="currentColor" stroke-width="3"/>',h:"Business locks: call the shop",p:"Talk through your doors and access needs on the phone.",cut:"M136 82 H404 V118 H378 L366 130 L356 118 L342 142 L328 118 L318 136 L304 118 L292 128 L280 118 H136 Z"},
+ {n:"Lock repair",s:"Repair & installation",ic:'<rect x="9" y="18" width="22" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="3"/><path d="M14 18v-5a6 6 0 0 1 12 0v5" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="20" cy="26" r="2.5" fill="currentColor"/>',h:"Lock repair or a new lock: call the shop",p:"Tell them which lock and which door, and they can tell you the next step.",cut:"M136 82 H404 V118 H384 L374 138 L362 118 L344 132 L332 118 L314 140 L300 118 L284 126 L272 118 H136 Z"},
  {n:"Keys & rekeying",s:"Copies and new pins",ic:'<circle cx="12" cy="20" r="7" fill="none" stroke="currentColor" stroke-width="3"/><path d="M19 20h16v5h-3v-3h-3v3h-3v-3" fill="none" stroke="currentColor" stroke-width="3"/>',h:"Keys: bring them to the counter",p:"1319 N. 12th St., Milwaukee. Call ahead to check the shop is open.",cut:"M136 82 H404 V118 H386 L380 128 L368 118 L350 138 L338 118 L326 130 L310 118 L296 140 L284 118 H136 Z",visit:true},
- {n:"Safes",s:"Safe service",ic:'<rect x="6" y="6" width="28" height="28" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="3"/>',h:"Safes: call to ask",p:"Ask what the shop can do for your safe before you move it.",cut:"M136 82 H404 V118 H376 L368 136 L356 118 L344 128 L330 118 L316 138 L302 118 L288 130 L276 118 H136 Z"}
+ {n:"Safes",s:"Ask about safes",ic:'<rect x="6" y="6" width="28" height="28" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="3"/>',h:"Safes: call to ask",p:"Ask what the shop can do for your safe before you move it.",cut:"M136 82 H404 V118 H376 L368 136 L356 118 L344 128 L330 118 L316 138 L302 118 L288 130 L276 118 H136 Z"}
 ];
 const box=document.getElementById('chooser');
 jobs.forEach((j,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed','false');
