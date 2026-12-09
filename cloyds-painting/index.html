@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Cloyd's Painting — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231E3A5F'/%3E%3Crect x='10' y='14' width='36' height='16' rx='4' fill='%23E0A526'/%3E%3Cpath d='M46 22h6v12H32v14' fill='none' stroke='%23F7F4EE' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1E3A5F;--navy-d:#132740;--cream:#F7F4EE;--gold:#E0A526;--gold-d:#8a5f00;--tape:#f0cf6e;--ink:#1d2733;--muted:#4f5a68;--line:#e2dccf;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Nunito Sans",system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+a{color:inherit}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:10px;z-index:99}
+header{position:sticky;top:0;z-index:20;background:var(--cream);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy)}
+.logo b{font-family:Fraunces,serif;font-weight:800;font-size:1.45rem;line-height:1}
+.logo small{display:block;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:700}
+nav.links{display:flex;gap:22px;font-weight:700}
+nav.links a{text-decoration:none;padding:12px 0}nav.links a:hover{color:var(--gold-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:4px;font-weight:800;text-decoration:none;border:2px solid transparent;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--gold)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-gold{background:var(--gold);color:var(--navy-d)}
+.btn-line{border-color:var(--navy);color:var(--navy)}
+/* hero */
+.hero{padding:70px 0 90px;position:relative;overflow:hidden}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:50px;align-items:center}
+.tape{display:inline-block;background:var(--tape);color:var(--navy-d);font-weight:800;padding:6px 18px;transform:rotate(-2deg);clip-path:polygon(2% 0,100% 4%,98% 100%,0 96%);letter-spacing:.04em}
+h1{font-family:Fraunces,serif;font-weight:800;color:var(--navy);font-size:clamp(2.5rem,5.8vw,4.6rem);line-height:1.02;margin:20px 0}
+.roll{position:relative;z-index:0;white-space:nowrap}
+.roll::before{content:"";position:absolute;z-index:-1;left:-.12em;right:-.12em;top:.52em;height:.48em;background:var(--gold);border-radius:3px 12px 4px 14px;transform:rotate(-1.5deg);opacity:.9}
+.sub{font-size:1.15rem;color:var(--muted);max-width:42ch;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+/* swatch wall graphic */
+.wall{position:relative;aspect-ratio:4/5;background:#fff;border:10px solid #fff;box-shadow:0 24px 50px rgba(30,58,95,.18);display:grid;grid-template-rows:1.4fr 1fr;overflow:hidden}
+.wall .painted{background:var(--navy);position:relative}
+.wall .painted::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:40px;background:radial-gradient(ellipse at 10% 0,var(--navy) 18px,transparent 19px) 0 0/60px 40px repeat-x}
+.wall .bare{background:repeating-linear-gradient(90deg,#efe9dc 0 48%,#e6dfcf 48% 49%,#efe9dc 49% 100%);position:relative}
+.patch{position:absolute;left:18%;top:28%;width:34%;height:34%;background:#f9f6ef;border:3px dashed var(--gold-d);display:grid;place-items:center;font-weight:800;color:var(--gold-d);font-size:.85rem;text-align:center;padding:6px}
+.wall .lab{position:absolute;left:18px;top:18px;color:#fff;font-family:Fraunces;font-weight:800;font-size:1.3rem;max-width:12ch;line-height:1.1}
+.wall .tp{position:absolute;right:-14px;top:22px;width:120px;height:26px;background:var(--tape);transform:rotate(18deg);opacity:.95}
+/* strip */
+.strip{background:var(--navy);color:#fff}
+.strip ul{list-style:none;margin:0 auto;padding:20px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.strip b{display:block;font-family:Fraunces;font-size:1.2rem;color:var(--tape)}
+.strip span{font-size:.9rem;color:#d6e0ec}
+section{padding:84px 0}
+.eyebrow{font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.8rem;color:var(--gold-d);margin:0}
+h2{font-family:Fraunces,serif;font-weight:800;color:var(--navy);font-size:clamp(2rem,3.8vw,3rem);line-height:1.08;margin:8px 0 14px}
+.lead{color:var(--muted);max-width:60ch;margin:0}
+/* job matcher */
+.mgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px;margin-top:34px;align-items:start}
+.q{margin:0 0 22px;border:0;padding:0}
+.q legend{font-weight:800;color:var(--navy);margin-bottom:10px}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pills input{position:absolute;opacity:0}
+.pills label{display:inline-flex;align-items:center;min-height:46px;padding:10px 18px;border:2px solid var(--navy);border-radius:999px;cursor:pointer;font-weight:700;background:#fff;color:var(--navy)}
+.pills input:checked+label{background:var(--navy);color:#fff}
+.pills input:focus-visible+label{outline:3px solid var(--gold);outline-offset:2px}
+.card{background:#fff;border-left:10px solid var(--gold);padding:30px;box-shadow:0 18px 40px rgba(30,58,95,.12);position:relative}
+.card .tp2{position:absolute;top:-12px;left:40%;width:90px;height:24px;background:var(--tape);transform:rotate(-4deg);opacity:.9}
+.card h3{font-family:Fraunces;color:var(--navy);font-size:1.6rem;margin:0 0 8px}
+.card p{margin:0 0 14px;color:var(--muted)}
+.card blockquote{margin:16px 0 20px;padding:16px 18px;background:var(--cream);font-family:Fraunces;font-weight:600;color:var(--navy);font-size:1.12rem;line-height:1.4}
+.card cite{display:block;margin-top:8px;font-family:"Nunito Sans";font-style:normal;font-size:.88rem;color:var(--muted);font-weight:700}
+/* testimonials band */
+.band{background:var(--navy-d);color:#fff}
+.band h2{color:#fff}
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:30px}
+.tgrid figure{margin:0;padding:26px;border:1px solid rgba(255,255,255,.18);border-radius:6px;position:relative}
+.tgrid figure:nth-child(2){transform:translateY(24px)}
+.tgrid blockquote{margin:0 0 14px;font-family:Fraunces;font-size:1.08rem;line-height:1.45}
+.tgrid figcaption{color:var(--tape);font-weight:700;font-size:.9rem}
+/* contact */
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px;align-items:center}
+.contact-card{background:#fff;padding:30px;border:2px solid var(--navy);box-shadow:12px 12px 0 var(--gold)}
+.contact-card h3{font-family:Fraunces;color:var(--navy);font-size:1.6rem;margin:0 0 14px}
+dl{margin:0 0 20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px}
+dt{font-weight:800;color:var(--navy)}dd{margin:0;overflow-wrap:anywhere}
+.contact-card .cta .btn{flex:1 1 200px}
+.closer{text-align:center;padding:70px 0;border-top:1px solid var(--line)}
+.closer p{max-width:54ch;margin:6px auto 22px;color:var(--muted)}
+footer{background:var(--navy-d);color:#d6e0ec;font-size:.86rem;padding:26px 0 30px}
+.mbar{display:none}
+@media(max-width:900px){nav.links{display:none}.hgrid,.mgrid,.cgrid{grid-template-columns:minmax(0,1fr)}.tgrid{grid-template-columns:minmax(0,1fr)}.tgrid figure:nth-child(2){transform:none}.strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}.wall{max-width:420px;aspect-ratio:5/4}}
+@media(max-width:600px){
+ .hd .btn{display:none}.hero{padding:44px 0 56px}section{padding:56px 0}
+ .roll{white-space:normal}
+ body{padding-bottom:72px}
+ .mbar{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--cream);padding:10px;border-top:3px solid var(--gold)}
+ .mbar .btn{padding:10px;font-size:.95rem}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <div class="wrap hd">
+  <a class="logo" href="#top" aria-label="Cloyd's Painting home">
+   <svg width="42" height="42" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#1E3A5F"/><rect x="10" y="14" width="36" height="16" rx="4" fill="#E0A526"/><path d="M46 22h6v12H32v14" fill="none" stroke="#F7F4EE" stroke-width="5"/></svg>
+   <span><b>Cloyd’s Painting</b><small>and Drywall</small></span>
+  </a>
+  <nav class="links" aria-label="Main"><a href="#match">Your job</a><a href="#words">Customers</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn-navy" href="tel:+12624090230">Call 262-409-0230</a>
+ </div>
+</header>
+<main id="main">
+<section class="hero" id="top">
+ <div class="wrap hgrid">
+  <div>
+   <span class="tape">FAMILY OWNED AND OPERATED</span>
+   <h1>Waukesha painting &amp; drywall repairs <span class="roll">done right.</span></h1>
+   <p class="sub">Over a decade of service in the Waukesha and Milwaukee areas. “No job is too small. We will paint your entire home, or just one small area.”</p>
+   <div class="cta"><a class="btn btn-navy" href="tel:+12624090230">Call 262-409-0230</a><a class="btn btn-line" href="#match">What’s my job?</a></div>
+  </div>
+  <div class="wall" role="img" aria-label="Illustration of a wall half painted navy with a drywall patch below">
+   <div class="painted"><span class="lab">Entire home or one small area</span><span class="tp"></span></div>
+   <div class="bare"><span class="patch">drywall repair</span></div>
+  </div>
+ </div>
+</section>
+
+<div class="strip" aria-label="Quick facts">
+ <ul class="wrap">
+  <li><b>Over a decade</b><span>of service in Waukesha &amp; Milwaukee areas</span></li>
+  <li><b>Family owned</b><span>and operated</span></li>
+  <li><b>Repeat customers</b><span>“a high percentage of our business”</span></li>
+  <li><b>No job too small</b><span>one wall to the whole house</span></li>
+ </ul>
+</div>
+
+<section id="match">
+ <div class="wrap">
+  <p class="eyebrow">Find your job</p>
+  <h2>Homeowner or property owner? Big job or small?</h2>
+  <p class="lead">Tell us who you are and how much needs doing. We’ll show you what Cloyd’s says about it and what a customer like you said afterward.</p>
+  <div class="mgrid">
+   <form onsubmit="return false" id="mf">
+    <fieldset class="q"><legend>I’m a…</legend>
+     <div class="pills">
+      <input type="radio" name="who" id="w1" value="home" checked><label for="w1">Homeowner</label>
+      <input type="radio" name="who" id="w2" value="rental"><label for="w2">Rental or property owner</label>
+      <input type="radio" name="who" id="w3" value="biz"><label for="w3">Business owner</label>
+     </div>
+    </fieldset>
+    <fieldset class="q"><legend>The job is…</legend>
+     <div class="pills">
+      <input type="radio" name="size" id="s1" value="small" checked><label for="s1">One small area</label>
+      <input type="radio" name="size" id="s2" value="whole"><label for="s2">A whole floor or home</label>
+      <input type="radio" name="size" id="s3" value="drywall"><label for="s3">Drywall repair</label>
+      <input type="radio" name="size" id="s4" value="outdoor"><label for="s4">Patio or outdoor wood</label>
+     </div>
+    </fieldset>
+    <fieldset class="q"><legend>I need it…</legend>
+     <div class="pills">
+      <input type="radio" name="when" id="n1" value="soon" checked><label for="n1">When it fits</label>
+      <input type="radio" name="when" id="n2" value="fast"><label for="n2">Fast, between tenants</label>
+     </div>
+    </fieldset>
+   </form>
+   <div class="card" aria-live="polite">
+    <span class="tp2" aria-hidden="true"></span>
+    <h3 id="ch"></h3>
+    <p id="cp"></p>
+    <blockquote><span id="cq"></span><cite id="cc"></cite></blockquote>
+    <div class="cta"><a class="btn btn-navy" href="tel:+12624090230">Call 262-409-0230</a><a class="btn btn-line" href="mailto:cloydspainting@yahoo.com">Email</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="words">
+ <div class="wrap">
+  <p class="eyebrow" style="color:var(--tape)">From their testimonials page</p>
+  <h2>“Repeat customers and referrals”</h2>
+  <div class="tgrid">
+   <figure><blockquote>“I can’t believe Cloyds Painting came out on a Friday night, and painted my entire basement with just two hours notice”</blockquote><figcaption>Apartment complex owner in Waukesha</figcaption></figure>
+   <figure><blockquote>“Great job, and great price. I went up north overnight, and all 4 apartments were cleaned and painted…”</blockquote><figcaption>American Family agent</figcaption></figure>
+   <figure><blockquote>“Cloyds Painting not only stripped and stained my patio; they did my picnic table and lawn swing for free.”</blockquote><figcaption>Multi property owner in Waukesha</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap cgrid">
+  <div>
+   <p class="eyebrow">Get it on the calendar</p>
+   <h2>Two numbers. One family business.</h2>
+   <p class="lead">“We will do everything we can to meet or beat your expectations.”</p>
+  </div>
+  <div class="contact-card">
+   <h3>Cloyd’s Painting and Drywall</h3>
+   <dl>
+    <dt>Phone</dt><dd><a href="tel:+12624090230">262-409-0230</a></dd>
+    <dt>Also</dt><dd><a href="tel:+12629552182">262-955-2182</a></dd>
+    <dt>Email</dt><dd><a href="mailto:cloydspainting@yahoo.com">cloydspainting@yahoo.com</a></dd>
+    <dt>Based in</dt><dd>Waukesha, WI 53188</dd>
+    <dt>Serving</dt><dd>Waukesha and Milwaukee areas</dd>
+   </dl>
+   <div class="cta"><a class="btn btn-navy" href="tel:+12624090230">Call 262-409-0230</a><a class="btn btn-gold" href="mailto:cloydspainting@yahoo.com">Email</a></div>
+  </div>
+ </div>
+</section>
+
+<div class="closer">
+ <div class="wrap">
+  <h2>A first look at your new site</h2>
+  <p>Your family name, your fast-turnaround stories and your two phone numbers, on a page that finally looks as clean as your work.</p>
+  <a class="btn btn-navy" href="tel:+12624090230">Call 262-409-0230</a>
+ </div>
+</div>
+</main>
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Cloyd's Painting site. Name typeset; services, area, phones and testimonials from cloydspaintinganddrywall.yolasite.com.</div></footer>
+<div class="mbar"><a class="btn btn-navy" href="tel:+12624090230">Call 262-409-0230</a><a class="btn btn-gold" href="mailto:cloydspainting@yahoo.com">Email</a></div>
+<script>
+(function(){
+ var T={
+  basement:['“I can’t believe Cloyds Painting came out on a Friday night, and painted my entire basement with just two hours notice”','Apartment complex owner in Waukesha'],
+  apts:['“Great job, and great price. I went up north overnight, and all 4 apartments were cleaned and painted…”','American Family agent'],
+  patio:['“Cloyds Painting not only stripped and stained my patio; they did my picnic table and lawn swing for free.”','Multi property owner in Waukesha']
+ };
+ var who={home:'For your home',rental:'For your rentals',biz:'For your business'};
+ var size={
+  small:['One small area','“No job is too small. We will paint your entire home, or just one small area.”'],
+  whole:['A whole floor or home','Painting and drywall repairs, from one room up to the entire home.'],
+  drywall:['Drywall repair','“Painting and drywall repairs done right!”'],
+  outdoor:['Patio and outdoor wood','Their customers’ own words: patios stripped and stained, with the extras done too.']
+ };
+ function v(n){return document.querySelector('input[name='+n+']:checked').value}
+ function upd(){
+  var w=v('who'),s=v('size'),f=v('when'),q;
+  if(s==='outdoor')q=T.patio;else if(f==='fast')q=(w==='home'?T.basement:T.apts);else if(w==='rental')q=T.apts;else q=T.basement;
+  document.getElementById('ch').textContent=who[w]+': '+size[s][0].toLowerCase();
+  document.getElementById('cp').textContent=size[s][1]+(f==='fast'?' Need it turned quickly? Call and ask; customers have seen them move fast.':'');
+  document.getElementById('cq').textContent=q[0];document.getElementById('cc').textContent='— '+q[1];
+ }
+ document.getElementById('mf').addEventListener('change',upd);upd();
+})();
+</script>
+</body>
+</html>
