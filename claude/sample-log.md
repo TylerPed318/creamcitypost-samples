@@ -20,6 +20,7 @@
 - Dec 9 scheduled run (~8 AM CT): CCP-261, 262, 264, 265 v1 shipped, 0 credits (262 logo and 265 photos hotlinked from Wix; 261/264 photo-free). No Higgsfield sandbox this run, so live checks were raw.githubusercontent 200 + local Chrome renders. Queues empty; CCP-219/228 v2 still blocked.
 
 ## Open items
+in progress — CCP-261 (9:05 AM CT Dec 9, scheduled run)
 done — CCP-265 v1 (Dec 9 scheduled run; 0 credits; ready1a25b26663a698e7 SENT to Tyler only; Wix photos hotlinked (not viewable here), room-door picker + pay-when-done band)
 done — CCP-264 v1 (Dec 9 scheduled run; 0 credits; ready1a25b24bb75c006d SENT to Tyler only; photo-free, typeset name, job matcher pulling own-site testimonials; owner photo held until identity confirmed)
 done — CCP-262 v1 (Dec 9 scheduled run; 0 credits; ready1a25b232d3352504 SENT to Tyler only; Wix logo hotlinked, thermostat open-now dial + service picker; photo-free, generated images skipped)
