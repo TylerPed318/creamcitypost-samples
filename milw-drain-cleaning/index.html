@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Milw Drain Cleaning — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23152348'/%3E%3Cpath d='M14 22h22a8 8 0 0 1 8 8v20' fill='none' stroke='%232875B1' stroke-width='8'/%3E%3Ccircle cx='44' cy='50' r='6' fill='%23D93A3A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#152348;--navy2:#0d1730;--blue:#2875B1;--blue-l:#dbe9f5;--red:#D93A3A;--red-d:#b92a2a;--paper:#fbfaf6;--line:#c9d3e0;--ink:#1a2233;--muted:#4a5568;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Archivo,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+a{color:inherit}img{max-width:100%;height:auto}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:99}
+:focus-visible{outline:3px solid #f2c14e;outline-offset:3px}
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;border-bottom:4px solid var(--blue)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{flex:none}
+.logo b{display:block;font-weight:900;font-size:1.2rem;letter-spacing:.02em;line-height:1}
+.logo small{display:block;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#a9c7e4}
+nav.links{display:flex;gap:22px;font-weight:600;font-size:.95rem}
+nav.links a{text-decoration:none;opacity:.9;padding:12px 0}nav.links a:hover{opacity:1;text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:6px;font-weight:800;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--red-d);color:#fff}.btn-red:hover{background:#a32020}
+.btn-ghost{border-color:currentColor}
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 39px,rgba(255,255,255,.05) 39px 40px),repeating-linear-gradient(90deg,transparent 0 39px,rgba(255,255,255,.05) 39px 40px)}
+.hgrid{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding:72px 0 88px}
+.kicker{display:inline-block;font-family:"Courier Prime",monospace;font-weight:700;background:var(--blue);padding:4px 10px;border-radius:3px;letter-spacing:.06em}
+h1{font-weight:900;font-size:clamp(2.3rem,5.4vw,4.4rem);line-height:1;margin:18px 0 18px;letter-spacing:-.01em}
+h1 .uline{position:relative;white-space:nowrap}
+h1 .uline::after{content:"";position:absolute;left:0;right:0;bottom:-.08em;height:.14em;background:var(--red);transform:skewX(-12deg)}
+.hero p.sub{font-size:1.15rem;max-width:36ch;color:#d7e3f1;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn-ghost{color:#fff}
+/* receipt */
+.receipt{background:var(--paper);color:var(--ink);font-family:"Courier Prime",monospace;padding:26px 26px 30px;position:relative;transform:rotate(1.5deg);box-shadow:14px 16px 0 rgba(0,0,0,.25)}
+.receipt::after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:12px;background:radial-gradient(circle at 8px 0,transparent 8px,var(--paper) 8.5px) 0 0/16px 12px repeat-x}
+.receipt h2{font-family:Archivo;font-weight:900;font-size:1rem;letter-spacing:.14em;text-transform:uppercase;margin:0 0 4px}
+.receipt .small{font-size:.85rem;color:var(--muted);margin:0 0 14px;border-bottom:2px dashed var(--line);padding-bottom:12px}
+.row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px dotted var(--line);font-size:1.02rem}
+.row b{color:var(--navy)}
+.receipt .note{margin:14px 0 0;font-size:.8rem;color:var(--muted)}
+.stamp{position:absolute;right:16px;top:14px;border:3px solid var(--red);color:var(--red);font-family:Archivo;font-weight:900;font-size:.72rem;letter-spacing:.1em;padding:4px 8px;transform:rotate(-10deg);border-radius:4px}
+/* proof */
+.proof{background:var(--blue);color:#fff}
+.proof ul{list-style:none;margin:0 auto;padding:18px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.proof li{display:flex;align-items:center;gap:10px;font-weight:700}
+.proof li span{font-family:"Courier Prime",monospace;font-size:.78rem;display:block;font-weight:400;opacity:.92}
+.proof svg{flex:none}
+/* builder */
+section{padding:80px 0}
+.eyebrow{font-family:"Courier Prime",monospace;color:var(--blue);font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0}
+h2.t{font-weight:900;font-size:clamp(1.8rem,3.6vw,2.7rem);line-height:1.05;margin:8px 0 14px;color:var(--navy)}
+.lead{color:var(--muted);max-width:60ch;margin:0}
+.bgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:36px;align-items:start}
+fieldset{border:0;margin:0 0 22px;padding:0}
+legend{font-weight:800;margin-bottom:10px;color:var(--navy)}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0}
+.opt label{display:flex;flex-direction:column;gap:2px;min-height:64px;padding:12px 14px;border:2px solid var(--line);border-radius:8px;background:#fff;cursor:pointer;font-weight:700}
+.opt label small{font-weight:400;color:var(--muted);font-size:.85rem}
+.opt input:checked+label{border-color:var(--navy);background:var(--blue-l);box-shadow:4px 4px 0 var(--navy)}
+.opt input:focus-visible+label{outline:3px solid #f2c14e;outline-offset:2px}
+select{width:100%;min-height:48px;font:inherit;padding:10px 12px;border:2px solid var(--line);border-radius:8px;background:#fff}
+.chk{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600}
+.chk input{width:22px;height:22px}
+.ticket{background:#fff;border:2px solid var(--navy);font-family:"Courier Prime",monospace;padding:24px;position:relative;box-shadow:10px 10px 0 var(--blue)}
+.ticket h3{font-family:Archivo;font-weight:900;margin:0 0 2px;text-transform:uppercase;letter-spacing:.1em;font-size:1rem;color:var(--navy)}
+.ticket .no{font-size:.85rem;color:var(--muted);margin:0 0 12px}
+.ticket .big{font-family:Archivo;font-weight:900;font-size:clamp(2.4rem,5vw,3.4rem);color:var(--red-d);line-height:1;margin:8px 0}
+.ticket ul{list-style:none;padding:0;margin:12px 0 18px}
+.ticket li{padding:6px 0;border-bottom:1px dotted var(--line)}
+.ticket li::before{content:"✓ ";color:var(--blue);font-weight:700}
+.ticket li.warn::before{content:"? ";color:var(--red-d)}
+.ticket .btn{width:100%}
+/* area band */
+.area{background:var(--navy2);color:#fff}
+.area h2.t{color:#fff}.area .lead{color:#c3d3e6}
+.counties{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.county{border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:20px;background:rgba(255,255,255,.03)}
+.county h3{margin:0 0 10px;font-size:1.05rem;color:#9ec5ea;text-transform:uppercase;letter-spacing:.1em}
+.county p{margin:0;color:#e3ecf6;font-size:.98rem}
+/* contact */
+.cgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:36px;align-items:stretch}
+.quote{font-weight:900;font-size:clamp(1.6rem,3.3vw,2.5rem);line-height:1.15;color:var(--navy);margin:10px 0 18px}
+.quote em{font-style:normal;color:var(--blue)}
+.perks{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none;margin:0}
+.perks li{background:var(--blue-l);color:var(--navy);font-weight:700;border-radius:999px;padding:8px 14px}
+.card{background:var(--navy);color:#fff;border-radius:12px;padding:28px}
+.card h3{margin:0 0 14px;font-size:1.3rem}
+.card dl{margin:0 0 20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px}
+.card dt{color:#a9c7e4;font-weight:600}.card dd{margin:0;overflow-wrap:anywhere}
+.card a{color:#fff}
+.card .btn{width:100%;margin-top:6px}
+.closer{background:var(--blue-l);text-align:center;padding:64px 0}
+.closer p{max-width:56ch;margin:10px auto 22px;color:var(--muted)}
+footer{background:var(--navy2);color:#c3d3e6;font-size:.86rem;padding:26px 0 30px}
+.mbar{display:none}
+@media (max-width:900px){nav.links{display:none}.hgrid,.bgrid,.cgrid{grid-template-columns:minmax(0,1fr)}.proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}.counties{grid-template-columns:minmax(0,1fr)}.receipt{transform:none}}
+@media (max-width:600px){
+ .hd .btn{display:none}
+ .hgrid{padding:48px 0 60px}
+ section{padding:56px 0}
+ .opts{grid-template-columns:minmax(0,1fr)}
+ body{padding-bottom:72px}
+ .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--navy);padding:10px;border-top:3px solid var(--blue)}
+ .mbar .btn{min-height:48px;padding:10px;font-size:.95rem}
+ .mbar .btn-ghost{color:#fff}
+ h1 .uline{white-space:normal}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <div class="wrap hd">
+  <a class="logo" href="#top" aria-label="Milw Drain Cleaning home">
+   <svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#2875B1"/><path d="M12 20h24a9 9 0 0 1 9 9v21" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/><circle cx="45" cy="50" r="6" fill="#D93A3A"/></svg>
+   <span><b>MILW DRAIN</b><small>Cleaning · West Allis</small></span>
+  </a>
+  <nav class="links" aria-label="Main"><a href="#prices">Prices</a><a href="#ticket">Your ticket</a><a href="#area">Where we work</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn-red" href="tel:+14144225994">Call 414-422-5994</a>
+ </div>
+</header>
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+ <div class="wrap hgrid">
+  <div>
+   <span class="kicker">OPEN 24/7 · SUNDAYS TOO</span>
+   <h1>West Allis drain cleaning, <span class="uline">prices in writing.</span></h1>
+   <p class="sub">Sewer lines, toilets, sinks, bathtubs and camera inspections. “I advertise my rates so you don’t waste your time calling around during an emergency.”</p>
+   <div class="cta"><a class="btn btn-red" href="tel:+14144225994">Call 414-422-5994</a><a class="btn btn-ghost" href="#ticket">Write my ticket</a></div>
+  </div>
+  <div class="receipt" id="prices" aria-labelledby="pb">
+   <span class="stamp">IN WRITING</span>
+   <h2 id="pb">Price board</h2>
+   <p class="small">All prices below are starting prices.</p>
+   <div class="row"><span>Sewer line</span><b>$125</b></div>
+   <div class="row"><span>Toilet drain</span><b>$125</b></div>
+   <div class="row"><span>Sink / bathtub</span><b>$125</b></div>
+   <div class="row"><span>Camera inspection</span><b>$125</b></div>
+   <p class="note">No travel charges · Free estimates</p>
+  </div>
+ </div>
+</section>
+
+<div class="proof" aria-label="Quick facts">
+ <ul class="wrap">
+  <li><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#fff" stroke-width="2"/><path d="M12 6v6l4 2" stroke="#fff" stroke-width="2" fill="none"/></svg><div>Open 24/7<span>“open on sundays”</span></div></li>
+  <li><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z" fill="none" stroke="#fff" stroke-width="2"/></svg><div>Licensed &amp; insured<span>in his own words</span></div></li>
+  <li><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17h13l3-5h2M5 17v-4h8v4" fill="none" stroke="#fff" stroke-width="2"/><circle cx="7" cy="19" r="2" fill="#fff"/><circle cx="16" cy="19" r="2" fill="#fff"/></svg><div>No travel charges<span>free estimates</span></div></li>
+  <li><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h10a4 4 0 0 1 4 4v4" fill="none" stroke="#fff" stroke-width="3"/><circle cx="4" cy="12" r="2" fill="#fff"/></svg><div>Ridgid equipment<span>“I only use Ridgid”</span></div></li>
+ </ul>
+</div>
+
+<section id="ticket">
+ <div class="wrap">
+  <p class="eyebrow">Write my ticket</p>
+  <h2 class="t">Know the starting price before you call.</h2>
+  <p class="lead">Pick the drain and your town. You get the written starting price, whether your town is on his list, and the perks that apply.</p>
+  <div class="bgrid">
+   <form id="tf" onsubmit="return false">
+    <fieldset>
+     <legend>What’s backed up?</legend>
+     <div class="opts">
+      <div class="opt"><input type="radio" name="job" id="j1" value="Sewer line cleaning" checked><label for="j1">Sewer line<small>Main line backups</small></label></div>
+      <div class="opt"><input type="radio" name="job" id="j2" value="Toilet drain cleaning"><label for="j2">Toilet<small>Clogged toilet drain</small></label></div>
+      <div class="opt"><input type="radio" name="job" id="j3" value="Sink / bathtub drain cleaning"><label for="j3">Sink or bathtub<small>Slow or stopped drain</small></label></div>
+      <div class="opt"><input type="radio" name="job" id="j4" value="Camera inspection"><label for="j4">Camera inspection<small>See inside the line</small></label></div>
+     </div>
+    </fieldset>
+    <fieldset>
+     <legend><label for="town">Your town</label></legend>
+     <select id="town"></select>
+    </fieldset>
+    <label class="chk"><input type="checkbox" id="disc"> I’m a senior, teacher or police officer</label>
+   </form>
+   <div class="ticket" aria-live="polite">
+    <h3>Milw Drain Cleaning · work ticket</h3>
+    <p class="no" id="tno">Ticket preview</p>
+    <div id="tjob" style="font-weight:700">Sewer line cleaning</div>
+    <div class="big" id="tprice">from $125</div>
+    <ul id="tlist"></ul>
+    <a class="btn btn-red" href="tel:+14144225994">Call 414-422-5994</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="area" id="area">
+ <div class="wrap">
+  <p class="eyebrow" style="color:#9ec5ea">Where we work</p>
+  <h2 class="t">Three counties, one phone number.</h2>
+  <p class="lead">The towns listed on his Locations page, plus Germantown.</p>
+  <div class="counties">
+   <div class="county"><h3>Milwaukee County</h3><p>Milwaukee · West Allis · Wauwatosa · Oak Creek · Cudahy · Hales Corners · South Milwaukee · Shorewood · Glendale · Whitefish Bay · Franklin</p></div>
+   <div class="county"><h3>Waukesha County</h3><p>Waukesha · New Berlin · Menomonee Falls · Brookfield · Big Bend · Vernon · Muskego · Mukwonago</p></div>
+   <div class="county"><h3>Racine County</h3><p>Racine · Caledonia · Franksville · Wind Lake</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap cgrid">
+  <div>
+   <p class="eyebrow">The deal</p>
+   <p class="quote">“We don’t advertise. We are cheap. <em>We put it in writing.</em>”</p>
+   <ul class="perks"><li>No travel charges</li><li>Free estimates</li><li>Senior discount</li><li>Teacher discount</li><li>Police discount</li></ul>
+  </div>
+  <div class="card">
+   <h3>Call direct, any hour</h3>
+   <dl>
+    <dt>Phone</dt><dd><a href="tel:+14144225994">414-422-5994</a></dd>
+    <dt>Email</dt><dd><a href="mailto:milwdraincleaningwestallis2024@gmail.com">milwdraincleaningwestallis2024@gmail.com</a></dd>
+    <dt>Hours</dt><dd>“The hours are 24/7. So I am open on sundays.”</dd>
+    <dt>Based in</dt><dd>West Allis, WI</dd>
+   </dl>
+   <a class="btn btn-red" href="tel:+14144225994">Call 414-422-5994</a>
+  </div>
+ </div>
+</section>
+
+<div class="closer">
+ <div class="wrap">
+  <h2 class="t">A first look at your new site</h2>
+  <p>Your posted prices, your 24/7 line and your service towns, up front where a homeowner with a backed-up drain can find them in seconds.</p>
+  <a class="btn btn-red" href="tel:+14144225994">Call 414-422-5994</a>
+ </div>
+</div>
+</main>
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Milw Drain Cleaning site. Logo typeset from the site header; prices, hours, perks and towns from milwdraincleaning.com.</div></footer>
+<div class="mbar"><a class="btn btn-red" href="tel:+14144225994">Call 414-422-5994</a><a class="btn btn-ghost" href="#ticket">My ticket</a></div>
+<script>
+(function(){
+ var towns={"Milwaukee":"Milwaukee County","West Allis":"Milwaukee County","Wauwatosa":"Milwaukee County","Oak Creek":"Milwaukee County","Cudahy":"Milwaukee County","Hales Corners":"Milwaukee County","South Milwaukee":"Milwaukee County","Shorewood":"Milwaukee County","Glendale":"Milwaukee County","Whitefish Bay":"Milwaukee County","Franklin":"Milwaukee County","Waukesha":"Waukesha County","New Berlin":"Waukesha County","Menomonee Falls":"Waukesha County","Brookfield":"Waukesha County","Big Bend":"Waukesha County","Vernon":"Waukesha County","Muskego":"Waukesha County","Mukwonago":"Waukesha County","Racine":"Racine County","Caledonia":"Racine County","Franksville":"Racine County","Wind Lake":"Racine County","Germantown":"on the list"};
+ var sel=document.getElementById('town');
+ Object.keys(towns).sort().forEach(function(t){var o=document.createElement('option');o.value=t;o.textContent=t;if(t==='West Allis')o.selected=true;sel.appendChild(o);});
+ var o=document.createElement('option');o.value='';o.textContent='My town isn’t listed';sel.appendChild(o);
+ function li(t,w){var e=document.createElement('li');e.textContent=t;if(w)e.className='warn';return e;}
+ function upd(){
+  var job=document.querySelector('input[name=job]:checked').value,t=sel.value,l=document.getElementById('tlist');
+  document.getElementById('tjob').textContent=job;
+  document.getElementById('tno').textContent='Ticket preview · '+(t||'town to confirm');
+  l.innerHTML='';
+  l.appendChild(li('Starting price, in writing'));
+  l.appendChild(t?li(t+' is on his list'+(towns[t].indexOf('County')>0?' ('+towns[t]+')':'')):li('Not on his list. Call and ask',1));
+  l.appendChild(li('No travel charges'));
+  l.appendChild(li('Free estimate'));
+  if(document.getElementById('disc').checked)l.appendChild(li('Ask for your discount when you call'));
+ }
+ document.getElementById('tf').addEventListener('change',upd);upd();
+})();
+</script>
+</body>
+</html>
