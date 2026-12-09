@@ -105,7 +105,7 @@ select{width:100%;min-height:48px;font:inherit;padding:10px 12px;border:2px soli
 .closer p{max-width:56ch;margin:10px auto 22px;color:var(--muted)}
 footer{background:var(--navy2);color:#c3d3e6;font-size:.86rem;padding:26px 0 30px}
 .mbar{display:none}
-@media (max-width:900px){nav.links{display:none}.hgrid,.bgrid,.cgrid{grid-template-columns:minmax(0,1fr)}.proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}.counties{grid-template-columns:minmax(0,1fr)}.receipt{transform:none}}
+@media (max-width:900px){nav.links{display:none}.hgrid,.bgrid,.cgrid{grid-template-columns:minmax(0,1fr)}.proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}.counties{grid-template-columns:minmax(0,1fr)}.receipt{transform:none}.hgrid{gap:28px}}
 @media (max-width:600px){
  .hd .btn{display:none}
  .hgrid{padding:48px 0 60px}
@@ -144,10 +144,10 @@ footer{background:var(--navy2);color:#c3d3e6;font-size:.86rem;padding:26px 0 30p
   <div class="receipt" id="prices" aria-labelledby="pb">
    <span class="stamp">IN WRITING</span>
    <h2 id="pb">Price board</h2>
-   <p class="small">All prices below are starting prices.</p>
+   <p class="small">All prices below are starting prices.<br>Call to confirm your price.</p>
    <div class="row"><span>Sewer line</span><b>$125</b></div>
-   <div class="row"><span>Toilet drain</span><b>$125</b></div>
-   <div class="row"><span>Sink / bathtub</span><b>$125</b></div>
+   <div class="row"><span>Toilet drain</span><b>from $100</b></div>
+   <div class="row"><span>Sink / bathtub</span><b>from $100</b></div>
    <div class="row"><span>Camera inspection</span><b>$125</b></div>
    <p class="note">No travel charges · Free estimates</p>
   </div>
@@ -250,6 +250,7 @@ footer{background:var(--navy2);color:#c3d3e6;font-size:.86rem;padding:26px 0 30p
  function upd(){
   var job=document.querySelector('input[name=job]:checked').value,t=sel.value,l=document.getElementById('tlist');
   document.getElementById('tjob').textContent=job;
+  document.getElementById('tprice').textContent=/Toilet|Sink/.test(job)?'from $100':'from $125';
   document.getElementById('tno').textContent='Ticket preview · '+(t||'town to confirm');
   l.innerHTML='';
   l.appendChild(li('Starting price, in writing'));
