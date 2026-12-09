@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Baquero's Heating &amp; Cooling — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23221B67'/%3E%3Cpath d='M32 6a26 26 0 0 0 0 52' fill='%23E30018'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' fill='%23fff' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#E30018;--red-d:#c10014;--navy:#221B67;--navy-d:#16114a;--ice:#eef0fb;--warm:#fff1f2;--ink:#1b1838;--muted:#4b4868;--line:#d9d8ea;--white:#fff;--ok:#127a43}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Work Sans",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+a{color:inherit}img{max-width:100%;height:auto}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+:focus-visible{outline:3px solid #ffb703;outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:10px;z-index:99}
+header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 2px 0 var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+.brand{display:flex;align-items:center;min-height:48px}
+.brand img{width:220px;height:auto;display:block}
+.brand .fallback{display:none;font-family:"Saira Condensed";font-weight:800;font-size:1.6rem;color:var(--navy)}
+.brand .fallback span{color:var(--red)}
+nav.links{display:flex;gap:24px;font-weight:600}
+nav.links a{text-decoration:none;padding:12px 0}nav.links a:hover{color:var(--red-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-d)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-line{border-color:currentColor}
+/* hero: split warm/cool */
+.hero{position:relative;overflow:hidden;background:linear-gradient(100deg,var(--warm) 0 50%,var(--ice) 50% 100%)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding:70px 0 80px}
+.tag{display:inline-flex;gap:8px;align-items:center;font-weight:700;color:var(--navy);background:#fff;border:2px solid var(--navy);border-radius:999px;padding:6px 14px;font-size:.9rem}
+.tag i{width:10px;height:10px;border-radius:50%;background:var(--red);display:inline-block}
+h1{font-family:"Saira Condensed",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(2.8rem,6.4vw,5.4rem);line-height:.92;margin:18px 0;color:var(--navy);letter-spacing:.005em}
+h1 .hot{color:var(--red-d)}
+.sub{font-size:1.15rem;color:var(--muted);max-width:40ch;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+/* dial */
+.dialwrap{display:grid;place-items:center}
+.dial{position:relative;width:min(400px,100%);aspect-ratio:1}
+.dial svg{width:100%;height:100%;display:block}
+.dial .face{position:absolute;inset:18%;border-radius:50%;background:#fff;box-shadow:0 20px 40px rgba(34,27,103,.18),inset 0 0 0 10px var(--ice);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10px}
+.face .st{font-family:"Saira Condensed";font-weight:800;font-size:clamp(1.8rem,4.6vw,2.7rem);line-height:1;text-transform:uppercase}
+.face .st.open{color:var(--ok)}.face .st.closed{color:var(--red-d)}
+.face .nx{font-size:.95rem;color:var(--muted);margin-top:6px;max-width:18ch}
+.face .tz{font-size:.75rem;color:var(--muted);margin-top:8px;letter-spacing:.08em;text-transform:uppercase}
+#needle{transform-origin:200px 200px;transition:transform .8s cubic-bezier(.3,1.4,.5,1)}
+/* trust strip */
+.trust{background:var(--navy);color:#fff}
+.trust ul{list-style:none;margin:0 auto;padding:20px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.trust li{border-left:3px solid var(--red);padding-left:14px}
+.trust b{display:block;font-family:"Saira Condensed";font-size:1.35rem;letter-spacing:.02em}
+.trust span{font-size:.88rem;color:#cfcdf0}
+section{padding:84px 0}
+.eyebrow{font-weight:700;color:var(--red-d);text-transform:uppercase;letter-spacing:.14em;font-size:.85rem;margin:0}
+h2{font-family:"Saira Condensed";font-weight:800;text-transform:uppercase;font-size:clamp(2rem,4vw,3.2rem);line-height:1;color:var(--navy);margin:8px 0 14px}
+.lead{color:var(--muted);max-width:60ch;margin:0}
+/* picker */
+.pgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:34px;margin-top:34px;align-items:start}
+.tabs{display:grid;gap:10px}
+.tabs button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 18px;border:2px solid var(--line);border-radius:14px;font-weight:700;font-size:1.08rem;background:#fff}
+.tabs button:focus-visible{outline:3px solid #ffb703;outline-offset:2px}
+.tabs button[aria-selected=true]{border-color:var(--navy);background:var(--navy);color:#fff}
+.tabs button .ic{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--ice);color:var(--navy);flex:none;font-size:1.1rem}
+.tabs button[aria-selected=true] .ic{background:var(--red);color:#fff}
+.panel{border-radius:22px;padding:30px;background:linear-gradient(135deg,var(--ice),#fff);border:2px solid var(--line);min-height:100%}
+.panel h3{font-family:"Saira Condensed";font-size:2rem;line-height:1.05;text-transform:uppercase;color:var(--navy);margin:0 0 6px}
+.panel p{margin:0 0 16px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 22px}
+.chips li{background:#fff;border:2px solid var(--navy);color:var(--navy);border-radius:999px;padding:7px 14px;font-weight:600}
+/* contact */
+.contact{background:var(--ice)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px}
+.box{background:#fff;border-radius:20px;padding:30px;box-shadow:10px 10px 0 var(--navy)}
+.box h3{font-family:"Saira Condensed";font-size:1.7rem;text-transform:uppercase;color:var(--navy);margin:0 0 14px}
+table{width:100%;border-collapse:collapse}
+td{padding:9px 0;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-weight:600}
+tr.today td{color:var(--red-d);font-weight:700}
+.info{display:grid;gap:10px;margin:0 0 22px}
+.info div{display:grid;grid-template-columns:90px minmax(0,1fr);gap:10px}
+.info dt{font-weight:700;color:var(--navy)}.info dd{margin:0;overflow-wrap:anywhere}
+.box .btns{display:grid;gap:10px}
+.closer{background:var(--navy);color:#fff;text-align:center;padding:70px 0}
+.closer h2{color:#fff}.closer p{color:#cfcdf0;max-width:56ch;margin:0 auto 24px}
+footer{background:var(--navy-d);color:#cfcdf0;font-size:.86rem;padding:26px 0 30px}
+.mbar{display:none}
+@media(max-width:900px){nav.links{display:none}.hgrid,.pgrid,.cgrid{grid-template-columns:minmax(0,1fr)}.trust ul{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{background:linear-gradient(180deg,var(--warm) 0 55%,var(--ice) 55%)}}
+@media(max-width:600px){
+ .hd .btn{display:none}.brand img{width:180px}
+ .hgrid{padding:44px 0 56px}section{padding:56px 0}
+ body{padding-bottom:72px}
+ .mbar{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;padding:10px;box-shadow:0 -2px 12px rgba(0,0,0,.15)}
+ .mbar .btn{padding:10px;font-size:.95rem}
+ .info div{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <div class="wrap hd">
+  <a class="brand" href="#top" aria-label="Baquero's Heating and Cooling home">
+   <img src="https://static.wixstatic.com/media/a50428_1c3192f7bb444a08b7828b990d53da25~mv2.png/v1/fit/w_660,h_158,al_c,q_90,enc_auto/baqueros-logo.png" width="220" height="52" alt="Baquero's Heating &amp; Cooling" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+   <span class="fallback">BAQUERO'S <span>Heating &amp; Cooling</span></span>
+  </a>
+  <nav class="links" aria-label="Main"><a href="#services">Services</a><a href="#hours">Hours</a><a href="https://book.housecallpro.com/book/Baqueros-Heating-and-Cooling/7ad2cad70bc540148ebd5f11da215c71">Book online</a></nav>
+  <a class="btn btn-red" href="tel:+14142163380">Call (414) 216-3380</a>
+ </div>
+</header>
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+ <div class="wrap hgrid">
+  <div>
+   <span class="tag"><i></i>Shorewood · Milwaukee · Wauwatosa</span>
+   <h1>Shorewood <span class="hot">heating</span> &amp; cooling, repairs &amp; installs</h1>
+   <p class="sub">Seasonal tune-ups, repairs on furnaces, ACs and mini-splits, and new equipment. “We sell and install equipment, and stand behind all our work.”</p>
+   <div class="cta"><a class="btn btn-red" href="tel:+14142163380">Call (414) 216-3380</a><a class="btn btn-navy" href="https://book.housecallpro.com/book/Baqueros-Heating-and-Cooling/7ad2cad70bc540148ebd5f11da215c71">Book online</a></div>
+  </div>
+  <div class="dialwrap">
+   <div class="dial" role="status" aria-live="polite">
+    <svg viewBox="0 0 400 400" aria-hidden="true">
+     <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#221B67"/><stop offset="1" stop-color="#E30018"/></linearGradient></defs>
+     <circle cx="200" cy="200" r="186" fill="none" stroke="#fff" stroke-width="22"/>
+     <path d="M66 310 A170 170 0 1 1 334 310" fill="none" stroke="url(#g)" stroke-width="18" stroke-linecap="round"/>
+     <g id="ticks" stroke="#221B67" stroke-width="3"></g>
+     <g id="needle"><path d="M200 200 L200 28" stroke="#E30018" stroke-width="6" stroke-linecap="round"/><circle cx="200" cy="200" r="10" fill="#E30018"/></g>
+    </svg>
+    <div class="face"><div class="st" id="st">Checking…</div><div class="nx" id="nx">Shop hours</div><div class="tz">Milwaukee time</div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="trust" aria-label="Credentials">
+ <ul class="wrap">
+  <li><b>Fully licensed &amp; insured</b><span>as stated on his site</span></li>
+  <li><b>WI HVAC Lic. # 1495811</b><span>HVAC contractor license</span></li>
+  <li><b>EPA Cert # 959112379910</b><span>EPA certification</span></li>
+  <li><b>Book online</b><span>through Housecall Pro</span></li>
+ </ul>
+</div>
+
+<section id="services">
+ <div class="wrap">
+  <p class="eyebrow">What does your home need?</p>
+  <h2>Pick it. Then call or book.</h2>
+  <p class="lead">The four kinds of work on his site, with the equipment and add-ons he lists for each.</p>
+  <div class="pgrid">
+   <div class="tabs" role="tablist" aria-label="Services">
+    <button role="tab" id="t0" aria-selected="true" aria-controls="pn"><span class="ic" aria-hidden="true">✓</span>Seasonal maintenance</button>
+    <button role="tab" id="t1" aria-selected="false" aria-controls="pn" tabindex="-1"><span class="ic" aria-hidden="true">⚙</span>Something’s broken</button>
+    <button role="tab" id="t2" aria-selected="false" aria-controls="pn" tabindex="-1"><span class="ic" aria-hidden="true">＋</span>New equipment</button>
+    <button role="tab" id="t3" aria-selected="false" aria-controls="pn" tabindex="-1"><span class="ic" aria-hidden="true">◎</span>Comfort add-ons</button>
+   </div>
+   <div class="panel" id="pn" role="tabpanel" aria-labelledby="t0">
+    <h3 id="ph"></h3><p id="pp"></p><ul class="chips" id="pc"></ul>
+    <div class="cta"><a class="btn btn-red" href="tel:+14142163380">Call (414) 216-3380</a><a class="btn btn-line" style="color:var(--navy)" id="pb" href="https://book.housecallpro.com/book/Baqueros-Heating-and-Cooling/7ad2cad70bc540148ebd5f11da215c71">Book online</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="hours">
+ <div class="wrap cgrid">
+  <div class="box">
+   <h3>Shop hours</h3>
+   <table aria-label="Hours"><tbody id="hrs">
+    <tr data-d="1"><td>Monday</td><td>7:00 am – 6:30 pm</td></tr>
+    <tr data-d="2"><td>Tuesday</td><td>7:00 am – 6:30 pm</td></tr>
+    <tr data-d="3"><td>Wednesday</td><td>7:00 am – 6:30 pm</td></tr>
+    <tr data-d="4"><td>Thursday</td><td>7:00 am – 6:30 pm</td></tr>
+    <tr data-d="5"><td>Friday</td><td>7:00 am – 6:30 pm</td></tr>
+    <tr data-d="6"><td>Saturday</td><td>9:00 am – 6:30 pm</td></tr>
+    <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+   </tbody></table>
+  </div>
+  <div class="box">
+   <h3>Talk to Baquero’s</h3>
+   <dl class="info">
+    <div><dt>Phone</dt><dd><a href="tel:+14142163380">(414) 216-3380</a></dd></div>
+    <div><dt>Email</dt><dd><a href="mailto:adrian@baqueroshvac.com">adrian@baqueroshvac.com</a></dd></div>
+    <div><dt>Address</dt><dd>1606 E Menlo Blvd, Shorewood, WI 53211</dd></div>
+    <div><dt>Serving</dt><dd>The Greater Milwaukee Area: Milwaukee, Shorewood and Wauwatosa</dd></div>
+   </dl>
+   <div class="btns"><a class="btn btn-red" href="tel:+14142163380">Call (414) 216-3380</a><a class="btn btn-navy" href="mailto:adrian@baqueroshvac.com">Email the shop</a></div>
+  </div>
+ </div>
+</section>
+
+<div class="closer">
+ <div class="wrap">
+  <h2>A first look at your new site</h2>
+  <p>Your license numbers, your hours and your booking link, built around the east-side homeowner who needs heat or AC working today.</p>
+  <a class="btn btn-red" href="tel:+14142163380">Call (414) 216-3380</a>
+ </div>
+</div>
+</main>
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Baquero's Heating &amp; Cooling site. Logo from baqueroshvac.com; services, hours, license numbers and booking link from baqueroshvac.com.</div></footer>
+<div class="mbar"><a class="btn btn-red" href="tel:+14142163380">Call now</a><a class="btn btn-navy" href="https://book.housecallpro.com/book/Baqueros-Heating-and-Cooling/7ad2cad70bc540148ebd5f11da215c71">Book online</a></div>
+<script>
+(function(){
+ // ticks
+ var g=document.getElementById('ticks'),ns='http://www.w3.org/2000/svg';
+ for(var i=0;i<=24;i++){var a=(-135+i*11.25)*Math.PI/180,r1=150,r2=i%4?140:130;var l=document.createElementNS(ns,'line');l.setAttribute('x1',200+r1*Math.sin(a));l.setAttribute('y1',200-r1*Math.cos(a));l.setAttribute('x2',200+r2*Math.sin(a));l.setAttribute('y2',200-r2*Math.cos(a));g.appendChild(l);}
+ // hours (minutes from midnight), America/Chicago
+ var H={1:[420,1110],2:[420,1110],3:[420,1110],4:[420,1110],5:[420,1110],6:[540,1110],0:null};
+ var names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+ function fmt(m){var h=Math.floor(m/60),mm=m%60,ap=h>=12?'pm':'am';h=h%12||12;return h+':'+(mm<10?'0':'')+mm+' '+ap;}
+ var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+ var o={};p.forEach(function(x){o[x.type]=x.value});
+ var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday),now=(parseInt(o.hour,10)%24)*60+parseInt(o.minute,10);
+ var st=document.getElementById('st'),nx=document.getElementById('nx'),t=H[d],open=t&&now>=t[0]&&now<t[1];
+ if(open){st.textContent='Open now';st.className='st open';nx.textContent='Closes '+fmt(t[1])+' today';}
+ else{st.textContent='Closed now';st.className='st closed';
+  var k=d,msg='';for(var i=0;i<8;i++){var dd=(d+i)%7,tt=H[dd];if(tt&&(i>0||now<tt[0])){msg='Opens '+(i===0?'today':i===1?'tomorrow':names[dd])+' at '+fmt(tt[0]);break;}}
+  nx.textContent=msg+' · Book online anytime';}
+ var frac=t?Math.max(0,Math.min(1,(now-t[0])/(t[1]-t[0]))):0;if(!open)frac=now<(t?t[0]:0)||!t?0:1;
+ document.getElementById('needle').style.transform='rotate('+(-135+270*frac)+'deg)';
+ var row=document.querySelector('#hrs tr[data-d="'+d+'"]');if(row){row.className='today';row.cells[0].textContent+=' (today)';}
+ // service picker
+ var S=[
+  {h:'Seasonal maintenance',p:'Tune-ups to keep the furnace and AC ready before the season turns.',c:['Seasonal maintenance','Tune-ups']},
+  {h:'Repairs',p:'Repairs on the equipment that keeps the house comfortable.',c:['Furnaces','Air conditioners','Mini-splits']},
+  {h:'New installation',p:'“We sell and install equipment, and stand behind all our work.”',c:['Furnaces','Air conditioners','Mini-splits']},
+  {h:'Accessories',p:'Add-ons that make the system smarter, cleaner and safer.',c:['Humidifiers','ecobee / Nest smart thermostats','Air purification','Overflow alarms','Zoning']}
+ ];
+ var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+ function show(i){tabs.forEach(function(b,j){b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1;});var s=S[i];document.getElementById('pn').setAttribute('aria-labelledby','t'+i);document.getElementById('ph').textContent=s.h;document.getElementById('pp').textContent=s.p;var c=document.getElementById('pc');c.innerHTML='';s.c.forEach(function(x){var li=document.createElement('li');li.textContent=x;c.appendChild(li);});}
+ tabs.forEach(function(b,i){b.addEventListener('click',function(){show(i)});b.addEventListener('keydown',function(e){var n=e.key==='ArrowDown'||e.key==='ArrowRight'?1:e.key==='ArrowUp'||e.key==='ArrowLeft'?-1:0;if(n){e.preventDefault();var j=(i+n+4)%4;show(j);tabs[j].focus();}});});
+ show(0);
+})();
+</script>
+</body>
+</html>
