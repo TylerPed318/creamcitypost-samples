@@ -15,11 +15,12 @@
 
 
 
-- Dec 8 scheduled run (~5 PM CT): CCP-258 v2 shipped, 0 credits (copy and tile edits only). Queues empty; CCP-219/228 v2 still blocked.
 - Dec 9 scheduled run (~8 AM CT): CCP-261, 262, 264, 265 v1 shipped, 0 credits (262 logo and 265 photos hotlinked from Wix; 261/264 photo-free). No Higgsfield sandbox this run, so live checks were raw.githubusercontent 200 + local Chrome renders. Queues empty; CCP-219/228 v2 still blocked.
 - Dec 9 scheduled run (~9 AM CT): CCP-261 v2 shipped, 0 credits (price fix only). No sandbox again; checked raw 200 + local render. Queues empty; CCP-219/228 v2 still blocked.
+- Dec 9 scheduled run (~11 AM CT): CCP-264 v2 revision blocked (yolasite.com unreachable, no sandbox, hotlink forbidden); status emailed. Queues otherwise empty; CCP-219/228/264 v2 blocked.
 
 ## Open items
+blocked — CCP-264 v2 revision 1a25b9744b365c62 open (Dec 9 scheduled run; 0 credits): must host their Yola photos (our pics 353 / 017) in repo, host blocked by container proxy, no sandbox; status 1a25bc41f2d19378 SENT to Tyler only asking for files in cloyds-painting/img/ or hotlink OK; v1 unchanged.
 done — CCP-261 v2 (Dec 9 scheduled run; 0 credits; ready1a25b56a8b2ba871 SENT to Tyler only; toilet/sink from $100 + call-to-confirm, ticket price follows job; Germantown left in lead line)
 done — CCP-265 v1 (Dec 9 scheduled run; 0 credits; ready1a25b26663a698e7 SENT to Tyler only; Wix photos hotlinked (not viewable here), room-door picker + pay-when-done band)
 done — CCP-264 v1 (Dec 9 scheduled run; 0 credits; ready1a25b24bb75c006d SENT to Tyler only; photo-free, typeset name, job matcher pulling own-site testimonials; owner photo held until identity confirmed)
@@ -85,6 +86,7 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-264 v1 revision 1a25b9744b365c62 BLOCKED (not handled); status 1a25bc41f2d19378 SENT Dec 9.
 CCP-265 brief1a25af0129f3c5e2 handled; v1 ready1a25b26663a698e7 SENT, 0 credits.
 CCP-264 brief1a25aefec6bad5fc handled; v1 ready1a25b24bb75c006d SENT, 0 credits, photo-free.
 CCP-262 brief1a25aefc47c013a2 handled; v1 ready1a25b232d3352504 SENT, 0 credits, photo-free.
