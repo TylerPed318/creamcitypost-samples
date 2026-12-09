@@ -20,6 +20,7 @@
 - Dec 8 scheduled run (~5 PM CT): CCP-258 v2 shipped, 0 credits (copy and tile edits only). Queues empty; CCP-219/228 v2 still blocked.
 
 ## Open items
+in progress — CCP-261 (Dec 9 8:05 AM CT, scheduled run)
 done — CCP-258 v2 (Dec 8 scheduled run; 0 credits; ready1a257e9145a5fd39 SENT to Tyler only; residential tile swapped for Yelp-backed lock repair, safes softened, owner note removed)
 done — CCP-252 v1 (Dec 8 scheduled run; 0 credits; ready1a2574a66e196efb SENT to Tyler only; Wix logo/photos hotlinked, panel-brand replace-list checker + town checker; van man unnamed, no hours posted)
 done — CCP-257 v1 (Dec 8 scheduled run; 0 credits; ready1a2574a694d06aee SENT to Tyler only; photo-free, typeset name, repair-tag builder; pickup/delivery omitted, generated images skipped)
