@@ -226,3 +226,5 @@ Old handoff and "done" lines moved out of `sample-log.md` on Dec 2, 2026 so each
 - Dec 6 scheduled run (~5 PM CT): CCP-239 and 245 v2 shipped (phone hero photo above the call bar), 0 credits; photos still hotlinked since both hosts are blocked here. Queues empty; CCP-219/228 v2 still blocked.
 
 - Dec 7 scheduled run (~8 AM CT): CCP-248 and 250 v1 shipped, 0 credits (248 Wix photo hotlinked; 250 photo-free; generated images in both briefs skipped). Queues empty; CCP-219/228 v2 still blocked.
+
+- Dec 7 scheduled run (~1 PM CT): CCP-251 v1 shipped, 0 credits (real logo and 2 Squarespace photos hotlinked; switch job picker + open-now card). Queues empty; CCP-219/228 v2 still blocked.
