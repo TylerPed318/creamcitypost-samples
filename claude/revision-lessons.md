@@ -164,3 +164,5 @@ Approved as final so far: CCP-005 v3, CCP-007 v3, CCP-008 v3, CCP-009 v3, CCP-01
 
 ## Dec 8 — CCP-258 v2 (services from a substitute source)
 - When the prospect's own site states no services (Coming Soon page), check their Yelp/Google listing before building service tiles: Acme Lock's Yelp says commercial/industrial only, no residential or automotive, so a generic Residential tile was a factual error. Never ship owner-facing build notes or "placeholder" wording on the page.
+
+- CCP-261 v2 (Dec 9): when their homepage and Prices page post different starting prices for the same job, show the lower posted figure as "from $X" plus a "Call to confirm your price" line, and make interactive price outputs follow the same per-job numbers. Don't pick one page's number silently.

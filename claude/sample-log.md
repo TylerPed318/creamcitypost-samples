@@ -14,13 +14,13 @@
 
 
 
-- Dec 8 scheduled run (~2 PM CT): CCP-252, 257, 258, 259 v1 shipped, 0 credits (252/259 photos hotlinked; 257/258 photo-free, generated images skipped). Queues empty; CCP-219/228 v2 still blocked.
 
 - Dec 8 scheduled run (~5 PM CT): CCP-258 v2 shipped, 0 credits (copy and tile edits only). Queues empty; CCP-219/228 v2 still blocked.
 - Dec 9 scheduled run (~8 AM CT): CCP-261, 262, 264, 265 v1 shipped, 0 credits (262 logo and 265 photos hotlinked from Wix; 261/264 photo-free). No Higgsfield sandbox this run, so live checks were raw.githubusercontent 200 + local Chrome renders. Queues empty; CCP-219/228 v2 still blocked.
+- Dec 9 scheduled run (~9 AM CT): CCP-261 v2 shipped, 0 credits (price fix only). No sandbox again; checked raw 200 + local render. Queues empty; CCP-219/228 v2 still blocked.
 
 ## Open items
-in progress — CCP-261 (9:05 AM CT Dec 9, scheduled run)
+done — CCP-261 v2 (Dec 9 scheduled run; 0 credits; ready1a25b56a8b2ba871 SENT to Tyler only; toilet/sink from $100 + call-to-confirm, ticket price follows job; Germantown left in lead line)
 done — CCP-265 v1 (Dec 9 scheduled run; 0 credits; ready1a25b26663a698e7 SENT to Tyler only; Wix photos hotlinked (not viewable here), room-door picker + pay-when-done band)
 done — CCP-264 v1 (Dec 9 scheduled run; 0 credits; ready1a25b24bb75c006d SENT to Tyler only; photo-free, typeset name, job matcher pulling own-site testimonials; owner photo held until identity confirmed)
 done — CCP-262 v1 (Dec 9 scheduled run; 0 credits; ready1a25b232d3352504 SENT to Tyler only; Wix logo hotlinked, thermostat open-now dial + service picker; photo-free, generated images skipped)
@@ -89,6 +89,7 @@ CCP-265 brief1a25af0129f3c5e2 handled; v1 ready1a25b26663a698e7 SENT, 0 credits.
 CCP-264 brief1a25aefec6bad5fc handled; v1 ready1a25b24bb75c006d SENT, 0 credits, photo-free.
 CCP-262 brief1a25aefc47c013a2 handled; v1 ready1a25b232d3352504 SENT, 0 credits, photo-free.
 CCP-261 brief1a25aef8a9ca8eb5 handled; v1 ready1a25b216e8648fc6 SENT, 0 credits, photo-free.
+CCP-261 revision1a25b275a895a316 handled; v2 ready1a25b56a8b2ba871 SENT, 0 credits.
 CCP-258 v1 revision1a257c4ed6d2a204 handled; v2 ready1a257e9145a5fd39 SENT, 0 credits.
 CCP-252 brief1a2570e6850e8644 handled; v1 ready1a2574a66e196efb SENT, 0 credits.
 CCP-257 brief1a2570ea5489b0af handled; v1 ready1a2574a694d06aee SENT, 0 credits, photo-free.
@@ -263,7 +264,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-265 | Poss Home Improvements 2 | Remodeling, Menomonee Falls | brief | v1 | poss-home-improvements/ | Ready emailed Dec 9; room-door picker, Wix photos hotlinked, 0 credits |
 | CCP-264 | Cloyd's Painting | Painting/drywall, Waukesha | brief | v1 | cloyds-painting/ | Ready emailed Dec 9; job matcher + own-site testimonials, photo-free, 0 credits |
 | CCP-262 | Baquero's Heating & Cooling | HVAC, Shorewood | brief | v1 | baqueros-heating-cooling/ | Ready emailed Dec 9; thermostat open-now dial + service picker, photo-free, 0 credits |
-| CCP-261 | Milw Drain Cleaning | Drain cleaning, West Allis | brief | v1 | milw-drain-cleaning/ | Ready emailed Dec 9; price receipt + ticket builder, photo-free, 0 credits |
+| CCP-261 | Milw Drain Cleaning | Drain cleaning, West Allis | brief | v2 | milw-drain-cleaning/ | v2 ready emailed Dec 9 (toilet/sink from $100); price receipt + ticket builder, photo-free, 0 credits |
 | CCP-259 | Sons of Tun Pest Control | Pest control, West Allis | brief | v1 | sons-of-tun-pest-control/ | Ready emailed Dec 8; plan planner + open-now card, photos hotlinked, 0 credits |
 | CCP-258 | AAA Acme Lock Company Inc | Locksmith, Milwaukee | brief | v2 | acme-lock/ | v2 ready emailed Dec 8; Yelp-backed service chooser (commercial only, no residential), photo-free, 0 credits |
 | CCP-257 | Ingersoll's Small Engine Repair | Small engine repair, Sullivan | brief (Facebook only) | v1 | ingersolls-small-engine/ | Ready emailed Dec 8; repair-tag builder, photo-free, 0 credits |
