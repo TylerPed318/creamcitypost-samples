@@ -20,7 +20,8 @@
 - Dec 8 scheduled run (~5 PM CT): CCP-258 v2 shipped, 0 credits (copy and tile edits only). Queues empty; CCP-219/228 v2 still blocked.
 
 ## Open items
-in progress — CCP-261 (Dec 9 8:05 AM CT, scheduled run)
+in progress — CCP-262 (Dec 9 8:07 AM CT, scheduled run)
+done — CCP-261 v1 (Dec 9 scheduled run; 0 credits; ready1a25b216e8648fc6 SENT to Tyler only; photo-free, typeset name, price receipt + ticket builder; $100 vs $125 conflict, used $125)
 done — CCP-258 v2 (Dec 8 scheduled run; 0 credits; ready1a257e9145a5fd39 SENT to Tyler only; residential tile swapped for Yelp-backed lock repair, safes softened, owner note removed)
 done — CCP-252 v1 (Dec 8 scheduled run; 0 credits; ready1a2574a66e196efb SENT to Tyler only; Wix logo/photos hotlinked, panel-brand replace-list checker + town checker; van man unnamed, no hours posted)
 done — CCP-257 v1 (Dec 8 scheduled run; 0 credits; ready1a2574a694d06aee SENT to Tyler only; photo-free, typeset name, repair-tag builder; pickup/delivery omitted, generated images skipped)
@@ -81,6 +82,7 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-261 brief1a25aef8a9ca8eb5 handled; v1 ready1a25b216e8648fc6 SENT, 0 credits, photo-free.
 CCP-258 v1 revision1a257c4ed6d2a204 handled; v2 ready1a257e9145a5fd39 SENT, 0 credits.
 CCP-252 brief1a2570e6850e8644 handled; v1 ready1a2574a66e196efb SENT, 0 credits.
 CCP-257 brief1a2570ea5489b0af handled; v1 ready1a2574a694d06aee SENT, 0 credits, photo-free.
@@ -252,6 +254,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 
 | ID | Business | Trade / City | Source lead | Latest | Folder | Status |
 |---|---|---|---|---|---|---|
+| CCP-261 | Milw Drain Cleaning | Drain cleaning, West Allis | brief | v1 | milw-drain-cleaning/ | Ready emailed Dec 9; price receipt + ticket builder, photo-free, 0 credits |
 | CCP-259 | Sons of Tun Pest Control | Pest control, West Allis | brief | v1 | sons-of-tun-pest-control/ | Ready emailed Dec 8; plan planner + open-now card, photos hotlinked, 0 credits |
 | CCP-258 | AAA Acme Lock Company Inc | Locksmith, Milwaukee | brief | v2 | acme-lock/ | v2 ready emailed Dec 8; Yelp-backed service chooser (commercial only, no residential), photo-free, 0 credits |
 | CCP-257 | Ingersoll's Small Engine Repair | Small engine repair, Sullivan | brief (Facebook only) | v1 | ingersolls-small-engine/ | Ready emailed Dec 8; repair-tag builder, photo-free, 0 credits |
