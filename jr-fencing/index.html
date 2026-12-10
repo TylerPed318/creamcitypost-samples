@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- CCP-268 v2 -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>J &amp; R Fencing Contractors — Website concept by Cream City Post</title>
@@ -64,8 +65,6 @@ h2{font-family:"Zilla Slab",serif;font-weight:700;font-size:clamp(2.1rem,4vw,3.2
 .show{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:0;border-radius:4px;overflow:hidden;background:var(--black);color:#fff;min-height:420px}
 .show .ph{position:relative;background:#262626;min-height:300px}
 .show .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.show .ph .art{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(#2b4a22,#1d3317)}
-.show .ph .art svg{width:70%;max-width:420px}
 .show .txt{padding:36px;display:flex;flex-direction:column;gap:14px;justify-content:center}
 .show h3{font-family:"Zilla Slab",serif;font-size:2rem;margin:0;line-height:1.05}
 .show p{margin:0;color:#d9d2c8}
@@ -138,7 +137,7 @@ footer a{color:#fff}
 
 <main id="main">
 <section class="hero" id="top" style="padding:0">
- <img src="https://jandrfencewaukesha.net/wp-content/uploads/2026/02/img_3984.jpg?w=1800" width="1800" height="1350" alt="Black ornamental iron fence installed by J &amp; R Fence" fetchpriority="high">
+ <img src="https://i0.wp.com/jandrfencewaukesha.net/wp-content/uploads/2026/02/img_3984.jpg?w=1800" width="1800" height="1350" alt="Black chain link fence installed by J &amp; R Fence" fetchpriority="high">
  <div class="wrap hin">
   <p class="tag">Family owned · 50+ years</p>
   <h1>Fences built for <span>Southeast Wisconsin</span> yards.</h1>
@@ -228,21 +227,19 @@ footer a{color:#fff}
 
 <script>
 (function(){
- var U='https://jandrfencewaukesha.net/wp-content/uploads/';
+ var U='https://i0.wp.com/jandrfencewaukesha.net/wp-content/uploads/';
  var D={
   wood:{h:'Wood fences',p:'Treated or cedar, built to your yard.',o:['Picket','Board-on-board','Solid privacy','Treated','Cedar'],img:U+'2026/02/img_6083.jpg?w=1200',alt:'Cedar picket fence by J & R Fence',cap:'Cedar picket fence, J & R job photo'},
-  vinyl:{h:'Vinyl fences',p:'Clean white vinyl privacy fencing.',o:['White vinyl privacy'],img:U+'2023/05/image4.jpeg?w=1200',alt:'White vinyl privacy fence by J & R Fence',cap:'White vinyl privacy fence, J & R job photo'},
+  vinyl:{h:'Vinyl fences',p:'Clean white vinyl privacy fencing.',o:['White vinyl privacy'],img:U+'2023/08/img_0134.jpeg?w=1200',alt:'White vinyl privacy fence by J & R Fence',cap:'White vinyl privacy fence, J & R job photo'},
   iron:{h:'Ornamental iron',p:'Black ornamental iron fencing and arched gates.',o:['Black ornamental iron','Arch gates'],img:U+'2026/02/img_5436.jpg?w=1200',alt:'Black iron arch gate by J & R Fence',cap:'Ornamental iron gate, J & R job photo'},
-  chain:{h:'Chain link',p:'Chain link fencing, with privacy slats if you want them.',o:['Chain link','Privacy slats'],art:'chain'},
-  rail:{h:'Split rail',p:'Classic cedar split rail for open yards and borders.',o:['Cedar split rail'],art:'rail'}
+  chain:{h:'Chain link',p:'Chain link fencing, with privacy slats if you want them.',o:['Chain link','Privacy slats'],img:U+'2026/02/img_3984.jpg?w=1200',alt:'Black chain link fence by J & R Fence',cap:'Black chain link fence, J & R job photo'},
+  rail:{h:'Split rail',p:'Classic cedar split rail for open yards and borders.',o:['Cedar split rail'],img:U+'2026/02/resized_20250510_121838.jpeg?w=1200',alt:'Cedar split rail fence by J & R Fence',cap:'Cedar split rail fence, J & R job photo'}
  };
- var ART={chain:'<svg viewBox="0 0 200 120" aria-hidden="true"><defs><pattern id="cl" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="none" stroke="#cfd6c8" stroke-width="1.6"/></pattern></defs><rect x="10" y="14" width="180" height="96" fill="url(#cl)"/><path d="M10 14h180M10 110h180" stroke="#e8e2d8" stroke-width="4"/><path d="M10 10v104M100 10v104M190 10v104" stroke="#e8e2d8" stroke-width="5"/></svg>',
-  rail:'<svg viewBox="0 0 200 120" aria-hidden="true"><path d="M30 118V20M100 118V20M170 118V20" stroke="#B5703A" stroke-width="10"/><path d="M10 48l180 6M10 84l180-4" stroke="#c88350" stroke-width="8" stroke-linecap="round"/></svg>'};
  var tabs=[].slice.call(document.querySelectorAll('.types [role=tab]')),ph=document.getElementById('ph'),tx=document.getElementById('txt');
  function show(b){tabs.forEach(function(t){var on=t===b;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1});
   var d=D[b.dataset.k];
-  ph.innerHTML=d.img?'<img src="'+d.img+'" alt="'+d.alt+'" width="1200" height="900">':'<div class="art">'+ART[d.art]+'</div>';
-  tx.innerHTML='<h3>'+d.h+'</h3><p>'+d.p+'</p><ul>'+d.o.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'+(d.cap?'<p class="cap">'+d.cap+'</p>':'<p class="cap">Illustration. Ask to see photos of past jobs.</p>')+'<div class="cta"><a class="btn btn-cedar" href="tel:+12625421327">Call for a free estimate</a></div>';}
+  ph.innerHTML='<img src="'+d.img+'" alt="'+d.alt+'" width="1200" height="900">';
+  tx.innerHTML='<h3>'+d.h+'</h3><p>'+d.p+'</p><ul>'+d.o.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'+'<p class="cap">'+d.cap+'</p>'+'<div class="cta"><a class="btn btn-cedar" href="tel:+12625421327">Call for a free estimate</a></div>';}
  tabs.forEach(function(b,i){b.addEventListener('click',function(){show(b)});b.addEventListener('keydown',function(e){var n=null;if(e.key==='ArrowRight'||e.key==='ArrowDown')n=tabs[(i+1)%tabs.length];if(e.key==='ArrowLeft'||e.key==='ArrowUp')n=tabs[(i-1+tabs.length)%tabs.length];if(n){e.preventDefault();n.focus();show(n)}})});
  show(tabs[0]);
 })();
