@@ -20,7 +20,7 @@
 - Dec 9 scheduled run (~11 AM CT): CCP-264 v2 revision blocked (yolasite.com unreachable, no sandbox, hotlink forbidden); status emailed. Queues otherwise empty; CCP-219/228/264 v2 blocked.
 
 ## Open items
-in progress — CCP-269 (Dec 10 8:11 AM CT, scheduled run)
+done — CCP-269 v1 (Dec 10 scheduled run; 0 credits; ready1a2604d631b3640a SENT to Tyler only; Wix van/techs hotlinked, comfort equipment picker + 3-step quote band + Armstrong warranty strip; no reviews (Google unverified), family photo skipped)
 done — CCP-268 v1 (Dec 10 scheduled run; 0 credits; ready1a2604bb48ce061c SENT to Tyler only; WordPress photos hotlinked ?w=, fence-type picker with own job photos; typeset logo, chain link/split rail illustrated)
 done — CCP-267 v1 (Dec 10 scheduled run; 0 credits; ready1a2604a11fac05b8 SENT to Tyler only; Wix photos hotlinked, shop-by-space picker + 8-town checker; Delafield vs Oconomowoc address to confirm, typeset logo)
 done — CCP-266 v1 (Dec 10 scheduled run; 0 credits; ready1a26048130c013e6 SENT to Tyler only; kitchen hero hotlinked (confirm it's their job), tile-board estimate builder with working mailto; typeset logo, watermarked gallery skipped)
@@ -90,6 +90,7 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-269 brief1a2601222087f9b7 handled; v1 ready1a2604d631b3640a SENT, 0 credits.
 CCP-268 brief1a26011f642a821a handled; v1 ready1a2604bb48ce061c SENT, 0 credits.
 CCP-267 brief1a26011cabfa4a48 handled; v1 ready1a2604a11fac05b8 SENT, 0 credits.
 CCP-266 brief1a26011a31125070 handled; v1 ready1a26048130c013e6 SENT, 0 credits.
@@ -270,6 +271,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 
 | ID | Business | Trade / City | Source lead | Latest | Folder | Status |
 |---|---|---|---|---|---|---|
+| CCP-269 | Yoders Heating & Cooling LLC | HVAC, Dousman | brief | v1 | yoders-heating-cooling/ | Ready emailed Dec 10; equipment picker + 3-step quote band, Wix photos hotlinked, 0 credits |
 | CCP-268 | J & R Fencing Contractors | Fencing, Waukesha | brief | v1 | jr-fencing/ | Ready emailed Dec 10; fence-type picker with job photos, hotlinked, 0 credits |
 | CCP-267 | Millot Tile | Tile, Oconomowoc/Delafield | brief | v1 | millot-tile/ | Ready emailed Dec 10; shop-by-space picker + town checker, Wix photos hotlinked, 0 credits |
 | CCP-266 | Horizon Tile and Stone | Tile, Waukesha | brief | v1 | horizon-tile-and-stone/ | Ready emailed Dec 10; tile-board estimate builder, kitchen hero hotlinked, 0 credits |
