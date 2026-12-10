@@ -166,3 +166,6 @@ Approved as final so far: CCP-005 v3, CCP-007 v3, CCP-008 v3, CCP-009 v3, CCP-01
 - When the prospect's own site states no services (Coming Soon page), check their Yelp/Google listing before building service tiles: Acme Lock's Yelp says commercial/industrial only, no residential or automotive, so a generic Residential tile was a factual error. Never ship owner-facing build notes or "placeholder" wording on the page.
 
 - CCP-261 v2 (Dec 9): when their homepage and Prices page post different starting prices for the same job, show the lower posted figure as "from $X" plus a "Call to confirm your price" line, and make interactive price outputs follow the same per-job numbers. Don't pick one page's number silently.
+
+- Dec 10 (CCP-266 v2): on phones the hero photo must sit fully above the sticky bar (788px at 390x844). Put it right after the hero buttons, before side notes, tighten hero spacing, and measure its top/bottom in a 390x844 iframe before sending.
+- Dec 10 (CCP-268 v2): every photo in an interactive must match its caption on the client's own site (an image named for vinyl was really chain link). Check the site's caption for each file, and prefer their real job photos over drawn illustrations when they exist.
