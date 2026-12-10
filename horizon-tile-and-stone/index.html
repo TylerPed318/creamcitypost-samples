@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Horizon Tile and Stone — Website concept by Cream City Post</title>
+<!-- CCP-266 v2 -->
 <meta name="description" content="Family-owned tile and stone installation in Waukesha, serving most of Southeastern Wisconsin.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23333333'/%3E%3Cpath d='M8 44h48' stroke='%23B89B72' stroke-width='4'/%3E%3Cpath d='M16 44a16 16 0 0 1 32 0' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,12 +37,13 @@ nav.links a:hover{border-color:var(--stone)}
 .hero{padding:56px 0 0;position:relative}
 .hero h1{font-family:Fraunces,serif;font-weight:700;font-size:clamp(2.5rem,5.6vw,4.6rem);line-height:1.02;margin:0 0 18px;color:var(--char);max-width:16ch;letter-spacing:-.01em}
 .hero h1 em{font-style:italic;color:var(--stone-d);font-weight:500}
-.htop{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:40px;align-items:end}
+.htop{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);column-gap:40px;align-items:end}
+.htop .frame{grid-column:1/-1}
 .sub{font-size:1.12rem;color:var(--muted);max-width:46ch;margin:0 0 26px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .hnote{border-left:3px solid var(--stone);padding:4px 0 4px 18px;color:var(--muted);font-size:.98rem}
 .hnote b{display:block;color:var(--char);font-size:1.05rem}
-.frame{margin-top:44px;position:relative;border-radius:6px;overflow:hidden;aspect-ratio:8/3;background:var(--char) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20'%3E%3Cpath d='M0 0h40v20H0z' fill='%23333'/%3E%3Cpath d='M0 .5h40M20 0v10M0 10.5h40M0 10v10M40 10v10' stroke='%23444' /%3E%3C/svg%3E")}
+.frame{margin:44px 0 0;position:relative;border-radius:6px;overflow:hidden;aspect-ratio:8/3;background:var(--char) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20'%3E%3Cpath d='M0 0h40v20H0z' fill='%23333'/%3E%3Cpath d='M0 .5h40M20 0v10M0 10.5h40M0 10v10M40 10v10' stroke='%23444' /%3E%3C/svg%3E")}
 .frame img{width:100%;height:100%;object-fit:cover;color:transparent}
 .frame::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 10px rgba(250,248,244,.9);pointer-events:none;border-radius:6px}
 .frame figcaption{position:absolute;right:22px;bottom:20px;background:rgba(34,34,34,.82);color:#fff;font-size:.82rem;padding:6px 12px;border-radius:3px}
@@ -104,8 +106,19 @@ footer a{color:#fff}
 }
 @media (max-width:600px){
  .hd .btn{display:none}
- .frame{aspect-ratio:4/3}
- .frame figcaption{right:14px;bottom:14px}
+ .hd{min-height:64px}
+ .hero{padding-top:20px}
+ .hero .eyebrow{font-size:.72rem;letter-spacing:.16em}
+ .hero h1{font-size:2.15rem;margin:6px 0 10px;max-width:none}
+ .sub{font-size:.96rem;line-height:1.5;margin:0 0 14px}
+ .hero .cta{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .hero .cta .btn{padding:10px 8px;font-size:.9rem;line-height:1.2;text-align:center}
+ .htop{display:flex;flex-direction:column;align-items:stretch}
+ .htop .frame{order:2;margin-top:16px;aspect-ratio:3/2}
+ .htop .frame img{object-position:50% 45%}
+ .htop .hnote{order:3;margin:22px 0 0}
+ .frame::after{box-shadow:inset 0 0 0 6px rgba(250,248,244,.9)}
+ .frame figcaption{right:12px;bottom:12px;font-size:.75rem;padding:4px 9px}
  .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
  .proof ul{grid-template-columns:1fr}
  section{padding:60px 0}
@@ -135,20 +148,18 @@ footer a{color:#fff}
 
 <main id="main">
 <section class="hero" id="top" style="padding-bottom:0">
- <div class="wrap">
-  <div class="htop">
-   <div>
-    <p class="eyebrow">Waukesha · Southeastern Wisconsin</p>
-    <h1>Tile and stone, <em>set right</em> the first time.</h1>
-    <p class="sub">Bathroom remodels, showers and tubs, floors, fireplaces, backsplashes and decorative walls, installed by a family-owned crew with a clean, on-time work site.</p>
-    <div class="cta">
-     <a class="btn btn-dark" href="tel:+14148819617">Call 414-881-9617</a>
-     <a class="btn btn-line" href="#rooms">Plan a no-cost estimate</a>
-    </div>
+ <div class="wrap htop">
+  <div class="htext">
+   <p class="eyebrow">Waukesha · Southeastern Wisconsin</p>
+   <h1>Tile and stone, <em>set right</em> the first time.</h1>
+   <p class="sub">Bathroom remodels, showers and tubs, floors, fireplaces, backsplashes and decorative walls, installed by a family-owned crew with a clean, on-time work site.</p>
+   <div class="cta">
+    <a class="btn btn-dark" href="tel:+14148819617">Call 414-881-9617</a>
+    <a class="btn btn-line" href="#rooms">Plan a no-cost estimate</a>
    </div>
-   <p class="hnote"><b>Over 20 years of experience</b>Hundreds of successful projects throughout southeastern Wisconsin.</p>
   </div>
-  <figure class="frame" style="margin-left:0;margin-right:0;margin-bottom:0">
+  <p class="hnote"><b>Over 20 years of experience</b>Hundreds of successful projects throughout southeastern Wisconsin.</p>
+  <figure class="frame">
    <img src="https://horizontileandstone.com/images/backsplash-tile-installers.jpg" width="2000" height="750" alt="Kitchen with a tiled backsplash" fetchpriority="high">
    <figcaption>Kitchen backsplash</figcaption>
   </figure>
