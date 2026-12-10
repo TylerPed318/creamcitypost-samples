@@ -13,6 +13,8 @@
 - Dec 10 scheduled run (~8 AM CT): CCP-266, 267, 268, 269 v1 shipped, 0 credits (photos hotlinked; host blocked so not viewed here). No sandbox; checked raw 200 + local Chrome renders. Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-266 v2 (11:05 AM CT, scheduled run)
+in progress — CCP-268 v2 (11:05 AM CT, scheduled run)
 done — CCP-269 v1 (Dec 10 scheduled run; 0 credits; ready1a2604d631b3640a SENT to Tyler only; Wix van/techs hotlinked, comfort equipment picker + 3-step quote band + Armstrong warranty strip; no reviews (Google unverified), family photo skipped)
 done — CCP-268 v1 (Dec 10 scheduled run; 0 credits; ready1a2604bb48ce061c SENT to Tyler only; WordPress photos hotlinked ?w=, fence-type picker with own job photos; typeset logo, chain link/split rail illustrated)
 done — CCP-267 v1 (Dec 10 scheduled run; 0 credits; ready1a2604a11fac05b8 SENT to Tyler only; Wix photos hotlinked, shop-by-space picker + 8-town checker; Delafield vs Oconomowoc address to confirm, typeset logo)
