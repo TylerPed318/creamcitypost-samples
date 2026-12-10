@@ -20,7 +20,8 @@
 - Dec 9 scheduled run (~11 AM CT): CCP-264 v2 revision blocked (yolasite.com unreachable, no sandbox, hotlink forbidden); status emailed. Queues otherwise empty; CCP-219/228/264 v2 blocked.
 
 ## Open items
-in progress — CCP-266 (Dec 10 8:05 AM CT, scheduled run)
+in progress — CCP-267 (Dec 10 8:07 AM CT, scheduled run)
+done — CCP-266 v1 (Dec 10 scheduled run; 0 credits; ready1a26048130c013e6 SENT to Tyler only; kitchen hero hotlinked (confirm it's their job), tile-board estimate builder with working mailto; typeset logo, watermarked gallery skipped)
 blocked — CCP-264 v2 revision 1a25b9744b365c62 open (Dec 9 scheduled run; 0 credits): must host their Yola photos (our pics 353 / 017) in repo, host blocked by container proxy, no sandbox; status 1a25bc41f2d19378 SENT to Tyler only asking for files in cloyds-painting/img/ or hotlink OK; v1 unchanged.
 done — CCP-261 v2 (Dec 9 scheduled run; 0 credits; ready1a25b56a8b2ba871 SENT to Tyler only; toilet/sink from $100 + call-to-confirm, ticket price follows job; Germantown left in lead line)
 done — CCP-265 v1 (Dec 9 scheduled run; 0 credits; ready1a25b26663a698e7 SENT to Tyler only; Wix photos hotlinked (not viewable here), room-door picker + pay-when-done band)
@@ -87,6 +88,7 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-266 brief1a26011a31125070 handled; v1 ready1a26048130c013e6 SENT, 0 credits.
 CCP-264 v1 revision 1a25b9744b365c62 BLOCKED (not handled); status 1a25bc41f2d19378 SENT Dec 9.
 CCP-265 brief1a25af0129f3c5e2 handled; v1 ready1a25b26663a698e7 SENT, 0 credits.
 CCP-264 brief1a25aefec6bad5fc handled; v1 ready1a25b24bb75c006d SENT, 0 credits, photo-free.
@@ -264,6 +266,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 
 | ID | Business | Trade / City | Source lead | Latest | Folder | Status |
 |---|---|---|---|---|---|---|
+| CCP-266 | Horizon Tile and Stone | Tile, Waukesha | brief | v1 | horizon-tile-and-stone/ | Ready emailed Dec 10; tile-board estimate builder, kitchen hero hotlinked, 0 credits |
 | CCP-265 | Poss Home Improvements 2 | Remodeling, Menomonee Falls | brief | v1 | poss-home-improvements/ | Ready emailed Dec 9; room-door picker, Wix photos hotlinked, 0 credits |
 | CCP-264 | Cloyd's Painting | Painting/drywall, Waukesha | brief | v1 | cloyds-painting/ | Ready emailed Dec 9; job matcher + own-site testimonials, photo-free, 0 credits |
 | CCP-262 | Baquero's Heating & Cooling | HVAC, Shorewood | brief | v1 | baqueros-heating-cooling/ | Ready emailed Dec 9; thermostat open-now dial + service picker, photo-free, 0 credits |
