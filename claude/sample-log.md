@@ -20,6 +20,7 @@
 - Dec 9 scheduled run (~11 AM CT): CCP-264 v2 revision blocked (yolasite.com unreachable, no sandbox, hotlink forbidden); status emailed. Queues otherwise empty; CCP-219/228/264 v2 blocked.
 
 ## Open items
+in progress — CCP-266 (Dec 10 8:05 AM CT, scheduled run)
 blocked — CCP-264 v2 revision 1a25b9744b365c62 open (Dec 9 scheduled run; 0 credits): must host their Yola photos (our pics 353 / 017) in repo, host blocked by container proxy, no sandbox; status 1a25bc41f2d19378 SENT to Tyler only asking for files in cloyds-painting/img/ or hotlink OK; v1 unchanged.
 done — CCP-261 v2 (Dec 9 scheduled run; 0 credits; ready1a25b56a8b2ba871 SENT to Tyler only; toilet/sink from $100 + call-to-confirm, ticket price follows job; Germantown left in lead line)
 done — CCP-265 v1 (Dec 9 scheduled run; 0 credits; ready1a25b26663a698e7 SENT to Tyler only; Wix photos hotlinked (not viewable here), room-door picker + pay-when-done band)
