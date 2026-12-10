@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Yoders Heating &amp; Cooling — Website concept by Cream City Post</title>
+<meta name="description" content="Heating, cooling and indoor air quality for southeast Wisconsin since 2012. Dousman, WI.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23005080'/%3E%3Cpath d='M18 14l14 20 14-20' fill='none' stroke='%23fff' stroke-width='7' stroke-linejoin='round'/%3E%3Cpath d='M32 34v18' stroke='%23E81828' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#005080;--navy-d:#003a5e;--navy-dd:#00263f;--red:#E81828;--red-d:#c0101e;--sky:#e8f2f8;--ink:#0f1f2b;--muted:#4a5a66;--line:#d4e2ec;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Source Sans 3",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:1.06rem}
+a{color:inherit}img{max-width:100%;height:auto;display:block;color:transparent}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+:focus-visible{outline:3px solid #ffb400;outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:10px;z-index:99}
+.topbar{background:var(--navy-dd);color:#d7e6f0;font-size:.9rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding:6px 0}
+.topbar b{color:#fff}
+header{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:74px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:48px}
+.logo svg{width:44px;height:44px}
+.logo b{font-family:Sora,sans-serif;font-weight:800;font-size:1.45rem;color:var(--navy);line-height:1;letter-spacing:-.01em}
+.logo small{display:block;font-family:Sora;font-weight:600;font-size:.72rem;color:var(--red-d);letter-spacing:.14em;text-transform:uppercase;margin-top:4px}
+nav.links{display:flex;gap:24px;font-weight:600}
+nav.links a{text-decoration:none;padding:12px 0}nav.links a:hover{color:var(--navy)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid transparent;font-family:inherit;font-size:1rem;cursor:pointer;transition:background .15s,transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-d)}
+.btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--navy-d)}
+.btn-line{border-color:#fff;color:#fff}.btn-line:hover{background:rgba(255,255,255,.1)}
+.btn-ghost{border-color:var(--navy);color:var(--navy)}
+/* hero */
+.hero{background:radial-gradient(1200px 500px at 85% 0,#0a6aa3 0,transparent 60%),var(--navy-d);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:120px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 2px,transparent 2px 14px);pointer-events:none}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;padding:72px 0 88px;position:relative;z-index:1}
+.chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border-radius:999px;padding:6px 14px;font-weight:700;font-size:.9rem}
+.chip i{width:9px;height:9px;border-radius:50%;background:#3ddc84;display:inline-block;box-shadow:0 0 0 4px rgba(61,220,132,.25)}
+h1{font-family:Sora,sans-serif;font-weight:800;font-size:clamp(2.5rem,5vw,4.1rem);line-height:1.04;margin:18px 0 18px;letter-spacing:-.02em}
+h1 span{color:#ff6b75}
+.sub{font-size:1.18rem;color:#d3e4ef;max-width:44ch;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.van{position:relative;border-radius:18px;overflow:hidden;background:#0b3550;box-shadow:0 30px 60px rgba(0,0,0,.35);max-width:620px;justify-self:end;width:100%;aspect-ratio:16/9}
+.van img{width:100%;height:100%;object-fit:cover}
+.van::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,38,63,.55),transparent 45%)}
+.van p{position:absolute;left:18px;bottom:14px;margin:0;z-index:1;font-weight:700;font-size:.92rem}
+/* proof */
+.proof{background:var(--red);color:#fff}
+.proof ul{list-style:none;margin:0 auto;padding:18px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.proof li{display:flex;flex-direction:column;border-left:2px solid rgba(255,255,255,.4);padding-left:14px}
+.proof b{font-family:Sora;font-size:1.08rem}.proof span{font-size:.9rem;color:#ffe3e5}
+section{padding:88px 0}
+.eyebrow{font-family:Sora;font-weight:700;color:var(--red-d);text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;margin:0}
+h2{font-family:Sora;font-weight:800;font-size:clamp(2rem,3.8vw,3rem);line-height:1.08;margin:10px 0 14px;color:var(--navy-d);letter-spacing:-.02em}
+.lead{color:var(--muted);max-width:60ch;margin:0}
+/* comfort picker */
+.picker{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:28px;margin-top:36px}
+.cats{display:grid;gap:12px;align-content:start}
+.cats button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:center;padding:16px 18px;border-radius:14px;border:2px solid var(--line);background:#fff;min-height:76px}
+.cats button svg{width:52px;height:52px}
+.cats button b{font-family:Sora;font-size:1.15rem;color:var(--navy-d);display:block}
+.cats button span{font-size:.92rem;color:var(--muted)}
+.cats button:hover{border-color:var(--navy)}
+.cats button[aria-pressed="true"]{border-color:var(--navy);background:var(--sky);box-shadow:inset 6px 0 0 var(--red)}
+.cats button:focus-visible{outline:3px solid #ffb400;outline-offset:2px}
+.out{background:var(--navy-d);color:#fff;border-radius:18px;padding:32px;display:flex;flex-direction:column;gap:18px}
+.out h3{font-family:Sora;margin:0;font-size:1.5rem}
+.eq{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+.eq button{all:unset;box-sizing:border-box;cursor:pointer;min-height:44px;padding:9px 16px;border-radius:999px;border:2px solid rgba(255,255,255,.35);font-weight:600}
+.eq button:hover{border-color:#fff}
+.eq button[aria-pressed="true"]{background:#fff;color:var(--navy-d);border-color:#fff}
+.eq button:focus-visible{outline:3px solid #ffb400;outline-offset:2px}
+.out .note{margin:0;color:#bfd6e5;font-size:.95rem}
+.out .sum{background:rgba(255,255,255,.08);border-radius:12px;padding:14px 16px;margin:0;min-height:3.2em}
+/* steps */
+.steps{background:var(--sky)}
+.sgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px;counter-reset:s}
+.step{background:#fff;border-radius:16px;padding:28px;position:relative;border-top:5px solid var(--navy)}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-22px;right:22px;width:44px;height:44px;border-radius:50%;background:var(--red);color:#fff;font-family:Sora;font-weight:800;display:grid;place-items:center;font-size:1.2rem}
+.step h3{font-family:Sora;margin:0 0 8px;font-size:1.2rem;color:var(--navy-d)}
+.step p{margin:0;color:var(--muted)}
+.warr{margin-top:28px;display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;background:var(--navy);color:#fff;border-radius:16px;padding:22px 28px}
+.warr svg{width:54px;height:54px}
+.warr p{margin:0}.warr b{font-family:Sora;font-size:1.15rem;display:block}
+/* team + contact */
+.team{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:44px;align-items:center}
+.team figure{margin:0;border-radius:18px;overflow:hidden;background:var(--sky);max-width:520px}
+.team img{width:100%;aspect-ratio:1;object-fit:cover}
+.team figcaption{padding:12px 16px;font-size:.92rem;color:var(--muted)}
+.card{background:#fff;border:2px solid var(--line);border-radius:18px;padding:30px;margin-top:24px}
+.card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 18px}
+.card dt{font-family:Sora;font-weight:700;color:var(--red-d);font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;padding-top:4px}
+.card dd{margin:0;overflow-wrap:anywhere;min-width:0}
+.picker>*,.team>*,.hgrid>*{min-width:0}
+.card .cta{margin-top:20px}
+footer{background:var(--navy-dd);color:#bcd0de;font-size:.9rem;padding:26px 0 96px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#fff}
+.mbar{display:none}
+@media (max-width:920px){
+ nav.links{display:none}
+ .hgrid,.picker,.team{grid-template-columns:1fr}
+ .van{justify-self:stretch;max-width:none}
+ .proof ul{grid-template-columns:1fr 1fr}
+ .sgrid{grid-template-columns:1fr;gap:34px}
+ .warr{grid-template-columns:auto 1fr}
+ .warr .btn{grid-column:1/-1}
+}
+@media (max-width:600px){
+ .topbar span+span{display:none}
+ .hd .btn{display:none}
+ .hgrid{padding:48px 0 64px}
+ section{padding:60px 0}
+ .out{padding:24px 20px}
+ .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--navy-dd)}
+ .mbar a{min-height:56px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;text-decoration:none}
+ .mbar a:first-child{background:var(--red)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="wrap"><span><b>Available 24/7</b> · Call 262-468-6683</span><span>Dousman · southeast Wisconsin since 2012</span></div></div>
+<header>
+ <div class="wrap hd">
+  <a class="logo" href="#top" aria-label="Yoders Heating and Cooling home">
+   <svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="11" fill="#005080"/><path d="M12 10l10 14 10-14" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><path d="M22 24v11" stroke="#E81828" stroke-width="5" stroke-linecap="round"/></svg>
+   <span><b>Yoders</b><small>Heating &amp; Cooling</small></span>
+  </a>
+  <nav class="links" aria-label="Site">
+   <a href="#comfort">Services</a>
+   <a href="https://www.yodershc.com/installation">Installation</a>
+   <a href="https://www.yodershc.com/about">About</a>
+   <a href="https://www.yodershc.com/contact">Contact</a>
+  </nav>
+  <a class="btn btn-red" href="tel:+12624686683">Call 262-468-6683</a>
+ </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+ <div class="wrap hgrid">
+  <div>
+   <span class="chip"><i></i>Available 24/7</span>
+   <h1>Indoor comfort for <span>southeast Wisconsin</span>, since 2012.</h1>
+   <p class="sub">Furnaces, boilers, AC, heat pumps and mini-splits, plus air quality and duct cleaning. Flat-rate pricing and no pushy salespeople.</p>
+   <div class="cta">
+    <a class="btn btn-red" href="tel:+12624686683">Call 262-468-6683</a>
+    <a class="btn btn-line" href="#steps">Get a free in-home quote</a>
+   </div>
+  </div>
+  <figure class="van" style="margin:0">
+   <img src="https://static.wixstatic.com/media/3ae95d_b27297fc56d04a518930d44455436454~mv2.png/v1/fill/w_1240,h_698,al_c,q_80,enc_auto/yoders-van.png" width="1240" height="698" alt="Yoders Heating &amp; Cooling service van" fetchpriority="high">
+   <p>On the road from Dousman</p>
+  </figure>
+ </div>
+</section>
+
+<div class="proof">
+ <ul class="wrap">
+  <li><b>Since 2012</b><span>southeast Wisconsin</span></li>
+  <li><b>Flat-rate pricing</b><span>know the price up front</span></li>
+  <li><b>Free in-home quotes</b><span>emailed, valid 30+ days</span></li>
+  <li><b>Hassle-free warranties</b><span>no pushy salespeople</span></li>
+ </ul>
+</div>
+
+<section id="comfort">
+ <div class="wrap">
+  <p class="eyebrow">What needs attention?</p>
+  <h2>Tell us what's going on at home.</h2>
+  <p class="lead">Pick an area, then tap the equipment. We'll line it up so you can call or email Yoders with the details ready.</p>
+  <div class="picker">
+   <div class="cats" role="group" aria-label="Service area">
+    <button type="button" aria-pressed="true" data-k="heat"><svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" rx="12" fill="#fde7e9"/><path d="M26 12c6 8 10 12 10 19a10 10 0 0 1-20 0c0-5 3-8 5-11 1 4 3 5 5 5-2-5-1-9 0-13z" fill="#E81828"/></svg><span><b>Heating</b><span>Furnaces, boilers, radiant, fireplaces</span></span></button>
+    <button type="button" aria-pressed="false" data-k="cool"><svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" rx="12" fill="#e0eef7"/><path d="M26 11v30M13 18.5l26 15M13 33.5l26-15M21 13l5 4 5-4M21 39l5-4 5 4" stroke="#005080" stroke-width="3" fill="none" stroke-linecap="round"/></svg><span><b>Cooling</b><span>AC, mini-splits, heat pumps, Magicpaks</span></span></button>
+    <button type="button" aria-pressed="false" data-k="air"><svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" rx="12" fill="#e6f3ec"/><path d="M12 20h20a5 5 0 1 0-5-5M12 27h26a5 5 0 1 1-5 5M12 34h14" stroke="#1f7a4d" stroke-width="3" fill="none" stroke-linecap="round"/></svg><span><b>Air quality</b><span>Humidity, purification, ducts, dryer vents</span></span></button>
+   </div>
+   <div class="out" aria-live="polite">
+    <h3 id="ohead">Heating</h3>
+    <ul class="eq" id="eq"></ul>
+    <p class="sum" id="sum">Tap the equipment you have a question about.</p>
+    <div class="cta"><a class="btn btn-red" href="tel:+12624686683">Call 262-468-6683</a><a class="btn btn-line" id="mail" href="mailto:yodersheatingandcooling@gmail.com">Email the details</a></div>
+    <p class="note">Yoders says it is available 24/7. Flat-rate pricing on every job.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="steps" id="steps">
+ <div class="wrap">
+  <p class="eyebrow">New furnace or AC</p>
+  <h2>Three steps to a new system.</h2>
+  <div class="sgrid">
+   <div class="step"><h3>In-home visit</h3><p>A free visit to look at your home and what you need.</p></div>
+   <div class="step"><h3>Quote by email</h3><p>Your quote arrives by email, valid for 30+ days, with financing options.</p></div>
+   <div class="step"><h3>Clean install</h3><p>Shoe covers and drop cloths on, so your home stays clean.</p></div>
+  </div>
+  <div class="warr">
+   <svg viewBox="0 0 54 54" aria-hidden="true"><path d="M27 4l19 7v14c0 12-8 21-19 25C16 46 8 37 8 25V11z" fill="#fff"/><path d="M18 27l6 6 12-13" stroke="#E81828" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <p><b>Armstrong Air furnaces and AC</b>10 year parts and labor warranty, plus a lifetime heat exchanger warranty.</p>
+   <a class="btn btn-red" href="https://www.yodershc.com/installation">Installation details</a>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap team">
+  <figure><img src="https://static.wixstatic.com/media/3ae95d_40276647b847448daf9b5cbeec9ff99d~mv2.jpg/v1/fill/w_1000,h_1000,al_c,q_80,enc_auto/yoders-techs.jpg" width="1000" height="1000" loading="lazy" alt="Yoders technicians unloading equipment"><figcaption>Yoders technicians on an install</figcaption></figure>
+  <div>
+   <p class="eyebrow">A first look</p>
+   <h2>A homepage that shows what makes Yoders different.</h2>
+   <p class="lead">This preview was built for Yoders Heating &amp; Cooling. It puts the emailed 30-day quote and the Armstrong warranty up front instead of on the Installation page.</p>
+   <div class="card">
+    <dl>
+     <dt>Call</dt><dd><a href="tel:+12624686683">262-468-6683</a> · available 24/7</dd>
+     <dt>Email</dt><dd><a href="mailto:yodersheatingandcooling@gmail.com">yodersheatingandcooling@gmail.com</a></dd>
+     <dt>Shop</dt><dd>132 W Ottawa Ave, Bldg B<br>Dousman, WI 53118</dd>
+    </dl>
+    <div class="cta"><a class="btn btn-red" href="tel:+12624686683">Call now</a><a class="btn btn-ghost" href="https://www.yodershc.com/contact">Contact page</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap"><span>© 2026 Yoders Heating &amp; Cooling LLC · Dousman, WI</span><span>Website by <a href="https://tylerped318.github.io/creamcitypost-samples/">Cream City Post</a></span></div>
+</footer>
+<nav class="mbar" aria-label="Quick contact"><a href="tel:+12624686683">Call 24/7</a><a href="#steps">Free quote</a></nav>
+
+<script>
+(function(){
+ var D={heat:{h:'Heating',e:['Furnace','Boiler','Radiant heat','Fireplace']},
+  cool:{h:'Cooling',e:['Central AC (condensing unit)','Mini-split','Heat pump','Magicpak']},
+  air:{h:'Air quality',e:['Humidifier','Dehumidifier','Air purification','Push-pull duct cleaning','Dryer vent']}};
+ var cats=[].slice.call(document.querySelectorAll('.cats button')),eq=document.getElementById('eq'),sum=document.getElementById('sum'),head=document.getElementById('ohead'),mail=document.getElementById('mail'),cur='heat';
+ function upd(){var p=[].slice.call(eq.querySelectorAll('button[aria-pressed=true]')).map(function(b){return b.textContent});
+  sum.textContent=p.length?D[cur].h+': '+p.join(', ')+'. Call or email and mention what you picked.':'Tap the equipment you have a question about.';
+  mail.href='mailto:yodersheatingandcooling@gmail.com?subject='+encodeURIComponent(D[cur].h+(p.length?': '+p.join(', '):'')+' question')+'&body='+encodeURIComponent('Hi Yoders,\n\nI have a question about: '+(p.length?p.join(', '):D[cur].h)+'.\n\nMy town:\nBest phone:\n');}
+ function pick(k){cur=k;cats.forEach(function(c){c.setAttribute('aria-pressed',c.dataset.k===k)});head.textContent=D[k].h;
+  eq.innerHTML='';D[k].e.forEach(function(x){var li=document.createElement('li'),b=document.createElement('button');b.type='button';b.textContent=x;b.setAttribute('aria-pressed','false');b.onclick=function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');upd()};li.appendChild(b);eq.appendChild(li)});upd();}
+ cats.forEach(function(c){c.addEventListener('click',function(){pick(c.dataset.k)})});
+ pick('heat');
+})();
+</script>
+</body>
+</html>
