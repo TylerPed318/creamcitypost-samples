@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>On A Limb Tree Service — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236B4A2B'/%3E%3Cg fill='none' stroke='%23F4EBDD' stroke-width='3'%3E%3Ccircle cx='32' cy='32' r='22'/%3E%3Ccircle cx='32' cy='32' r='14'/%3E%3Ccircle cx='32' cy='32' r='6'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;800&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bark:#6B4A2B;--bark-dk:#3E2A17;--ink:#141210;--cream:#F4EBDD;--paper:#FBF7F0;--leaf:#4E8A2F;--leaf-dk:#2F5E18;--line:#D9C9B1;--muted:#5C4E40}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Karla,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;font-size:17px}
+h1,h2,h3{font-family:Bitter,Georgia,serif;line-height:1.08;margin:0}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+.btn-leaf{background:var(--leaf-dk);color:#fff}.btn-leaf:hover{background:#244a12}
+.btn-line{border-color:var(--cream);color:var(--cream)}.btn-line:hover{background:rgba(255,255,255,.08)}
+.btn-dark{background:var(--ink);color:#fff}
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(251,247,240,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:70px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo b{font-family:Bitter,serif;font-weight:800;font-size:21px;color:var(--bark-dk);letter-spacing:-.01em}
+.logo small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.hd nav{display:flex;gap:20px;font-weight:700;font-size:15px}.hd nav a{text-decoration:none;color:var(--muted)}.hd nav a:hover{color:var(--bark)}
+/* hero */
+.hero{background:var(--bark-dk);color:var(--cream);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center;padding-top:72px;padding-bottom:80px;position:relative;z-index:1}
+.eyebrow{display:inline-block;font-weight:700;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#BFE39F;margin-bottom:18px}
+.hero h1{font-size:clamp(38px,6vw,74px);font-weight:800;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:#BFE39F}
+.hero p.sub{font-size:clamp(17px,2vw,20px);max-width:34em;margin:22px 0 30px;color:#E9DCC7}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.rings{position:relative;aspect-ratio:1;max-width:440px;width:100%;justify-self:center}
+.rings svg{width:100%;height:100%;display:block}
+.rings .tag{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;font-family:Bitter,serif}
+.rings .tag b{display:block;font-size:clamp(40px,5vw,60px);font-weight:800;color:#fff;line-height:1}
+.rings .tag span{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#E9DCC7;font-family:Karla,sans-serif;font-weight:700}
+.hero:after{content:"";position:absolute;right:-180px;bottom:-220px;width:560px;height:560px;border-radius:50%;border:2px solid rgba(244,235,221,.07);box-shadow:0 0 0 40px rgba(244,235,221,.03),0 0 0 80px rgba(244,235,221,.025)}
+/* proof */
+.proof{background:var(--cream);border-bottom:1px solid var(--line)}
+.proof ul{list-style:none;margin:0 auto;padding:18px 22px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.proof li{display:flex;gap:10px;align-items:center;font-weight:700;color:var(--bark-dk);font-size:15px}
+.proof li span{flex:none;width:30px;height:30px;border-radius:50%;background:var(--bark);color:#fff;display:grid;place-items:center;font-size:14px}
+/* picker */
+section{padding:84px 0}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:34px;flex-wrap:wrap}
+.sec-h h2{font-size:clamp(30px,4vw,46px);color:var(--bark-dk);max-width:16em}
+.sec-h p{max-width:28em;color:var(--muted);margin:0}
+.picker{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px}
+.jobs{display:grid;gap:12px}
+.job{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:center;padding:16px 18px;border-radius:18px;background:#fff;border:2px solid var(--line);min-height:76px;transition:border-color .15s,transform .15s}
+.job:hover{transform:translateX(4px)}
+.job[aria-selected="true"]{border-color:var(--bark);background:var(--cream)}
+.job svg{width:56px;height:56px}
+.job b{font-family:Bitter,serif;font-size:20px;color:var(--bark-dk);display:block}
+.job small{color:var(--muted);font-size:14px}
+.card{background:var(--ink);color:var(--cream);border-radius:26px;padding:34px;position:relative;overflow:hidden}
+.card h3{font-size:30px;color:#fff;margin-bottom:10px}
+.card p{color:#E1D4BF;margin:0 0 18px}
+.card ol{margin:0 0 24px;padding-left:20px;color:#E9DCC7}.card ol li{margin-bottom:6px}
+.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.who a{display:block;text-decoration:none;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:14px 16px;min-height:44px}
+.who a:hover{background:rgba(255,255,255,.12)}
+.who b{display:block;font-family:Bitter,serif;font-size:19px;color:#fff}
+.who span{font-size:14px;color:#BFE39F;font-weight:700}
+.card .ring-bg{position:absolute;right:-90px;top:-90px;width:240px;opacity:.12}
+/* crew */
+.crew{background:var(--cream)}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tile{background:#fff;border-radius:22px;padding:28px;border:1px solid var(--line)}
+.tile svg{width:64px;height:64px;margin-bottom:14px}
+.tile h3{font-size:22px;color:var(--bark-dk);margin-bottom:6px}
+.tile p{margin:0;color:var(--muted)}
+/* proof + contact */
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.rec{background:var(--bark);color:#fff;border-radius:26px;padding:36px}
+.rec .big{font-family:Bitter,serif;font-size:clamp(46px,6vw,70px);font-weight:800;line-height:1}
+.rec a.src{color:#fff;font-weight:700}
+.rec ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:10px}
+.rec li{background:rgba(255,255,255,.1);border-radius:12px;padding:12px 16px;font-weight:700}
+.contact{background:#fff;border:2px solid var(--bark-dk);border-radius:26px;padding:36px}
+.contact h3{font-size:28px;color:var(--bark-dk);margin-bottom:16px}
+.contact dl{margin:0 0 22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px}
+.contact dt{font-weight:700;color:var(--muted);font-size:14px;text-transform:uppercase;letter-spacing:.1em;padding-top:3px}
+.contact dd{margin:0}
+.contact .cta .btn-line{border-color:var(--bark-dk);color:var(--bark-dk)}
+/* closer */
+.closer{background:var(--ink);color:var(--cream);text-align:center;padding:76px 0}
+.closer h2{font-size:clamp(30px,4.5vw,52px);color:#fff;margin-bottom:14px}
+.closer p{max-width:36em;margin:0 auto 28px;color:#D9CCB7}
+.closer .cta{justify-content:center}
+footer{background:#0B0A09;color:#B8AA95;font-size:14px;padding:26px 0 30px}
+.mbar{display:none}
+@media (max-width:900px){.hero .wrap,.picker,.duo{grid-template-columns:minmax(0,1fr)}.rings{max-width:300px}.tiles{grid-template-columns:minmax(0,1fr)}.proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}.hd nav{display:none}}
+@media (max-width:600px){body{padding-bottom:74px}section{padding:60px 0}.hero .wrap{padding-top:44px;padding-bottom:54px}.card,.rec,.contact{padding:26px}.who{grid-template-columns:minmax(0,1fr)}.hd .btn{padding:0 16px;font-size:15px}.ph-l{display:none}
+.mbar{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px;background:var(--bark-dk);box-shadow:0 -6px 20px rgba(0,0,0,.25)}
+.mbar a{min-height:48px;padding:0 10px;font-size:15px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap hd">
+  <a class="logo" href="#top" aria-label="On A Limb Tree Service home">
+    <svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#6B4A2B"/><g fill="none" stroke="#F4EBDD" stroke-width="3"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="14"/><circle cx="32" cy="32" r="6"/></g><path d="M32 10 C40 18 44 22 50 18" stroke="#BFE39F" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+    <span><b>On A Limb</b><small>Tree Service LLC</small></span>
+  </a>
+  <nav aria-label="Page"><a href="#jobs">Services</a><a href="#proof">Reviews</a><a href="#contact">Contact</a><a href="https://www.facebook.com/onalimbtreeservicellc" rel="noopener">Facebook</a></nav>
+  <a class="btn btn-leaf" href="tel:+19207285855">Call<span class="ph-l">&nbsp;(920) 728-5855</span></a>
+</div></header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Watertown · Jefferson County</span>
+      <h1 id="h1">Tree removal, trimming &amp; <em>stump grinding</em> in Jefferson County.</h1>
+      <p class="sub">Clear cutting too. Free estimates, fully insured, and you call or text Gary or Ben directly, not a call center.</p>
+      <div class="cta">
+        <a class="btn btn-leaf" href="tel:+19207285855">Call Gary (920) 728-5855</a>
+        <a class="btn btn-line" href="sms:+19207285855">Text a photo of your tree</a>
+      </div>
+    </div>
+    <div class="rings" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <g fill="none" stroke-linecap="round">
+          <circle cx="200" cy="200" r="190" stroke="#8B6640" stroke-width="10"/>
+          <circle cx="198" cy="203" r="160" stroke="#A97E52" stroke-width="3"/>
+          <circle cx="201" cy="199" r="134" stroke="#A97E52" stroke-width="2"/>
+          <circle cx="197" cy="202" r="110" stroke="#C49A6C" stroke-width="3"/>
+          <circle cx="202" cy="200" r="88" stroke="#C49A6C" stroke-width="2"/>
+          <circle cx="199" cy="198" r="66" stroke="#D8B88E" stroke-width="2"/>
+          <circle cx="200" cy="201" r="44" stroke="#E6CDA8" stroke-width="2"/>
+          <circle cx="200" cy="200" r="22" stroke="#BFE39F" stroke-width="3"/>
+        </g>
+      </svg>
+      <div class="tag"><b>Free</b><span>estimates</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="proof"><ul class="wrap">
+  <li><span>★</span>100% recommend on Facebook</li>
+  <li><span>✓</span>Fully insured</li>
+  <li><span>$</span>Free estimates</li>
+  <li><span>◎</span>Jefferson County &amp; surrounding areas</li>
+</ul></div>
+
+<section id="jobs" aria-labelledby="jobs-h">
+  <div class="wrap">
+    <div class="sec-h"><h2 id="jobs-h">What does your tree need?</h2><p>Pick the job. We'll show you what Gary or Ben will want to know, then text it to them in one tap.</p></div>
+    <div class="picker">
+      <div class="jobs" role="tablist" aria-label="Tree services">
+        <button class="job" role="tab" aria-selected="true" aria-controls="panel" data-k="removal">
+          <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="#F4EBDD"/><path d="M28 12c-8 0-12 6-12 12 0 5 4 9 9 9h1v11h4V33h1c5 0 9-4 9-9 0-6-4-12-12-12z" fill="#4E8A2F"/><path d="M12 44h32" stroke="#6B4A2B" stroke-width="3" stroke-linecap="round"/></svg>
+          <span><b>Tree removal</b><small>Dead, leaning or in the way</small></span></button>
+        <button class="job" role="tab" aria-selected="false" aria-controls="panel" data-k="trim">
+          <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="#F4EBDD"/><path d="M28 44V22M28 30l-9-8M28 26l9-9" stroke="#6B4A2B" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="19" cy="20" r="5" fill="#4E8A2F"/><circle cx="38" cy="15" r="6" fill="#4E8A2F"/></svg>
+          <span><b>Trimming</b><small>Shape the crown, clear the roof</small></span></button>
+        <button class="job" role="tab" aria-selected="false" aria-controls="panel" data-k="stump">
+          <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="#F4EBDD"/><ellipse cx="28" cy="30" rx="15" ry="7" fill="#C49A6C"/><ellipse cx="28" cy="30" rx="9" ry="4" fill="none" stroke="#6B4A2B" stroke-width="2"/><path d="M13 30v8c0 4 7 7 15 7s15-3 15-7v-8" fill="none" stroke="#6B4A2B" stroke-width="3"/></svg>
+          <span><b>Stump grinding</b><small>Flatten what's left behind</small></span></button>
+        <button class="job" role="tab" aria-selected="false" aria-controls="panel" data-k="clear">
+          <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="#F4EBDD"/><path d="M10 40h36" stroke="#6B4A2B" stroke-width="3" stroke-linecap="round"/><path d="M16 40v-8M24 40v-6M32 40v-9M40 40v-5" stroke="#4E8A2F" stroke-width="4" stroke-linecap="round"/></svg>
+          <span><b>Clear cutting</b><small>Open up a lot or a fence line</small></span></button>
+      </div>
+      <div class="card" id="panel" role="tabpanel" aria-live="polite">
+        <svg class="ring-bg" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#F4EBDD" stroke-width="2"><circle cx="50" cy="50" r="48"/><circle cx="50" cy="50" r="36"/><circle cx="50" cy="50" r="24"/><circle cx="50" cy="50" r="12"/></g></svg>
+        <h3 id="p-t">Tree removal</h3>
+        <p id="p-d">Taking a tree down safely, start to finish.</p>
+        <ol id="p-l"></ol>
+        <div class="who">
+          <a id="sms-g" href="sms:+19207285855"><b>Text Gary</b><span>(920) 728-5855</span></a>
+          <a id="sms-b" href="sms:+19209884173"><b>Text Ben</b><span>(920) 988-4173</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="crew" aria-labelledby="crew-h">
+  <div class="wrap">
+    <div class="sec-h"><h2 id="crew-h">Small crew. Straight answers.</h2><p>Room for your best job photos here: a stump grinder at work, a finished stump ring, the truck on site.</p></div>
+    <div class="tiles">
+      <div class="tile"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#6B4A2B"/><text x="32" y="41" text-anchor="middle" font-family="Bitter,serif" font-weight="800" font-size="26" fill="#F4EBDD">G</text></svg><h3>Call or text Gary</h3><p>(920) 728-5855, the main line on their Facebook page.</p></div>
+      <div class="tile"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#2F5E18"/><text x="32" y="41" text-anchor="middle" font-family="Bitter,serif" font-weight="800" font-size="26" fill="#F4EBDD">B</text></svg><h3>Or reach Ben</h3><p>(920) 988-4173, the second number they list.</p></div>
+      <div class="tile"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#141210"/><g fill="none" stroke="#C49A6C" stroke-width="2.5"><circle cx="32" cy="32" r="18"/><circle cx="32" cy="32" r="11"/><circle cx="32" cy="32" r="4"/></g></svg><h3>Based in Watertown</h3><p>County Road E, working Jefferson County and the surrounding areas.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="proof" aria-labelledby="proof-h">
+  <div class="wrap duo">
+    <div class="rec">
+      <div class="big">100%</div>
+      <p id="proof-h" style="font-size:20px;margin:8px 0 0">recommend On A Limb on <a class="src" href="https://www.facebook.com/onalimbtreeservicellc/reviews" rel="noopener">Facebook</a>.</p>
+      <ul>
+        <li>Careful, thoughtful pruning</li>
+        <li>Did exactly what they said</li>
+        <li>Lawn left in good shape, everything chipped and hauled</li>
+      </ul>
+    </div>
+    <div class="contact" id="contact">
+      <h3>Get a free estimate</h3>
+      <dl>
+        <dt>Gary</dt><dd><a href="tel:+19207285855">(920) 728-5855</a> · call or text</dd>
+        <dt>Ben</dt><dd><a href="tel:+19209884173">(920) 988-4173</a> · call or text</dd>
+        <dt>Base</dt><dd>County Road E, Watertown, WI 53094</dd>
+        <dt>Area</dt><dd>Jefferson County and surrounding areas</dd>
+      </dl>
+      <div class="cta"><a class="btn btn-dark" href="tel:+19207285855">Call (920) 728-5855</a><a class="btn btn-line" href="sms:+19207285855">Send a text</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="closer" aria-labelledby="close-h">
+  <div class="wrap">
+    <h2 id="close-h">A first look at your new site.</h2>
+    <p>On A Limb has the reviews and the crew. This gives Jefferson County homeowners somewhere to find you outside of Facebook, with your services, both numbers and a one-tap text.</p>
+    <div class="cta"><a class="btn btn-leaf" href="tel:+19207285855">Call (920) 728-5855</a></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official On A Limb Tree Service site. Name set in type; services, phone numbers, area and the recommendation rate from the On A Limb Tree Service llc Facebook page.</div></footer>
+
+<nav class="mbar" aria-label="Quick contact"><a class="btn btn-leaf" href="tel:+19207285855">Call (920) 728-5855</a><a class="btn btn-line" href="sms:+19207285855">Text Gary</a></nav>
+
+<script>
+const J={
+ removal:{t:"Tree removal",d:"Taking a tree down safely, start to finish.",l:["Where the tree stands (near the house, a fence, wires?)","Roughly how tall it is","A photo from far enough back to see the whole tree"],m:"Hi Gary, I'd like a free estimate for tree removal."},
+ trim:{t:"Trimming",d:"Choosing the right branches so the tree keeps a good crown.",l:["What kind of tree, if you know","What's bothering you: roof, lines, shade, dead limbs","A photo of the canopy"],m:"Hi Gary, I'd like a free estimate for tree trimming."},
+ stump:{t:"Stump grinding",d:"Grinding a leftover stump down so the yard is usable again.",l:["How many stumps","About how wide each one is","Whether the grinder can reach it (gate width helps)"],m:"Hi Gary, I'd like a free estimate for stump grinding."},
+ clear:{t:"Clear cutting",d:"Opening up a lot, a tree line or an overgrown area.",l:["Rough size of the area","What you want left standing, if anything","A few photos of the area"],m:"Hi Gary, I'd like a free estimate for clear cutting."}
+};
+const btns=[...document.querySelectorAll('.job')];
+function show(k){const j=J[k];document.getElementById('p-t').textContent=j.t;document.getElementById('p-d').textContent=j.d;
+ document.getElementById('p-l').innerHTML=j.l.map(x=>'<li>'+x+'</li>').join('');
+ const b=encodeURIComponent(j.m+" Here's what I've got: ");
+ document.getElementById('sms-g').href='sms:+19207285855?&body='+b;
+ document.getElementById('sms-b').href='sms:+19209884173?&body='+b.replace('Gary','Ben');
+ btns.forEach(x=>x.setAttribute('aria-selected',x.dataset.k===k))}
+btns.forEach(b=>b.addEventListener('click',()=>show(b.dataset.k)));
+document.querySelector('.jobs').addEventListener('keydown',e=>{const i=btns.indexOf(document.activeElement);if(i<0)return;let n=null;if(e.key==='ArrowDown'||e.key==='ArrowRight')n=(i+1)%btns.length;if(e.key==='ArrowUp'||e.key==='ArrowLeft')n=(i-1+btns.length)%btns.length;if(n!==null){e.preventDefault();btns[n].focus();show(btns[n].dataset.k)}});
+show('removal');
+</script>
+</body>
+</html>

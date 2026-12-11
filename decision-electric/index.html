@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Decision Electric LLC — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23722913'/%3E%3Cpath d='M36 8 18 36h12l-4 20 20-30H34z' fill='%23FAF7F5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500..900&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--rust:#722913;--rust-dk:#4A190B;--cream:#FAF7F5;--peach:#F9E5D2;--ink:#1F1410;--copper:#C46A3A;--muted:#5E4A40;--line:#E7D5C6;--ok:#1E6B3A}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"IBM Plex Sans",system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;font-size:17px}
+h1,h2,h3{font-family:Archivo,sans-serif;font-stretch:85%;line-height:1.02;margin:0;letter-spacing:-.01em}
+a{color:inherit}.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.mono{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+.btn-rust{background:var(--rust);color:#fff}.btn-rust:hover{background:var(--rust-dk)}
+.btn-ghost{border-color:var(--rust);color:var(--rust)}.btn-ghost:hover{background:var(--peach)}
+header{position:sticky;top:0;z-index:20;background:rgba(250,247,245,.97);border-bottom:1px solid var(--line)}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo b{font-family:Archivo,sans-serif;font-weight:900;font-stretch:80%;font-size:24px;color:var(--rust);text-transform:uppercase;letter-spacing:.01em}
+.logo b span{font-weight:500;color:var(--muted);font-size:14px;letter-spacing:.14em;margin-left:4px}
+.hd nav{display:flex;gap:22px;font-weight:600;font-size:15px}.hd nav a{text-decoration:none;color:var(--muted)}.hd nav a:hover{color:var(--rust)}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:64px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(42px,6.4vw,84px);font-weight:900;color:var(--rust-dk)}
+.hero h1 span{display:block;color:var(--copper)}
+.hero p{font-size:clamp(17px,1.9vw,20px);color:var(--muted);max-width:30em;margin:22px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.frame{position:relative}
+.frame img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px;border:10px solid #fff;box-shadow:0 30px 60px -30px rgba(74,25,11,.55);background:var(--peach)}
+.frame figcaption{position:absolute;left:-14px;bottom:26px;background:var(--rust);color:#fff;padding:10px 14px;border-radius:4px}
+.trace{position:absolute;inset:0;pointer-events:none;z-index:-1;opacity:.55}
+/* strip */
+.strip{background:var(--rust);color:var(--cream)}
+.strip ul{list-style:none;margin:0 auto;padding:18px 22px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.strip li{font-weight:600;font-size:15px;display:flex;gap:10px;align-items:center}
+.strip li i{font-style:normal;width:10px;height:10px;border-radius:50%;background:#F4B183;flex:none}
+/* dial */
+section{padding:84px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:32px}
+.sh h2{font-size:clamp(32px,4.4vw,54px);color:var(--rust-dk);max-width:13em}
+.sh p{max-width:26em;margin:0;color:var(--muted)}
+.scope{background:var(--peach);border-radius:16px;padding:34px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px;align-items:center}
+.scale{display:flex;justify-content:space-between;color:var(--rust);margin-bottom:8px}
+input[type=range]{width:100%;appearance:none;height:44px;background:transparent;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:10px;border-radius:5px;background:linear-gradient(90deg,#F4B183,var(--rust))}
+input[type=range]::-moz-range-track{height:10px;border-radius:5px;background:linear-gradient(90deg,#F4B183,var(--rust))}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:30px;height:30px;margin-top:-10px;border-radius:50%;background:#fff;border:4px solid var(--rust)}
+input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#fff;border:4px solid var(--rust)}
+.ticks{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:6px}
+.ticks button{all:unset;cursor:pointer;text-align:center;font-size:12px;color:var(--muted);line-height:1.2;min-height:44px;display:flex;align-items:start;justify-content:center;padding-top:4px}
+.ticks button[aria-pressed=true]{color:var(--rust);font-weight:600}
+.out{background:#fff;border-radius:12px;padding:28px;border-left:8px solid var(--rust);min-height:240px}
+.out .mono{color:var(--copper)}
+.out h3{font-size:34px;color:var(--rust-dk);margin:8px 0 10px}
+.out p{margin:0 0 18px;color:var(--muted)}
+.tag{display:inline-block;background:var(--peach);color:var(--rust-dk);border-radius:4px;padding:4px 10px;font-weight:600;font-size:14px;margin:0 6px 6px 0}
+/* photos */
+.jobs{background:var(--ink);color:var(--cream)}
+.jobs .sh h2{color:#fff}.jobs .sh p{color:#D9C6B8}
+.grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr) minmax(0,1fr);gap:16px}
+.grid figure{margin:0}
+.grid img{display:block;width:100%;height:360px;object-fit:cover;border-radius:8px;background:#3a2a22}
+.grid figcaption{margin-top:10px;font-size:15px;color:#D9C6B8}
+/* contact */
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.box{border-radius:16px;padding:34px}
+.box h3{font-size:30px;color:var(--rust-dk);margin-bottom:14px}
+.status{background:#fff;border:2px solid var(--line)}
+.lamp{display:flex;align-items:center;gap:12px;font-weight:600;font-size:20px;margin-bottom:16px}
+.lamp i{width:18px;height:18px;border-radius:50%;background:#999;box-shadow:0 0 0 6px rgba(0,0,0,.05)}
+.lamp.on i{background:var(--ok);box-shadow:0 0 0 6px rgba(30,107,58,.15)}
+.lamp.off i{background:var(--rust)}
+table{border-collapse:collapse;width:100%}td{padding:10px 0;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-weight:600}
+tr.today td{color:var(--rust)}
+.info{background:var(--peach)}
+.info dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0 0 24px}
+.info dt{color:var(--rust)}.info dd{margin:0}
+.closer{background:var(--rust);color:#fff;text-align:center;padding:72px 0}
+.closer h2{font-size:clamp(32px,4.6vw,56px);margin-bottom:14px}
+.closer p{max-width:36em;margin:0 auto 26px;color:#F9E5D2}
+.closer .cta{justify-content:center}.closer .btn{background:#fff;color:var(--rust)}
+footer{background:var(--rust-dk);color:#E7CDBE;font-size:14px;padding:24px 0 30px}
+.mbar{display:none}
+@media (max-width:900px){.hero .wrap,.scope,.duo{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.grid figure:first-child{grid-column:1/-1}.grid img{height:280px}.strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}.hd nav{display:none}}
+@media (max-width:600px){body{padding-bottom:74px}section{padding:58px 0}.hero{padding:40px 0 50px}.scope,.box{padding:24px}.grid{grid-template-columns:minmax(0,1fr)}.grid img{height:240px}.ticks button{font-size:10.5px}.frame figcaption{left:8px}.logo b span{display:none}.ph-l{display:none}.hd .btn{padding:0 14px;font-size:15px}
+.mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px;background:var(--rust-dk)}
+.mbar .btn{min-height:48px;padding:0 10px;font-size:15px}.mbar .btn-ghost{border-color:#F9E5D2;color:#F9E5D2}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap hd">
+  <a class="logo" href="#top" aria-label="Decision Electric LLC home">
+    <svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#722913"/><path d="M36 8 18 36h12l-4 20 20-30H34z" fill="#FAF7F5"/></svg>
+    <b>Decision Electric<span>LLC</span></b>
+  </a>
+  <nav aria-label="Page"><a href="#scope">Services</a><a href="#work">Work</a><a href="#hours">Hours</a></nav>
+  <a class="btn btn-rust" href="tel:+14144126134">Call<span class="ph-l">&nbsp;(414) 412-6134</span></a>
+</div></header>
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+  <svg class="trace" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#E7C9B4" stroke-width="2"><path d="M0 80h340l40 40h260"/><path d="M0 520h220l40-40h300l30 30h610"/><path d="M1200 120H900l-30 30v200"/></g><g fill="#E7C9B4"><circle cx="640" cy="120" r="6"/><circle cx="870" cy="350" r="6"/><circle cx="590" cy="510" r="6"/></g></svg>
+  <div class="wrap">
+    <div>
+      <span class="mono" style="color:var(--copper)">Oak Creek, Wisconsin</span>
+      <h1 id="h1">Licensed electricians<span>for Oak Creek.</span></h1>
+      <p>Residential and commercial electrical work, from minor repairs to major installations: panels, lighting upgrades, safety inspections and new construction.</p>
+      <div class="cta"><a class="btn btn-rust" href="tel:+14144126134">Call (414) 412-6134</a><a class="btn btn-ghost" href="#scope">Size up your project</a></div>
+    </div>
+    <figure class="frame" style="margin:0">
+      <img src="https://media-api-prod.apigateway.co/files/v3/AG-254GTVTWQ6/Vibe/30ef5a12-8092-410c-bd28-8d297cb4b74f/FileID-74721e02-b3f0-4bf9-9df2-2a715bd3b2bf/uploaded-1796663144293342453.jpg" width="1280" height="960" alt="Electrical panels mounted on a wall, a Decision Electric job" fetchpriority="high">
+      <figcaption class="mono">Panel work · Decision Electric</figcaption>
+    </figure>
+  </div>
+</section>
+<div class="strip"><ul class="wrap">
+  <li><i></i>Licensed electricians</li>
+  <li><i></i>Residential &amp; commercial</li>
+  <li><i></i>Based on S. 13th St, Oak Creek</li>
+  <li><i></i>Mon–Fri 7:00 am – 5:00 pm</li>
+</ul></div>
+
+<section id="scope" aria-labelledby="scope-h">
+  <div class="wrap">
+    <div class="sh"><h2 id="scope-h">From minor repairs to major installations.</h2><p>Slide to the size of your job and see which Decision Electric service fits, and what to have ready when you call.</p></div>
+    <div class="scope">
+      <div>
+        <div class="scale mono"><span>Minor repair</span><span>Major install</span></div>
+        <label for="sz" class="mono" style="position:absolute;left:-9999px">Project size</label>
+        <input id="sz" type="range" min="0" max="6" step="1" value="1" aria-describedby="out-t">
+        <div class="ticks" id="ticks"></div>
+      </div>
+      <div class="out" aria-live="polite">
+        <span class="mono" id="out-k">Step 2 of 7</span>
+        <h3 id="out-t">Circuit breaker troubleshooting</h3>
+        <p id="out-d"></p>
+        <div id="out-tags"></div>
+        <a class="btn btn-rust" href="tel:+14144126134" style="margin-top:10px">Call about this job</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="jobs" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <div class="sh"><h2 id="work-h">Real jobs, labeled.</h2><p>Photos from Decision Electric's own gallery, with plain captions so visitors know what they're looking at.</p></div>
+    <div class="grid">
+      <figure><img src="https://media-api-prod.apigateway.co/files/v3/AG-254GTVTWQ6/Vibe/30ef5a12-8092-410c-bd28-8d297cb4b74f/FileID-0ea8d078-41a6-4814-b977-8c607252f1eb/uploaded-1796663143083988321.jpg" loading="lazy" width="1280" height="960" alt="A garage lit up at night"><figcaption>Garage lighting, after dark</figcaption></figure>
+      <figure><img src="https://media-api-prod.apigateway.co/files/v3/AG-254GTVTWQ6/Vibe/30ef5a12-8092-410c-bd28-8d297cb4b74f/FileID-e57a62ee-4eeb-419f-b313-3e915efdac4d/uploaded-1796663142342148154.jpg" loading="lazy" width="1280" height="1707" alt="A new electric meter base on an exterior wall"><figcaption>Meter base</figcaption></figure>
+      <figure><img src="https://media-api-prod.apigateway.co/files/v3/AG-254GTVTWQ6/Vibe/30ef5a12-8092-410c-bd28-8d297cb4b74f/FileID-4f5514f7-b9af-4f42-a4ec-e8079ba928f5/uploaded-1796663138100069826.jpg" loading="lazy" width="1920" height="1047" alt="Open wall framing during a new-construction rough-in"><figcaption>New construction framing</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="hours" aria-labelledby="hours-h">
+  <div class="wrap duo">
+    <div class="box status">
+      <h3 id="hours-h">Are they open right now?</h3>
+      <div class="lamp" id="lamp"><i></i><span id="lamp-t">Checking Oak Creek time…</span></div>
+      <table><tbody id="hrs"></tbody></table>
+    </div>
+    <div class="box info">
+      <h3>Schedule by phone</h3>
+      <dl>
+        <dt class="mono">Phone</dt><dd><a href="tel:+14144126134">(414) 412-6134</a></dd>
+        <dt class="mono">Shop</dt><dd>8161 South 13th Street<br>Oak Creek, WI 53154</dd>
+        <dt class="mono">Serving</dt><dd>Oak Creek and the surrounding residential and commercial communities</dd>
+      </dl>
+      <div class="cta"><a class="btn btn-rust" href="tel:+14144126134">Call to schedule</a><a class="btn btn-ghost" href="https://www.decisionelectric.com/" rel="noopener">Current site</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="closer" aria-labelledby="c-h"><div class="wrap">
+  <h2 id="c-h">A first look at your new site.</h2>
+  <p>Same rust and cream, same number, but built around your real jobs and a quick way for customers to say what they need before they call.</p>
+  <div class="cta"><a class="btn" href="tel:+14144126134">Call (414) 412-6134</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Decision Electric LLC site. Name set in type; services, hours, address and photos from decisionelectric.com.</div></footer>
+<nav class="mbar" aria-label="Quick contact"><a class="btn btn-rust" href="tel:+14144126134">Call (414) 412-6134</a><a class="btn btn-ghost" href="#hours">Hours</a></nav>
+<script>
+const S=[
+ {t:"Electrical repairs & maintenance",d:"A dead outlet, a flickering fixture, a switch that stopped working. The small stuff, handled properly.",g:["Residential","Commercial"]},
+ {t:"Circuit breaker troubleshooting",d:"Breakers that keep tripping or won't reset. Note which rooms lose power and what was running.",g:["Residential","Commercial"]},
+ {t:"Safety inspections",d:"A safety inspection of your electrical system. Tell them the age of the building and anything that worries you.",g:["Residential","Commercial"]},
+ {t:"Lighting upgrades",d:"Lighting upgrades indoors and out. Know which fixtures and rooms you have in mind.",g:["Residential","Commercial"]},
+ {t:"Residential electrical",d:"Electrical work around the house. Describe the room and what you want changed.",g:["Residential"]},
+ {t:"Commercial electrical",d:"Electrical work for businesses and commercial spaces in and around Oak Creek.",g:["Commercial"]},
+ {t:"New construction",d:"Electrical for new construction projects. Have your plans and timeline handy when you call.",g:["Residential","Commercial"]}
+];
+const sz=document.getElementById('sz'),tk=document.getElementById('ticks');
+const short=["Repairs","Breakers","Inspections","Lighting","Residential","Commercial","New build"];
+short.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.textContent=s;b.setAttribute('aria-pressed','false');b.onclick=()=>{sz.value=i;upd()};tk.appendChild(b)});
+function upd(){const i=+sz.value,s=S[i];document.getElementById('out-k').textContent='Step '+(i+1)+' of 7';document.getElementById('out-t').textContent=s.t;document.getElementById('out-d').textContent=s.d;document.getElementById('out-tags').innerHTML=s.g.map(x=>'<span class="tag">'+x+'</span>').join('');sz.setAttribute('aria-valuetext',s.t);[...tk.children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i))}
+sz.addEventListener('input',upd);upd();
+// hours
+const H=[null,[7,17],[7,17],[7,17],[7,17],[7,17],null],N=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));const d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const order=[1,2,3,4,5,6,0];document.getElementById('hrs').innerHTML=order.map(i=>'<tr class="'+(i===d?'today':'')+'"><td>'+N[i]+'</td><td>'+(H[i]?'7:00 am – 5:00 pm':'Closed')+'</td></tr>').join('');
+const L=document.getElementById('lamp'),T=document.getElementById('lamp-t');
+if(H[d]&&h>=H[d][0]&&h<H[d][1]){L.classList.add('on');T.textContent='Open now · until 5:00 pm'}else{L.classList.add('off');let n=d,k=0;do{n=(n+1)%7;k++}while(!H[n]);if(H[d]&&h<H[d][0])T.textContent='Closed now · opens today at 7:00 am';else T.textContent='Closed now · opens '+(k===1?'tomorrow':N[n])+' at 7:00 am'}
+</script>
+</body>
+</html>

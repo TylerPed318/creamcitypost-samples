@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Jerry's Pest Control Service — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231DACE8'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' font-size='26' fill='%23760F14'%3EJ%3C/text%3E%3Cpath d='M12 52 52 12' stroke='%23760F14' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#1DACE8;--sky-lt:#E3F5FD;--sky-dk:#0B5E82;--red:#760F14;--orange:#F18902;--orange-dk:#B35F00;--ink:#14212B;--muted:#4A5862;--line:#CFE6F2;--paper:#FAFDFF}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Figtree,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;font-size:17px}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1;margin:0;letter-spacing:-.02em}
+a{color:inherit}.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:12px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.btn-or{background:var(--orange);color:#1a0d00;box-shadow:0 5px 0 var(--orange-dk)}.btn-or:hover{box-shadow:0 7px 0 var(--orange-dk)}
+.btn-red{background:var(--red);color:#fff}
+.btn-line{border-color:var(--red);color:var(--red);background:#fff}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:3px solid var(--sky)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo .mk{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:24px;color:#fff;background:var(--red);border-radius:10px;padding:4px 10px;letter-spacing:.02em}
+.logo b{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:20px;color:var(--red);line-height:1.05}
+.logo b small{display:block;font-family:Figtree,sans-serif;font-weight:700;font-size:12px;color:var(--sky-dk);letter-spacing:.14em;text-transform:uppercase}
+.hd nav{display:flex;gap:22px;font-weight:700;font-size:15px}.hd nav a{text-decoration:none;color:var(--muted)}.hd nav a:hover{color:var(--red)}
+/* hero */
+.hero{background:var(--sky);color:var(--ink);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:36px;align-items:center;padding-top:64px;padding-bottom:72px;position:relative;z-index:1}
+.hero .since{display:inline-block;background:#fff;color:var(--red);font-weight:800;border-radius:999px;padding:6px 14px;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.hero h1{font-size:clamp(44px,6.6vw,88px);font-weight:800;color:#0A2533;margin:18px 0 0}
+.hero h1 span{color:#fff;text-shadow:0 3px 0 var(--sky-dk)}
+.hero p{font-size:clamp(17px,2vw,21px);max-width:30em;margin:20px 0 28px;color:#0A2533;font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.stamp{justify-self:center;width:min(340px,100%);aspect-ratio:1;border-radius:50%;background:#fff;display:grid;place-items:center;text-align:center;border:10px solid var(--red);transform:rotate(-8deg);box-shadow:0 18px 0 rgba(11,94,130,.35);position:relative}
+.stamp:before{content:"";position:absolute;inset:14px;border-radius:50%;border:3px dashed var(--red)}
+.stamp b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;color:var(--red);font-size:clamp(34px,4.4vw,52px);line-height:.95;text-transform:uppercase}
+.stamp span{display:block;font-weight:700;color:var(--sky-dk);text-transform:uppercase;letter-spacing:.14em;font-size:13px;margin-top:10px}
+.hero svg.bugs{position:absolute;inset:0;width:100%;height:100%;opacity:.13;z-index:0}
+/* strip */
+.strip{background:var(--red);color:#fff}
+.strip ul{list-style:none;margin:0 auto;padding:16px 22px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;font-weight:700;font-size:15px}
+.strip li:before{content:"✕";color:var(--orange);margin-right:8px}
+/* picker */
+section{padding:84px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:30px}
+.sh h2{font-size:clamp(34px,4.6vw,58px);color:var(--red)}
+.sh p{max-width:28em;margin:0;color:var(--muted)}
+.pests{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:22px}
+.pest{all:unset;box-sizing:border-box;cursor:pointer;text-align:center;background:#fff;border:3px solid var(--line);border-radius:18px;padding:18px 10px;min-height:44px;font-weight:700;transition:transform .15s,border-color .15s}
+.pest:hover{transform:translateY(-3px);border-color:var(--sky)}
+.pest[aria-pressed=true]{border-color:var(--red);background:#FFF5F0}
+.pest svg{width:54px;height:54px;display:block;margin:0 auto 8px}
+.ans{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:0;border-radius:22px;overflow:hidden;border:3px solid var(--red)}
+.ans .l{background:#fff;padding:32px}
+.ans .r{background:var(--red);color:#fff;padding:32px;display:flex;flex-direction:column;justify-content:center}
+.ans h3{font-size:34px;color:var(--red);margin-bottom:10px}
+.ans p{margin:0 0 14px;color:var(--muted)}
+.ans .r b{font-family:"Bricolage Grotesque",sans-serif;font-size:26px;line-height:1.1;display:block;margin-bottom:8px}
+.ans .r span{color:#FFD9C2}
+.also{margin-top:18px;font-size:15px;color:var(--muted)}
+/* towns */
+.towns{background:var(--sky-lt)}
+.tw{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:30px;align-items:start}
+.chk{background:#fff;border-radius:20px;padding:28px;border:2px solid var(--line)}
+.chk label{font-weight:700;display:block;margin-bottom:8px}
+.chk input{width:100%;min-height:52px;font:inherit;font-size:18px;padding:0 16px;border-radius:12px;border:2px solid var(--sky)}
+.chk .msg{margin-top:16px;font-weight:700;min-height:52px}
+.chk .yes{color:#0E6B2E}.chk .no{color:var(--red)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{all:unset;cursor:pointer;background:#fff;border:2px solid var(--line);border-radius:999px;padding:10px 16px;font-weight:600;min-height:24px}
+.chips button:hover,.chips button.hit{border-color:var(--sky-dk);background:var(--sky);color:#0A2533}
+/* contact */
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.why{background:#0A2533;color:#fff;border-radius:22px;padding:34px}
+.why h3{font-size:32px;color:var(--sky);margin-bottom:16px}
+.why ol{margin:0;padding-left:22px;display:grid;gap:12px}.why li::marker{color:var(--orange);font-weight:800}
+.why q{color:#FFD9C2}
+.cc{background:#fff;border:3px solid var(--sky);border-radius:22px;padding:34px}
+.cc h3{font-size:32px;color:var(--red);margin-bottom:16px}
+.cc dl{margin:0 0 22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px}.cc dt{font-weight:700;color:var(--sky-dk)}.cc dd{margin:0}
+.closer{background:var(--orange);text-align:center;padding:70px 0;color:#1a0d00}
+.closer h2{font-size:clamp(34px,5vw,62px);margin-bottom:12px}
+.closer p{max-width:36em;margin:0 auto 24px;font-weight:600}
+.closer .cta{justify-content:center}
+footer{background:#0A2533;color:#B7CAD6;font-size:14px;padding:24px 0 30px}
+.mbar{display:none}
+@media (max-width:900px){.hero .wrap,.ans,.tw,.duo{grid-template-columns:minmax(0,1fr)}.stamp{width:240px}.pests{grid-template-columns:repeat(3,minmax(0,1fr))}.strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}.hd nav{display:none}}
+@media (max-width:600px){body{padding-bottom:74px}section{padding:58px 0}.hero .wrap{padding-top:40px;padding-bottom:56px}.pests{grid-template-columns:repeat(2,minmax(0,1fr))}.ans .l,.ans .r,.chk,.why,.cc{padding:24px}.logo b{font-size:17px}.hd .btn{padding:0 12px;font-size:15px}.stamp{width:210px;border-width:8px}.stamp b{font-size:23px}.stamp span{font-size:11px}.logo b small{display:none}.hd .ph-l{display:none}
+.mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px;background:#0A2533}
+.mbar .btn{min-height:48px;padding:0 10px;font-size:15px;box-shadow:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap hd">
+  <a class="logo" href="#top" aria-label="Jerry's Pest Control Service home"><span class="mk">JPC</span><b>Jerry's Pest Control<small>Bay View · Est. 1985</small></b></a>
+  <nav aria-label="Page"><a href="#pests">Pests</a><a href="#towns">Service area</a><a href="https://www.jerrysnobugz.com/specials/" rel="noopener">Specials</a><a href="https://www.facebook.com/jerrysnobugz" rel="noopener">Facebook</a></nav>
+  <a class="btn btn-red" href="tel:+14148283385">Call<span class="ph-l">&nbsp;(414) 828-3385</span></a>
+</div></header>
+<main id="top">
+<section class="hero" aria-labelledby="h1" style="padding:0">
+  <svg class="bugs" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="#0A2533"><g transform="translate(80 90) rotate(20)"><ellipse rx="14" ry="20"/><circle cy="-24" r="8"/></g><g transform="translate(1060 120) rotate(-30)"><ellipse rx="14" ry="20"/><circle cy="-24" r="8"/></g><g transform="translate(980 500) rotate(60)"><ellipse rx="14" ry="20"/><circle cy="-24" r="8"/></g><g transform="translate(520 540) rotate(-10)"><ellipse rx="14" ry="20"/><circle cy="-24" r="8"/></g></g></svg>
+  <div class="wrap">
+    <div>
+      <span class="since">Bay View · since 1985</span>
+      <h1 id="h1">Bay View pest control. <span>No contracts. Ever.</span></h1>
+      <p>Mice, rats, roaches, bed bugs, bees and more, across Milwaukee County and the South Shore. One local, state-licensed shop that will beat any other company's price.</p>
+      <div class="cta"><a class="btn btn-or" href="tel:+14148283385">Call (414) 828-3385</a><a class="btn btn-line" href="#pests">What's bugging you?</a></div>
+    </div>
+    <div class="stamp" aria-hidden="true"><div><b>Never any<br>contracts</b><span>to sign · ever</span></div></div>
+  </div>
+</section>
+<div class="strip"><ul class="wrap">
+  <li>In business since 1985</li>
+  <li>State licensed &amp; certified (WDATCP)</li>
+  <li>No contracts to sign</li>
+  <li>Will beat any company's price</li>
+</ul></div>
+
+<section id="pests" aria-labelledby="p-h">
+  <div class="wrap">
+    <div class="sh"><h2 id="p-h">What's bugging you?</h2><p>Tap the pest. You'll see what Jerry's does about it and what comes with the treatment, from their own specials page.</p></div>
+    <div class="pests" role="group" aria-label="Choose a pest">
+      <button class="pest" data-k="rod" aria-pressed="true"><svg viewBox="0 0 54 54" aria-hidden="true"><ellipse cx="25" cy="32" rx="16" ry="10" fill="#8A97A1"/><circle cx="39" cy="26" r="7" fill="#8A97A1"/><circle cx="40" cy="20" r="4" fill="#C3CCD2"/><circle cx="42" cy="26" r="1.6" fill="#14212B"/><path d="M9 34c-6 2-6 8 0 10" stroke="#8A97A1" stroke-width="2.5" fill="none"/></svg>Mice &amp; rats</button>
+      <button class="pest" data-k="roach" aria-pressed="false"><svg viewBox="0 0 54 54" aria-hidden="true"><ellipse cx="27" cy="30" rx="10" ry="16" fill="#7A3E12"/><circle cx="27" cy="12" r="5" fill="#5A2C0C"/><path d="M24 8 14 2M30 8l10-6M17 24 7 20M37 24l10-4M17 32 7 34M37 32l10 2M18 40l-8 6M36 40l8 6" stroke="#5A2C0C" stroke-width="2"/></svg>Cockroaches</button>
+      <button class="pest" data-k="bed" aria-pressed="false"><svg viewBox="0 0 54 54" aria-hidden="true"><ellipse cx="27" cy="30" rx="14" ry="12" fill="#9C3A2A"/><circle cx="27" cy="16" r="5" fill="#7A2A1E"/><path d="M14 26H6M40 26h8M15 34l-8 4M39 34l8 4" stroke="#7A2A1E" stroke-width="2"/></svg>Bed bugs</button>
+      <button class="pest" data-k="bee" aria-pressed="false"><svg viewBox="0 0 54 54" aria-hidden="true"><ellipse cx="18" cy="18" rx="8" ry="6" fill="#CFE6F2"/><ellipse cx="34" cy="18" rx="8" ry="6" fill="#CFE6F2"/><ellipse cx="27" cy="32" rx="11" ry="14" fill="#F5B800"/><path d="M17 28h20M16 34h22M19 40h16" stroke="#14212B" stroke-width="3"/></svg>Bees &amp; yellow jackets</button>
+      <button class="pest" data-k="ant" aria-pressed="false"><svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="16" cy="27" r="6" fill="#14212B"/><circle cx="27" cy="27" r="4.5" fill="#14212B"/><ellipse cx="40" cy="27" rx="8" ry="6" fill="#14212B"/><path d="M27 23 21 13M27 31l-6 10M27 23l6-10M27 31l6 10" stroke="#14212B" stroke-width="2"/></svg>Ants &amp; spiders</button>
+    </div>
+    <div class="ans" aria-live="polite">
+      <div class="l"><h3 id="a-t"></h3><p id="a-d"></p><p class="also" id="a-a"></p></div>
+      <div class="r"><b id="a-w"></b><span id="a-s"></span><a class="btn btn-or" href="tel:+14148283385" style="margin-top:18px;align-self:flex-start">Call (414) 828-3385</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="towns" id="towns" aria-labelledby="t-h">
+  <div class="wrap tw">
+    <div>
+      <div class="sh" style="margin-bottom:18px"><h2 id="t-h">Do they come to my town?</h2></div>
+      <div class="chk">
+        <label for="town">Type your city or neighborhood</label>
+        <input id="town" type="text" autocomplete="address-level2" placeholder="e.g. Cudahy">
+        <div class="msg" id="msg" aria-live="polite"></div>
+      </div>
+    </div>
+    <div><p style="margin:0 0 14px;color:var(--muted)">Towns named on jerrysnobugz.com. Tap one to check it.</p><div class="chips" id="chips"></div></div>
+  </div>
+</section>
+
+<section aria-labelledby="w-h">
+  <div class="wrap duo">
+    <div class="why">
+      <h3 id="w-h">Why call Jerry's</h3>
+      <ol>
+        <li>A Bay View business since 1985, on E. Oklahoma Ave.</li>
+        <li><q>Never any contracts to sign…Ever!</q></li>
+        <li><q>I will also Beat any other companies Price…just tell me their price for service!!</q></li>
+        <li>State licensed and certified with the Wisconsin Department of Agriculture, Trade and Consumer Protection.</li>
+      </ol>
+    </div>
+    <div class="cc">
+      <h3>Call Jerry's</h3>
+      <dl><dt>Phone</dt><dd><a href="tel:+14148283385">(414) 828-3385</a></dd><dt>Based</dt><dd>E. Oklahoma Ave., Bay View, Milwaukee</dd><dt>Area</dt><dd>Milwaukee County &amp; the South Shore</dd><dt>Specials</dt><dd>Ask about current specials when you call.</dd></dl>
+      <div class="cta"><a class="btn btn-red" href="tel:+14148283385">Call now</a><a class="btn btn-line" href="https://www.facebook.com/jerrysnobugz" rel="noopener">Facebook</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="closer" aria-labelledby="c-h"><div class="wrap">
+  <h2 id="c-h">A first look at your new site.</h2>
+  <p>Your best lines (since 1985, no contracts, beat any price) moved up where people see them first, with no stock bug photos.</p>
+  <div class="cta"><a class="btn btn-red" href="tel:+14148283385">Call (414) 828-3385</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Jerry's Pest Control Service site. Logo set in type; services, warranties, towns and quotes from jerrysnobugz.com.</div></footer>
+<nav class="mbar" aria-label="Quick contact"><a class="btn btn-or" href="tel:+14148283385">Call (414) 828-3385</a><a class="btn btn-line" href="#pests">Pests</a></nav>
+<script>
+const P={
+ rod:{t:"Mice & rats",d:"Rodent control, including patching small holes with steel mesh so they can't get back in.",a:"Holes over 1\" and foundation or rotted-wood problems are outside what Jerry's patches.",w:"Warranty included",s:"on rodent service"},
+ roach:{t:"Cockroaches",d:"Cockroach treatment.",a:"",w:"1 extra month",s:"of service included with cockroach treatment"},
+ bed:{t:"Bed bugs",d:"Bed bugs are on Jerry's list of pests treated. Call to talk through your situation.",a:"",w:"No contracts",s:"never any contracts to sign"},
+ bee:{t:"Bees & yellow jackets",d:"Bees, yellow jackets, wasps and hornets.",a:"",w:"Free return visits",s:"for the same spot, until they're gone"},
+ ant:{t:"Ants & spiders",d:"Carpenter ants, other ants and spiders, plus centipedes, earwigs, silverfish, boxelder bugs and more.",a:"",w:"Beat any price",s:"tell Jerry's another company's price for the service"}
+};
+const OUT="Not offered: animal capture and release (raccoons, squirrels, skunks).";
+const bs=[...document.querySelectorAll('.pest')];
+function show(k){const p=P[k];a_t.textContent=p.t;a_d.textContent=p.d;a_a.textContent=p.a||OUT;a_w.textContent=p.w;a_s.textContent=p.s;bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))}
+const a_t=document.getElementById('a-t'),a_d=document.getElementById('a-d'),a_a=document.getElementById('a-a'),a_w=document.getElementById('a-w'),a_s=document.getElementById('a-s');
+bs.forEach(b=>b.onclick=()=>show(b.dataset.k));show('rod');
+const T=["Milwaukee","Bay View","St. Francis","South Milwaukee","Cudahy","Oak Creek","Franklin","West Allis","New Berlin","Greenfield","Greendale","Hales Corners","Wauwatosa"];
+const ch=document.getElementById('chips'),inp=document.getElementById('town'),msg=document.getElementById('msg');
+T.forEach(t=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>{inp.value=t;check()};ch.appendChild(b)});
+const norm=s=>s.toLowerCase().replace(/\bsaint\b/g,'st').replace(/[^a-z]/g,'');
+function check(){const v=norm(inp.value);[...ch.children].forEach(b=>b.classList.toggle('hit',v&&norm(b.textContent)===v));
+ if(!v){msg.textContent='';return}const hit=T.find(t=>norm(t)===v);
+ if(hit){msg.className='msg yes';msg.textContent='Yes, '+hit+' is on Jerry\'s list. Call (414) 828-3385.'}
+ else{msg.className='msg no';msg.textContent='Not on the posted list, but it may be close. Call (414) 828-3385 and ask.'}}
+inp.addEventListener('input',check);
+</script>
+</body>
+</html>
