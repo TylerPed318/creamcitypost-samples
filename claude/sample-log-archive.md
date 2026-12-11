@@ -233,3 +233,4 @@ Old handoff and "done" lines moved out of `sample-log.md` on Dec 2, 2026 so each
 - Dec 9 scheduled run (~8 AM CT): CCP-261, 262, 264, 265 v1 shipped, 0 credits (262 logo and 265 photos hotlinked from Wix; 261/264 photo-free). No Higgsfield sandbox this run, so live checks were raw.githubusercontent 200 + local Chrome renders. Queues empty; CCP-219/228 v2 still blocked.
 - Dec 9 scheduled run (~9 AM CT): CCP-261 v2 shipped, 0 credits (price fix only). No sandbox again; checked raw 200 + local render. Queues empty; CCP-219/228 v2 still blocked.
 - Dec 9 scheduled run (~11 AM CT): CCP-264 v2 revision blocked (yolasite.com unreachable, no sandbox, hotlink forbidden); status emailed. Queues otherwise empty; CCP-219/228/264 v2 blocked.
+- Dec 10 scheduled run (~8 AM CT): CCP-266, 267, 268, 269 v1 shipped, 0 credits (photos hotlinked; host blocked so not viewed here). No sandbox; checked raw 200 + local Chrome renders. Brief queue empty; CCP-219/228/264 v2 still blocked.

@@ -8,15 +8,15 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 10 scheduled run (~8 AM CT): CCP-266, 267, 268, 269 v1 shipped, 0 credits (photos hotlinked; host blocked so not viewed here). No sandbox; checked raw 200 + local Chrome renders. Brief queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 10 scheduled run (~11 AM CT): revisions CCP-266 v2 and CCP-268 v2 shipped, 0 credits. CCP-268 item 4 (host images in repo) still open, hosts blocked; CCP-219/228/264 v2 still blocked. Brief queue empty.
 - Dec 11 scheduled run (~8 AM CT): CCP-270, 271, 272 v1 shipped, 0 credits (photos hotlinked, hosts blocked so not viewed; local Chrome renders + raw push checked). Brief queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 11 scheduled run (~2 PM CT): CCP-284, 285, 287, 290 v1 shipped, 0 credits (284/290 photo-free; 285/287 hotlinked, hosts blocked so not viewed; local Chrome renders + raw push checked). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-284 (Dec 11 2:05 PM CT, scheduled run)
-in progress — CCP-285 (Dec 11 2:05 PM CT, scheduled run)
-in progress — CCP-287 (Dec 11 2:05 PM CT, scheduled run)
-in progress — CCP-290 (Dec 11 2:05 PM CT, scheduled run)
+done — CCP-290 v1 (Dec 11 scheduled run; 0 credits; ready1a266bdbebce2ad6 SENT to Tyler only; photo-free, no-contracts stamp, pest picker with own warranty terms + town checker (homepage+specials union); no generated images)
+done — CCP-287 v1 (Dec 11 scheduled run; 0 credits; ready1a266bdbc47185e8 SENT to Tyler only; logo/photos via i0.wp.com (not viewable here), warranty coverage finder, rooftop hero (van too soft), 2 own-site quotes)
+done — CCP-285 v1 (Dec 11 scheduled run; 0 credits; ready1a266bdba57c0282 SENT to Tyler only; Vendasta photos hotlinked (not viewable here), minor-to-major service slider + open-now card; no towns beyond Oak Creek until Tyler confirms)
+done — CCP-284 v1 (Dec 11 scheduled run; 0 credits; ready1a266bdb801cb32b SENT to Tyler only; photo-free (FB photos unreachable), tree-ring motif, job picker with pre-filled texts to Gary/Ben; no named FB quote)
 done — CCP-272 v1 (Dec 11 scheduled run; 0 credits; ready1a265729d10f7938 SENT to Tyler only; van hero + Plumbing/HVAC switch, photos via i0.wp.com (not viewable here); not in company-ids per brief, used brief ID; 24-hour van line not claimed; Sprecher unnamed)
 done — CCP-271 v1 (Dec 11 scheduled run; 0 credits; ready1a265729a2970733 SENT to Tyler only; team photo hotlinked ≤560px, garage-to-56th-St story stepper + crew cards; typeset logo)
 done — CCP-270 v1 (Dec 11 scheduled run; 0 credits; ready1a26572998a64a15 SENT to Tyler only; CloudFront before/afters hotlinked as cards (paths for 3 assumed same P_11302 folder), service picker; hours omitted (broken widget), typeset logo)
@@ -92,6 +92,10 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-290 brief1a266882bdb6d5e9 handled; v1 ready1a266bdbebce2ad6 SENT, 0 credits.
+CCP-287 brief1a266880280e5edf handled; v1 ready1a266bdbc47185e8 SENT, 0 credits.
+CCP-285 brief1a26687d1ebbb0fe handled; v1 ready1a266bdba57c0282 SENT, 0 credits.
+CCP-284 brief1a26687a1feed719 handled; v1 ready1a266bdb801cb32b SENT, 0 credits.
 CCP-272 brief1a26541a1832d08c handled; v1 ready1a265729d10f7938 SENT, 0 credits.
 CCP-271 brief1a26541714582628 handled; v1 ready1a265729a2970733 SENT, 0 credits.
 CCP-270 brief1a265414271260f2 handled; v1 ready1a26572998a64a15 SENT, 0 credits.
@@ -276,6 +280,10 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 
 | ID | Business | Trade / City | Source lead | Latest | Folder | Status |
 |---|---|---|---|---|---|---|
+| CCP-290 | Jerry's Pest Control Service | Pest control, Bay View Milwaukee | brief 1a266882bdb6d5e9 | v1 | jerrys-pest-control/ | Ready emailed Dec 11; pest picker + town checker, photo-free, 0 credits |
+| CCP-287 | Urban Heating & Cooling | HVAC, Franklin | brief 1a266880280e5edf | v1 | urban-heating-cooling/ | Ready emailed Dec 11; warranty coverage finder, photos hotlinked, 0 credits |
+| CCP-285 | Decision Electric LLC | Electrical, Oak Creek | brief 1a26687d1ebbb0fe | v1 | decision-electric/ | Ready emailed Dec 11; service-size slider + open-now card, photos hotlinked, 0 credits |
+| CCP-284 | On A Limb Tree Service | Tree service, Watertown (Facebook only) | brief 1a26687a1feed719 | v1 | on-a-limb-tree-service/ | Ready emailed Dec 11; job picker with pre-filled texts, photo-free, 0 credits |
 | CCP-269 | Yoders Heating & Cooling LLC | HVAC, Dousman | brief | v1 | yoders-heating-cooling/ | Ready emailed Dec 10; equipment picker + 3-step quote band, Wix photos hotlinked, 0 credits |
 | CCP-268 | J & R Fencing Contractors | Fencing, Waukesha | brief | v1 | jr-fencing/ | Ready emailed Dec 10; fence-type picker with job photos, hotlinked, 0 credits |
 | CCP-267 | Millot Tile | Tile, Oconomowoc/Delafield | brief | v1 | millot-tile/ | Ready emailed Dec 10; shop-by-space picker + town checker, Wix photos hotlinked, 0 credits |
