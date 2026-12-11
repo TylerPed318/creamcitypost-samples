@@ -13,6 +13,9 @@
 - Dec 10 scheduled run (~11 AM CT): revisions CCP-266 v2 and CCP-268 v2 shipped, 0 credits. CCP-268 item 4 (host images in repo) still open, hosts blocked; CCP-219/228/264 v2 still blocked. Brief queue empty.
 
 ## Open items
+in progress — CCP-270 (Dec 11 8:04 AM CT, scheduled run)
+in progress — CCP-271 (Dec 11 8:04 AM CT, scheduled run)
+in progress — CCP-272 (Dec 11 8:04 AM CT, scheduled run)
 done — CCP-268 v2 (Dec 10 scheduled run; 0 credits; ready1a260ed275f03e9d SENT to Tyler only; vinyl/chain/rail tabs now real job photos, hero alt fixed; item 4 (host images in jr-fencing/img/) OPEN, hosts blocked, all photos moved to i0.wp.com mirror as stopgap; revision 1a260c3381550fa7 handled)
 done — CCP-266 v2 (Dec 10 scheduled run; 0 credits; ready1a260ebefbe184eb SENT to Tyler only; phone hero photo moved after buttons, ~370–600px at 390x844, 3:2 crop; desktop unchanged; revision 1a260c2cf5089732 handled)
 done — CCP-269 v1 (Dec 10 scheduled run; 0 credits; ready1a2604d631b3640a SENT to Tyler only; Wix van/techs hotlinked, comfort equipment picker + 3-step quote band + Armstrong warranty strip; no reviews (Google unverified), family photo skipped)
