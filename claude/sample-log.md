@@ -8,14 +8,14 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 9 scheduled run (~11 AM CT): CCP-264 v2 revision blocked (yolasite.com unreachable, no sandbox, hotlink forbidden); status emailed. Queues otherwise empty; CCP-219/228/264 v2 blocked.
 - Dec 10 scheduled run (~8 AM CT): CCP-266, 267, 268, 269 v1 shipped, 0 credits (photos hotlinked; host blocked so not viewed here). No sandbox; checked raw 200 + local Chrome renders. Brief queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 10 scheduled run (~11 AM CT): revisions CCP-266 v2 and CCP-268 v2 shipped, 0 credits. CCP-268 item 4 (host images in repo) still open, hosts blocked; CCP-219/228/264 v2 still blocked. Brief queue empty.
+- Dec 11 scheduled run (~8 AM CT): CCP-270, 271, 272 v1 shipped, 0 credits (photos hotlinked, hosts blocked so not viewed; local Chrome renders + raw push checked). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-270 (Dec 11 8:04 AM CT, scheduled run)
-in progress — CCP-271 (Dec 11 8:04 AM CT, scheduled run)
-in progress — CCP-272 (Dec 11 8:04 AM CT, scheduled run)
+done — CCP-272 v1 (Dec 11 scheduled run; 0 credits; ready1a265729d10f7938 SENT to Tyler only; van hero + Plumbing/HVAC switch, photos via i0.wp.com (not viewable here); not in company-ids per brief, used brief ID; 24-hour van line not claimed; Sprecher unnamed)
+done — CCP-271 v1 (Dec 11 scheduled run; 0 credits; ready1a265729a2970733 SENT to Tyler only; team photo hotlinked ≤560px, garage-to-56th-St story stepper + crew cards; typeset logo)
+done — CCP-270 v1 (Dec 11 scheduled run; 0 credits; ready1a26572998a64a15 SENT to Tyler only; CloudFront before/afters hotlinked as cards (paths for 3 assumed same P_11302 folder), service picker; hours omitted (broken widget), typeset logo)
 done — CCP-268 v2 (Dec 10 scheduled run; 0 credits; ready1a260ed275f03e9d SENT to Tyler only; vinyl/chain/rail tabs now real job photos, hero alt fixed; item 4 (host images in jr-fencing/img/) OPEN, hosts blocked, all photos moved to i0.wp.com mirror as stopgap; revision 1a260c3381550fa7 handled)
 done — CCP-266 v2 (Dec 10 scheduled run; 0 credits; ready1a260ebefbe184eb SENT to Tyler only; phone hero photo moved after buttons, ~370–600px at 390x844, 3:2 crop; desktop unchanged; revision 1a260c2cf5089732 handled)
 done — CCP-269 v1 (Dec 10 scheduled run; 0 credits; ready1a2604d631b3640a SENT to Tyler only; Wix van/techs hotlinked, comfort equipment picker + 3-step quote band + Armstrong warranty strip; no reviews (Google unverified), family photo skipped)
@@ -88,6 +88,9 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-272 brief1a26541a1832d08c handled; v1 ready1a265729d10f7938 SENT, 0 credits.
+CCP-271 brief1a26541714582628 handled; v1 ready1a265729a2970733 SENT, 0 credits.
+CCP-270 brief1a265414271260f2 handled; v1 ready1a26572998a64a15 SENT, 0 credits.
 CCP-269 brief1a2601222087f9b7 handled; v1 ready1a2604d631b3640a SENT, 0 credits.
 CCP-268 brief1a26011f642a821a handled; v1 ready1a2604bb48ce061c SENT, 0 credits.
 CCP-267 brief1a26011cabfa4a48 handled; v1 ready1a2604a11fac05b8 SENT, 0 credits.
