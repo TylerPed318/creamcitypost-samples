@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Collins Carpet Cleaning, L.L.C. — Website concept by Cream City Post</title>
+<meta name="description" content="Deep Clean. Collins Clean. Carpet, rug, upholstery and vehicle interior cleaning from Mukwonago, WI. Established in 2012.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071E88'/%3E%3Cpath d='M0 64L64 0M-16 64L48 0M16 64L80 0' stroke='%239DBB9C' stroke-width='6' opacity='.55'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23fff' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#071E88;--navy-d:#04135c;--navy-dd:#020b38;--sage:#9DBB9C;--sage-l:#e7efe6;--sage-d:#4d6e4c;--ink:#121a33;--muted:#4b546e;--line:#d9dfec;--paper:#f7f8f4;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Karla,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:1.06rem}
+a{color:inherit}img{max-width:100%;height:auto;display:block}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+:focus-visible{outline:3px solid #f5b700;outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:10px;z-index:99}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;margin:0;letter-spacing:-.01em}
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:74px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:48px}
+.logo .mk{width:46px;height:46px;flex:none}
+.logo b{display:block;font-family:Fraunces,serif;font-weight:800;font-size:1.35rem;color:var(--navy);line-height:1}
+.logo small{display:block;font-weight:700;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sage-d);margin-top:4px}
+nav.links{display:flex;gap:22px;font-weight:600}
+nav.links a{text-decoration:none;padding:12px 2px}nav.links a:hover{color:var(--navy)}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;font-family:inherit;font-size:1rem;cursor:pointer;transition:background .15s,transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--navy-d)}
+.btn-sage{background:var(--sage);color:var(--navy-dd)}.btn-sage:hover{background:#b3cbb2}
+.btn-line{border-color:rgba(255,255,255,.75);color:#fff}.btn-line:hover{background:rgba(255,255,255,.1)}
+/* hero: freshly groomed carpet stripes */
+.hero{position:relative;color:#fff;background:var(--navy);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.055) 0 70px,rgba(0,0,0,.07) 70px 140px);pointer-events:none}
+.hgrid{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:52px;align-items:center;padding:76px 0 92px}
+.eyebrow{display:inline-flex;gap:10px;align-items:center;font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sage)}
+.eyebrow::before{content:"";width:34px;height:3px;background:var(--sage);border-radius:2px}
+.hero h1{font-size:clamp(2.7rem,6.6vw,5.4rem);font-weight:800;margin:18px 0 20px}
+.hero h1 em{font-style:normal;color:var(--sage);display:block}
+.hero p.lead{font-size:1.18rem;max-width:34em;color:#dfe4f6;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .note{margin-top:18px;font-size:.95rem;color:#c3cbeb}
+.ba{position:relative;justify-self:center;width:min(380px,100%)}
+.ba figure{margin:0;background:#fff;padding:12px 12px 14px;border-radius:18px;box-shadow:0 30px 60px rgba(0,0,0,.35);transform:rotate(2.2deg)}
+.ba img{aspect-ratio:800/792;object-fit:cover;border-radius:10px;width:100%;background:var(--sage-l)}
+.ba figure.noimg::before{content:"";display:block;aspect-ratio:1/1;border-radius:10px;background:var(--sage-l) repeating-linear-gradient(115deg,rgba(7,30,136,.08) 0 26px,transparent 26px 52px)}
+.ba figcaption{color:var(--ink);font-size:.92rem;margin-top:10px;font-weight:600;display:flex;justify-content:space-between;gap:10px}
+.ba figcaption span{color:var(--sage-d)}
+.ba .tag{position:absolute;left:-18px;bottom:28px;background:var(--sage);color:var(--navy-dd);font-family:Fraunces,serif;font-weight:800;padding:12px 16px;border-radius:12px;transform:rotate(-4deg);box-shadow:0 12px 24px rgba(0,0,0,.25);line-height:1.1;font-size:1.05rem}
+.ba .tag small{display:block;font-family:Karla;font-weight:700;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase}
+/* proof strip */
+.proof{background:#fff;border-bottom:1px solid var(--line)}
+.proof ul{list-style:none;margin:0 auto;padding:22px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.proof li{display:flex;gap:12px;align-items:center;font-weight:600;line-height:1.3}
+.proof li b{display:block;font-family:Fraunces,serif;font-size:1.25rem;color:var(--navy)}
+.proof .dot{width:40px;height:40px;border-radius:50%;background:var(--sage-l);display:grid;place-items:center;flex:none;color:var(--navy)}
+/* picker */
+section{padding:84px 0}
+.sh{max-width:40em;margin-bottom:34px}
+.sh h2{font-size:clamp(2rem,4vw,3rem);color:var(--navy)}
+.sh p{color:var(--muted);margin:12px 0 0}
+.picker{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:34px;align-items:start}
+.tabs{display:grid;gap:10px}
+.tabs button{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 18px;border-radius:14px;background:#fff;border:2px solid var(--line);cursor:pointer;font-weight:700;font-size:1.08rem;transition:border-color .15s,background .15s}
+.tabs button:hover{border-color:var(--sage)}
+.tabs button:focus-visible{outline:3px solid #f5b700;outline-offset:2px}
+.tabs button[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.tabs button svg{width:30px;height:30px;flex:none}
+.tabs button small{display:block;font-weight:400;font-size:.88rem;opacity:.8}
+.panel{background:#fff;border-radius:22px;border:1px solid var(--line);overflow:hidden;box-shadow:0 18px 40px rgba(7,30,136,.08)}
+.panel .ph{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:0}
+.panel .pimg{background:var(--sage-l) repeating-linear-gradient(115deg,rgba(7,30,136,.05) 0 26px,transparent 26px 52px);display:grid;place-items:center;min-height:260px}
+.panel .pimg img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1}
+.panel .pimg .ico{width:96px;height:96px;color:var(--navy)}
+.panel .pbody{padding:26px 28px}
+.panel h3{font-size:1.6rem;color:var(--navy)}
+.panel ul{margin:14px 0 18px;padding-left:20px}
+.panel blockquote{margin:0;padding:14px 16px;border-left:4px solid var(--sage);background:var(--paper);border-radius:0 10px 10px 0;font-style:italic}
+.panel blockquote cite{display:block;font-style:normal;font-weight:700;font-size:.9rem;margin-top:6px;color:var(--muted)}
+.panel .pcta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.panel .pcta .btn{min-height:46px;padding:10px 18px;font-size:.96rem}
+.btn-ghost{border-color:var(--navy);color:var(--navy)}
+/* results row */
+.results{background:var(--navy-dd);color:#fff;position:relative;overflow:hidden}
+.results::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.03) 0 70px,transparent 70px 140px)}
+.results .wrap{position:relative}
+.results .sh h2{color:#fff}.results .sh p{color:#c3cbeb}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.row3 figure{margin:0;background:#fff;border-radius:16px;padding:10px;color:var(--ink)}
+.row3 img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;background:var(--sage-l)}
+.row3 figcaption{padding:10px 6px 4px;font-weight:600;font-size:.95rem}
+.row3 figcaption span{display:block;font-weight:400;color:var(--muted);font-size:.88rem}
+.disclose{margin-top:18px;font-size:.9rem;color:#c3cbeb}
+/* reviews + contact */
+.rc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:34px;align-items:start}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:18px;padding:24px 26px;border:1px solid var(--line);position:relative}
+.q::before{content:"\201C";position:absolute;top:-8px;right:18px;font-family:Fraunces,serif;font-size:5rem;color:var(--sage);line-height:1}
+.q p{margin:0;font-size:1.12rem}
+.q cite{display:block;margin-top:10px;font-style:normal;font-weight:700;color:var(--navy)}
+.card{background:var(--navy);color:#fff;border-radius:22px;padding:30px}
+.card h3{font-size:1.7rem}
+.card .phone{display:block;font-family:Fraunces,serif;font-weight:800;font-size:clamp(1.8rem,3.4vw,2.4rem);text-decoration:none;margin:12px 0 4px;min-height:48px}
+.card dl{margin:18px 0 0;display:grid;gap:12px}
+.card dt{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);font-weight:700}
+.card dd{margin:2px 0 0}
+.card dd a{text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:11px 0;overflow-wrap:anywhere}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chips span{background:rgba(157,187,156,.18);border:1px solid rgba(157,187,156,.55);padding:4px 10px;border-radius:999px;font-size:.92rem}
+/* closer */
+.closer{background:var(--sage-l);text-align:center;padding:70px 0}
+.closer h2{font-size:clamp(2rem,4.4vw,3.2rem);color:var(--navy)}
+.closer p{max-width:36em;margin:14px auto 24px;color:var(--muted)}
+footer{background:var(--navy-dd);color:#c3cbeb;font-size:.92rem;padding:30px 0 34px}
+footer b{color:#fff}
+.mbar{display:none}
+@media (max-width:900px){
+ nav.links{display:none}
+ .hgrid,.picker,.rc{grid-template-columns:minmax(0,1fr)}
+ .hgrid{padding:52px 0 70px;gap:40px}
+ .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .row3{grid-template-columns:minmax(0,1fr)}
+ .row3 figure{max-width:300px;width:100%;margin-inline:auto}
+}
+@media (max-width:600px){
+ body{padding-bottom:76px}
+ .hd .btn{padding:10px 14px;font-size:.92rem}
+ .logo b{font-size:1.08rem}.logo .mk{width:40px;height:40px}
+ .ba{width:min(280px,100%)}
+ .ba .tag{left:-6px}
+ .panel .ph{grid-template-columns:minmax(0,1fr)}
+ .panel .pimg{min-height:0;max-width:280px;margin:18px auto 0;border-radius:12px;overflow:hidden;width:calc(100% - 36px)}
+ .panel .pimg .ico{margin:30px}
+ section{padding:62px 0}
+ .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px;background:#fff;border-top:1px solid var(--line);box-shadow:0 -8px 20px rgba(0,0,0,.08)}
+ .mbar .btn{padding:10px 8px;font-size:.95rem}
+}
+@media (max-width:420px){.logo small{display:none}.hd .btn .t{display:none}.proof ul{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <div class="wrap hd">
+  <a class="logo" href="#top" aria-label="Collins Carpet Cleaning, L.L.C. home">
+   <svg class="mk" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#071E88"/><path d="M0 64L64 0M-16 64L48 0M16 64L80 0" stroke="#9DBB9C" stroke-width="6" opacity=".55"/><text x="32" y="44" font-family="Fraunces,Georgia,serif" font-size="34" font-weight="800" fill="#fff" text-anchor="middle">C</text></svg>
+   <span><b>Collins Carpet Cleaning</b><small>L.L.C. · Mukwonago, WI</small></span>
+  </a>
+  <nav class="links" aria-label="Main"><a href="#services">Services</a><a href="#results">Results</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn-navy" href="tel:+12628942209"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg><span><span class="t">(262) </span>894-2209</span></a>
+ </div>
+</header>
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+ <div class="wrap hgrid">
+  <div>
+   <span class="eyebrow">Established in 2012 · Locally owned</span>
+   <h1>Deep Clean. <em>Collins Clean.</em></h1>
+   <p class="lead">Carpet, rugs, upholstery and stain removal for homes and businesses around Mukwonago, plus vehicle, boat and RV interiors.</p>
+   <div class="cta">
+    <a class="btn btn-sage" href="tel:+12628942209">Call (262) 894-2209</a>
+    <a class="btn btn-line" href="mailto:collinscarpetcleaning@outlook.com?subject=Free%20estimate%20request">Ask for a free estimate</a>
+   </div>
+   <p class="note">Weekend appointments by request.</p>
+  </div>
+  <div class="ba">
+   <figure>
+    <img src="https://du9m0k402rjmo.cloudfront.net/images/P_11302/90a18220-3e72-4829-be1d-ca49080cdcdc.jpg" width="800" height="792" alt="Before and after photos of a sofa cleaned by Collins Carpet Cleaning" fetchpriority="high" onerror="this.closest('figure').classList.add('noimg');this.remove()">
+    <figcaption>Sofa, before &amp; after <span>Upholstery</span></figcaption>
+   </figure>
+   <div class="tag"><small>Free</small>estimates</div>
+  </div>
+ </div>
+</section>
+
+<div class="proof">
+ <ul class="wrap">
+  <li><span class="dot" aria-hidden="true">★</span><span><b>2012</b>Established</span></li>
+  <li><span class="dot" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2l7 3v6c0 5-3.5 9-7 11-3.5-2-7-6-7-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><span><b>Certified</b>Carpet Cleaner · Insured</span></li>
+  <li><span class="dot" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg></span><span><b>Homes &amp; businesses</b>Residential and commercial</span></li>
+  <li><span class="dot" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s7-7 7-12a7 7 0 10-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><b>Mukwonago</b>Locally owned</span></li>
+ </ul>
+</div>
+
+<section id="services">
+ <div class="wrap">
+  <div class="sh"><h2>What needs a deep clean?</h2><p>Pick what you're dealing with to see what Collins does for it.</p></div>
+  <div class="picker">
+   <div class="tabs" role="tablist" aria-label="What needs cleaning">
+    <button role="tab" id="t-carpet" aria-controls="panel" aria-selected="true" data-k="carpet"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 26h24M6 26V10l4-4h12l4 4v16"/><path d="M10 26V14M16 26V14M22 26V14"/></svg><span>Carpet &amp; stairs<small>Wall-to-wall, stairs, stains</small></span></button>
+    <button role="tab" id="t-uph" aria-controls="panel" aria-selected="false" data-k="uph" tabindex="-1"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 22v-6a3 3 0 016 0v2h10v-2a3 3 0 016 0v6z"/><path d="M8 13V9a3 3 0 013-3h10a3 3 0 013 3v4M7 22v4M25 22v4"/></svg><span>Upholstery<small>Sofas, chairs, headboards</small></span></button>
+    <button role="tab" id="t-rug" aria-controls="panel" aria-selected="false" data-k="rug" tabindex="-1"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="6" width="20" height="20" rx="2"/><rect x="10" y="10" width="12" height="12"/><path d="M6 4v2M10 4v2M14 4v2M18 4v2M22 4v2M26 4v2M6 26v2M10 26v2M14 26v2M18 26v2M22 26v2M26 26v2"/></svg><span>Area rugs<small>Rugs of all sizes</small></span></button>
+    <button role="tab" id="t-veh" aria-controls="panel" aria-selected="false" data-k="veh" tabindex="-1"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 20l3-8h20l3 8v4H3z"/><circle cx="9" cy="24" r="2.5"/><circle cx="23" cy="24" r="2.5"/><path d="M6 12l3-5h14l3 5"/></svg><span>Vehicles, boats &amp; RVs<small>Interior cleaning</small></span></button>
+    <button role="tab" id="t-com" aria-controls="panel" aria-selected="false" data-k="com" tabindex="-1"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 28V6h14v22M19 12h8v16M3 28h26"/><path d="M9 10h2M13 10h2M9 15h2M13 15h2M9 20h2M13 20h2"/></svg><span>Commercial spaces<small>Offices and businesses</small></span></button>
+   </div>
+   <div class="panel" id="panel" role="tabpanel" aria-labelledby="t-carpet" aria-live="polite">
+    <div class="ph">
+     <div class="pimg" id="pimg"></div>
+     <div class="pbody">
+      <h3 id="ptitle"></h3>
+      <ul id="plist"></ul>
+      <div id="pquote"></div>
+      <div class="pcta"><a class="btn btn-navy" href="tel:+12628942209">Call for a free estimate</a><a class="btn btn-ghost" href="mailto:collinscarpetcleaning@outlook.com" id="pmail">Email Collins</a></div>
+     </div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="results" id="results">
+ <div class="wrap">
+  <div class="sh"><h2>Before. After. Collins Clean.</h2><p>Real before-and-after photos from Collins Carpet Cleaning jobs.</p></div>
+  <div class="row3">
+   <figure><img loading="lazy" src="https://du9m0k402rjmo.cloudfront.net/images/P_11302/a33f8d86-5bd8-4cfc-b73b-ec9a6ede02b5.jpg" width="800" height="792" alt="Before and after photos of an upholstered headboard" onerror="this.remove()"><figcaption>Upholstered headboard<span>Upholstery cleaning</span></figcaption></figure>
+   <figure><img loading="lazy" src="https://du9m0k402rjmo.cloudfront.net/images/P_11302/17aa7383-d7c3-43d8-b26e-12803f42f368.jpg" width="720" height="720" alt="Before and after photos of a carpet cleaned by Collins" onerror="this.remove()"><figcaption>Carpet<span>Carpet and stain cleaning</span></figcaption></figure>
+   <figure><img loading="lazy" src="https://du9m0k402rjmo.cloudfront.net/images/P_11302/aad4f74d-d4cd-413d-8c50-c3b4fc1619a8.jpeg" width="800" height="599" alt="Before and after photos of an area rug" onerror="this.remove()"><figcaption>Area rug<span>Rug cleaning</span></figcaption></figure>
+  </div>
+  <p class="disclose">Photos from collinscarpetcleaningllc.com, shown at their original size.</p>
+ </div>
+</section>
+
+<section id="reviews">
+ <div class="wrap rc">
+  <div>
+   <div class="sh"><h2>What customers say</h2><p>From the reviews posted on Collins Carpet Cleaning's own site.</p></div>
+   <div class="quotes">
+    <div class="q"><p>Brian Collins cleaned our white upholstered furniture and area carpets... back to pristine condition</p><cite>wayne schultz</cite></div>
+    <div class="q"><p>...came on time and did a nice efficient job cleaning two flights of stairs...</p><cite>Jamie</cite></div>
+   </div>
+  </div>
+  <aside class="card" id="contact" aria-label="Contact Collins Carpet Cleaning">
+   <h3>Book a deep clean</h3>
+   <a class="phone" href="tel:+12628942209">(262) 894-2209</a>
+   <span style="color:#c3cbeb">Free estimates · weekend appointments by request</span>
+   <dl>
+    <div><dt>Email</dt><dd><a href="mailto:collinscarpetcleaning@outlook.com">collinscarpetcleaning@outlook.com</a></dd></div>
+    <div><dt>Based in</dt><dd>S78 W31398 Sugden Rd., Mukwonago, WI 53149</dd></div>
+    <div><dt>Areas served</dt><dd><div class="chips"><span>Mukwonago</span><span>East Troy</span><span>Big Bend</span><span>Brookfield</span><span>Oconomowoc</span><span>Lake Geneva</span><span>Delavan</span><span>Jefferson County</span><span>Washington County</span></div></dd></div>
+    <div><dt>Payment</dt><dd>Checks and cash · gift cards available</dd></div>
+   </dl>
+  </aside>
+ </div>
+</section>
+
+<section class="closer">
+ <div class="wrap">
+  <h2>A first look at your new site</h2>
+  <p>Real service pages, your before-and-afters up front and a phone number that works with one tap, built around "Deep Clean. Collins Clean."</p>
+  <a class="btn btn-navy" href="tel:+12628942209">Call (262) 894-2209</a>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap"><b>Website by Cream City Post</b> · Independent website concept, not the official Collins Carpet Cleaning, L.L.C. site. Name set in type (logo not redrawn); services, areas, reviews and photos from collinscarpetcleaningllc.com.</div>
+</footer>
+<div class="mbar"><a class="btn btn-navy" href="tel:+12628942209">Call (262) 894-2209</a><a class="btn btn-ghost" href="mailto:collinscarpetcleaning@outlook.com?subject=Free%20estimate%20request">Free estimate</a></div>
+<script>
+(function(){
+var B="https://du9m0k402rjmo.cloudfront.net/images/P_11302/";
+var D={
+ carpet:{t:"Carpet & stairs",l:["Carpet cleaning for homes and businesses","Stain removal","Stairs and hallways","Free estimates"],img:B+"17aa7383-d7c3-43d8-b26e-12803f42f368.jpg",alt:"Before and after photos of a carpet",q:["...came on time and did a nice efficient job cleaning two flights of stairs...","Jamie"],m:"Carpet cleaning estimate"},
+ uph:{t:"Upholstery",l:["Sofas, chairs and upholstered furniture","Headboards","Stain removal","Free estimates"],img:B+"90a18220-3e72-4829-be1d-ca49080cdcdc.jpg",alt:"Before and after photos of a sofa",q:["Brian Collins cleaned our white upholstered furniture and area carpets... back to pristine condition","wayne schultz"],m:"Upholstery cleaning estimate"},
+ rug:{t:"Area rugs",l:["Area rug cleaning","Stain removal","Free estimates"],img:B+"aad4f74d-d4cd-413d-8c50-c3b4fc1619a8.jpeg",alt:"Before and after photos of an area rug",q:["Brian Collins cleaned our white upholstered furniture and area carpets... back to pristine condition","wayne schultz"],m:"Rug cleaning estimate"},
+ veh:{t:"Vehicles, boats & RVs",l:["Vehicle interiors","Boat interiors","RV interiors","Free estimates"],img:"",q:["...he is always excellent. Prices cannot be beat!","Jorja Mueller"],m:"Vehicle / boat / RV interior estimate"},
+ com:{t:"Commercial spaces",l:["Commercial carpet cleaning","Upholstery and rugs","Stain removal","Free estimates"],img:"",q:["...came on time and did a nice efficient job cleaning two flights of stairs...","Jamie"],m:"Commercial cleaning estimate"}
+};
+var icons={rug:'<svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="6" width="20" height="20" rx="2"/><rect x="10" y="10" width="12" height="12"/></svg>',veh:'<svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 20l3-8h20l3 8v4H3z"/><circle cx="9" cy="24" r="2.5"/><circle cx="23" cy="24" r="2.5"/><path d="M6 12l3-5h14l3 5"/></svg>',com:'<svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 28V6h14v22M19 12h8v16M3 28h26"/><path d="M9 10h2M13 10h2M9 15h2M13 15h2M9 20h2M13 20h2"/></svg>'};
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+var tabs=[].slice.call(document.querySelectorAll('[role=tab]')),panel=document.getElementById('panel');
+function show(btn,focus){
+ tabs.forEach(function(b){var on=b===btn;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1});
+ if(focus)btn.focus();
+ var d=D[btn.dataset.k];panel.setAttribute('aria-labelledby',btn.id);
+ document.getElementById('ptitle').textContent=d.t;
+ document.getElementById('plist').innerHTML=d.l.map(function(x){return'<li>'+esc(x)+'</li>'}).join('');
+ document.getElementById('pquote').innerHTML='<blockquote>'+esc(d.q[0])+'<cite>'+esc(d.q[1])+'</cite></blockquote>';
+ var pi=document.getElementById('pimg');
+ pi.innerHTML=d.img?'<img src="'+d.img+'" width="800" height="792" alt="'+esc(d.alt)+'">':icons[btn.dataset.k];
+ var im=pi.querySelector('img');if(im)im.onerror=function(){pi.innerHTML=icons.rug};
+ document.getElementById('pmail').href='mailto:collinscarpetcleaning@outlook.com?subject='+encodeURIComponent(d.m);
+}
+tabs.forEach(function(b,i){
+ b.addEventListener('click',function(){show(b)});
+ b.addEventListener('keydown',function(e){var n=null;if(e.key==='ArrowDown'||e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];if(e.key==='ArrowUp'||e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];if(n){e.preventDefault();show(n,true)}});
+});
+show(tabs[0]);
+})();
+</script>
+</body>
+</html>

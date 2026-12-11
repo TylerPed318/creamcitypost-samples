@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>S&amp;C Plumbing — Website concept by Cream City Post</title>
+<meta name="description" content="Plumbing and heating &amp; cooling services in Southern Wisconsin. Free in-home estimates. Licensed, bonded and insured.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23000'/%3E%3Cpath d='M0 64L40 0h12L12 64z' fill='%23ED1C24'/%3E%3Ctext x='34' y='42' font-family='Arial Black,Arial' font-size='22' font-weight='900' fill='%23fff' text-anchor='middle'%3ES%26amp;C%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#ED1C24;--red-d:#b8121a;--black:#000;--coal:#141414;--steel:#f2f2f2;--ink:#151515;--muted:#555;--line:#dedede;--white:#fff;--water:#0f5f8f;--flame:#ED1C24}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Barlow,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:1.06rem}
+a{color:inherit}img{max-width:100%;height:auto;display:block}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+:focus-visible{outline:3px solid #ffc400;outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:10px;z-index:99}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.02;margin:0;text-transform:uppercase;letter-spacing:.01em}
+header{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:48px}
+.logo .sc{font-family:Anton,sans-serif;font-size:2rem;line-height:1;color:#000;position:relative;padding:0 8px}
+.logo .sc i{font-style:normal;color:var(--red)}
+.logo small{display:block;font-weight:700;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#333;line-height:1.25}
+nav.links{display:flex;gap:22px;font-weight:600}
+nav.links a{text-decoration:none;padding:12px 2px}nav.links a:hover{color:var(--red-d)}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;font-weight:700;text-decoration:none;border:2px solid transparent;font-family:inherit;font-size:1rem;cursor:pointer;transition:background .15s,transform .15s;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.btn:hover{transform:translateY(-1px)}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-d)}
+.btn-blk{background:#000;color:#fff}.btn-blk:hover{background:#333}
+.btn-line{background:#fff;color:#000;border-color:#000}
+/* hero: van full bleed with red slash */
+.hero{position:relative;background:#000;color:#fff;overflow:hidden}
+.hero .van{position:absolute;inset:0}
+.hero .van img{width:100%;height:100%;object-fit:cover;object-position:60% 55%}
+.hero .van::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.88) 0,rgba(0,0,0,.72) 38%,rgba(0,0,0,.05) 70%)}
+.hero .slash{position:absolute;top:0;bottom:0;left:52%;width:56px;background:var(--red);transform:skewX(-18deg);opacity:.92}
+.hero .in{position:relative;z-index:1;padding:110px 0 120px;max-width:560px}
+.hero .kick{font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.85rem;color:#ff6b70}
+.hero h1{font-size:clamp(3rem,7vw,5.8rem);margin:14px 0 18px}
+.hero h1 b{color:var(--red);font-weight:400}
+.hero p{font-size:1.18rem;color:#e6e6e6;margin:0 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn-line{background:transparent;color:#fff;border-color:#fff}
+/* proof */
+.proof{background:var(--red);color:#fff}
+.proof ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:18px 16px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:.92rem;border-left:1px solid rgba(255,255,255,.3);display:flex;align-items:center;gap:10px;line-height:1.25}
+.proof li:first-child{border-left:0}
+.proof svg{flex:none}
+/* split interactive */
+section{padding:84px 0}
+.sh{max-width:42em;margin-bottom:30px}
+.sh h2{font-size:clamp(2.4rem,5vw,3.8rem)}
+.sh p{color:var(--muted);margin:10px 0 0}
+.switch{display:inline-grid;grid-template-columns:1fr 1fr;background:var(--steel);border:2px solid #000;padding:5px;gap:5px;margin-bottom:28px;max-width:100%}
+.switch button{all:unset;box-sizing:border-box;min-height:56px;padding:10px 22px;display:flex;align-items:center;justify-content:center;gap:10px;font-family:Anton,sans-serif;text-transform:uppercase;font-size:1.25rem;letter-spacing:.02em;cursor:pointer;text-align:center}
+.switch button[aria-selected=true]{background:#000;color:#fff}
+.switch button[aria-selected=true].h{background:var(--red)}
+.switch button:focus-visible{outline:3px solid #ffc400;outline-offset:2px}
+.side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px;align-items:start}
+.jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;list-style:none;margin:0;padding:0}
+.jobs li{background:var(--steel);border-left:5px solid #000;padding:12px 14px;font-weight:600;line-height:1.3}
+.side.h .jobs li{border-left-color:var(--red)}
+.side .shot{margin:0;position:relative;max-width:480px;justify-self:center;width:100%}
+.side .shot img{width:100%;aspect-ratio:3/4;object-fit:cover;background:#ddd;box-shadow:14px 14px 0 #000}
+.side.h .shot img{box-shadow:14px 14px 0 var(--red)}
+.side .shot figcaption{margin-top:22px;font-weight:600;color:var(--muted)}
+.side .note{margin:18px 0 0;font-weight:600}
+/* projects */
+.work{background:var(--coal);color:#fff}
+.work .sh p{color:#bdbdbd}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.grid3 figure{margin:0;background:#000}
+.grid3 img{width:100%;aspect-ratio:1/1;object-fit:cover;background:#333}
+.grid3 figcaption{padding:14px 16px 16px;border-top:4px solid var(--red)}
+.grid3 figcaption b{display:block;font-family:Anton;font-weight:400;text-transform:uppercase;font-size:1.35rem;letter-spacing:.02em}
+.grid3 figcaption span{color:#bdbdbd;font-size:.95rem}
+/* contact */
+.rc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px;align-items:stretch}
+.est{background:var(--steel);padding:34px;border-top:6px solid #000}
+.est h3{font-size:2.2rem}
+.est ol{margin:16px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:12px}
+.est li{counter-increment:s;display:flex;gap:14px;align-items:flex-start}
+.est li::before{content:counter(s);font-family:Anton;font-size:1.3rem;background:var(--red);color:#fff;width:40px;height:40px;display:grid;place-items:center;flex:none;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
+.card{background:#000;color:#fff;padding:34px;position:relative;overflow:hidden}
+.card::after{content:"";position:absolute;right:-30px;top:0;bottom:0;width:40px;background:var(--red);transform:skewX(-18deg)}
+.card h3{font-size:2.2rem}
+.card .phone{display:block;font-family:Anton;font-size:clamp(2.3rem,4.4vw,3.2rem);text-decoration:none;margin:10px 0 6px;min-height:48px}
+.card dl{margin:16px 0 0;display:grid;gap:12px;position:relative;z-index:1;padding-right:30px}
+.card dt{font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;color:#ff7a7f;font-weight:700}
+.card dd{margin:2px 0 0}
+.card dd a{display:inline-block;padding:11px 0;text-underline-offset:3px}
+.closer{text-align:center;padding:70px 0;background:#fff;border-top:1px solid var(--line)}
+.closer h2{font-size:clamp(2.4rem,5.4vw,4rem)}
+.closer h2 b{color:var(--red);font-weight:400}
+.closer p{max-width:36em;margin:12px auto 22px;color:var(--muted)}
+footer{background:#000;color:#bdbdbd;font-size:.92rem;padding:28px 0 32px}
+footer b{color:#fff}
+.mbar{display:none}
+@media (max-width:900px){
+ nav.links{display:none}
+ .side,.rc{grid-template-columns:minmax(0,1fr)}
+ .grid3{grid-template-columns:minmax(0,1fr)}
+ .grid3 figure{max-width:420px;width:100%;margin-inline:auto}
+ .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .proof li:nth-child(3){border-left:0}
+ .proof li{border-top:1px solid rgba(255,255,255,.3)}
+ .hero .slash{left:auto;right:-20px}
+}
+@media (max-width:600px){
+ body{padding-bottom:76px}
+ .hd .btn{padding:10px 14px;font-size:.92rem}
+ .hero .van{position:relative;inset:auto;height:auto}
+ .hero .van img{height:auto;aspect-ratio:3/2}
+ .hero .van::after{background:linear-gradient(180deg,transparent 60%,#000 100%)}
+ .hero .slash{display:none}
+ .hero .in{padding:6px 0 56px}
+ .jobs{grid-template-columns:minmax(0,1fr)}
+ .side .shot{max-width:300px}
+ .switch{display:grid;width:100%}
+ .switch button{padding:10px 8px;font-size:1.05rem}
+ section{padding:60px 0}
+ .est,.card{padding:26px 22px}
+ .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px;background:#fff;border-top:3px solid var(--red)}
+ .mbar .btn{padding:10px 8px;font-size:.95rem}
+}
+@media (max-width:420px){.hd .btn .t{display:none}.logo small{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <div class="wrap hd">
+  <a class="logo" href="#top" aria-label="S&amp;C Plumbing home"><span class="sc">S<i>&amp;</i>C</span><small>Plumbing<br>Heating &amp; Cooling</small></a>
+  <nav class="links" aria-label="Main"><a href="#services">Services</a><a href="#work">Our work</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn-red" href="tel:+14149889833"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg><span><span class="t">414-</span>988-9833</span></a>
+ </div>
+</header>
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+ <div class="van"><img src="https://i0.wp.com/scplumbingllc.com/wp-content/uploads/2024/05/Van-side-IMG_3778-CC.jpg?w=1920" width="1920" height="1027" alt="S&amp;C Plumbing service van" fetchpriority="high" onerror="this.remove()"></div>
+ <div class="slash" aria-hidden="true"></div>
+ <div class="wrap"><div class="in">
+  <span class="kick">Southern Wisconsin</span>
+  <h1>Plumbing <b>+</b> heating &amp; cooling. <b>One call.</b></h1>
+  <p>Drains, water heaters, furnaces, AC and ductwork for homes and businesses, with free in-home estimates.</p>
+  <div class="cta">
+   <a class="btn btn-red" href="tel:+14149889833">Call 414-988-9833</a>
+   <a class="btn btn-line" href="#services">See services</a>
+  </div>
+ </div></div>
+</section>
+
+<div class="proof">
+ <ul class="wrap">
+  <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 2l7 3v6c0 5-3.5 9-7 11-3.5-2-7-6-7-11V5z"/></svg>Licensed, bonded &amp; insured</li>
+  <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/></svg>Free in-home estimates</li>
+  <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 3c3 4 6 7 6 11a6 6 0 01-12 0c0-4 3-7 6-11z"/></svg>Plumbing</li>
+  <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 2v20M4 7l16 10M20 7L4 17"/></svg>Heating &amp; cooling</li>
+ </ul>
+</div>
+
+<section id="services">
+ <div class="wrap">
+  <div class="sh"><h2>Which side of the truck?</h2><p>S&amp;C handles both plumbing and heating &amp; cooling. Flip the switch to see what each side covers.</p></div>
+  <div class="switch" role="tablist" aria-label="Service type">
+   <button role="tab" id="tp" aria-controls="side" aria-selected="true" class="p"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 3c3 4 6 7 6 11a6 6 0 01-12 0c0-4 3-7 6-11z"/></svg>Plumbing</button>
+   <button role="tab" id="th" aria-controls="side" aria-selected="false" tabindex="-1" class="h"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 22a6 6 0 006-6c0-4-3-6-4-10-1 3-3 4-3 6-1-1-2-2-2-4-2 2-3 5-3 8a6 6 0 006 6z"/></svg>Heating &amp; cooling</button>
+  </div>
+  <div class="side" id="side" role="tabpanel" aria-labelledby="tp" aria-live="polite">
+   <div><ul class="jobs" id="jobs"></ul><p class="note" id="snote"></p><div class="cta" style="margin-top:18px"><a class="btn btn-blk" href="tel:+14149889833">Call for a free in-home estimate</a></div></div>
+   <figure class="shot"><img id="simg" src="" alt="" width="1536" height="2048"><figcaption id="scap"></figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="work" id="work">
+ <div class="wrap">
+  <div class="sh"><h2>Our work</h2><p>Real S&amp;C jobs, from the Our Work page.</p></div>
+  <div class="grid3">
+   <figure><img loading="lazy" src="https://i0.wp.com/scplumbingllc.com/wp-content/uploads/2024/05/71108241_447107329246085_7034383310964916224_n.jpeg?w=900" width="900" height="900" alt="Furnace before and after replacement by S&amp;C" onerror="this.remove()"><figcaption><b>Furnace, before &amp; after</b><span>Heating</span></figcaption></figure>
+   <figure><img loading="lazy" src="https://i0.wp.com/scplumbingllc.com/wp-content/uploads/2024/05/Sprecher-duct-work-1.jpeg?w=900" width="900" height="1200" alt="Ductwork installed by S&amp;C" onerror="this.remove()"><figcaption><b>Ductwork</b><span>Heating &amp; cooling</span></figcaption></figure>
+   <figure><img loading="lazy" src="https://i0.wp.com/scplumbingllc.com/wp-content/uploads/2024/05/twin-sinks.jpeg?w=900" width="900" height="1200" alt="Twin bathroom sinks installed by S&amp;C" onerror="this.remove()"><figcaption><b>Twin sinks</b><span>Plumbing</span></figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap rc">
+  <div class="est">
+   <h3>Free in-home estimates</h3>
+   <ol>
+    <li><span>Call 414-988-9833 and tell us what's going on: plumbing, heating or cooling.</span></li>
+    <li><span>We come out and look at the job in person.</span></li>
+    <li><span>You get a free estimate.</span></li>
+   </ol>
+  </div>
+  <aside class="card" aria-label="Contact S&amp;C Plumbing">
+   <h3>Call S&amp;C</h3>
+   <a class="phone" href="tel:+14149889833">414-988-9833</a>
+   <dl>
+    <div><dt>Serving</dt><dd>Southern Wisconsin · residential and commercial</dd></div>
+    <div><dt>Credentials</dt><dd>Licensed, bonded and insured</dd></div>
+    <div><dt>Social</dt><dd><a href="https://www.facebook.com/scplumbinghvac">S&amp;C on Facebook</a></dd></div>
+    <div><dt>Current site</dt><dd><a href="https://scplumbingllc.com/our-work/">See all of Our Work</a></dd></div>
+   </dl>
+  </aside>
+ </div>
+</section>
+
+<section class="closer">
+ <div class="wrap">
+  <h2>A first look at <b>your new site</b></h2>
+  <p>Your van up front, both sides of the business spelled out and every job photo captioned, with tap-to-call on every screen.</p>
+  <a class="btn btn-red" href="tel:+14149889833">Call 414-988-9833</a>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap"><b>Website by Cream City Post</b> · Independent website concept, not the official S&amp;C Plumbing site. Name set in type (logo not redrawn); services and photos from scplumbingllc.com.</div>
+</footer>
+<div class="mbar"><a class="btn btn-red" href="tel:+14149889833">Call 414-988-9833</a><a class="btn btn-line" href="#services">Services</a></div>
+<script>
+(function(){
+var U="https://i0.wp.com/scplumbingllc.com/wp-content/uploads/2024/05/";
+var D={
+ p:{jobs:["Sewer & drain install and repair","Faucets & sinks","Toilets & tubs","Pipework","Garbage disposals & dishwashers","Sump pumps","Water heaters","New home installs & remodels"],note:"Residential and commercial plumbing.",img:U+"twin-sinks.jpeg?w=900",alt:"Twin bathroom sinks installed by S&C",cap:"Twin sinks, a plumbing job from S&C's Our Work page."},
+ h:{jobs:["Furnace installation","Furnace repair","AC replacement","AC repair","Ductwork","Garage heaters"],note:"Heating and cooling with free in-home estimates.",img:U+"garage-heater-1.jpeg?w=900",alt:"Garage heater installed by S&C",cap:"A garage heater, from S&C's Our Work page."}
+};
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+var tabs=[].slice.call(document.querySelectorAll('.switch [role=tab]')),side=document.getElementById('side'),im=document.getElementById('simg');
+im.onerror=function(){im.style.display='none'};
+function show(i,focus){
+ tabs.forEach(function(b,j){b.setAttribute('aria-selected',i===j);b.tabIndex=i===j?0:-1});
+ if(focus)tabs[i].focus();
+ var k=i?'h':'p',d=D[k];side.className='side '+k;side.setAttribute('aria-labelledby',tabs[i].id);
+ document.getElementById('jobs').innerHTML=d.jobs.map(function(x){return'<li>'+esc(x)+'</li>'}).join('');
+ document.getElementById('snote').textContent=d.note;
+ im.style.display='';im.src=d.img;im.alt=d.alt;document.getElementById('scap').textContent=d.cap;
+}
+tabs.forEach(function(b,i){
+ b.addEventListener('click',function(){show(i)});
+ b.addEventListener('keydown',function(e){if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].indexOf(e.key)>-1){e.preventDefault();show(1-i,true)}});
+});
+show(0);
+})();
+</script>
+</body>
+</html>
