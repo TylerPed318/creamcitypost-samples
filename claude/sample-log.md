@@ -13,6 +13,10 @@
 - Dec 11 scheduled run (~8 AM CT): CCP-270, 271, 272 v1 shipped, 0 credits (photos hotlinked, hosts blocked so not viewed; local Chrome renders + raw push checked). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-284 (Dec 11 2:05 PM CT, scheduled run)
+in progress — CCP-285 (Dec 11 2:05 PM CT, scheduled run)
+in progress — CCP-287 (Dec 11 2:05 PM CT, scheduled run)
+in progress — CCP-290 (Dec 11 2:05 PM CT, scheduled run)
 done — CCP-272 v1 (Dec 11 scheduled run; 0 credits; ready1a265729d10f7938 SENT to Tyler only; van hero + Plumbing/HVAC switch, photos via i0.wp.com (not viewable here); not in company-ids per brief, used brief ID; 24-hour van line not claimed; Sprecher unnamed)
 done — CCP-271 v1 (Dec 11 scheduled run; 0 credits; ready1a265729a2970733 SENT to Tyler only; team photo hotlinked ≤560px, garage-to-56th-St story stepper + crew cards; typeset logo)
 done — CCP-270 v1 (Dec 11 scheduled run; 0 credits; ready1a26572998a64a15 SENT to Tyler only; CloudFront before/afters hotlinked as cards (paths for 3 assumed same P_11302 folder), service picker; hours omitted (broken widget), typeset logo)
