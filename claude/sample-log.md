@@ -13,6 +13,8 @@
 - Dec 12 scheduled run (~8 AM CT): CCP-291, 292, 293, 294 v1 shipped, 0 credits (291/294 photo-free; 292/293 hotlinked, hosts blocked so not viewed; local Chrome renders + 375px check). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-293 (11:05 AM CT Dec 12, scheduled run)
+in progress — CCP-284 (11:05 AM CT Dec 12, scheduled run)
 done — CCP-291 v1 (Dec 12 scheduled run; 0 credits; ready1a26a99abb20743d SENT to Tyler only; photo-free, floor-situation picker + illustrated borders/medallions/parquet; logo hotlinked; Menomonee Falls vs New Berlin and 1999 vs 12 years to confirm)
 done — CCP-292 v1 (Dec 12 scheduled run; 0 credits; ready1a26a99ad874c44a SENT to Tyler only; i0.wp.com photos/logo hotlinked (not viewable here), project-type planner + open-now card from homepage Mon–Fri 8–6; Linda quote)
 done — CCP-293 v1 (Dec 12 scheduled run; 0 credits; ready1a26a99af7d08b3e SENT to Tyler only; 800px photos hotlinked (not viewable here), room picker + showroom steps; 30 vs 20 years to confirm, typeset name)
