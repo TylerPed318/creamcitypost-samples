@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Big D Handyman LLC — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FFC814'/%3E%3Ctext x='32' y='47' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' font-size='40' fill='%23232323'%3ED%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<style>
+:root{--yellow:#FFC814;--yellow-lt:#FFF4C7;--yellow-dk:#8A6A00;--char:#232323;--char-2:#333333;--steel:#5C5C5C;--paper:#FAFAF7;--line:#E6E2D3;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Nunito Sans",system-ui,sans-serif;color:var(--char);background:var(--paper);font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;margin:0;line-height:1;text-transform:uppercase}
+a{color:inherit}.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.75em 1.3em;border-radius:10px;font-weight:800;text-decoration:none;border:3px solid var(--char);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--char)}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #1A5FD0;outline-offset:3px}
+.btn-y{background:var(--yellow);color:var(--char)}
+.btn-c{background:var(--char);color:var(--yellow)}
+.btn-w{background:#fff;color:var(--char)}
+header{position:sticky;top:0;z-index:20;background:var(--char);color:#fff}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:70px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo b{font-family:"Bowlby One";font-weight:400;font-size:1.5rem;color:var(--yellow);line-height:1;letter-spacing:.01em}
+.logo small{display:block;font-weight:800;letter-spacing:.3em;font-size:.68rem;color:#fff}
+.hd .btn{min-height:44px;padding:.5em 1em;border-color:var(--yellow)}
+/* tape */
+.tape{height:34px;background:var(--yellow);border-top:3px solid var(--char);border-bottom:3px solid var(--char);position:relative;overflow:hidden}
+.tape::before{content:"";position:absolute;inset:0;background:
+ repeating-linear-gradient(90deg,var(--char) 0 2px,transparent 2px 12px) 0 0/100% 9px no-repeat,
+ repeating-linear-gradient(90deg,var(--char) 0 3px,transparent 3px 60px) 0 0/100% 18px no-repeat}
+.tape span{position:absolute;top:14px;font-weight:800;font-size:.72rem}
+/* hero */
+.hero{background:var(--yellow);padding:64px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:30px;align-items:end}
+.hero h1{font-size:clamp(2.7rem,7vw,6rem);letter-spacing:-.01em}
+.hero h1 span{display:inline-block;background:var(--char);color:var(--yellow);padding:0 .15em;transform:rotate(-2deg)}
+.hero p{font-size:1.18rem;max-width:30em;margin:22px 0 28px;font-weight:700}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;padding-bottom:64px}
+.mascot{justify-self:center;position:relative;width:min(100%,340px)}
+.mascot::before{content:"";position:absolute;left:8%;right:8%;bottom:0;top:22%;background:#fff;border:3px solid var(--char);border-radius:50% 50% 0 0}
+.mascot img{position:relative;display:block;width:100%;height:auto;aspect-ratio:362/484;object-fit:contain}
+/* proof */
+.proof{background:var(--char);color:#fff}
+.proof ul{list-style:none;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:20px 16px;font-weight:800;display:flex;gap:10px;align-items:center;border-right:2px dashed #555}
+.proof li:last-child{border-right:0}
+.proof li i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--yellow);color:var(--char);display:grid;place-items:center;font-style:normal;font-size:.9rem}
+/* builder */
+section{padding:88px 0}
+.eyebrow{font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:.78rem;color:var(--yellow-dk)}
+h2{font-size:clamp(2rem,4.4vw,3.4rem);margin:10px 0 14px}
+.lede{color:var(--steel);max-width:40em;margin:0 0 34px}
+.board{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:26px;align-items:start}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.tile{all:unset;box-sizing:border-box;cursor:pointer;background:#fff;border:3px solid var(--char);border-radius:14px;padding:18px;min-height:44px;display:grid;gap:8px;transition:transform .12s,box-shadow .12s}
+.tile:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--char)}
+.tile:focus-visible{outline:3px solid #1A5FD0;outline-offset:3px}
+.tile[aria-pressed="true"]{background:var(--yellow);box-shadow:5px 5px 0 var(--char)}
+.tile:last-child{grid-column:span 2}
+.tile svg{width:40px;height:40px}
+.tile b{font-family:"Bowlby One";font-weight:400;font-size:1.2rem;text-transform:uppercase}
+.tile span{font-size:.93rem;color:var(--char-2)}
+.ticket{background:#fff;border:3px solid var(--char);border-radius:14px;overflow:hidden;position:sticky;top:96px}
+.ticket .top{background:var(--char);color:var(--yellow);padding:16px 22px;font-family:"Bowlby One";text-transform:uppercase;font-size:1.15rem;display:flex;justify-content:space-between;align-items:center}
+.ticket .top small{font-family:"Nunito Sans";color:#fff;font-weight:700;font-size:.8rem;letter-spacing:.1em}
+.ticket .body{padding:22px}
+.ticket label{display:block;font-weight:800;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px}
+.ticket select{width:100%;min-height:48px;border:3px solid var(--char);border-radius:10px;padding:8px 12px;font:inherit;background:#fff;margin-bottom:16px}
+.ticket .jobs{min-height:48px;border:3px dashed var(--line);border-radius:10px;padding:10px 12px;margin-bottom:16px;font-weight:700}
+.ticket .jobs em{font-style:normal;color:var(--steel);font-weight:600}
+.ticket .town{padding:10px 12px;border-radius:10px;font-weight:700;margin-bottom:18px;background:var(--yellow-lt)}
+.ticket .actions{display:grid;gap:10px}
+.ticket small.fine{display:block;color:var(--steel);margin-top:12px;font-size:.84rem}
+/* area */
+.area{background:var(--char);color:#fff}
+.area h2{color:var(--yellow)}.area .lede{color:#D6D6D6}.area .eyebrow{color:var(--yellow)}
+.towns{display:flex;flex-wrap:wrap;gap:12px}
+.towns span{border:3px solid var(--yellow);color:#fff;border-radius:999px;padding:10px 20px;font-weight:800;font-size:1.05rem}
+.towns span:nth-child(odd){background:var(--yellow);color:var(--char)}
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.family{background:var(--yellow-lt);border:3px solid var(--char);border-radius:14px;padding:30px}
+.family h3{font-size:1.6rem;margin-bottom:10px}
+.card{background:#fff;border:3px solid var(--char);border-radius:14px;padding:30px;box-shadow:8px 8px 0 var(--yellow)}
+.card dl{margin:0;display:grid;gap:14px}
+.card dt{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:var(--yellow-dk)}
+.card dd{margin:2px 0 0;font-weight:700;overflow-wrap:anywhere}.card dd a{color:#1A4FA8}
+.closer{background:var(--yellow);text-align:center;padding:60px 0;border-top:3px solid var(--char)}
+footer{background:var(--char);color:#CFCFCF;padding:30px 0 40px;font-size:.88rem}
+footer b{color:var(--yellow)}
+.callbar{display:none}
+@media (max-width:900px){
+ .hero .wrap,.board,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .mascot{width:min(70%,280px)}
+ .ctas{padding-bottom:10px}
+ .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .proof li:nth-child(2){border-right:0}
+ .ticket{position:static}
+}
+@media (max-width:600px){
+ body{padding-bottom:72px}
+ .hd .btn{display:none}
+ .hero{padding-top:40px}
+ section{padding:60px 0}
+ .tiles{grid-template-columns:minmax(0,1fr)}
+ .tile:last-child{grid-column:auto}
+ .proof ul{grid-template-columns:minmax(0,1fr)}
+ .proof li{border-right:0;border-bottom:2px dashed #555;padding:14px 16px}
+ .card,.family{padding:22px}
+ .callbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px;background:var(--char)}
+ .callbar a{padding:.5em .6em;white-space:nowrap;font-size:.95rem;min-height:50px;border-color:var(--yellow)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap hd">
+  <a class="logo" href="#top" aria-label="Big D Handyman LLC home"><span><b>BIG D</b><small>HANDYMAN LLC</small></span></a>
+  <a class="btn btn-y" href="tel:+12629552691">Call (262) 955-2691</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <h1>Any job,<br><span>we will</span><br>fix it.</h1>
+   <p>Carpentry, plumbing, electrical, painting and maintenance from a family-owned handyman serving Waukesha and Lake Country, with over 30 years of experience.</p>
+   <div class="ctas"><a class="btn btn-c" href="tel:+12629552691">Call (262) 955-2691</a><a class="btn btn-w" href="#quote">Build my free quote</a></div>
+  </div>
+  <div class="mascot">
+   <img src="https://static.wixstatic.com/media/fb242e_c8d73dc2a3534ed28fc4e96417355527~mv2.png/v1/fill/w_724,h_968,al_c,q_90/fb242e_c8d73dc2a3534ed28fc4e96417355527~mv2.png" alt="Big D, the Big D Handyman character" width="362" height="484" onerror="this.parentNode.style.display='none'">
+  </div>
+ </div>
+</section>
+<div class="tape" aria-hidden="true" id="tape"></div>
+
+<div class="proof"><ul class="wrap">
+ <li><i>30</i>Over 30 years of experience</li>
+ <li><i>♥</i>Family-owned business</li>
+ <li><i>5</i>Five trades, one call</li>
+ <li><i>$0</i>Free quotes</li>
+</ul></div>
+
+<section id="quote">
+ <div class="wrap">
+  <span class="eyebrow">Free quote builder</span>
+  <h2>What needs fixing?</h2>
+  <p class="lede">Tap every kind of work on your list, pick your area, and send it to Big D as a free quote request. Or just call.</p>
+  <div class="board">
+   <div class="tiles" role="group" aria-label="Kinds of work">
+    <button class="tile" aria-pressed="false" data-s="Carpentry"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="24" width="32" height="10" rx="2" fill="#C99B5F" stroke="#232323" stroke-width="2.5"/><path d="M10 6l14 14-4 4L6 10z" fill="#FFC814" stroke="#232323" stroke-width="2.5"/></svg><b>Carpentry</b><span>From small repairs to complete renovations.</span></button>
+    <button class="tile" aria-pressed="false" data-s="Plumbing"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 12h18a6 6 0 0 1 6 6v6" fill="none" stroke="#232323" stroke-width="6"/><path d="M6 12h18a6 6 0 0 1 6 6v6" fill="none" stroke="#FFC814" stroke-width="2.5"/><path d="M30 28c0 3-3 6-3 6s-3-3-3-6a3 3 0 0 1 6 0z" fill="#3B82C4" stroke="#232323" stroke-width="2"/></svg><b>Plumbing</b><span>From leaky faucets to full bathroom remodels.</span></button>
+    <button class="tile" aria-pressed="false" data-s="Electrical"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M22 4L8 22h10l-2 14 16-20H22z" fill="#FFC814" stroke="#232323" stroke-width="2.5" stroke-linejoin="round"/></svg><b>Electrical</b><span>Electrical issues should always be handled by a professional.</span></button>
+    <button class="tile" aria-pressed="false" data-s="Painting"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="26" height="12" rx="3" fill="#FFC814" stroke="#232323" stroke-width="2.5"/><path d="M32 12h3v10H20v6" fill="none" stroke="#232323" stroke-width="2.5"/><rect x="17" y="28" width="6" height="8" rx="1" fill="#232323"/></svg><b>Painting</b><span>A fresh coat of paint can transform any room in your home.</span></button>
+    <button class="tile" aria-pressed="false" data-s="Maintenance"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 18L20 7l12 11v15H8z" fill="#fff" stroke="#232323" stroke-width="2.5" stroke-linejoin="round"/><path d="M16 33v-9h8v9" fill="#FFC814" stroke="#232323" stroke-width="2.5"/></svg><b>Maintenance</b><span>Regular home maintenance keeps your home safe and working properly.</span></button>
+   </div>
+   <aside class="ticket" aria-live="polite">
+    <div class="top">Quote request <small>FREE</small></div>
+    <div class="body">
+     <label>Work on your list</label>
+     <div class="jobs" id="jobs"><em>Tap the work you need</em></div>
+     <label for="town">Your area</label>
+     <select id="town">
+      <option value="">Choose your area</option>
+      <option>Waukesha</option><option>Lake Country</option><option>Brookfield</option><option>New Berlin</option><option>Delafield</option><option value="other">Somewhere else</option>
+     </select>
+     <div class="town" id="townmsg">Big D serves Waukesha, Lake Country, Brookfield, New Berlin and Delafield.</div>
+     <div class="actions">
+      <a class="btn btn-y" href="tel:+12629552691">Call (262) 955-2691</a>
+      <a class="btn btn-w" id="mail" href="mailto:123bigdhandyman@gmail.com?subject=Free%20quote%20request">Email this request</a>
+     </div>
+     <small class="fine">Opens your email app with your list filled in. Nothing is sent until you hit send.</small>
+    </div>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section class="area">
+ <div class="wrap">
+  <span class="eyebrow">Service area</span>
+  <h2>Waukesha &amp; Lake Country.</h2>
+  <p class="lede">Big D Handyman is a family-owned business serving the Waukesha and Lake Country area.</p>
+  <div class="towns"><span>Waukesha</span><span>Lake Country</span><span>Brookfield</span><span>New Berlin</span><span>Delafield</span></div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div class="family">
+   <h3>Family owned. 30+ years.</h3>
+   <p style="margin:0">Big D Handyman brings over 30 years of experience to carpentry, plumbing, electrical, painting and maintenance work around the house. One call covers the whole list.</p>
+  </div>
+  <div class="card">
+   <dl>
+    <div><dt>Phone</dt><dd><a href="tel:+12629552691">(262) 955-2691</a></dd></div>
+    <div><dt>Email</dt><dd><a href="mailto:123bigdhandyman@gmail.com">123bigdhandyman@gmail.com</a></dd></div>
+    <div><dt>Service area</dt><dd>Waukesha, Lake Country, Brookfield, New Berlin, Delafield</dd></div>
+   </dl>
+   <p style="margin:22px 0 0"><a class="btn btn-y" href="tel:+12629552691">Call for a free quote</a></p>
+  </div>
+ </div>
+</section>
+
+<div class="closer"><div class="wrap"><h2>A first look at your new site.</h2><p class="lede" style="margin:8px auto 0;color:var(--char)">Big D, front and center, with a quote request that takes ten seconds.</p></div></div>
+</main>
+
+<footer><div class="wrap"><p><b>Website by Cream City Post</b> · Independent website concept, not the official Big D Handyman LLC site. Name set in type; character image, services, service area and contact details from bigdhandyman.net.</p></div></footer>
+<div class="callbar"><a class="btn btn-y" href="tel:+12629552691">Call (262) 955-2691</a><a class="btn btn-w" href="#quote">Free quote</a></div>
+
+<script>
+(function(){
+ // tape numbers
+ var t=document.getElementById('tape'),h='';for(var i=1;i<40;i++){h+='<span style="left:'+(i*60-4)+'px">'+i+'</span>';}t.innerHTML=h;
+ var sel=[],tiles=document.querySelectorAll('.tile'),jobs=document.getElementById('jobs'),town=document.getElementById('town'),tm=document.getElementById('townmsg'),mail=document.getElementById('mail');
+ function upd(){
+  jobs.innerHTML=sel.length?sel.join(' · '):'<em>Tap the work you need</em>';
+  var v=town.value;
+  if(!v)tm.textContent='Big D serves Waukesha, Lake Country, Brookfield, New Berlin and Delafield.';
+  else if(v==='other')tm.textContent='Your town isn’t on Big D’s list. Give them a call and ask.';
+  else tm.textContent='✔ '+v+' is in Big D’s service area.';
+  var body='Hi Big D,\n\nI’d like a free quote.\n\nWork needed: '+(sel.length?sel.join(', '):'(not chosen yet)')+'\nArea: '+(v&&v!=='other'?v:'')+'\n\nDetails:\n\nName:\nPhone:\n';
+  mail.href='mailto:123bigdhandyman@gmail.com?subject='+encodeURIComponent('Free quote request'+(sel.length?' — '+sel.join(', '):''))+'&body='+encodeURIComponent(body);
+ }
+ tiles.forEach(function(b){b.addEventListener('click',function(){var s=b.dataset.s,i=sel.indexOf(s);if(i>-1){sel.splice(i,1);b.setAttribute('aria-pressed','false')}else{sel.push(s);b.setAttribute('aria-pressed','true')}upd();})});
+ town.addEventListener('change',upd);upd();
+})();
+</script>
+</body>
+</html>

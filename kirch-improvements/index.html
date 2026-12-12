@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Kirch Improvements LLC — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231848A8'/%3E%3Cpath d='M10 18h44M10 30h44M10 42h44' stroke='%23D9A066' stroke-width='6'/%3E%3Cpath d='M16 50v8M48 50v8' stroke='%23fff' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,600;75..100,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--royal:#1848A8;--royal-dk:#0F2F72;--navy:#0B1E45;--cedar:#C98A52;--cedar-lt:#F1DCC4;--cedar-dk:#8A5527;--sky:#EEF3FC;--ink:#13203A;--muted:#4B5873;--line:#D6DFEF;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--white);font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:Archivo,sans-serif;font-stretch:80%;margin:0;line-height:1;text-transform:uppercase;letter-spacing:.005em}
+a{color:inherit}.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.75em 1.35em;border-radius:4px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cedar);outline-offset:3px}
+.btn-main{background:var(--royal);color:#fff}.btn-main:hover{background:var(--royal-dk)}
+.btn-line{border-color:#fff;color:#fff}.btn-line:hover{background:rgba(255,255,255,.12)}
+.btn-cedar{background:var(--cedar-lt);color:var(--navy)}
+header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 1px 0 var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:76px}
+.brand img{height:56px;width:auto;max-width:240px;object-fit:contain;display:block}
+.brand .fb{display:none;font-family:Archivo;font-weight:800;font-stretch:80%;color:var(--royal);font-size:1.5rem;text-transform:uppercase}
+nav{display:flex;gap:24px;font-weight:600}nav a{text-decoration:none;color:var(--muted);padding:12px 0}nav a:hover{color:var(--royal)}
+/* hero */
+.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff;background:var(--navy)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,30,69,.15) 0%,rgba(11,30,69,.35) 40%,rgba(11,30,69,.92) 100%);z-index:1}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:120px;padding-bottom:64px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:40px;align-items:end}
+.hero h1{font-size:clamp(2.6rem,6.4vw,5.6rem);font-weight:800}
+.hero h1 span{color:var(--cedar-lt)}
+.hero p{font-size:1.18rem;max-width:34em;margin:18px 0 28px;color:#E8EEFA}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.award{background:#fff;color:var(--navy);border-radius:6px;padding:22px 24px;border-top:8px solid var(--cedar);box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.award small{display:block;font-weight:700;letter-spacing:.16em;font-size:.72rem;color:var(--cedar-dk);text-transform:uppercase}
+.award b{display:block;font-family:Archivo;font-stretch:80%;text-transform:uppercase;font-size:1.6rem;line-height:1.05;margin:6px 0;color:var(--royal)}
+.award span{font-size:.92rem;color:var(--muted)}
+/* board strip */
+.boards{background:var(--royal);color:#fff}
+.boards ul{list-style:none;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.boards li{padding:20px 18px;border-right:3px solid var(--royal-dk);font-weight:700;line-height:1.3}
+.boards li:last-child{border-right:0}
+.boards li small{display:block;font-weight:600;color:#C9D7F3;font-size:.85rem;margin-top:3px}
+/* planner */
+section{padding:92px 0}
+.eyebrow{font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;color:var(--cedar-dk)}
+h2{font-size:clamp(2rem,4.2vw,3.4rem);color:var(--navy);margin:10px 0 14px}
+.lede{color:var(--muted);max-width:42em;margin:0 0 34px}
+.tabs{display:flex;flex-wrap:wrap;gap:0;border-bottom:4px solid var(--navy)}
+.tab{all:unset;box-sizing:border-box;cursor:pointer;padding:14px 22px;min-height:48px;font-family:Archivo;font-stretch:80%;font-weight:800;text-transform:uppercase;font-size:1.05rem;color:var(--muted);border-radius:4px 4px 0 0}
+.tab[aria-selected="true"]{background:var(--navy);color:#fff}
+.tab:hover{color:var(--royal)}.tab[aria-selected="true"]:hover{color:#fff}
+.tab:focus-visible{outline:3px solid var(--cedar);outline-offset:2px}
+.panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;background:var(--sky);border-radius:0 0 8px 8px;overflow:hidden}
+.panel .txt{padding:34px}
+.panel h3{font-size:2rem;color:var(--royal);margin-bottom:12px}
+.steps{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:42px minmax(0,1fr);gap:12px;align-items:start;background:#fff;border-left:5px solid var(--cedar);padding:12px 14px;border-radius:0 6px 6px 0}
+.steps li::before{content:counter(s);width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:Archivo;font-weight:800}
+.steps b{display:block;color:var(--navy)}
+.panel .viz{position:relative;min-height:380px;background:var(--navy)}
+.panel .viz img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.panel .viz svg{position:absolute;inset:0;width:100%;height:100%}
+.panel .viz figcaption{position:absolute;left:14px;bottom:14px;background:rgba(11,30,69,.85);color:#fff;font-size:.85rem;padding:6px 10px;border-radius:4px}
+/* gallery */
+.gal{background:var(--navy);color:#fff}
+.gal h2{color:#fff}.gal .eyebrow{color:var(--cedar-lt)}.gal .lede{color:#C9D7F3}
+.ggrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);grid-template-rows:auto auto;gap:16px}
+.ggrid figure{margin:0;position:relative;overflow:hidden;border-radius:6px;background:#132a5c}
+.ggrid figure:first-child{grid-row:span 2}
+.ggrid img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:4/3}
+.ggrid figure:first-child img{aspect-ratio:auto;min-height:100%}
+.ggrid figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 12px;background:linear-gradient(transparent,rgba(11,30,69,.9));font-weight:600;font-size:.95rem}
+.notable{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.notable span{border:2px solid var(--cedar);color:var(--cedar-lt);padding:8px 14px;border-radius:99px;font-weight:600;font-size:.92rem}
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:44px;align-items:start}
+blockquote{margin:0;font-size:1.45rem;line-height:1.4;color:var(--navy);font-weight:600;border-left:8px solid var(--cedar);padding:6px 0 6px 24px}
+blockquote cite{display:block;font-style:normal;font-size:1rem;color:var(--muted);margin-top:14px;font-weight:700}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.badges span{background:var(--sky);color:var(--royal-dk);font-weight:700;padding:8px 12px;border-radius:4px;font-size:.9rem}
+.card{background:#fff;border:2px solid var(--line);border-radius:8px;padding:30px;box-shadow:12px 12px 0 var(--cedar-lt)}
+.status{display:flex;align-items:center;gap:10px;font-weight:700;margin-bottom:18px;padding:10px 14px;border-radius:6px;background:var(--sky)}
+.dot{width:12px;height:12px;border-radius:50%;background:#8A93A6;flex:none}
+.status.open .dot{background:#1E8E4E}.status.open{background:#E5F5EC;color:#14532D}
+.card dl{margin:0;display:grid;gap:14px}
+.card dt{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--cedar-dk)}
+.card dd{margin:2px 0 0;font-weight:600}.card dd a{color:var(--royal)}
+.closer{background:var(--cedar-lt);padding:60px 0;text-align:center}
+.closer h2{margin-bottom:8px}
+footer{background:var(--navy);color:#C9D7F3;padding:30px 0 40px;font-size:.88rem}
+footer b{color:#fff}
+.callbar{display:none}
+@media (max-width:900px){
+ nav{display:none}
+ .hero .wrap,.panel,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .boards ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .boards li:nth-child(2){border-right:0}
+ .ggrid{grid-template-columns:minmax(0,1fr)}
+ .ggrid figure:first-child{grid-row:auto}
+ .ggrid figure:first-child img{aspect-ratio:4/3}
+ .panel .viz{min-height:260px}
+}
+@media (max-width:600px){
+ body{padding-bottom:72px}
+ .hd .btn{display:none}
+ .hero{min-height:0}
+ .hero .wrap{padding-top:200px;padding-bottom:40px}
+ section{padding:60px 0}
+ .boards li{padding:14px 12px;font-size:.95rem}
+ .panel .txt,.card{padding:22px}
+ .tab{padding:12px 14px;font-size:.95rem}
+ blockquote{font-size:1.2rem}
+ .callbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px;background:var(--navy)}
+ .callbar a{padding:.5em .6em;white-space:nowrap;font-size:.95rem;min-height:50px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap hd">
+  <a class="brand" href="#top" aria-label="Kirch Improvements home"><img src="https://i0.wp.com/www.kirchimprovementsllc.com/wp-content/uploads/2016/03/logo.png" alt="Kirch Improvements, LLC" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="fb">Kirch Improvements</span></a>
+  <nav aria-label="Main"><a href="https://www.kirchimprovementsllc.com/services/">Services</a><a href="https://www.kirchimprovementsllc.com/about/">About</a><a href="https://www.kirchimprovementsllc.com/our-work/">Gallery</a><a href="https://www.kirchimprovementsllc.com/faq/">FAQ</a></nav>
+  <a class="btn btn-main" href="tel:+14149401037">Call (414) 940-1037</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+ <img src="https://i0.wp.com/www.kirchimprovementsllc.com/wp-content/uploads/2016/06/20160608_080847.jpg?w=2000" alt="A deck built by Kirch Improvements" fetchpriority="high">
+ <div class="wrap">
+  <div>
+   <h1>Custom decks,<br><span>built in Brookfield.</span></h1>
+   <p>Decks, deck accents, pergolas and UnderDeck systems from a family-owned, fully licensed and insured deck builder with 20 years of industry experience.</p>
+   <div class="ctas"><a class="btn btn-main" href="tel:+14149401037">Call (414) 940-1037</a><a class="btn btn-line" href="#plan">Plan my project</a></div>
+  </div>
+  <div class="award">
+   <small>Deck Specialist Magazine</small>
+   <b>2022 RailFX Deck Specialist of the Year</b>
+   <span>Awarded to Kirch Improvements</span>
+  </div>
+ </div>
+</section>
+
+<div class="boards"><ul class="wrap">
+ <li>Family owned &amp; operated<small>20 years of industry experience</small></li>
+ <li>Licensed &amp; insured<small>Based in Brookfield, WI</small></li>
+ <li>TimberTech platinum contractor<small>TimberTech Azek CPG University trained</small></li>
+ <li>NADRA certified<small>Deck Evaluation / Inspection</small></li>
+</ul></div>
+
+<section id="plan">
+ <div class="wrap">
+  <span class="eyebrow">Plan your project</span>
+  <h2>Pick what you're building.</h2>
+  <p class="lede">Every Kirch project starts with a free estimate of about 30 minutes. Choose a project type to see how it comes together.</p>
+  <div class="tabs" role="tablist" aria-label="Project types">
+   <button class="tab" role="tab" aria-selected="true" aria-controls="pnl" data-k="deck">Decks</button>
+   <button class="tab" role="tab" aria-selected="false" aria-controls="pnl" data-k="accents">Deck accents</button>
+   <button class="tab" role="tab" aria-selected="false" aria-controls="pnl" data-k="pergola">Pergolas</button>
+   <button class="tab" role="tab" aria-selected="false" aria-controls="pnl" data-k="under">UnderDeck</button>
+  </div>
+  <div class="panel" id="pnl" role="tabpanel">
+   <div class="txt">
+    <h3 id="pt"></h3>
+    <p id="pd" style="margin:0"></p>
+    <ol class="steps">
+     <li><span><b>Design</b>A free estimate, with a 3D rendering in many cases so you can see it first.</span></li>
+     <li><span><b>Permits, HOA &amp; inspections</b>Kirch handles permits, prepares HOA drawings and samples, and schedules inspections.</span></li>
+     <li><span><b>Build</b>Kirch builds it, backed by a workmanship warranty.</span></li>
+    </ol>
+   </div>
+   <figure class="viz" id="viz" style="margin:0"></figure>
+  </div>
+ </div>
+</section>
+
+<section class="gal">
+ <div class="wrap">
+  <span class="eyebrow">Recent work</span>
+  <h2>Decks you can stand on.</h2>
+  <p class="lede">A few projects from the Kirch gallery, shown big enough to see the boards.</p>
+  <div class="ggrid">
+   <figure><img loading="lazy" src="https://i0.wp.com/www.kirchimprovementsllc.com/wp-content/uploads/2021/10/246876041_6617401944951538_8252671713072471082_n.jpg?w=1400" alt="Pergola over a deck with an outdoor fireplace"><figcaption>Pergola with outdoor fireplace</figcaption></figure>
+   <figure><img loading="lazy" src="https://i0.wp.com/www.kirchimprovementsllc.com/wp-content/uploads/2020/09/119670407_10218672794959856_6022708470831972430_o.jpg?w=1000" alt="Completed deck project by Kirch Improvements"><figcaption>Deck project, 2020</figcaption></figure>
+   <figure><img loading="lazy" src="https://i0.wp.com/www.kirchimprovementsllc.com/wp-content/uploads/2020/10/123359791_4875028492522234_315206085302646858_o.jpg?w=1000" alt="Completed deck project by Kirch Improvements"><figcaption>Deck project, 2020</figcaption></figure>
+  </div>
+  <div class="notable"><span>WITI Fox6 Weather Deck</span><span>Azek decking on the Fowler Lake Boardwalk</span></div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div>
+   <span class="eyebrow">From a client</span>
+   <blockquote>"John and his team are professionals. From initial planning to completion of your project. Quality work all around!"<cite>Linda, Pewaukee</cite></blockquote>
+   <div class="badges"><span>BBB A+</span><span>NARI</span><span>TimberTech platinum contractor</span><span>Westbury Certified Master Pro</span></div>
+  </div>
+  <div class="card">
+   <div class="status" id="status"><span class="dot"></span><span id="stxt">Hours: Mon–Fri 8:00 AM – 6:00 PM</span></div>
+   <dl>
+    <div><dt>Phone</dt><dd><a href="tel:+14149401037">(414) 940-1037</a></dd></div>
+    <div><dt>Email</dt><dd><a href="mailto:JKirch@KirchImprovementsLLC.com">JKirch@KirchImprovementsLLC.com</a></dd></div>
+    <div><dt>Hours</dt><dd>Mon – Fri: 8:00 AM – 6:00 PM</dd></div>
+    <div><dt>Based in</dt><dd>Brookfield, WI</dd></div>
+   </dl>
+   <p style="margin:22px 0 0"><a class="btn btn-main" href="tel:+14149401037">Call for a free estimate</a></p>
+  </div>
+ </div>
+</section>
+
+<div class="closer"><div class="wrap"><h2>A first look at your new site.</h2><p class="lede" style="margin:0 auto">Your award, your certifications and your best decks, up front where homeowners see them.</p></div></div>
+</main>
+
+<footer><div class="wrap"><p><b>Website by Cream City Post</b> · Independent website concept, not the official Kirch Improvements LLC site. Logo, photos, services, credentials, hours and testimonial from kirchimprovementsllc.com.</p></div></footer>
+<div class="callbar"><a class="btn btn-main" href="tel:+14149401037">Call (414) 940-1037</a><a class="btn btn-cedar" href="#plan">Plan project</a></div>
+
+<script>
+(function(){
+ var U='https://i0.wp.com/www.kirchimprovementsllc.com/wp-content/uploads/';
+ var D={
+  deck:{t:'Decks',d:'Custom decks, from initial planning to completion.',img:U+'2019/05/60714535_2955137074511395_5832655928310104064_o.jpg?w=1100',alt:'Patio deck built by Kirch Improvements',cap:'Patio deck'},
+  accents:{t:'Deck accents',d:'Deck accents to finish the space, alongside the deck itself.',img:null,cap:'Illustration'},
+  pergola:{t:'Pergolas',d:'Pergolas over your deck or patio.',img:U+'2021/10/246876041_6617401944951538_8252671713072471082_n.jpg?w=1100',alt:'Pergola with outdoor fireplace',cap:'Pergola with fireplace'},
+  under:{t:'UnderDeck systems',d:'UnderDeck systems for the space below an upper deck.',img:null,cap:'Illustration'}
+ };
+ var svgs={
+  accents:'<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of deck boards with railing posts"><rect width="400" height="300" fill="#0B1E45"/><g fill="#C98A52">'+[0,1,2,3,4,5].map(function(i){return '<rect x="0" y="'+(180+i*20)+'" width="400" height="17"/>'}).join('')+'</g><g fill="#F1DCC4">'+[40,140,240,340].map(function(x){return '<rect x="'+(x-8)+'" y="70" width="16" height="110"/><rect x="'+(x-12)+'" y="62" width="24" height="10"/>'}).join('')+'</g><rect x="30" y="86" width="320" height="6" fill="#F1DCC4"/><g stroke="#F1DCC4" stroke-width="2">'+Array.from({length:30},function(_,i){return '<path d="M'+(44+i*10.4)+' 92v88"/>'}).join('')+'</g></svg>',
+  under:'<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of an upper deck with a dry space underneath"><rect width="400" height="300" fill="#0B1E45"/><rect x="20" y="70" width="360" height="22" fill="#C98A52"/><rect x="20" y="92" width="360" height="10" fill="#1848A8"/><g fill="#F1DCC4"><rect x="40" y="102" width="14" height="170"/><rect x="346" y="102" width="14" height="170"/></g><g stroke="#6F8CC9" stroke-width="2" stroke-dasharray="4 8">'+[120,170,220,270].map(function(x){return '<path d="M'+x+' 60v-40"/>'}).join('')+'</g><rect x="110" y="200" width="70" height="40" rx="4" fill="#F1DCC4"/><rect x="210" y="190" width="100" height="10" rx="3" fill="#C98A52"/><rect x="218" y="200" width="6" height="40" fill="#C98A52"/><rect x="296" y="200" width="6" height="40" fill="#C98A52"/><rect x="0" y="272" width="400" height="28" fill="#132a5c"/></svg>'
+ };
+ var tabs=document.querySelectorAll('.tab'),pt=document.getElementById('pt'),pd=document.getElementById('pd'),viz=document.getElementById('viz');
+ function show(k){var x=D[k];pt.textContent=x.t;pd.textContent=x.d;viz.innerHTML=x.img?'<img src="'+x.img+'" alt="'+x.alt+'"><figcaption>'+x.cap+'</figcaption>':svgs[k]+'<figcaption>'+x.cap+'</figcaption>';}
+ tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(o){o.setAttribute('aria-selected','false')});t.setAttribute('aria-selected','true');show(t.dataset.k)});
+  t.addEventListener('keydown',function(e){var a=[].slice.call(tabs),i=a.indexOf(t);if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();var n=a[(i+(e.key==='ArrowRight'?1:a.length-1))%a.length];n.focus();n.click();}})});
+ show('deck');
+ // open-now
+ try{var f=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());var o={};f.forEach(function(p){o[p.type]=p.value});var h=(+o.hour%24)+(+o.minute)/60,wd=['Mon','Tue','Wed','Thu','Fri'].indexOf(o.weekday)>-1;var open=wd&&h>=8&&h<18;var s=document.getElementById('status'),tx=document.getElementById('stxt');if(open){s.classList.add('open');tx.textContent='Open now · until 6:00 PM today';}else{tx.textContent='Closed now · hours Mon–Fri 8 AM – 6 PM';}}catch(e){}
+})();
+</script>
+</body>
+</html>

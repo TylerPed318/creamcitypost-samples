@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Bill's Classic Hardwood Floors, Inc — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%235A3420'/%3E%3Cpath d='M8 20h48M8 32h48M8 44h48' stroke='%23F3E6D3' stroke-width='3'/%3E%3Cpath d='M26 8v12M44 20v12M18 32v12M38 44v12' stroke='%23E07B2A' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--walnut:#5A3420;--walnut-dk:#3B2114;--oak:#B9834F;--honey:#E2B77F;--cream:#F7EFE3;--cream-2:#EFE2CF;--orange:#C9601B;--orange-lt:#E07B2A;--blue:#1F5C8C;--ink:#2A1A10;--muted:#5E4A3B;--line:#DCC8AE}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Karla,system-ui,sans-serif;color:var(--ink);background:var(--cream);font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;margin:0;line-height:1.05;letter-spacing:-.01em}
+a{color:inherit}.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:.75em 1.3em;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.btn-main{background:var(--orange);color:#fff}.btn-main:hover{background:#A84E14}
+.btn-ghost{border-color:var(--cream);color:var(--cream)}.btn-ghost:hover{background:rgba(247,239,227,.12)}
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--cream);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:54px;width:auto;max-width:220px;object-fit:contain}
+.brand .fallback{font-family:Fraunces,serif;font-weight:800;color:var(--walnut);font-size:1.25rem;line-height:1}
+.brand .fallback small{display:block;font-family:Karla;font-weight:700;font-size:.66rem;letter-spacing:.18em;color:var(--orange);text-transform:uppercase;margin-top:4px}
+nav{display:flex;gap:22px;font-weight:600}nav a{text-decoration:none;color:var(--muted);padding:12px 0}nav a:hover{color:var(--walnut)}
+.hd .btn{background:var(--walnut);color:var(--cream);min-height:44px}
+/* hero */
+.hero{position:relative;background:var(--walnut-dk);color:var(--cream);overflow:hidden}
+.planks{position:absolute;inset:0;opacity:.9}
+.planks svg{width:100%;height:100%;display:block}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:84px;padding-bottom:96px}
+.kicker{display:inline-block;font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.78rem;color:var(--honey);border-bottom:2px solid var(--orange-lt);padding-bottom:6px;margin-bottom:22px}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4.6rem);font-weight:800}
+.hero h1 em{font-style:italic;color:var(--honey)}
+.hero p.sub{font-size:1.15rem;max-width:34em;margin:22px 0 30px;color:#F0E2CE}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.medal{justify-self:center;width:min(100%,400px);aspect-ratio:1;border-radius:50%;background:var(--cream);padding:14px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.medal svg{width:100%;height:100%;display:block}
+.medal-cap{text-align:center;font-size:.85rem;color:var(--honey);margin-top:14px}
+/* proof */
+.proof{background:var(--cream-2);border-bottom:1px solid var(--line)}
+.proof ul{list-style:none;margin:0 auto;padding:18px 22px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.proof li{display:flex;gap:10px;align-items:center;font-weight:700;color:var(--walnut);font-size:.98rem}
+.proof li::before{content:"";flex:none;width:18px;height:18px;background:repeating-linear-gradient(90deg,var(--oak) 0 5px,var(--walnut) 5px 6px);border-radius:3px}
+/* picker */
+section{padding:88px 0}
+.eyebrow{font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.76rem;color:var(--orange)}
+h2{font-size:clamp(1.9rem,3.6vw,3rem);color:var(--walnut);margin:10px 0 14px}
+.lede{color:var(--muted);max-width:40em;margin:0 0 36px}
+.picker{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;align-items:stretch}
+.choices{display:grid;gap:12px}
+.choice{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;align-items:center;padding:18px 20px;border:2px solid var(--line);border-radius:10px;background:#fff;min-height:44px}
+.choice:hover{border-color:var(--oak)}
+.choice[aria-pressed="true"]{border-color:var(--walnut);background:var(--walnut);color:var(--cream)}
+.choice[aria-pressed="true"] .q{color:var(--honey)}
+.choice:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.choice b{display:block;font-family:Fraunces,serif;font-size:1.15rem}
+.choice .q{font-size:.93rem;color:var(--muted)}
+.ico{width:52px;height:52px}
+.result{background:#fff;border-radius:14px;border:1px solid var(--line);padding:32px;position:relative;overflow:hidden}
+.result::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(90deg,var(--oak) 0 64px,var(--walnut) 64px 66px,var(--honey) 66px 120px,var(--walnut) 120px 122px)}
+.result h3{font-size:1.7rem;color:var(--walnut);margin-bottom:8px}
+.result .tag{display:inline-block;background:var(--cream-2);color:var(--walnut);font-weight:700;font-size:.8rem;padding:4px 10px;border-radius:99px;margin-bottom:14px}
+.result ul{padding-left:1.1em;margin:14px 0 22px}
+.result li{margin:6px 0}
+.result .say{background:var(--cream);border-left:4px solid var(--orange);padding:12px 16px;border-radius:0 8px 8px 0;font-size:.96rem;margin-bottom:22px}
+/* patterns */
+.patterns{background:var(--walnut);color:var(--cream)}
+.patterns h2{color:var(--cream)}.patterns .lede{color:#E8D6BE}.patterns .eyebrow{color:var(--honey)}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.pcard{background:var(--walnut-dk);border-radius:12px;overflow:hidden;border:1px solid #6E452D}
+.pcard svg{display:block;width:100%;height:auto;aspect-ratio:4/3}
+.pcard div{padding:18px 20px 22px}
+.pcard h3{font-size:1.35rem;color:var(--honey);margin-bottom:6px}
+.pcard p{margin:0;color:#E8D6BE;font-size:.96rem}
+.note{font-size:.85rem;color:#D9C4A7;margin-top:18px}
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:32px;box-shadow:10px 10px 0 var(--cream-2)}
+.card dl{margin:0;display:grid;gap:14px}
+.card dt{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--orange)}
+.card dd{margin:2px 0 0;font-weight:600}
+.card dd a{color:var(--blue)}
+.why{display:grid;gap:18px}
+.why div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px}
+.why span{width:44px;height:44px;border-radius:50%;background:var(--walnut);color:var(--honey);display:grid;place-items:center;font-family:Fraunces;font-weight:800}
+.why b{display:block;color:var(--walnut)}
+.closer{background:var(--cream-2);text-align:center;padding:64px 0}
+.closer h2{margin-bottom:10px}
+footer{background:var(--walnut-dk);color:#E3D2BA;padding:30px 0 40px;font-size:.88rem}
+footer b{color:var(--honey)}
+.callbar{display:none}
+@media (max-width:900px){
+ .hero .wrap,.picker,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .medal{width:min(80%,320px)}
+ .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pgrid{grid-template-columns:minmax(0,1fr)}
+ nav{display:none}
+}
+@media (max-width:600px){
+ body{padding-bottom:72px}
+ .hd .btn{display:none}
+ .hero .wrap{padding-top:48px;padding-bottom:60px;gap:32px}
+ section{padding:60px 0}
+ .proof ul{grid-template-columns:minmax(0,1fr)}
+ .result,.card{padding:24px}
+ .callbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px;background:var(--walnut-dk)}
+ .callbar a{padding:.5em .6em;white-space:nowrap;font-size:.95rem;min-height:50px;font-size:.98rem}
+ .callbar .btn-ghost{border-color:var(--honey);color:var(--honey)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap hd">
+  <a class="brand" href="#top" aria-label="Bill's Classic Hardwood Floors, Inc home">
+   <img src="https://billsclassichardwoodfloors.net/design/logo.png" alt="Bill's Classic Hardwood Floors, Inc" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+   <span class="fallback" style="display:none">Bill's Classic<small>Hardwood Floors, Inc</small></span>
+  </a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#patterns">Borders &amp; medallions</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="tel:+14147081973">Call (414) 708-1973</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+ <div class="planks" aria-hidden="true">
+  <svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice">
+   <defs><linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#3B2114" stop-opacity=".96"/><stop offset=".55" stop-color="#3B2114" stop-opacity=".82"/><stop offset="1" stop-color="#3B2114" stop-opacity=".5"/></linearGradient></defs>
+   <g id="rows"></g>
+   <rect width="1200" height="600" fill="url(#fade)"/>
+  </svg>
+ </div>
+ <div class="wrap">
+  <div>
+   <span class="kicker">Hardwood floors · metro Milwaukee</span>
+   <h1>Hardwood install, refinish &amp; repair, <em>done classic.</em></h1>
+   <p class="sub">New floors, complete replacements, sanding and refinishing, and partial repairs for homes and businesses within 50 miles of metro Milwaukee, plus borders, medallions and parquet.</p>
+   <div class="ctas">
+    <a class="btn btn-main" href="tel:+14147081973">Call (414) 708-1973</a>
+    <a class="btn btn-ghost" href="#services">Find my floor job</a>
+   </div>
+  </div>
+  <div>
+   <div class="medal" role="img" aria-label="Illustration of a compass-star wood floor medallion">
+    <svg viewBox="0 0 200 200">
+     <circle cx="100" cy="100" r="98" fill="#5A3420"/>
+     <circle cx="100" cy="100" r="90" fill="#E2B77F"/>
+     <circle cx="100" cy="100" r="84" fill="#B9834F"/>
+     <g id="star"></g>
+     <circle cx="100" cy="100" r="84" fill="none" stroke="#3B2114" stroke-width="2"/>
+     <circle cx="100" cy="100" r="12" fill="#3B2114"/><circle cx="100" cy="100" r="6" fill="#E07B2A"/>
+    </svg>
+   </div>
+   <p class="medal-cap">Illustration · borders, medallions and parquets are part of the work</p>
+  </div>
+ </div>
+</section>
+
+<div class="proof"><ul class="wrap">
+ <li>Install, refinish &amp; repair</li>
+ <li>Residential or commercial</li>
+ <li>Within 50 miles of metro Milwaukee</li>
+ <li>Free estimate by phone</li>
+</ul></div>
+
+<section id="services">
+ <div class="wrap">
+  <span class="eyebrow">What's your floor telling you?</span>
+  <h2>Pick your situation, and we'll point you to the right job.</h2>
+  <p class="lede">Bill's Classic handles three kinds of wood-floor work. Tap the one that sounds like your house.</p>
+  <div class="picker">
+   <div class="choices" role="group" aria-label="Floor situations">
+    <button class="choice" aria-pressed="true" data-k="install"><svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><rect x="4" y="10" width="44" height="32" rx="4" fill="#E2B77F"/><path d="M4 21h44M4 31h44M18 10v11M34 21v10M14 31v11M38 31v11" stroke="#5A3420" stroke-width="2"/></svg><span><b>Starting fresh</b><span class="q">Carpet coming up, new room, or the old floor is beyond saving.</span></span></button>
+    <button class="choice" aria-pressed="false" data-k="refinish"><svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><rect x="4" y="10" width="44" height="32" rx="4" fill="#B9834F"/><path d="M4 26h44" stroke="#5A3420" stroke-width="2"/><path d="M4 10h22v32H4z" fill="#E2B77F" opacity=".9"/><circle cx="36" cy="26" r="7" fill="none" stroke="#F7EFE3" stroke-width="3"/></svg><span><b>Tired, scratched or dull</b><span class="q">The wood is solid, the finish has worn through.</span></span></button>
+    <button class="choice" aria-pressed="false" data-k="repair"><svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><rect x="4" y="10" width="44" height="32" rx="4" fill="#E2B77F"/><path d="M4 21h44M4 31h44" stroke="#5A3420" stroke-width="2"/><rect x="20" y="21" width="16" height="10" fill="#C9601B"/></svg><span><b>One damaged spot</b><span class="q">Water stain, pet damage or a few boards that need to go.</span></span></button>
+   </div>
+   <div class="result" aria-live="polite" id="result"></div>
+  </div>
+ </div>
+</section>
+
+<section class="patterns" id="patterns">
+ <div class="wrap">
+  <span class="eyebrow">The classic part</span>
+  <h2>Borders, medallions and parquets.</h2>
+  <p class="lede">Beyond straight plank floors, Bill's Classic works with a wide variety of wood species and the detail work that makes a room: a border around the edge, a medallion at the center, or a parquet pattern.</p>
+  <div class="pgrid">
+   <div class="pcard"><svg viewBox="0 0 400 300" role="img" aria-label="Illustration of a plank floor framed by a contrasting border"><rect width="400" height="300" fill="#B9834F"/><g stroke="#8A5A33" stroke-width="2"><path d="M0 60h400M0 100h400M0 140h400M0 180h400M0 220h400M0 260h400"/></g><rect x="22" y="22" width="356" height="256" fill="none" stroke="#3B2114" stroke-width="16"/><rect x="40" y="40" width="320" height="220" fill="none" stroke="#E2B77F" stroke-width="6"/></svg><div><h3>Borders</h3><p>A contrasting frame of wood that outlines a room or an entry.</p></div></div>
+   <div class="pcard"><svg viewBox="0 0 400 300" role="img" aria-label="Illustration of a round inlaid medallion at the center of a floor"><rect width="400" height="300" fill="#C9955E"/><g stroke="#9C6A3E" stroke-width="2"><path d="M0 50h400M0 100h400M0 150h400M0 200h400M0 250h400"/></g><circle cx="200" cy="150" r="96" fill="#5A3420"/><circle cx="200" cy="150" r="86" fill="#E2B77F"/><g fill="#3B2114"><path d="M200 70 214 150 200 230 186 150z"/><path d="M120 150 200 136 280 150 200 164z"/></g><g fill="#B9834F"><path d="M143 93 205 145 257 207 195 155z"/><path d="M257 93 205 155 143 207 195 145z"/></g><circle cx="200" cy="150" r="9" fill="#C9601B"/></svg><div><h3>Medallions</h3><p>An inlaid centerpiece for a foyer, dining room or great room.</p></div></div>
+   <div class="pcard"><svg viewBox="0 0 400 300" role="img" aria-label="Illustration of a basket-weave parquet pattern"><rect width="400" height="300" fill="#3B2114"/><g id="parq"></g></svg><div><h3>Parquets</h3><p>Small blocks set in a geometric pattern instead of long planks.</p></div></div>
+  </div>
+  <p class="note">These are illustrations of the styles, not photos of Bill's Classic projects.</p>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div>
+   <span class="eyebrow">Free estimate</span>
+   <h2>Call for a free estimate.</h2>
+   <p class="lede">Tell Bill's Classic what the room looks like now and what you want it to be. Estimates are free over the phone.</p>
+   <div class="why">
+    <div><span>1</span><p><b>Install or completely replace</b>New hardwood where there was none, or a full tear-out of a floor that's done.</p></div>
+    <div><span>2</span><p><b>Refinish</b>Bring an existing wood floor back without replacing it.</p></div>
+    <div><span>3</span><p><b>Repair or partially replace</b>Fix the damaged section and blend it into the rest.</p></div>
+   </div>
+  </div>
+  <div class="card">
+   <dl>
+    <div><dt>Phone</dt><dd><a href="tel:+14147081973">(414) 708-1973</a></dd></div>
+    <div><dt>Email</dt><dd><a href="mailto:info@billsclassichardwoodfloors.net">info@billsclassichardwoodfloors.net</a></dd></div>
+    <div><dt>Service area</dt><dd>Metro Milwaukee, WI and surrounding areas within 50 miles</dd></div>
+    <div><dt>Jobs</dt><dd>Residential or commercial</dd></div>
+   </dl>
+   <p style="margin:24px 0 0"><a class="btn btn-main" href="tel:+14147081973">Call (414) 708-1973</a></p>
+  </div>
+ </div>
+</section>
+
+<div class="closer"><div class="wrap">
+ <h2>A first look at your new site.</h2>
+ <p class="lede" style="margin:0 auto">Built around the work Bill's Classic already does, with room to add your own job photos.</p>
+</div></div>
+</main>
+
+<footer><div class="wrap">
+ <p><b>Website by Cream City Post</b> · Independent website concept, not the official Bill's Classic Hardwood Floors, Inc site. Logo from billsclassichardwoodfloors.net; services, service area and email from billsclassichardwoodfloors.net. Floor illustrations by Cream City Post.</p>
+</div></footer>
+
+<div class="callbar"><a class="btn btn-main" href="tel:+14147081973">Call (414) 708-1973</a><a class="btn btn-ghost" href="#services">Find my job</a></div>
+
+<script>
+(function(){
+ // plank background
+ var g=document.getElementById('rows'),h=40,s='',tones=['#6B3F26','#5A3420','#7A4A2C','#4E2C1B','#664029'];
+ for(var y=0,r=0;y<600;y+=h,r++){var x=-((r*137)%260);while(x<1200){var w=180+((r*53+x)%140);s+='<rect x="'+x+'" y="'+y+'" width="'+(w-2)+'" height="'+(h-2)+'" fill="'+tones[(r+Math.abs(x))%5]+'"/>';x+=w;}}
+ g.innerHTML=s;
+ // medallion star
+ var st=document.getElementById('star'),p='';
+ for(var i=0;i<16;i++){var a=i*22.5,len=i%2?58:80,c=i%4===0?'#3B2114':(i%2?'#F7EFE3':'#5A3420');p+='<path transform="rotate('+a+' 100 100)" d="M100 '+(100-len)+' L108 100 L100 108 L92 100z" fill="'+c+'"/>';}
+ st.innerHTML=p;
+ // parquet
+ var pq=document.getElementById('parq'),q='',cs=['#B9834F','#E2B77F'];
+ for(var yy=0;yy<300;yy+=50)for(var xx=0;xx<400;xx+=50){var v=((xx+yy)/50)%2;for(var k=0;k<3;k++){q+=v?'<rect x="'+(xx+2)+'" y="'+(yy+2+k*16)+'" width="46" height="14" fill="'+cs[k%2]+'"/>':'<rect x="'+(xx+2+k*16)+'" y="'+(yy+2)+'" width="14" height="46" fill="'+cs[(k+1)%2]+'"/>';}}
+ pq.innerHTML=q;
+ // picker
+ var data={
+  install:{t:'Install or completely replace',tag:'New hardwood',items:['New wood floors installed where there were none','Complete replacement of a floor that is worn out or damaged throughout','A wide variety of wood species to choose from','Borders, medallions or parquet if you want detail'],say:'"I\'m looking at new hardwood for about ___ square feet in the ___. Can I get a free estimate?"'},
+  refinish:{t:'Refinish',tag:'Keep your wood',items:['For solid wood floors whose finish is worn, scratched or dull','Brings the existing floor back instead of replacing it','For homes and commercial spaces'],say:'"I have existing hardwood in the ___ that needs refinishing. Can I get a free estimate?"'},
+  repair:{t:'Repair or partially replace',tag:'Fix the spot',items:['Damaged boards repaired or replaced','Only the affected section is replaced','For homes and commercial spaces'],say:'"I have a damaged area of hardwood, about ___ by ___, in the ___. Can someone take a look?"'}
+ };
+ var res=document.getElementById('result'),btns=document.querySelectorAll('.choice');
+ function show(k){var d=data[k];res.innerHTML='<span class="tag">'+d.tag+'</span><h3>'+d.t+'</h3><ul>'+d.items.map(function(i){return '<li>'+i+'</li>'}).join('')+'</ul><p class="say"><b>What to say when you call:</b><br>'+d.say+'</p><a class="btn btn-main" href="tel:+14147081973">Call (414) 708-1973</a>';}
+ btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(o){o.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');show(b.dataset.k);});});
+ show('install');
+})();
+</script>
+</body>
+</html>

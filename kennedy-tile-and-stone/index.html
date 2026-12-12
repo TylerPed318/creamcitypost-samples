@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Kennedy Tile and Stone — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231B2E57'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-size='38' fill='%23F7F4EE'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1B2E57;--navy-dk:#101D3A;--stone:#C9BBA3;--stone-lt:#E9E3D8;--cream:#F7F4EE;--grout:#FFFFFF;--slate:#6D7484;--ink:#18213A;--muted:#525B6E;--accent:#9A6B3F}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Instrument Sans",system-ui,sans-serif;color:var(--ink);background:var(--cream);font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;margin:0;line-height:1.05}
+a{color:inherit}.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.75em 1.3em;font-weight:700;text-decoration:none;border:2px solid transparent;border-radius:2px;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn-main{background:var(--navy);color:#fff}.btn-main:hover{background:var(--navy-dk)}
+.btn-line{border-color:var(--navy);color:var(--navy)}.btn-line:hover{background:var(--stone-lt)}
+header{position:sticky;top:0;z-index:20;background:var(--cream);border-bottom:1px solid var(--stone)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:74px}
+.mark{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy)}
+.mark svg{width:40px;height:40px;flex:none}
+.mark b{font-family:Gloock,serif;font-weight:400;font-size:1.45rem;line-height:1}
+.mark small{display:block;font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:var(--slate);margin-top:3px}
+nav{display:flex;gap:24px;font-weight:600}nav a{text-decoration:none;color:var(--muted);padding:12px 0}nav a:hover{color:var(--navy)}
+/* hero */
+.hero{padding:72px 0 84px;background:
+ linear-gradient(var(--cream),var(--cream)) padding-box,
+ var(--cream)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center}
+.kick{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+.hero h1{font-size:clamp(2.5rem,5.2vw,4.5rem);color:var(--navy);margin:16px 0 20px}
+.hero p{font-size:1.14rem;color:var(--muted);max-width:32em;margin:0 0 30px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.frame{position:relative;justify-self:center;width:min(100%,500px)}
+.frame::before{content:"";position:absolute;inset:-22px -22px 22px 22px;background:
+ linear-gradient(var(--grout) 0 0) 0 0/100% 100%;
+ background-image:repeating-linear-gradient(0deg,var(--grout) 0 4px,transparent 4px 64px),repeating-linear-gradient(90deg,var(--grout) 0 4px,transparent 4px 64px);
+ background-color:var(--stone);z-index:0}
+.frame img{position:relative;z-index:1;display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border:8px solid #fff;box-shadow:0 20px 40px rgba(16,29,58,.22)}
+.frame figcaption{position:relative;z-index:1;font-size:.86rem;color:var(--muted);margin-top:10px}
+/* strip */
+.strip{background:var(--navy);color:#fff}
+.strip ul{list-style:none;margin:0 auto;padding:0 22px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.strip li{padding:20px 18px;border-left:4px solid var(--grout);font-weight:600;line-height:1.35}
+.strip li:first-child{border-left:0}
+.strip li small{display:block;color:var(--stone);font-weight:500;font-size:.85rem}
+/* rooms */
+section{padding:90px 0}
+h2{font-size:clamp(2rem,3.8vw,3.2rem);color:var(--navy);margin:10px 0 14px}
+.lede{color:var(--muted);max-width:40em;margin:0 0 34px}
+.rooms{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:0;background:#fff;border:1px solid var(--stone)}
+.doors{display:grid;align-content:start;border-right:1px solid var(--stone)}
+.door{all:unset;box-sizing:border-box;cursor:pointer;padding:22px 26px;min-height:44px;border-bottom:1px solid var(--stone);display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;align-items:center}
+.door:last-child{border-bottom:0}
+.door b{font-family:Gloock,serif;font-weight:400;font-size:1.4rem;color:var(--navy);display:block}
+.door span span{color:var(--muted);font-size:.93rem}
+.door .sw{width:44px;height:44px;background:var(--stone-lt);display:grid;grid-template-columns:1fr 1fr;gap:3px;padding:3px}
+.door .sw i{background:var(--stone)}
+.door[aria-selected="true"]{background:var(--navy)}
+.door[aria-selected="true"] b{color:#fff}.door[aria-selected="true"] span span{color:var(--stone)}
+.door[aria-selected="true"] .sw i{background:#fff}
+.door:hover:not([aria-selected="true"]){background:var(--stone-lt)}
+.door:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.show{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0}
+.show figure{margin:0;background:var(--stone-lt)}
+.show img{display:block;width:100%;height:100%;min-height:340px;max-height:520px;object-fit:cover}
+.show .txt{padding:30px}
+.show h3{font-size:1.8rem;color:var(--navy);margin-bottom:10px}
+.show ul{padding-left:1.1em;margin:12px 0 22px;color:var(--muted)}
+/* steps */
+.steps{background:var(--stone-lt)}
+.sgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--grout)}
+.sgrid div{background:var(--cream);padding:30px 28px}
+.sgrid em{font-family:Gloock,serif;font-style:normal;font-size:3rem;color:var(--stone);line-height:1}
+.sgrid h3{font-size:1.45rem;color:var(--navy);margin:8px 0 8px}
+.sgrid p{margin:0;color:var(--muted)}
+/* craft */
+.craft{background:var(--navy);color:#fff}
+.craft .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.craft h2{color:#fff}.craft p{color:#D8DEEA}
+.craft .kick{color:var(--stone)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.trio figure{margin:0;background:var(--navy-dk);border:5px solid #fff}
+.trio img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.trio figcaption{font-size:.8rem;color:var(--stone);padding:6px 8px;background:var(--navy-dk)}
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:start}
+.card{background:#fff;border:1px solid var(--stone);padding:32px;box-shadow:14px 14px 0 var(--stone-lt)}
+.card .who{display:flex;gap:14px;align-items:center;margin-bottom:20px}
+.card .mono{width:56px;height:56px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:Gloock;font-size:1.4rem}
+.card dl{margin:0;display:grid;gap:14px}
+.card dt{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+.card dd{margin:2px 0 0;font-weight:600}.card dd a{color:var(--navy)}
+.closer{text-align:center;padding:60px 0;background:var(--stone-lt)}
+footer{background:var(--navy-dk);color:#C9D0DE;padding:30px 0 40px;font-size:.88rem}
+footer b{color:#fff}
+.callbar{display:none}
+@media (max-width:900px){
+ nav{display:none}
+ .hero .wrap,.rooms,.craft .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .doors{border-right:0;border-bottom:1px solid var(--stone)}
+ .strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .strip li:nth-child(3){border-left:0}
+ .sgrid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:600px){
+ body{padding-bottom:72px}
+ .hd .btn{display:none}
+ .hero{padding:44px 0 60px}
+ .frame{width:calc(100% - 22px)}
+ section{padding:60px 0}
+ .show{grid-template-columns:minmax(0,1fr)}
+ .show img{min-height:0;aspect-ratio:4/3}
+ .show .txt,.card{padding:22px}
+ .door{padding:16px 18px}
+ .strip li{padding:14px 12px;font-size:.95rem}
+ .callbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px;background:var(--navy-dk)}
+ .callbar a{padding:.5em .6em;white-space:nowrap;font-size:.95rem;min-height:50px}
+ .callbar .btn-line{border-color:var(--stone);color:#fff}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap hd">
+  <a class="mark" href="#top" aria-label="Kennedy Tile and Stone home">
+   <span><b>Kennedy</b><small>Tile and Stone</small></span>
+  </a>
+  <nav aria-label="Main"><a href="https://kennedytileandstone.com/index.php">Home</a><a href="https://kennedytileandstone.com/our_work.php">Our Work</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn-main" href="tel:+14142417135">Call 414.241.7135</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <span class="kick">Full service tile installation · Menomonee Falls</span>
+   <h1>Custom tile showers, floors &amp; backsplashes.</h1>
+   <p>Kennedy Tile and Stone installs bathrooms, floors and kitchens to the Tile Council of North America Handbook, and works with the major tile showrooms in the Milwaukee metro area to help you choose.</p>
+   <div class="ctas"><a class="btn btn-main" href="tel:+14142417135">Call 414.241.7135</a><a class="btn btn-line" href="#rooms">See the rooms</a></div>
+  </div>
+  <figure class="frame" style="margin:0">
+   <img src="https://kennedytileandstone.com/images/bathroom_01.jpg" alt="Tiled bathroom installed by Kennedy Tile and Stone" width="800" height="1067" fetchpriority="high">
+   <figcaption>Bathroom tile by Kennedy Tile and Stone</figcaption>
+  </figure>
+ </div>
+</section>
+
+<div class="strip"><ul class="wrap">
+ <li>Full service tile installation<small>Bathrooms, floors, kitchens</small></li>
+ <li>TCNA Handbook installs<small>Tile Council of North America</small></li>
+ <li>Premium materials<small>Chosen to inhibit mold growth</small></li>
+ <li>Major Milwaukee showrooms<small>Help setting design appointments</small></li>
+</ul></div>
+
+<section id="rooms">
+ <div class="wrap">
+  <span class="kick">Pick a room</span>
+  <h2>Where's the tile going?</h2>
+  <p class="lede">Choose a room to see work from the Kennedy gallery and what to have ready when you call.</p>
+  <div class="rooms">
+   <div class="doors" role="tablist" aria-label="Rooms">
+    <button class="door" role="tab" aria-selected="true" aria-controls="show" data-k="bath"><span class="sw" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><b>Bathrooms</b><span>Showers, tubs and bath tile</span></span></button>
+    <button class="door" role="tab" aria-selected="false" aria-controls="show" data-k="floor"><span class="sw" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><b>Floors</b><span>Tile floor installation</span></span></button>
+    <button class="door" role="tab" aria-selected="false" aria-controls="show" data-k="kitchen"><span class="sw" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><b>Kitchens</b><span>Backsplashes and kitchen tile</span></span></button>
+   </div>
+   <div class="show" id="show" role="tabpanel" aria-live="polite">
+    <figure><img id="simg" src="" alt=""></figure>
+    <div class="txt"><h3 id="sh"></h3><ul id="sl"></ul><a class="btn btn-main" href="tel:+14142417135">Call 414.241.7135</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="steps">
+ <div class="wrap">
+  <span class="kick">Showroom to install</span>
+  <h2>Three steps to a finished room.</h2>
+  <div class="sgrid">
+   <div><em>01</em><h3>Call Joshua</h3><p>Talk through the room, the size and what you have in mind.</p></div>
+   <div><em>02</em><h3>Visit a showroom</h3><p>Kennedy works with all of the major tile showrooms in the Milwaukee metro area and helps set up your design appointment.</p></div>
+   <div><em>03</em><h3>Installed by the Handbook</h3><p>Your tile goes in following the Tile Council of North America Handbook, with premium materials that inhibit mold growth.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="craft">
+ <div class="wrap">
+  <div>
+   <span class="kick">Craftsmanship</span>
+   <h2>Set to the standard.</h2>
+   <p>The Tile Council of North America Handbook is the reference installers use for how tile should be set. Kennedy Tile and Stone installs follow it, from bathrooms to kitchen backsplashes.</p>
+  </div>
+  <div class="trio">
+   <figure><img loading="lazy" src="https://kennedytileandstone.com/images/bathroom_05.jpg" alt="Tiled bathroom by Kennedy Tile and Stone" width="800" height="1067"><figcaption>Bathroom</figcaption></figure>
+   <figure><img loading="lazy" src="https://kennedytileandstone.com/images/floor_01.jpg" alt="Tile floor by Kennedy Tile and Stone" width="800" height="1067"><figcaption>Floor</figcaption></figure>
+   <figure><img loading="lazy" src="https://kennedytileandstone.com/images/bathroom_12.jpg" alt="Tiled bathroom by Kennedy Tile and Stone" width="800" height="1067"><figcaption>Bathroom</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div>
+   <span class="kick">Get started</span>
+   <h2>Call about your tile project.</h2>
+   <p class="lede">Bathrooms, floors and kitchens across the Milwaukee metro area, from a full service tile installation firm in Menomonee Falls.</p>
+  </div>
+  <div class="card">
+   <div class="who"><span class="mono">JK</span><span><b>Joshua Kennedy</b><br><span style="color:var(--muted)">Kennedy Tile and Stone</span></span></div>
+   <dl>
+    <div><dt>Phone</dt><dd><a href="tel:+14142417135">414.241.7135</a></dd></div>
+    <div><dt>Email</dt><dd><a href="mailto:kennedytileandstone@gmail.com">kennedytileandstone@gmail.com</a></dd></div>
+    <div><dt>Address</dt><dd>W173N9238 Saint Francis Dr<br>Menomonee Falls, WI 53051</dd></div>
+   </dl>
+   <p style="margin:22px 0 0"><a class="btn btn-main" href="tel:+14142417135">Call 414.241.7135</a></p>
+  </div>
+ </div>
+</section>
+
+<div class="closer"><div class="wrap"><h2>A first look at your new site.</h2><p class="lede" style="margin:8px auto 0">Your phone number up top, your showers front and center.</p></div></div>
+</main>
+
+<footer><div class="wrap"><p><b>Website by Cream City Post</b> · Independent website concept, not the official Kennedy Tile and Stone site. Name set in type; services, contact details and photos from kennedytileandstone.com.</p></div></footer>
+<div class="callbar"><a class="btn btn-main" href="tel:+14142417135">Call 414.241.7135</a><a class="btn btn-line" href="#rooms">Rooms</a></div>
+
+<script>
+(function(){
+ var B='https://kennedytileandstone.com/images/';
+ var D={
+  bath:{h:'Bathrooms',img:B+'bathroom_09.jpg',alt:'Tiled bathroom shower by Kennedy Tile and Stone',l:['Bathroom tile, showers and tubs','Installed to the TCNA Handbook','Premium materials that inhibit mold growth','Help setting a design appointment at a Milwaukee-area showroom']},
+  floor:{h:'Floors',img:B+'floor_01.jpg',alt:'Tile floor by Kennedy Tile and Stone',l:['Tile floor installation','Installed to the TCNA Handbook','Pick your tile at a major Milwaukee-area showroom']},
+  kitchen:{h:'Kitchens',img:B+'kitchen_01.jpg',alt:'Kitchen backsplash with a tile medallion by Kennedy Tile and Stone',l:['Backsplashes, including medallion designs','Installed to the TCNA Handbook','Pick your tile at a major Milwaukee-area showroom']}
+ };
+ var ds=document.querySelectorAll('.door'),im=document.getElementById('simg'),h=document.getElementById('sh'),ul=document.getElementById('sl');
+ function show(k){var d=D[k];im.src=d.img;im.alt=d.alt;h.textContent=d.h;ul.innerHTML=d.l.map(function(x){return '<li>'+x+'</li>'}).join('');}
+ ds.forEach(function(d){d.addEventListener('click',function(){ds.forEach(function(o){o.setAttribute('aria-selected','false')});d.setAttribute('aria-selected','true');show(d.dataset.k)});
+  d.addEventListener('keydown',function(e){var a=[].slice.call(ds),i=a.indexOf(d);if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();var n=a[(i+(e.key==='ArrowDown'?1:a.length-1))%a.length];n.focus();n.click();}})});
+ show('bath');
+})();
+</script>
+</body>
+</html>
