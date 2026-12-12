@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>McDonough Septic — Website concept by Cream City Post</title>
+<meta name="description" content="McDonough Septic, Eagle WI: septic and holding tank pumping, water jetting, inspections for home sales, risers, portable toilets and 24 hour emergency septic service.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2312285a'/%3E%3Cpath d='M14 46V18l18 16 18-16v28' fill='none' stroke='%23fff' stroke-width='7' stroke-linejoin='round'/%3E%3Crect x='10' y='50' width='44' height='5' rx='2' fill='%2340a0ff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#12285a; --navy-d:#0b1a3d; --blue:#1f6fd1; --blue-l:#40a0ff; --ice:#e9f2fd; --white:#fff;
+  --ink:#0f1b33; --muted:#4b5a75; --line:#cfdbec; --soil:#6b4f35; --soil-l:#a3825f; --grass:#3f8f4a;
+  --display:"Barlow Condensed",system-ui,sans-serif; --body:"Barlow",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);font-size:18px;line-height:1.55;color:var(--ink);background:#fff}
+a{color:inherit}
+img{max-width:100%;height:auto;display:block}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--blue-l);outline-offset:3px;border-radius:6px}
+.eyebrow{font-family:var(--display);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.92rem;color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:50px;padding:.65em 1.35em;border-radius:6px;font-family:var(--display);font-weight:800;font-size:1.2rem;letter-spacing:.03em;text-transform:uppercase;text-decoration:none;border:2px solid transparent;transition:background .15s,transform .15s}
+.btn-call{background:var(--blue-l);color:var(--navy-d)}
+.btn-call:hover{background:#fff;transform:translateY(-2px)}
+.btn-line{border-color:#fff;color:#fff}
+.btn-line:hover{background:#fff;color:var(--navy)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--blue)}
+
+header{position:sticky;top:0;z-index:30;background:#fff;border-bottom:4px solid var(--navy)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.logo img{width:120px;height:auto}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+nav a{font-family:var(--display);font-weight:700;font-size:1.1rem;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;color:var(--navy)}
+nav a:hover{color:var(--blue)}
+.hcall{display:flex;align-items:center;gap:12px}
+.hcall small{font-family:var(--display);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-size:.8rem;text-align:right;line-height:1.1}
+.hcall .btn{background:var(--navy);color:#fff;min-height:46px;font-size:1.15rem}
+
+/* hero */
+.hero{position:relative;background:var(--navy-d);color:#fff;overflow:hidden}
+.hero-photo{position:absolute;inset:0}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:60% 55%}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,26,61,.95) 0%,rgba(11,26,61,.82) 40%,rgba(11,26,61,.15) 75%,rgba(11,26,61,0) 100%)}
+.hero-in{position:relative;z-index:2;padding:96px 0 120px;max-width:640px}
+.badge24{display:inline-flex;align-items:center;gap:12px;background:var(--blue-l);color:var(--navy-d);font-family:var(--display);font-weight:800;font-size:1.05rem;letter-spacing:.08em;text-transform:uppercase;padding:6px 14px 6px 6px;border-radius:4px}
+.badge24 b{background:var(--navy-d);color:#fff;border-radius:3px;padding:2px 8px}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2.9rem,7vw,5.6rem);line-height:.9;text-transform:uppercase;letter-spacing:-.005em;margin:20px 0 18px}
+h1 i{font-style:italic;color:var(--blue-l)}
+.lede{font-size:1.18rem;color:#d9e4f5;margin:0 0 28px;max-width:32em}
+.ctas{display:flex;flex-wrap:wrap;gap:14px}
+.fleet{position:absolute;z-index:2;right:28px;bottom:24px;font-family:var(--display);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.85rem;background:rgba(11,26,61,.75);padding:6px 12px;border-radius:4px}
+.m-photo{display:none}
+
+/* proof strip */
+.proof{background:var(--blue);color:#fff}
+.proof ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:18px 18px 18px 20px;border-left:1px solid rgba(255,255,255,.25);font-family:var(--display);font-weight:700;font-size:1.2rem;letter-spacing:.03em;text-transform:uppercase;line-height:1.15;display:flex;align-items:center;gap:12px}
+.proof li:first-child{border-left:0}
+.proof svg{flex:0 0 28px;width:28px;height:28px;stroke:#fff;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
+/* ground-line motif */
+.ground{height:34px;background:
+  radial-gradient(circle at 6px 6px,var(--soil-l) 2px,transparent 2.5px) 0 0/22px 14px,
+  linear-gradient(var(--grass) 0 6px,var(--soil) 6px 100%)}
+
+/* picker */
+section{padding:84px 0}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(2.2rem,4.4vw,3.6rem);line-height:.95;text-transform:uppercase;color:var(--navy);margin:8px 0 14px}
+.picker{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:start}
+.picker-intro p{color:var(--muted);margin:0 0 22px}
+.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.chip{min-height:56px;text-align:left;padding:12px 14px;border:2px solid var(--line);border-radius:8px;background:#fff;font:600 1rem/1.25 var(--body);color:var(--navy);cursor:pointer;transition:border-color .15s,background .15s}
+.chip:hover{border-color:var(--blue)}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.tank{position:relative;border-radius:14px;overflow:hidden;background:var(--ice);border:2px solid var(--navy)}
+.tank svg{display:block;width:100%;height:auto}
+.result{padding:24px 26px 26px;background:#fff;border-top:2px solid var(--navy)}
+.result .tag{display:inline-block;font-family:var(--display);font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:.85rem;padding:3px 10px;border-radius:3px;background:var(--ice);color:var(--navy)}
+.result .tag.hot{background:#c62828;color:#fff}
+.result h3{font-family:var(--display);font-weight:800;font-size:2rem;text-transform:uppercase;color:var(--navy);margin:10px 0 6px;line-height:1}
+.result p{margin:0 0 8px;color:var(--muted)}
+.result ul{margin:6px 0 16px;padding-left:1.1em}
+.result .btn{margin-top:4px}
+#lvl{transition:transform .5s ease}
+.riser-hi{opacity:0;transition:opacity .3s}
+.show-riser .riser-hi{opacity:1}
+
+/* photos */
+.dark{background:var(--navy);color:#fff}
+.dark h2{color:#fff}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.row3 figure{margin:0;background:var(--navy-d);border-radius:8px;overflow:hidden;border:1px solid rgba(255,255,255,.12)}
+.row3 img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.row3 figcaption{padding:12px 14px;font-size:.95rem;color:#c9d7ec}
+.row3 figcaption b{font-family:var(--display);font-size:1.15rem;letter-spacing:.04em;text-transform:uppercase;color:#fff;display:block}
+.dark .sub{color:#c9d7ec;max-width:38em;margin:0}
+
+/* family + contact */
+.family{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:start}
+.family figure{margin:0 0 24px;border-radius:10px;overflow:hidden;border:2px solid var(--navy);max-width:560px}
+.quote{border-left:6px solid var(--blue-l);padding:6px 0 6px 20px;margin:0 0 20px}
+.quote p{font-family:var(--display);font-weight:600;font-size:1.65rem;line-height:1.15;color:var(--navy);margin:0 0 8px}
+.quote cite{font-style:normal;color:var(--muted);font-weight:600}
+.themes{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+.themes li{border:2px solid var(--navy);border-radius:999px;padding:6px 14px;font-weight:600;color:var(--navy);font-size:.95rem}
+.card{background:var(--navy);color:#fff;border-radius:12px;padding:30px;position:relative;overflow:hidden}
+.card::after{content:"101";position:absolute;right:-6px;bottom:-34px;font-family:var(--display);font-weight:800;font-size:9rem;color:rgba(255,255,255,.06);line-height:1}
+.card h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:2rem;margin:0 0 16px;line-height:1}
+.card dl{margin:0 0 20px;display:grid;gap:12px;position:relative;z-index:1}
+.card dt{font-family:var(--display);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.85rem;color:var(--blue-l)}
+.card dd{margin:2px 0 0}
+.card .row{display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+
+.closer{background:var(--ice);padding:64px 0}
+.closer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.closer h2{margin:0}
+footer{background:var(--navy-d);color:#c2cfe3;padding:30px 0 40px;font-size:.92rem}
+footer p{margin:0;max-width:64em}
+.mbar{display:none}
+
+@media (max-width:980px){
+  nav{display:none}
+  .picker,.family{grid-template-columns:minmax(0,1fr)}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof li:nth-child(3){border-left:0}
+  .proof li:nth-child(n+3){border-top:1px solid rgba(255,255,255,.25)}
+}
+@media (max-width:760px){
+  body{font-size:17px}
+  .hcall small{display:none}
+  .logo img{width:100px}
+  .hero-photo,.hero::before,.fleet{display:none}
+  .hero-in{padding:22px 0 0}
+  h1{margin:14px 0 10px}
+  .lede{font-size:1.02rem;margin-bottom:16px}
+  .ctas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+  .ctas .btn{font-size:1.02rem;padding:.6em .5em}
+  .m-photo{display:block;margin:18px -20px 0;position:relative}
+  .m-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:60% 50%}
+  .m-photo span{position:absolute;left:12px;bottom:10px;font-family:var(--display);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.8rem;background:rgba(11,26,61,.8);padding:4px 10px;border-radius:3px}
+  .proof li{font-size:1.02rem;padding:14px 12px}
+  .chips{grid-template-columns:minmax(0,1fr)}
+  section{padding:56px 0}
+  .row3{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .row3 figcaption{padding:8px;font-size:.8rem}
+  .row3 figcaption b{font-size:.95rem}
+  .row3 figcaption span{display:none}
+  .quote p{font-size:1.35rem}
+  .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--navy-d);box-shadow:0 -6px 18px rgba(0,0,0,.25)}
+  .mbar a{min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:6px;font-family:var(--display);font-weight:800;font-size:1.1rem;letter-spacing:.03em;text-transform:uppercase;text-decoration:none}
+  .mbar .c{background:var(--blue-l);color:var(--navy-d)}
+  .mbar .e{border:2px solid #fff;color:#fff}
+  footer{padding-bottom:110px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="#top"><img src="https://www.mcdonoughseptic.com/art/logo.png" width="209" height="110" alt="McDonough Septic, Serving Waukesha County"></a>
+    <nav aria-label="Main"><ul>
+      <li><a href="#help">Septic help</a></li>
+      <li><a href="#help" data-jump="toilet">Portable toilets</a></li>
+      <li><a href="#work">Our work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul></nav>
+    <div class="hcall"><small>24 hour emergency<br>septic service</small><a class="btn" href="tel:+12623785559">262-378-5559</a></div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="hero-photo"><img src="https://www.mcdonoughseptic.com/art/banner-01.jpg" width="1920" height="1080" alt="McDonough Septic pump truck 101" fetchpriority="high"></div>
+  <div class="wrap">
+    <div class="hero-in">
+      <span class="badge24"><b>24 HR</b> Emergency septic service</span>
+      <h1>Septic trouble?<br><i>Let our family</i><br>serve yours.</h1>
+      <p class="lede">Septic and holding tank pumping, water jetting, inspections for home sales, risers and portable toilets, out of Eagle and serving Waukesha County and nearby counties.</p>
+      <div class="ctas">
+        <a class="btn btn-call" href="tel:+12623785559">Call 262-378-5559</a>
+        <a class="btn btn-line" href="#help">What's wrong?</a>
+      </div>
+      <figure class="m-photo"><img src="https://www.mcdonoughseptic.com/art/banner-01.jpg" width="1920" height="1080" alt="McDonough Septic pump truck 101"><span>Truck 101</span></figure>
+    </div>
+  </div>
+  <span class="fleet">Truck 101 · McDonough Septic</span>
+</section>
+
+<div class="proof">
+  <ul class="wrap">
+    <li><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3l9 4v6c0 6-4 10-9 12-5-2-9-6-9-12V7z"/><path d="M10 14l3 3 5-6"/></svg>State DNR Licensed, Master Operator</li>
+    <li><svg viewBox="0 0 28 28" aria-hidden="true"><rect x="5" y="6" width="18" height="17" rx="2"/><path d="M9 12h10M9 17h6"/></svg>Fully insured</li>
+    <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="10"/><path d="M14 8v6l4 3"/></svg>24 hour emergency septic service</li>
+    <li><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M4 22l6-6 4 4 10-10"/><path d="M18 10h6v6"/></svg>Free estimates for residential customers</li>
+  </ul>
+</div>
+<div class="ground" aria-hidden="true"></div>
+
+<section id="help">
+  <div class="wrap picker">
+    <div class="picker-intro">
+      <span class="eyebrow">Septic help desk</span>
+      <h2>What's your system telling you?</h2>
+      <p>Pick what's going on and we'll point you to the right McDonough service, then you can call straight from here.</p>
+      <div class="chips" role="group" aria-label="Choose your situation">
+        <button class="chip" type="button" data-k="alarm" aria-pressed="true">My alarm is going off</button>
+        <button class="chip" type="button" data-k="backup">Drains are slow or backing up</button>
+        <button class="chip" type="button" data-k="pump">It's time for a pumping</button>
+        <button class="chip" type="button" data-k="sale">I'm selling a home</button>
+        <button class="chip" type="button" data-k="riser">The cover is buried</button>
+        <button class="chip" type="button" data-k="baffle">A baffle needs work</button>
+        <button class="chip" type="button" data-k="grease">I run a grease trap</button>
+        <button class="chip" type="button" data-k="toilet">I need a portable toilet</button>
+      </div>
+    </div>
+    <div class="tank" id="tank">
+      <svg viewBox="0 0 600 250" role="img" aria-label="Cross-section drawing of a septic tank under the lawn, with a riser bringing the cover up to ground level">
+        <rect width="600" height="250" fill="#e9f2fd"/>
+        <rect y="70" width="600" height="180" fill="#8a6a49"/>
+        <rect y="62" width="600" height="10" fill="#3f8f4a"/>
+        <g fill="#a3825f" opacity=".55"><circle cx="40" cy="100" r="3"/><circle cx="120" cy="210" r="4"/><circle cx="520" cy="110" r="3"/><circle cx="560" cy="200" r="4"/><circle cx="300" cy="235" r="3"/><circle cx="80" cy="160" r="2.5"/><circle cx="470" cy="230" r="3"/></g>
+        <path d="M0 140h120" stroke="#cfdbec" stroke-width="10"/>
+        <rect x="120" y="110" width="360" height="120" rx="14" fill="#cfdbec" stroke="#12285a" stroke-width="4"/>
+        <clipPath id="tc"><rect x="124" y="114" width="352" height="112" rx="11"/></clipPath>
+        <g clip-path="url(#tc)"><g id="lvl"><rect x="120" y="150" width="360" height="90" fill="#6b5a3a"/><path d="M120 150q30-6 60 0t60 0 60 0 60 0 60 0 60 0" fill="#7d6a45"/></g></g>
+        <path d="M300 114v70" stroke="#12285a" stroke-width="4" stroke-dasharray="8 6"/>
+        <rect x="180" y="72" width="44" height="38" fill="#9aa9bf" stroke="#12285a" stroke-width="3"/>
+        <g class="riser-hi"><rect x="176" y="56" width="52" height="56" fill="#40a0ff" stroke="#12285a" stroke-width="3"/><rect x="170" y="50" width="64" height="10" rx="2" fill="#12285a"/></g>
+        <path d="M480 140h120" stroke="#cfdbec" stroke-width="10"/>
+        <text x="300" y="40" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-weight="800" font-size="20" letter-spacing="2" fill="#12285a" id="gaugeT">ALARM: CALL US, DAY OR NIGHT</text>
+      </svg>
+      <div class="result" id="result" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="work">
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--blue-l)">On the job</span>
+    <h2>Covers up where you can reach them.</h2>
+    <p class="sub">"We also install risers to bring your cover closer to ground level or above ground level." Photos from McDonough's own riser page.</p>
+    <div class="row3">
+      <figure><img src="https://www.mcdonoughseptic.com/art/riser-1.jpg" width="600" height="450" loading="lazy" alt="Riser installation photo from McDonough Septic's riser page, 1 of 3"><figcaption><b>Riser job</b><span>From their riser page</span></figcaption></figure>
+      <figure><img src="https://www.mcdonoughseptic.com/art/riser-2.jpg" width="600" height="450" loading="lazy" alt="Riser installation photo from McDonough Septic's riser page, 2 of 3"><figcaption><b>Riser job</b><span>From their riser page</span></figcaption></figure>
+      <figure><img src="https://www.mcdonoughseptic.com/art/riser-3.jpg" width="600" height="450" loading="lazy" alt="Riser installation photo from McDonough Septic's riser page, 3 of 3"><figcaption><b>Riser job</b><span>From their riser page</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap family">
+    <div>
+      <span class="eyebrow">Let our family serve yours</span>
+      <h2>Business done with a handshake.</h2>
+      <figure><img src="https://www.mcdonoughseptic.com/art/waukesha-septic-cleaners.jpg" width="1000" height="533" loading="lazy" alt="McDonough Septic's Waukesha septic tank cleaners photo from their About page"></figure>
+      <blockquote class="quote"><p>"Thank you for the job well done and for the time you took to explain proper system maintenance to me."</p><cite>Eric, Waukesha, WI</cite></blockquote>
+      <ul class="themes" aria-label="What customers mention">
+        <li>Patient explanations</li><li>Prompt, honest service</li><li>Fast and friendly</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Call McDonough</h3>
+      <dl>
+        <div><dt>Phone</dt><dd><a href="tel:+12623785559" style="font-size:1.4rem;font-weight:700">262-378-5559</a></dd></div>
+        <div><dt>Emergencies</dt><dd>24 hour emergency septic service</dd></div>
+        <div><dt>Address</dt><dd>555 Anton Court, Eagle, WI 53119</dd></div>
+        <div><dt>Service area</dt><dd>Serving all of Waukesha, eastern Jefferson, north western Walworth and western Racine Counties</dd></div>
+        <div><dt>Estimates</dt><dd>Free estimates for residential customers. Ask about current specials when you call.</dd></div>
+      </dl>
+      <div class="row">
+        <a class="btn btn-call" href="tel:+12623785559">Call now</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=555+Anton+Court+Eagle+WI+53119" rel="noopener" target="_blank">Directions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="closer">
+  <div class="wrap">
+    <div><span class="eyebrow">A first look</span><h2>A first look at your new site.</h2></div>
+    <a class="btn btn-navy" href="tel:+12623785559">Call 262-378-5559</a>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap"><p>Website by Cream City Post · Independent website concept, not the official McDonough Septic site. Logo, photos, services, service area, credentials, address and the customer quote from mcdonoughseptic.com. Tank drawing is an illustration.</p></div>
+</footer>
+
+<div class="mbar">
+  <a class="c" href="tel:+12623785559">Call 262-378-5559</a>
+  <a class="e" href="#help">What's wrong?</a>
+</div>
+
+<script>
+(function(){
+  var D={
+    alarm:{hot:1,lvl:-30,g:'ALARM: CALL US, DAY OR NIGHT',t:'Mound / Alarm Issues',p:'An alarm usually means the system needs attention. McDonough handles mound and alarm issues, including float switch and pump replacement.',l:['Mound / alarm issues','Float switch and pump replacement','24 hour emergency septic service']},
+    backup:{hot:1,lvl:-34,g:'BACKING UP: CALL NOW',t:'Water Jetting / Clogged Lines',p:'Slow or backed-up lines get water jetted clear. If it can’t wait, they offer 24 hour emergency septic service.',l:['Water jetting / clogged lines','Septic tank pumping and cleaning','24 hour emergency septic service']},
+    pump:{lvl:-20,g:'TANK FILLING UP',t:'Septic & Holding Tank Pumping',p:'Septic and holding tank pumping and cleaning, plus help with county maintenance cards.',l:['Septic tank pumping and cleaning','Holding tank pumping and cleaning','County maintenance cards']},
+    sale:{lvl:0,g:'INSPECTION FOR SALE',t:'Inspections for Home Sales',p:'Selling or buying a home with a septic system? McDonough does inspections for home sales.',l:['Inspections for home sales','Pumping and cleaning if needed']},
+    riser:{riser:1,lvl:0,g:'RISER: COVER AT GROUND LEVEL',t:'Riser Installation',p:'“We also install risers to bring your cover closer to ground level or above ground level.” No more digging to find it.',l:['Riser installation']},
+    baffle:{lvl:0,g:'BAFFLE REPAIR',t:'Baffle Repair and Replacement',p:'Worn or broken baffles get repaired or replaced.',l:['Baffle repair and replacement']},
+    grease:{lvl:-10,g:'GREASE TRAP',t:'Grease Trap Cleaning',p:'Grease trap cleaning for businesses, alongside holding tank pumping.',l:['Grease trap cleaning','Holding tank pumping and cleaning']},
+    toilet:{lvl:0,g:'PORTABLE TOILET RENTAL',t:'Portable Toilet Rentals',p:'Portable toilet rentals, each unit stocked with a hand sanitizer dispenser and two rolls of toilet paper. Call for a quote.',l:['Standard units','Women-only units','Deluxe units','Handwashing station']}
+  };
+  var chips=[].slice.call(document.querySelectorAll('.chip')),res=document.getElementById('result'),
+      lvl=document.getElementById('lvl'),tank=document.getElementById('tank'),gt=document.getElementById('gaugeT');
+  function show(k){
+    var d=D[k];
+    chips.forEach(function(c){c.setAttribute('aria-pressed',c.dataset.k===k?'true':'false')});
+    lvl.style.transform='translateY('+d.lvl+'px)';
+    tank.classList.toggle('show-riser',!!d.riser);
+    gt.textContent=d.g;
+    res.innerHTML='<span class="tag'+(d.hot?' hot':'')+'">'+(d.hot?'Can’t wait? 24 hour emergency service':'Service match')+'</span><h3>'+d.t+'</h3><p>'+d.p+'</p><ul>'+d.l.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><a class="btn btn-navy" href="tel:+12623785559">Call 262-378-5559</a>';
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(){show(c.dataset.k)})});
+  [].forEach.call(document.querySelectorAll('[data-jump]'),function(a){a.addEventListener('click',function(){show(a.dataset.jump)})});
+  show('alarm');
+})();
+</script>
+</body>
+</html>
