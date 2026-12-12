@@ -13,6 +13,10 @@
 - Dec 11 scheduled run (~2 PM CT): CCP-284, 285, 287, 290 v1 shipped, 0 credits (284/290 photo-free; 285/287 hotlinked, hosts blocked so not viewed; local Chrome renders + raw push checked). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-291 (Dec 12 8:10 AM CT, scheduled run)
+in progress — CCP-292 (Dec 12 8:10 AM CT, scheduled run)
+in progress — CCP-293 (Dec 12 8:10 AM CT, scheduled run)
+in progress — CCP-294 (Dec 12 8:10 AM CT, scheduled run)
 done — CCP-290 v1 (Dec 11 scheduled run; 0 credits; ready1a266bdbebce2ad6 SENT to Tyler only; photo-free, no-contracts stamp, pest picker with own warranty terms + town checker (homepage+specials union); no generated images)
 done — CCP-287 v1 (Dec 11 scheduled run; 0 credits; ready1a266bdbc47185e8 SENT to Tyler only; logo/photos via i0.wp.com (not viewable here), warranty coverage finder, rooftop hero (van too soft), 2 own-site quotes)
 done — CCP-285 v1 (Dec 11 scheduled run; 0 credits; ready1a266bdba57c0282 SENT to Tyler only; Vendasta photos hotlinked (not viewable here), minor-to-major service slider + open-now card; no towns beyond Oak Creek until Tyler confirms)
