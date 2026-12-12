@@ -13,6 +13,8 @@
 - Dec 12 scheduled run (~11 AM CT): revisions CCP-293 v2 and CCP-284 v2 shipped, 0 credits (local Chrome 390x844 measurements + raw push checked). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-296 (2:05 PM CT Dec 12, scheduled run)
+in progress — CCP-301 (2:05 PM CT Dec 12, scheduled run)
 done — CCP-293 v2 (Dec 12 scheduled run; 0 credits; ready1a26b393031dc5d2 SENT to Tyler only; phone hero tightened, buttons side by side, photo top ~480px at 390x844 so ~290px above call bar; revision 1a26b0f4c0c6c6ea handled)
 done — CCP-284 v2 (Dec 12 scheduled run; 0 credits; ready1a26b393228fd738 SENT to Tyler only; placeholder replaced with FB intro verbatim; phone rings shrunk to ~150px (611–763px) since 220px can't clear the bar with buttons fixed; revision 1a26b090690d4bcc handled)
 done — CCP-291 v1 (Dec 12 scheduled run; 0 credits; ready1a26a99abb20743d SENT to Tyler only; photo-free, floor-situation picker + illustrated borders/medallions/parquet; logo hotlinked; Menomonee Falls vs New Berlin and 1999 vs 12 years to confirm)
