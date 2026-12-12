@@ -169,3 +169,4 @@ Approved as final so far: CCP-005 v3, CCP-007 v3, CCP-008 v3, CCP-009 v3, CCP-01
 
 - Dec 10 (CCP-266 v2): on phones the hero photo must sit fully above the sticky bar (788px at 390x844). Put it right after the hero buttons, before side notes, tighten hero spacing, and measure its top/bottom in a 390x844 iframe before sending.
 - Dec 10 (CCP-268 v2): every photo in an interactive must match its caption on the client's own site (an image named for vinyl was really chain link). Check the site's caption for each file, and prefer their real job photos over drawn illustrations when they exist.
+- Dec 12 (CCP-293 v2, CCP-284 v2): the phone first-screen hook keeps coming back. Before sending any v1, measure in a 390x844 iframe that the hero photo or graphic ends (or shows 220px+) above the sticky bar; side-by-side hero buttons and tighter hero spacing buy ~150px. Never ship build-note or placeholder copy ("Room for your best job photos here") on a page.

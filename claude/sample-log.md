@@ -8,13 +8,13 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 11 scheduled run (~8 AM CT): CCP-270, 271, 272 v1 shipped, 0 credits (photos hotlinked, hosts blocked so not viewed; local Chrome renders + raw push checked). Brief queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 11 scheduled run (~2 PM CT): CCP-284, 285, 287, 290 v1 shipped, 0 credits (284/290 photo-free; 285/287 hotlinked, hosts blocked so not viewed; local Chrome renders + raw push checked). Brief queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 12 scheduled run (~8 AM CT): CCP-291, 292, 293, 294 v1 shipped, 0 credits (291/294 photo-free; 292/293 hotlinked, hosts blocked so not viewed; local Chrome renders + 375px check). Brief queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 12 scheduled run (~11 AM CT): revisions CCP-293 v2 and CCP-284 v2 shipped, 0 credits (local Chrome 390x844 measurements + raw push checked). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-293 (11:05 AM CT Dec 12, scheduled run)
-in progress — CCP-284 (11:05 AM CT Dec 12, scheduled run)
+done — CCP-293 v2 (Dec 12 scheduled run; 0 credits; ready1a26b393031dc5d2 SENT to Tyler only; phone hero tightened, buttons side by side, photo top ~480px at 390x844 so ~290px above call bar; revision 1a26b0f4c0c6c6ea handled)
+done — CCP-284 v2 (Dec 12 scheduled run; 0 credits; ready1a26b393228fd738 SENT to Tyler only; placeholder replaced with FB intro verbatim; phone rings shrunk to ~150px (611–763px) since 220px can't clear the bar with buttons fixed; revision 1a26b090690d4bcc handled)
 done — CCP-291 v1 (Dec 12 scheduled run; 0 credits; ready1a26a99abb20743d SENT to Tyler only; photo-free, floor-situation picker + illustrated borders/medallions/parquet; logo hotlinked; Menomonee Falls vs New Berlin and 1999 vs 12 years to confirm)
 done — CCP-292 v1 (Dec 12 scheduled run; 0 credits; ready1a26a99ad874c44a SENT to Tyler only; i0.wp.com photos/logo hotlinked (not viewable here), project-type planner + open-now card from homepage Mon–Fri 8–6; Linda quote)
 done — CCP-293 v1 (Dec 12 scheduled run; 0 credits; ready1a26a99af7d08b3e SENT to Tyler only; 800px photos hotlinked (not viewable here), room picker + showroom steps; 30 vs 20 years to confirm, typeset name)
@@ -98,6 +98,8 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-293 v1 revision 1a26b0f4c0c6c6ea handled; v2 ready1a26b393031dc5d2 SENT, 0 credits.
+CCP-284 v1 revision 1a26b090690d4bcc handled; v2 ready1a26b393228fd738 SENT, 0 credits.
 CCP-294 brief1a26a60343b22b77 handled; v1 ready1a26a99b1f2b9b20 SENT, 0 credits.
 CCP-293 brief1a26a6011d52abcb handled; v1 ready1a26a99af7d08b3e SENT, 0 credits.
 CCP-292 brief1a26a5fea2d77bd2 handled; v1 ready1a26a99ad874c44a SENT, 0 credits.
@@ -291,13 +293,13 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | ID | Business | Trade / City | Source lead | Latest | Folder | Status |
 |---|---|---|---|---|---|---|
 | CCP-294 | Big D Handyman LLC | Handyman, Waukesha/Lake Country | brief 1a26a60343b22b77 | v1 | big-d-handyman/ | Ready emailed Dec 12; quote builder + town check, photo-free, 0 credits |
-| CCP-293 | Kennedy Tile and Stone | Tile, Menomonee Falls | brief 1a26a6011d52abcb | v1 | kennedy-tile-and-stone/ | Ready emailed Dec 12; room picker, photos hotlinked, 0 credits |
+| CCP-293 | Kennedy Tile and Stone | Tile, Menomonee Falls | brief 1a26a6011d52abcb | v2 | kennedy-tile-and-stone/ | v2 emailed Dec 12 (phone hero photo above call bar); room picker, photos hotlinked, 0 credits |
 | CCP-292 | Kirch Improvements LLC | Decks, Brookfield | brief 1a26a5fea2d77bd2 | v1 | kirch-improvements/ | Ready emailed Dec 12; project planner + open-now card, photos hotlinked, 0 credits |
 | CCP-291 | Bill's Classic Hardwood Floors, Inc | Hardwood floors, metro Milwaukee | brief 1a26a5f8ce447ee8 | v1 | bills-classic-hardwood-floors/ | Ready emailed Dec 12; floor picker + pattern band, photo-free, 0 credits |
 | CCP-290 | Jerry's Pest Control Service | Pest control, Bay View Milwaukee | brief 1a266882bdb6d5e9 | v1 | jerrys-pest-control/ | Ready emailed Dec 11; pest picker + town checker, photo-free, 0 credits |
 | CCP-287 | Urban Heating & Cooling | HVAC, Franklin | brief 1a266880280e5edf | v1 | urban-heating-cooling/ | Ready emailed Dec 11; warranty coverage finder, photos hotlinked, 0 credits |
 | CCP-285 | Decision Electric LLC | Electrical, Oak Creek | brief 1a26687d1ebbb0fe | v1 | decision-electric/ | Ready emailed Dec 11; service-size slider + open-now card, photos hotlinked, 0 credits |
-| CCP-284 | On A Limb Tree Service | Tree service, Watertown (Facebook only) | brief 1a26687a1feed719 | v1 | on-a-limb-tree-service/ | Ready emailed Dec 11; job picker with pre-filled texts, photo-free, 0 credits |
+| CCP-284 | On A Limb Tree Service | Tree service, Watertown (Facebook only) | brief 1a26687a1feed719 | v2 | on-a-limb-tree-service/ | v2 emailed Dec 12 (placeholder copy removed, rings visible on phone); job picker, photo-free, 0 credits |
 | CCP-269 | Yoders Heating & Cooling LLC | HVAC, Dousman | brief | v1 | yoders-heating-cooling/ | Ready emailed Dec 10; equipment picker + 3-step quote band, Wix photos hotlinked, 0 credits |
 | CCP-268 | J & R Fencing Contractors | Fencing, Waukesha | brief | v1 | jr-fencing/ | Ready emailed Dec 10; fence-type picker with job photos, hotlinked, 0 credits |
 | CCP-267 | Millot Tile | Tile, Oconomowoc/Delafield | brief | v1 | millot-tile/ | Ready emailed Dec 10; shop-by-space picker + town checker, Wix photos hotlinked, 0 credits |

@@ -100,3 +100,4 @@ Taken from `revision-lessons.md` (Nov 11–25). These caused most revision reque
 5. **Wrong things in photos.** Another company's truck (007), Shutterstock watermarks (178), garbled lettering after an upscale (018), collage frame edges (008). Look at every photo at full size, corners and lettering included.
 6. **Logo and brand.** Redrawn wordmarks (009), heavy logo files, missing favicon (007). Use their real logo and colors.
 7. **Before/after.** A slider only with a real matching pair; disclose different camera angles; never invent a pair.
+8. **Phone first screen and placeholder copy (Dec 12; CCP-223, 239, 245, 266, 284, 293).** At 390x844 the hero photo or main graphic must show at least ~220px above the sticky call bar: put it right after the hero buttons and tighten hero spacing, then measure in a 390x844 iframe. Never leave internal or placeholder text on the page.
