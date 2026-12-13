@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Trew Window Cleaning — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232b3a52'/%3E%3Cpath d='M32 10v44M10 32h44' stroke='%23fff' stroke-width='4'/%3E%3Crect x='10' y='10' width='44' height='44' fill='none' stroke='%23fff' stroke-width='4'/%3E%3Cpath d='M16 46c10-12 22-20 34-24' stroke='%23c9a24a' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#2b3a52; --navy-deep:#1c2638; --maroon:#7d2232; --maroon-dk:#5f1825;
+  --sky:#eaf1f7; --glass:#d6e4ef; --paper:#ffffff; --ink:#1d2433; --muted:#4f5b6e;
+  --brass:#c9a24a; --line:#c9d6e3;
+  --r:14px; --shadow:0 18px 40px -18px rgba(28,38,56,.45);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Figtree,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;font-size:17px}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--maroon)}
+a:focus-visible,button:focus-visible,input:focus-visible+span,label:focus-within{outline:3px solid var(--brass);outline-offset:3px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;margin:0;color:var(--navy-deep)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,36px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s,color .15s;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn-maroon{background:var(--maroon);color:#fff}
+.btn-maroon:hover{background:var(--maroon-dk)}
+.btn-ghost{border-color:var(--navy);color:var(--navy);background:#fff}
+.btn-ghost:hover{background:var(--navy);color:#fff}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy-deep)}
+.logo img{height:46px;width:auto}
+nav{display:flex;gap:22px;align-items:center}
+nav a{color:var(--navy);text-decoration:none;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{color:var(--maroon)}
+.hd .btn{min-height:44px;padding:0 18px}
+@media(max-width:900px){nav .navlink{display:none}}
+
+/* hero */
+.hero{position:relative;background:linear-gradient(180deg,var(--sky),#fff 85%);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,5vw,64px);align-items:center;padding-top:clamp(36px,6vw,80px);padding-bottom:clamp(40px,6vw,84px)}
+.eyebrow{display:inline-block;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--maroon);margin-bottom:14px}
+.hero h1{font-size:clamp(2.3rem,5.4vw,4.3rem);font-weight:800;letter-spacing:-.01em}
+.wipe{position:relative;white-space:nowrap;z-index:0}
+.wipe svg{position:absolute;left:-4%;bottom:-.12em;width:108%;height:.55em;z-index:-1}
+.hero p.sub{font-size:clamp(1.05rem,1.6vw,1.2rem);color:var(--muted);max-width:34em;margin:18px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.offer{margin-top:22px;display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px dashed var(--maroon);color:var(--maroon-dk);padding:10px 16px;border-radius:10px;font-weight:600;font-size:.98rem}
+/* window frame motif */
+.pane{position:relative;justify-self:end;width:min(100%,560px)}
+.pane .frame{position:relative;border:14px solid var(--navy);border-radius:6px;background:var(--navy);box-shadow:var(--shadow)}
+.pane .frame img{width:100%;aspect-ratio:960/669;object-fit:cover}
+.pane .frame::before,.pane .frame::after{content:"";position:absolute;background:var(--navy);z-index:2}
+.pane .frame::before{left:50%;top:0;bottom:0;width:8px;transform:translateX(-50%)}
+.pane .frame::after{top:50%;left:0;right:0;height:8px;transform:translateY(-50%)}
+.pane .sill{height:16px;margin:0 -22px;background:var(--navy-deep);border-radius:4px}
+.pane .shine{position:absolute;inset:14px;z-index:1;pointer-events:none;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.28) 42%,transparent 54%);background-size:250% 100%;animation:shine 6s ease-in-out 1s infinite}
+@keyframes shine{0%{background-position:120% 0}45%,100%{background-position:-60% 0}}
+.pane figcaption{font-size:.88rem;color:var(--muted);margin-top:14px;text-align:right}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);padding-top:22px;padding-bottom:40px;gap:20px}
+  .pane{justify-self:stretch;width:100%;max-width:520px;margin:0 auto}
+  .pane .frame{border-width:10px}
+  .pane .sill{margin:0 -12px;height:12px}
+  .pane figcaption{text-align:left}
+  .hero p.sub{margin:12px 0 18px}
+  .offer{margin-top:14px}
+}
+
+/* proof strip */
+.proof{background:var(--navy);color:#fff}
+.proof ul{list-style:none;margin:0 auto;padding-top:18px;padding-bottom:18px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.proof li{display:flex;gap:12px;align-items:center;font-weight:500;font-size:.98rem}
+.proof li svg{flex:none}
+@media(max-width:860px){.proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.proof ul{grid-template-columns:minmax(0,1fr);gap:12px}}
+
+/* planner */
+section{padding:clamp(52px,8vw,96px) 0}
+.sec-head{max-width:640px;margin-bottom:30px}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.8rem)}
+.sec-head p{color:var(--muted);margin:12px 0 0}
+.planner{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:28px;align-items:start}
+.grid-panes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--navy);padding:4px;border-radius:10px}
+.opt{position:relative;display:block;cursor:pointer;background:var(--sky);min-height:150px}
+.opt:first-child{border-top-left-radius:7px}.opt:nth-child(3){border-top-right-radius:7px}
+.opt:nth-child(4){border-bottom-left-radius:7px}.opt:nth-child(6){border-bottom-right-radius:7px}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt span{display:flex;flex-direction:column;gap:8px;height:100%;padding:18px;transition:background .2s,color .2s}
+.opt b{font-family:Fraunces,serif;font-size:1.12rem;color:var(--navy-deep)}
+.opt small{color:var(--muted);font-size:.9rem;line-height:1.4}
+.opt svg{color:var(--navy)}
+.opt:hover span{background:#dfeaf3}
+.opt input:checked+span{background:#fff;box-shadow:inset 0 0 0 3px var(--maroon)}
+.opt input:checked+span::after{content:"✓ Added";position:absolute;top:12px;right:12px;font-size:.75rem;font-weight:700;color:#fff;background:var(--maroon);padding:3px 8px;border-radius:999px}
+.opt input:focus-visible+span{outline:3px solid var(--brass);outline-offset:-3px}
+@media(max-width:700px){.grid-panes{grid-template-columns:repeat(2,minmax(0,1fr))}.opt{min-height:132px}
+  .opt:nth-child(n){border-radius:0}.opt:first-child{border-top-left-radius:7px}.opt:nth-child(2){border-top-right-radius:7px}.opt:nth-child(5){border-bottom-left-radius:7px}.opt:nth-child(6){border-bottom-right-radius:7px}}
+@media(max-width:400px){.opt span{padding:14px}.opt small{font-size:.85rem}}
+.ticket{background:#fff;border:2px solid var(--navy);border-radius:var(--r);padding:24px;box-shadow:var(--shadow);position:sticky;top:96px}
+.ticket h3{font-size:1.35rem}
+.ticket ul{margin:14px 0;padding:0;list-style:none;min-height:60px}
+.ticket li{padding:8px 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:10px}
+.ticket li.free{color:#2d6a3e;font-weight:600}
+.ticket .empty{color:var(--muted);font-style:italic}
+.newc{display:flex;gap:10px;align-items:flex-start;margin:12px 0 18px;font-size:.95rem;cursor:pointer;min-height:44px}
+.newc input{width:22px;height:22px;accent-color:var(--maroon);margin-top:1px;flex:none}
+.ticket .btn{width:100%;margin-top:8px}
+.ticket .fine{font-size:.85rem;color:var(--muted);margin:12px 0 0}
+@media(max-width:860px){.planner{grid-template-columns:minmax(0,1fr)}.ticket{position:static}}
+
+/* before after */
+.ba-band{background:var(--navy-deep);color:#e8eef5}
+.ba-band h2{color:#fff}
+.ba-band .sec-head p{color:#c3cfdd}
+.ba-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px);align-items:center}
+.ba{position:relative;width:100%;max-width:380px;aspect-ratio:4/5;border-radius:10px;overflow:hidden;border:10px solid #fff;box-shadow:0 20px 50px -20px #000;justify-self:center;touch-action:pan-y}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .after{clip-path:inset(0 0 0 var(--pos,50%))}
+.ba .handle{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:4px;background:#fff;transform:translateX(-50%);pointer-events:none}
+.ba .handle::after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:var(--maroon);color:#fff;display:grid;place-items:center;font-size:20px;border:3px solid #fff}
+.ba .tag{position:absolute;top:10px;padding:4px 10px;background:rgba(28,38,56,.85);color:#fff;font-size:.78rem;font-weight:700;border-radius:999px;letter-spacing:.06em;text-transform:uppercase}
+.ba .tag.l{left:10px}.ba .tag.r{right:10px;background:var(--maroon)}
+.ba input[type=range]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba-note{font-size:.88rem;color:#b8c5d4;margin-top:12px}
+.checks{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start}
+.checks li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:4px;background:var(--brass) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12l5 5 9-10' stroke='%231c2638' stroke-width='3' fill='none'/%3E%3C/svg%3E") center/16px no-repeat}
+@media(max-width:860px){.ba-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* story + reviews */
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px)}
+.big17{font-family:Fraunces,serif;font-weight:800;font-size:clamp(5rem,12vw,9rem);line-height:.85;color:var(--maroon)}
+.big17 small{display:block;font-size:.16em;letter-spacing:.18em;text-transform:uppercase;color:var(--navy);margin-top:10px;font-family:Figtree,sans-serif;font-weight:700}
+.story blockquote{margin:0 0 18px;padding:22px 24px;background:var(--sky);border-left:6px solid var(--maroon);border-radius:0 var(--r) var(--r) 0;font-size:1.08rem}
+.story cite{display:block;margin-top:10px;font-style:normal;font-weight:700;color:var(--navy)}
+.contact{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:24px;margin-top:24px}
+.contact h3{font-size:1.3rem;margin-bottom:10px}
+.contact p{margin:6px 0}
+.contact a{font-weight:700;overflow-wrap:anywhere}
+@media(max-width:860px){.story{grid-template-columns:minmax(0,1fr)}}
+.contact .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+
+/* closer/footer */
+.closer{background:var(--maroon);color:#fff;text-align:left}
+.closer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
+.closer h2{color:#fff;font-size:clamp(1.6rem,3vw,2.3rem)}
+.closer p{margin:8px 0 0;color:#f3dfe2}
+.closer .btn{background:#fff;color:var(--maroon-dk)}
+footer{background:var(--navy-deep);color:#c3cfdd;font-size:.9rem;padding:28px 0 32px}
+footer a{color:#fff}
+.mbar{display:none}
+@media(max-width:600px){
+  body{padding-bottom:76px}
+  .mbar{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;padding:10px 12px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -6px 20px rgba(0,0,0,.15)}
+  .mbar .btn{padding:0 10px;font-size:.95rem}
+  .hd .btn span.long{display:none}
+  .cta{flex-wrap:nowrap;gap:8px}.cta .btn{flex:1 1 auto;padding:0 12px;font-size:.95rem}
+  .hero h1{font-size:clamp(2rem,9vw,2.4rem)}.hero p.sub{font-size:1rem}
+  .offer{font-size:.9rem;padding:8px 12px}
+  .logo img{height:38px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="https://www.trewwindowcleaning.com/" aria-label="Trew Window Cleaning home">
+      <img src="https://static.wixstatic.com/media/ee0dc0_69252206d0504a7e962f2c682c0752d0~mv2.png/v1/fit/w_400,h_160,al_c,q_90,enc_auto/trew-logo.png" alt="Trew Window Cleaning logo" width="115" height="46">
+    </a>
+    <nav aria-label="Main">
+      <a class="navlink" href="https://www.trewwindowcleaning.com/services-4">Services</a>
+      <a class="navlink" href="https://www.trewwindowcleaning.com/about-us">About</a>
+      <a class="navlink" href="https://www.trewwindowcleaning.com/reviews">Reviews</a>
+      <a class="navlink" href="https://www.trewwindowcleaning.com/get-an-estimate">Get an estimate</a>
+      <a class="btn btn-maroon" href="tel:+12622393749"><span class="long">Call </span>262-239-3749</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Family owned, excellence driven</span>
+      <h1>Window cleaning that lets the <span class="wipe">light in.<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M2 14 C50 4,120 2,198 10" stroke="#c9a24a" stroke-width="9" stroke-linecap="round" fill="none" opacity=".75"/></svg></span></h1>
+      <p class="sub">Professional window cleaning, pressure washing, house washing and gutter cleaning, servicing Southeast Wisconsin. Call or text Matthew.</p>
+      <div class="cta">
+        <a class="btn btn-maroon" href="tel:+12622393749">Call 262-239-3749</a>
+        <a class="btn btn-ghost" href="sms:+12622393749">Text Matthew</a>
+      </div>
+      <div class="offer"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12l9-9h9v9l-9 9z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="8" r="1.8" fill="currentColor"/></svg>New clients receive 15% off their first service.</div>
+    </div>
+    <figure class="pane" style="margin:0">
+      <div class="frame">
+        <img src="https://static.wixstatic.com/media/ee0dc0_7dea2e05a1834462ad6bd68a9c283f76~mv2.jpeg/v1/fill/w_960,h_669,al_c,q_85,enc_auto/trew-crew.jpg" alt="The Trew Window Cleaning crew standing together in matching maroon shirts" width="960" height="669">
+        <div class="shine" aria-hidden="true"></div>
+      </div>
+      <div class="sill" aria-hidden="true"></div>
+      <figcaption>The Trew crew, in the maroon shirts you'll see at your door.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="proof">
+  <ul class="wrap">
+    <li><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z" fill="none" stroke="#c9a24a" stroke-width="2"/></svg>Family owned</li>
+    <li><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="#c9a24a" stroke-width="2"/><path d="M4 21c1-5 15-5 16 0" fill="none" stroke="#c9a24a" stroke-width="2"/></svg>Started by Matthew at 17</li>
+    <li><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" fill="none" stroke="#c9a24a" stroke-width="2"/><path d="M12 3v18M3 12h18" stroke="#c9a24a" stroke-width="2"/></svg>Free screen &amp; track wipe-down every visit</li>
+    <li><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c3 5 7 8 7 13a7 7 0 0 1-14 0c0-5 4-8 7-13z" fill="none" stroke="#c9a24a" stroke-width="2"/></svg>Homemade Bio Clean formula</li>
+  </ul>
+</div>
+
+<section id="plan">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Plan your visit</span>
+      <h2>Tap the panes you want cleaned.</h2>
+      <p>Pick from Trew's real services and we'll write the text to Matthew for you. Screens and tracks are always on the house.</p>
+    </div>
+    <div class="planner">
+      <div class="grid-panes" role="group" aria-label="Choose services">
+        <label class="opt"><input type="checkbox" value="Window cleaning, inside and out" checked><span><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3v18M3 12h18" stroke="currentColor" stroke-width="2"/></svg><b>Window cleaning</b><small>Inside and out, with a homemade formula made with Bio Clean.</small></span></label>
+        <label class="opt"><input type="checkbox" value="Pressure washing"><span><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h9l3 3h6M15 11l5 8M15 11l2 9M15 11l-1 9" fill="none" stroke="currentColor" stroke-width="2"/></svg><b>Pressure washing</b><small>Dirt, mold and grime off siding, driveways and patios.</small></span></label>
+        <label class="opt"><input type="checkbox" value="House wash"><span><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 20v-5h6v5" stroke="currentColor" stroke-width="2" fill="none"/></svg><b>House wash</b><small>Treats mold, mildew and grime, safe for your landscaping.</small></span></label>
+        <label class="opt"><input type="checkbox" value="Gutter cleaning"><span><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8h20l-2 4H4zM19 12v9" fill="none" stroke="currentColor" stroke-width="2"/></svg><b>Gutter cleaning</b><small>Leaves and buildup out, so gutters flow freely year-round.</small></span></label>
+        <label class="opt"><input type="checkbox" value="Roof treatment"><span><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 14L12 5l10 9M5 12v7h14v-7" fill="none" stroke="currentColor" stroke-width="2"/></svg><b>Roof treatment</b><small>Removes dirt, algae and moss to help extend roof life.</small></span></label>
+        <label class="opt"><input type="checkbox" value="Light fixture and blind cleaning"><span><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v5M6 7h12l-2 6H8zM9 17h6M10 21h4" fill="none" stroke="currentColor" stroke-width="2"/></svg><b>Fixtures &amp; blinds</b><small>Chandeliers and hard-to-reach blinds, added to a window visit.</small></span></label>
+      </div>
+      <aside class="ticket" aria-live="polite">
+        <h3>Your visit</h3>
+        <ul id="list"></ul>
+        <label class="newc"><input type="checkbox" id="newc"> I'm a new client (15% off my first service)</label>
+        <a class="btn btn-maroon" id="sms" href="sms:+12622393749">Text this to Matthew</a>
+        <a class="btn btn-ghost" id="mail" href="mailto:Matthew@TrewWindowCleaning.com">Email it instead</a>
+        <p class="fine">Opens your own text or email app. Want a quote from photos? Use the <a href="https://www.trewwindowcleaning.com/get-an-estimate">online estimate page</a>.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="ba-band">
+  <div class="wrap ba-grid">
+    <div>
+      <div class="sec-head" style="margin-bottom:0">
+        <span class="eyebrow" style="color:#e3b9c0">See the difference</span>
+        <h2>Drag across the glass.</h2>
+        <p>A before and after from Trew's own work. Every window visit also includes:</p>
+      </div>
+      <ul class="checks">
+        <li>Screens cleaned and the inner track seal wiped down, where bugs gather. Free, every visit.</li>
+        <li>A homemade formula, made with Bio Clean, that coats the glass and fills in micro scratches so it stays cleaner longer.</li>
+        <li>Attention to detail and a personal touch.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="ba" id="ba">
+        <img src="https://static.wixstatic.com/media/ee0dc0_eba8441991fb4f94983a8a5730b2b46d~mv2.png/v1/fit/w_600,h_750,al_c,q_85,enc_auto/before.png" alt="Window before cleaning" width="480" height="600">
+        <img class="after" src="https://static.wixstatic.com/media/ee0dc0_4f9a8e552f434627b0f41a5cf7ff326e~mv2.png/v1/fit/w_600,h_750,al_c,q_85,enc_auto/after.png" alt="The same window after a Trew cleaning" width="480" height="600">
+        <span class="tag l">Before</span><span class="tag r">After</span>
+        <div class="handle" aria-hidden="true"></div>
+        <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after">
+      </div>
+      <p class="ba-note" style="text-align:center">Photos from trewwindowcleaning.com; camera angle may differ slightly.</p>
+    </div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap story">
+    <div>
+      <div class="big17">17<small>Matthew's age when he started Trew</small></div>
+      <h2 style="font-size:clamp(1.7rem,3vw,2.4rem);margin-top:24px">A family business, built one clear window at a time.</h2>
+      <p style="color:var(--muted)">Matthew started Trew Window Cleaning at 17 years old. Now that business benefits local communities and brings more light and sun into homes all across Southeast Wisconsin.</p>
+    </div>
+    <div>
+      <blockquote>“Crew of 3 on time and an hour later done. Perfect job and very reasonably priced. Thank you Matthew and crew.”<cite>Sue A.</cite></blockquote>
+      <blockquote>“I have had Matthew's window cleaning business for years. He's always gone the extra mile!”<cite>Laurie R.</cite></blockquote>
+      <div class="contact">
+        <h3>Call or text Matthew</h3>
+        <p><a href="tel:+12622393749">262-239-3749</a></p>
+        <p><a href="mailto:Matthew@TrewWindowCleaning.com">Matthew@TrewWindowCleaning.com</a></p>
+        <p style="color:var(--muted)">Servicing Southeast Wisconsin</p>
+        <div class="row"><a class="btn btn-maroon" href="tel:+12622393749">Call now</a><a class="btn btn-ghost" href="https://www.trewwindowcleaning.com/reviews">Read all reviews</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="closer" style="padding:44px 0">
+  <div class="wrap">
+    <div><h2>A first look at your new site.</h2><p>Built for Trew Window Cleaning by Cream City Post.</p></div>
+    <a class="btn" href="tel:+12622393749">Call 262-239-3749</a>
+  </div>
+</div>
+<footer>
+  <div class="wrap">Website by Cream City Post · Independent website concept, not the official Trew Window Cleaning site. Logo, crew and before/after photos, services, offer and reviews from <a href="https://www.trewwindowcleaning.com/">trewwindowcleaning.com</a>.</div>
+</footer>
+<div class="mbar">
+  <a class="btn btn-maroon" href="tel:+12622393749">Call 262-239-3749</a>
+  <a class="btn btn-ghost" href="sms:+12622393749">Text</a>
+</div>
+<script>
+(function(){
+  var boxes=[].slice.call(document.querySelectorAll('.opt input')),list=document.getElementById('list'),newc=document.getElementById('newc'),sms=document.getElementById('sms'),mail=document.getElementById('mail');
+  function render(){
+    var picked=boxes.filter(function(b){return b.checked}).map(function(b){return b.value});
+    list.innerHTML='';
+    if(!picked.length){list.innerHTML='<li class="empty">Tap a pane to add a service.</li>';}
+    picked.forEach(function(p){var li=document.createElement('li');li.textContent=p;list.appendChild(li);});
+    if(picked.indexOf('Window cleaning, inside and out')>-1){var f=document.createElement('li');f.className='free';f.innerHTML='<span>Screen &amp; track wipe-down</span><span>Free</span>';list.appendChild(f);}
+    var msg='Hi Matthew, I\'d like an estimate from Trew Window Cleaning for: '+(picked.length?picked.join(', '):'(services to discuss)')+'.'+(newc.checked?' I\'m a new client.':'')+' My address is: ';
+    sms.href='sms:+12622393749?body='+encodeURIComponent(msg);
+    mail.href='mailto:Matthew@TrewWindowCleaning.com?subject='+encodeURIComponent('Estimate request')+'&body='+encodeURIComponent(msg);
+  }
+  boxes.concat([newc]).forEach(function(b){b.addEventListener('change',render)});render();
+  var ba=document.getElementById('ba'),r=ba.querySelector('input');
+  r.addEventListener('input',function(){ba.style.setProperty('--pos',r.value+'%')});
+})();
+</script>
+</body>
+</html>
