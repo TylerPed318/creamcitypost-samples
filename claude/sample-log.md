@@ -8,12 +8,12 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 12 scheduled run (~8 AM CT): CCP-291, 292, 293, 294 v1 shipped, 0 credits (291/294 photo-free; 292/293 hotlinked, hosts blocked so not viewed; local Chrome renders + 375px check). Brief queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 12 scheduled run (~11 AM CT): revisions CCP-293 v2 and CCP-284 v2 shipped, 0 credits (local Chrome 390x844 measurements + raw push checked). Brief queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 12 scheduled run (~2 PM CT): CCP-296 and CCP-301 v1 shipped, 0 credits (296 photo-free; 301 hotlinked, host blocked so not viewed; local Chrome renders + 375px check; no sandbox tool for live 200s). Brief queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 13 scheduled run (~7 AM CT): CCP-302 v1 shipped, 0 credits (Wix photos hotlinked, hosts blocked so not viewed; local Chrome 375/390 checks; no live 200 check). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-302 (Dec 13 ~7:20 AM CT, scheduled run)
+done — CCP-302 v1 (Dec 13 scheduled run; 0 credits; ready1a26f85bba7e3c73 SENT to Tyler only; Wix crew/before-after/logo hotlinked (not viewable here), window-pane service planner with pre-filled text/email to Matthew + before/after slider; no towns/hours/rating posted; family/parade/interior photos skipped)
 done — CCP-296 v1 (Dec 12 scheduled run; 0 credits; ready1a26be1e739bf073 SENT to Tyler only; photo-free blueprint house + wish-list planner with mailto; Squarespace logo hotlinked (not viewable here); no generated images)
 done — CCP-301 v1 (Dec 12 scheduled run; 0 credits; ready1a26be1e954a2f66 SENT to Tyler only; truck 101 hero + riser photos hotlinked (not viewable here), septic help-desk picker with tank drawing; header service area used, footer mismatch + testimonial names to confirm)
 done — CCP-293 v2 (Dec 12 scheduled run; 0 credits; ready1a26b393031dc5d2 SENT to Tyler only; phone hero tightened, buttons side by side, photo top ~480px at 390x844 so ~290px above call bar; revision 1a26b0f4c0c6c6ea handled)
