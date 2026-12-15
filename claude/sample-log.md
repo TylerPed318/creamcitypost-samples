@@ -8,15 +8,15 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 12 scheduled run (~11 AM CT): revisions CCP-293 v2 and CCP-284 v2 shipped, 0 credits (local Chrome 390x844 measurements + raw push checked). Brief queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 12 scheduled run (~2 PM CT): CCP-296 and CCP-301 v1 shipped, 0 credits (296 photo-free; 301 hotlinked, host blocked so not viewed; local Chrome renders + 375px check; no sandbox tool for live 200s). Brief queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 13 scheduled run (~7 AM CT): CCP-302 v1 shipped, 0 credits (Wix photos hotlinked, hosts blocked so not viewed; local Chrome 375/390 checks; no live 200 check). Brief queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 15 scheduled run (~2–3 PM CT): CCP-304, 305, 306 and 307 v1 shipped, 0 credits (prospect/image hosts and github.io blocked, so photos hotlinked unseen; local Chrome 1440/390/375 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-304 (Dec 15 2:05 PM CT, scheduled run)
-in progress — CCP-305 (Dec 15 2:05 PM CT, scheduled run)
-in progress — CCP-306 (Dec 15 2:05 PM CT, scheduled run)
-in progress — CCP-307 (Dec 15 2:05 PM CT, scheduled run)
+done — CCP-304 v1 (Dec 15 scheduled run; 0 credits; ready1a27b585ec5d3d0b SENT to Tyler only; switch-plate Res/Com/Ind service picker + 36-town checker; Wix logo/dog/family hotlinked (not viewable here); Mukwonago vs Big Bend noted; no reviews/hours on site)
+done — CCP-305 v1 (Dec 15 scheduled run; 0 credits; ready1a27b586035aa73f SENT to Tyler only; photo-free, typeset 'Milwaukee Clean', squeegee pane + plan builder with floor plan and mailto; no award/reviews; address omitted)
+done — CCP-306 v1 (Dec 15 scheduled run; 0 credits; ready1a27b5863500ce8a SENT to Tyler only; jwwb photos hotlinked (not viewable here), job-ticket builder with own discounts + pre-filled text, open-now card; brief's verbatim review excerpts)
+done — CCP-307 v1 (Dec 15 scheduled run; 0 credits; ready1a27b5864a5bb5ac SENT to Tyler only; illustrated flagged yard (house-number photo skipped), Install/Repair/DIY picker + Wire vs GPS switch; logo hotlinked; Hartland vs Merton noted)
 done — CCP-302 v1 (Dec 13 scheduled run; 0 credits; ready1a26f85bba7e3c73 SENT to Tyler only; Wix crew/before-after/logo hotlinked (not viewable here), window-pane service planner with pre-filled text/email to Matthew + before/after slider; no towns/hours/rating posted; family/parade/interior photos skipped)
 done — CCP-296 v1 (Dec 12 scheduled run; 0 credits; ready1a26be1e739bf073 SENT to Tyler only; photo-free blueprint house + wish-list planner with mailto; Squarespace logo hotlinked (not viewable here); no generated images)
 done — CCP-301 v1 (Dec 12 scheduled run; 0 credits; ready1a26be1e954a2f66 SENT to Tyler only; truck 101 hero + riser photos hotlinked (not viewable here), septic help-desk picker with tank drawing; header service area used, footer mismatch + testimonial names to confirm)
@@ -105,6 +105,10 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-307 brief1a27b1c09a2d8edb handled; v1 ready1a27b5864a5bb5ac SENT, 0 credits.
+CCP-306 brief1a27b1bd74c89061 handled; v1 ready1a27b5863500ce8a SENT, 0 credits.
+CCP-305 brief1a27b1baf541cccf handled; v1 ready1a27b586035aa73f SENT, 0 credits, photo-free.
+CCP-304 brief1a27b1b75d95e59d handled; v1 ready1a27b585ec5d3d0b SENT, 0 credits.
 CCP-293 v1 revision 1a26b0f4c0c6c6ea handled; v2 ready1a26b393031dc5d2 SENT, 0 credits.
 CCP-284 v1 revision 1a26b090690d4bcc handled; v2 ready1a26b393228fd738 SENT, 0 credits.
 CCP-294 brief1a26a60343b22b77 handled; v1 ready1a26a99b1f2b9b20 SENT, 0 credits.

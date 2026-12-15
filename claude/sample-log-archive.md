@@ -239,3 +239,4 @@ Old handoff and "done" lines moved out of `sample-log.md` on Dec 2, 2026 so each
 - Dec 11 scheduled run (~2 PM CT): CCP-284, 285, 287, 290 v1 shipped, 0 credits (284/290 photo-free; 285/287 hotlinked, hosts blocked so not viewed; local Chrome renders + raw push checked). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 - Dec 12 scheduled run (~8 AM CT): CCP-291, 292, 293, 294 v1 shipped, 0 credits (291/294 photo-free; 292/293 hotlinked, hosts blocked so not viewed; local Chrome renders + 375px check). Brief queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 12 scheduled run (~11 AM CT): revisions CCP-293 v2 and CCP-284 v2 shipped, 0 credits (local Chrome 390x844 measurements + raw push checked). Brief queue empty; CCP-219/228/264 v2 still blocked.
