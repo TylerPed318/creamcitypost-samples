@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Milwaukee Clean — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2323262b'/%3E%3Cpath d='M14 46L44 16' stroke='%23d4a72c' stroke-width='8' stroke-linecap='round'/%3E%3Crect x='36' y='8' width='22' height='8' rx='3' transform='rotate(45 47 12)' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --char:#23262b; --char-2:#2f343b; --char-3:#3d434c; --gold:#d4a72c; --gold-lt:#f0cf6e; --gold-dk:#8a6a10;
+  --white:#fff; --mist:#f6f5f1; --ink:#1b1d21; --muted:#545b66; --line:#e2dfd6;
+  --r:16px; --shadow:0 24px 50px -26px rgba(0,0,0,.55);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Manrope,system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:var(--mist)}
+a{color:inherit}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.05;margin:0 0 .45em;letter-spacing:-.02em}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7em 1.35em;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s;font-size:1rem;cursor:pointer;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn-gold{background:var(--gold);color:var(--char)}
+.btn-gold:hover{background:var(--gold-lt)}
+.btn-line{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-line:hover{background:rgba(255,255,255,.08)}
+.btn-dark{background:var(--char);color:#fff}
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--char);color:#fff;border-bottom:1px solid #000}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{flex:none}
+.logo b{font-family:"Bricolage Grotesque";font-weight:800;font-size:1.3rem;letter-spacing:-.02em}
+.logo b i{font-style:normal;color:var(--gold)}
+.top nav{display:flex;gap:24px;font-weight:600;font-size:.94rem}
+.top nav a{text-decoration:none;color:#ddd}
+.top nav a:hover{color:var(--gold-lt)}
+.top .btn{min-height:44px;padding:.5em 1em}
+/* hero */
+.hero{background:var(--char);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center;padding:70px 0 84px;position:relative;z-index:1}
+.tag{display:inline-block;font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-lt);border:1px solid rgba(212,167,44,.5);padding:.3em .8em;border-radius:999px}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4.4rem);font-weight:800;margin-top:.4em}
+.swipe{position:relative;white-space:nowrap;display:inline-block}
+.swipe::after{content:"";position:absolute;left:-.1em;right:-.1em;bottom:.04em;height:.32em;background:var(--gold);z-index:-1;border-radius:3px;transform:skewX(-12deg)}
+.hero h1 .swipe{z-index:0;color:#fff}
+.hero p.lead{font-size:1.12rem;color:#cfd3d9;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+/* window panel motif */
+.pane{position:relative;aspect-ratio:5/4;border-radius:var(--r);background:linear-gradient(135deg,#4a515b,#2a2e34);box-shadow:var(--shadow);overflow:hidden;border:10px solid var(--char-3)}
+.pane .grime{position:absolute;inset:0;background:
+  radial-gradient(circle at 20% 30%,rgba(120,110,90,.55) 0 2px,transparent 3px) 0 0/22px 22px,
+  radial-gradient(circle at 70% 60%,rgba(110,100,80,.45) 0 1.5px,transparent 2.5px) 0 0/17px 17px,
+  linear-gradient(160deg,rgba(140,128,100,.55),rgba(90,84,70,.65));
+  clip-path:polygon(0 0,100% 0,100% 100%,0 100%);transition:clip-path 1.4s cubic-bezier(.6,.1,.2,1)}
+.pane.clean .grime{clip-path:polygon(100% 0,100% 0,100% 100%,100% 100%)}
+.pane .shine{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px}
+.pane .shine b{font-family:"Bricolage Grotesque";font-size:clamp(3rem,7vw,5.6rem);color:#fff;line-height:.9;letter-spacing:-.04em}
+.pane .shine b small{display:block;font-size:.26em;letter-spacing:.2em;color:var(--gold-lt);margin-top:.6em;text-transform:uppercase}
+.pane .glint{position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.16) 42%,transparent 50%)}
+.squeegee{position:absolute;top:-6%;left:-12%;width:44px;height:112%;background:linear-gradient(90deg,#1a1c20,#505761);border-radius:6px;box-shadow:4px 0 0 var(--gold);transition:left 1.4s cubic-bezier(.6,.1,.2,1)}
+.pane.clean .squeegee{left:104%}
+.pane button{position:absolute;right:14px;bottom:14px;z-index:3}
+/* proof */
+.proof{background:var(--gold)}
+.proof ul{list-style:none;margin:0 auto;padding:16px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.proof li{font-weight:700;color:var(--char);display:flex;align-items:center;gap:10px;font-size:.97rem}
+.proof li::before{content:"";width:10px;height:10px;transform:rotate(45deg);background:var(--char);flex:none}
+/* doors */
+.doors{padding:80px 0 40px}
+.doors h2{font-size:clamp(1.9rem,3.6vw,2.8rem);max-width:16em}
+.door-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;margin-top:28px}
+.door{border-radius:var(--r);padding:30px;position:relative;overflow:hidden}
+.door.com{background:var(--char);color:#fff}
+.door.res{background:#fff;border:1px solid var(--line)}
+.door h3{font-size:1.6rem}
+.door ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.door li{font-size:.9rem;padding:4px 11px;border-radius:999px;border:1px solid currentColor;opacity:.92}
+.door.com li{border-color:rgba(255,255,255,.3)}
+.door .kick{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--gold)}
+.door.res .kick{color:var(--gold-dk)}
+/* planner */
+.planner{padding:40px 0 84px}
+.plan-box{background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);overflow:hidden}
+.plan-controls{padding:34px}
+.plan-controls h2{font-size:clamp(1.7rem,3vw,2.3rem)}
+fieldset{border:0;padding:0;margin:0 0 22px}
+legend{font-weight:700;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg label{position:relative}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;border:2px solid var(--line);font-weight:600;cursor:pointer;transition:background .15s,border-color .15s;font-size:.95rem}
+.seg input:checked+span{background:var(--char);border-color:var(--char);color:#fff}
+.seg input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.seg input[type=checkbox]:checked+span{background:var(--gold);border-color:var(--gold);color:var(--char)}
+.plan-view{background:var(--char-2);color:#fff;padding:30px;display:flex;flex-direction:column;gap:18px}
+.plan-view svg{width:100%;height:auto;background:#1d2024;border-radius:12px}
+.plan-view svg .rm{fill:#2c3138;stroke:#555c66;stroke-width:2;transition:fill .3s}
+.plan-view svg .rm.lit{fill:rgba(212,167,44,.38);stroke:var(--gold)}
+.plan-view svg text{fill:#d7dbe0;font:600 12px Manrope,sans-serif}
+.plan-view svg .win{stroke:#555c66;stroke-width:5;transition:stroke .3s}
+.plan-view svg .win.lit{stroke:var(--gold-lt)}
+.summary{background:rgba(255,255,255,.06);border-radius:12px;padding:16px 18px;font-size:.95rem}
+.summary b{color:var(--gold-lt)}
+.gear{display:flex;flex-wrap:wrap;gap:8px;font-size:.82rem;color:#c5cad1}
+.gear span{border:1px solid #4d545e;border-radius:999px;padding:3px 10px}
+/* towns + contact */
+.local{background:#fff;border-top:1px solid var(--line);padding:80px 0}
+.local .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:44px;align-items:start}
+.local h2{font-size:clamp(1.8rem,3.2vw,2.5rem)}
+.towns{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.towns li{background:#fff;padding:12px 14px;font-weight:600;font-size:.93rem}
+.towns li.hq{background:var(--char);color:var(--gold-lt)}
+.card{background:var(--char);color:#fff;border-radius:20px;padding:30px;position:relative;overflow:hidden}
+.card::after{content:"";position:absolute;right:-30px;bottom:-30px;width:150px;height:28px;background:var(--gold);transform:rotate(-35deg)}
+.card h2{font-size:1.6rem}
+.card p{color:#cfd3d9}
+.card a.big{display:block;font-family:"Bricolage Grotesque";font-size:1.9rem;font-weight:800;color:#fff;text-decoration:none;margin:.2em 0}
+.card a.mail{color:var(--gold-lt);word-break:break-all}
+.card .btn{width:100%;margin-top:18px;position:relative;z-index:1}
+.guar{margin-top:18px;border-top:1px solid #444a53;padding-top:14px;font-size:.92rem;color:#d4d8dd}
+.closer{background:var(--char);color:#fff;text-align:center;padding:60px 0;border-top:6px solid var(--gold)}
+.closer h2{font-size:clamp(1.8rem,3.6vw,2.7rem)}
+.closer p{color:#cfd3d9;max-width:38em;margin:0 auto 22px}
+footer{background:#16181b;color:#a9afb7;font-size:.86rem;padding:24px 0 28px}
+.callbar{display:none}
+@media (max-width:960px){
+  .top nav{display:none}
+  .hero .wrap,.door-grid,.plan-box,.local .wrap{grid-template-columns:minmax(0,1fr)}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .towns{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:600px){
+  body{padding-bottom:72px;font-size:16.5px}
+  .top .btn{display:none}
+  .hero .wrap{padding:26px 0 44px;gap:20px}
+  .hero h1{font-size:2.15rem}
+  .hero p.lead{font-size:1rem}
+  .cta{margin-top:16px}
+  .cta .btn{flex:1 1 0;padding:.6em .5em;white-space:nowrap;font-size:.95rem}
+  .cta .btn-gold{flex-grow:1.3}
+  .pane{aspect-ratio:16/10;border-width:7px}
+  .doors{padding:56px 0 24px}
+  .door,.plan-controls,.plan-view,.card{padding:22px}
+  .towns{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .local{padding:56px 0}
+  .callbar{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--char);border-top:3px solid var(--gold)}
+  .callbar .btn{padding:.5em}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Milwaukee Clean, home">
+      <svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#2f343b"/><path d="M14 46L44 16" stroke="#d4a72c" stroke-width="8" stroke-linecap="round"/><rect x="36" y="8" width="22" height="8" rx="3" transform="rotate(45 47 12)" fill="#fff"/></svg>
+      <b>Milwaukee <i>Clean</i></b>
+    </a>
+    <nav aria-label="Sections"><a href="#services">Services</a><a href="#plan">Build a plan</a><a href="#area">Service area</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn-gold" href="tel:+14142929721">Call (414) 292-9721</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="tag">Commercial · Office · Janitorial · Residential</span>
+      <h1>Office &amp; commercial cleaning in Milwaukee <span class="swipe">since 2004.</span></h1>
+      <p class="lead">A family-owned start, grown into a crew that cleans offices, commercial spaces and homes across Milwaukee, on a weekly, bi-weekly or monthly schedule.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="tel:+14142929721">Call (414) 292-9721</a>
+        <a class="btn btn-line" href="#plan">Build a plan</a>
+      </div>
+    </div>
+    <div class="pane" id="pane" aria-label="Illustration: a squeegee wipes a dusty pane clean">
+      <div class="shine"><b>Clean.<small>Milwaukee since 2004</small></b></div>
+      <div class="glint"></div>
+      <div class="grime"></div>
+      <div class="squeegee"></div>
+      <button class="btn btn-gold" type="button" id="wipe">Wipe it again</button>
+    </div>
+  </div>
+</section>
+
+<section class="proof" aria-label="At a glance">
+  <ul class="wrap">
+    <li>Cleaning Milwaukee since 2004</li>
+    <li>Started as a family-owned business</li>
+    <li>Weekly, bi-weekly or monthly plans</li>
+    <li>Cleaning Service Guarantee</li>
+  </ul>
+</section>
+
+<section class="doors" id="services">
+  <div class="wrap">
+    <h2>Two doors in. Pick the one that’s yours.</h2>
+    <div class="door-grid">
+      <div class="door com">
+        <span class="kick">Offices &amp; commercial</span>
+        <h3>For offices, buildings and property managers</h3>
+        <p style="color:#cfd3d9">Janitorial routines that keep a workplace ready every morning, plus the heavy jobs that come up a few times a year.</p>
+        <ul><li>Commercial cleaning</li><li>Office cleaning</li><li>Janitorial services</li><li>Restroom cleaning</li><li>Floor stripping</li><li>Floor waxing</li><li>Window washing</li><li>Post-construction cleaning</li></ul>
+      </div>
+      <div class="door res">
+        <span class="kick">Homes</span>
+        <h3>For homes that need a reset</h3>
+        <p style="color:var(--muted)">Regular visits or one deep clean, from dusting and vacuuming to carpets and windows.</p>
+        <ul><li>Residential cleaning</li><li>Deep cleaning</li><li>Carpet cleaning</li><li>Dusting &amp; vacuuming</li><li>Window washing</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="planner" id="plan">
+  <div class="wrap">
+    <div class="plan-box">
+      <form class="plan-controls" id="planform" onsubmit="return false">
+        <h2>Build your cleaning plan</h2>
+        <p style="color:var(--muted);margin-top:0">Pick your space, how often, and what to add. We’ll turn it into an email you can send to Milwaukee Clean for a quote.</p>
+        <fieldset><legend>Space</legend><div class="seg">
+          <label><input type="radio" name="space" value="Office / commercial space" checked><span>Office / commercial</span></label>
+          <label><input type="radio" name="space" value="Home"><span>Home</span></label>
+          <label><input type="radio" name="space" value="Post-construction site"><span>Post-construction</span></label>
+        </div></fieldset>
+        <fieldset><legend>How often</legend><div class="seg">
+          <label><input type="radio" name="freq" value="Weekly" checked><span>Weekly</span></label>
+          <label><input type="radio" name="freq" value="Bi-weekly"><span>Bi-weekly</span></label>
+          <label><input type="radio" name="freq" value="Monthly"><span>Monthly</span></label>
+          <label><input type="radio" name="freq" value="One-time deep clean"><span>One-time deep clean</span></label>
+        </div></fieldset>
+        <fieldset><legend>Add to the list</legend><div class="seg">
+          <label><input type="checkbox" name="add" value="Restroom cleaning" data-r="rest" checked><span>Restrooms</span></label>
+          <label><input type="checkbox" name="add" value="Floor stripping & waxing" data-r="floor"><span>Floor strip &amp; wax</span></label>
+          <label><input type="checkbox" name="add" value="Carpet cleaning" data-r="carpet"><span>Carpet</span></label>
+          <label><input type="checkbox" name="add" value="Window washing" data-r="win"><span>Windows</span></label>
+          <label><input type="checkbox" name="add" value="Dusting & vacuuming" data-r="desk" checked><span>Dusting &amp; vacuuming</span></label>
+        </div></fieldset>
+        <a class="btn btn-dark" id="send" href="#">Email this plan for a quote</a>
+      </form>
+      <div class="plan-view">
+        <svg viewBox="0 0 400 260" role="img" aria-label="Floor plan showing which areas your plan covers">
+          <line class="win" data-r="win" x1="20" y1="18" x2="380" y2="18"/>
+          <line class="win" data-r="win" x1="20" y1="242" x2="200" y2="242"/>
+          <rect class="rm" data-r="desk" x="20" y="20" width="170" height="110"/><text x="34" y="44">Offices / rooms</text>
+          <rect class="rm" data-r="carpet" x="190" y="20" width="190" height="110"/><text x="204" y="44">Carpeted area</text>
+          <rect class="rm" data-r="floor" x="20" y="130" width="250" height="110"/><text x="34" y="154">Hard floors / lobby</text>
+          <rect class="rm" data-r="rest" x="270" y="130" width="110" height="110"/><text x="284" y="154">Restrooms</text>
+        </svg>
+        <div class="summary" id="summary" aria-live="polite"></div>
+        <div class="gear" aria-label="Equipment they use"><span>HEPA-filtered vacuums</span><span>Microfiber cloths &amp; mops</span><span>Cordless Pro-Team vacuums</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="local" id="area">
+  <div class="wrap">
+    <div>
+      <h2>Cleaning across Milwaukee and the suburbs around it.</h2>
+      <p style="color:var(--muted)">Towns Milwaukee Clean lists on its site:</p>
+      <ul class="towns" id="towns"></ul>
+    </div>
+    <aside class="card" id="contact" aria-label="Contact Milwaukee Clean">
+      <h2>Get a quote</h2>
+      <p>Call or email with your space, schedule and the extras you need.</p>
+      <a class="big" href="tel:+14142929721">(414) 292-9721</a>
+      <a class="mail" href="mailto:milwaukeecommercialcleaning@gmail.com">milwaukeecommercialcleaning@gmail.com</a>
+      <p class="guar">Every job is backed by the Milwaukee Clean <b style="color:#fff">Cleaning Service Guarantee</b>. Ask how it works when you call.</p>
+      <a class="btn btn-gold" href="tel:+14142929721">Call for a quote</a>
+    </aside>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site</h2>
+    <p>One clear name, a straight path for offices and homes, and a plan builder that turns a visit into a quote request.</p>
+    <a class="btn btn-gold" href="tel:+14142929721">Call (414) 292-9721</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Milwaukee Clean site. Name set in type and illustrations drawn for this concept; services, plans, equipment and towns from milwaukeeclean.com.</div></footer>
+
+<div class="callbar" aria-label="Quick contact">
+  <a class="btn btn-gold" href="tel:+14142929721">Call (414) 292-9721</a>
+  <a class="btn btn-line" href="#plan">Build a plan</a>
+</div>
+
+<script>
+const pane=document.getElementById('pane'),rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function wipe(){pane.classList.remove('clean');void pane.offsetWidth;setTimeout(()=>pane.classList.add('clean'),rm?0:250)}
+document.getElementById('wipe').onclick=wipe;wipe();
+const towns=["Milwaukee","Bayside","Brookfield","Brown Deer","Cudahy","Fox Point","Franklin","Glendale","Greendale","Greenfield","Hales Corners","Mequon","New Berlin","Oak Creek","Saint Francis","Shorewood","South Milwaukee","Wauwatosa","West Allis","Whitefish Bay"];
+document.getElementById('towns').innerHTML=towns.map((t,i)=>'<li'+(i?'':' class="hq"')+'>'+t+'</li>').join('');
+const f=document.getElementById('planform'),sum=document.getElementById('summary'),send=document.getElementById('send');
+function upd(){
+  const space=f.space.value,freq=f.freq.value,adds=[...f.querySelectorAll('input[name=add]:checked')];
+  const keys=adds.map(a=>a.dataset.r);
+  document.querySelectorAll('.plan-view [data-r]').forEach(el=>el.classList.toggle('lit',keys.includes(el.dataset.r)));
+  const list=adds.map(a=>a.value);
+  sum.innerHTML='<b>Your plan:</b> '+space+', '+freq.toLowerCase()+(list.length?', with '+list.join(', ').toLowerCase()+'.':'.');
+  const body='Hello Milwaukee Clean,\n\nI would like a quote for:\nSpace: '+space+'\nSchedule: '+freq+'\nInclude: '+(list.join(', ')||'Standard cleaning')+'\n\nAddress / approximate size:\nBest phone number:\n\nThank you!';
+  send.href='mailto:milwaukeecommercialcleaning@gmail.com?subject='+encodeURIComponent('Cleaning quote request: '+space)+'&body='+encodeURIComponent(body);
+}
+f.addEventListener('change',upd);upd();
+</script>
+</body>
+</html>

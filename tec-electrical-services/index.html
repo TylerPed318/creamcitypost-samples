@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>TEC Electrical Services LLC — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232c3a4a'/%3E%3Cpath d='M32 10a15 15 0 0 0-9 27c2 2 3 4 3 6h12c0-2 1-4 3-6a15 15 0 0 0-9-27z' fill='%23f4b223'/%3E%3Crect x='26' y='46' width='12' height='4' rx='1' fill='%23fff'/%3E%3Crect x='27' y='52' width='10' height='3' rx='1' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --slate:#2c3a4a; --slate-dk:#1b2430; --slate-md:#46586d; --steel:#8fa1b5;
+  --amber:#f4b223; --amber-dk:#c98a00; --amber-glow:rgba(244,178,35,.35);
+  --paper:#f5f3ee; --white:#fff; --ink:#1a2029; --muted:#4c5866; --line:#d9d5cb;
+  --r:12px; --shadow:0 20px 44px -22px rgba(20,28,38,.55);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Source Sans 3",system-ui,sans-serif;font-size:18px;line-height:1.55;color:var(--ink);background:var(--paper)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.08;margin:0 0 .5em;letter-spacing:-.01em}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:.7em 1.3em;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s,box-shadow .15s;font-size:1rem}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.btn-amber{background:var(--amber);color:var(--slate-dk);box-shadow:0 8px 22px -8px var(--amber-glow)}
+.btn-amber:hover{background:#ffc845}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--white);border-bottom:3px solid var(--amber)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:70px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:50px;width:auto;border-radius:6px}
+.brand b{font-family:Archivo;font-weight:900;font-size:1.05rem;color:var(--slate);line-height:1.1}
+.brand small{display:block;font-weight:600;color:var(--muted);font-size:.78rem;font-family:"Source Sans 3"}
+.top nav{display:flex;gap:22px;font-weight:600;font-size:.95rem}
+.top nav a{text-decoration:none;color:var(--slate)}
+.top nav a:hover{color:var(--amber-dk)}
+.top .btn{padding:.55em 1.1em}
+/* hero */
+.hero{background:radial-gradient(ellipse at 80% 20%,#3b4d62 0,transparent 55%),var(--slate-dk);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:10px;background:repeating-linear-gradient(90deg,var(--amber) 0 40px,var(--slate-dk) 40px 52px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding:64px 0 80px}
+.eyebrow{display:inline-flex;gap:.5em;align-items:center;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;color:var(--amber)}
+.eyebrow::before{content:"";width:28px;height:3px;background:var(--amber)}
+.hero h1{font-size:clamp(2.3rem,5.2vw,4.1rem);font-weight:900;margin-top:.35em}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero p.lead{font-size:1.15rem;color:#d7dfe8;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+/* switch plate */
+.plate-card{background:linear-gradient(160deg,#eef0f2,#c9ced5);border-radius:22px;padding:22px;box-shadow:var(--shadow),inset 0 2px 0 #fff;color:var(--ink)}
+.plate-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.plate-head h2{font-size:1.05rem;margin:0;color:var(--slate)}
+.bulb{width:38px;height:38px;flex:none;transition:filter .25s}
+.bulb path.glass{fill:#c7ccd3;transition:fill .25s}
+.plate-card.on .bulb path.glass{fill:var(--amber)}
+.plate-card.on .bulb{filter:drop-shadow(0 0 12px var(--amber))}
+.plate{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;background:#f7f8f9;border:1px solid #b9c0c9;border-radius:14px;padding:14px}
+.sw{appearance:none;border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;font:700 .82rem/1.1 Archivo;color:var(--slate);padding:6px 0;min-height:44px}
+.sw .rock{width:38px;height:70px;border-radius:8px;background:#e4e7eb;border:1px solid #aab2bc;position:relative;box-shadow:inset 0 2px 4px rgba(0,0,0,.12)}
+.sw .rock::after{content:"";position:absolute;left:5px;right:5px;height:30px;border-radius:5px;background:linear-gradient(#fff,#d6dbe1);box-shadow:0 3px 5px rgba(0,0,0,.25);bottom:5px;transition:bottom .2s}
+.sw[aria-pressed="true"] .rock::after{bottom:35px;background:linear-gradient(#ffd56a,var(--amber))}
+.sw[aria-pressed="true"]{color:var(--amber-dk)}
+.panel{margin-top:14px;background:var(--slate-dk);color:#e7edf3;border-radius:12px;padding:16px 18px;min-height:150px}
+.panel h3{font-size:1rem;color:var(--amber);margin:0 0 .4em}
+.panel ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.panel li{font-size:.86rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:3px 9px;border-radius:999px}
+.panel p{margin:.2em 0 0;font-size:.95rem;color:#c3cdd8}
+/* proof */
+.proof{background:var(--white);border-bottom:1px solid var(--line)}
+.proof ul{list-style:none;margin:0 auto;padding:18px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.proof li{display:flex;gap:10px;align-items:center;font-weight:700;color:var(--slate);font-size:.98rem}
+.proof li span{width:34px;height:34px;flex:none;border-radius:50%;background:var(--amber);display:grid;place-items:center;color:var(--slate-dk);font-family:Archivo;font-weight:900;font-size:.9rem}
+/* family */
+.family{padding:84px 0}
+.family .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:center}
+.photo-stack{position:relative;max-width:440px}
+.photo-stack .dog{border-radius:var(--r);box-shadow:var(--shadow);aspect-ratio:3/4;object-fit:cover;width:100%;background:#d8dce2;border:6px solid #fff}
+.photo-stack .old{position:absolute;right:-28px;bottom:-30px;width:56%;border:6px solid #fff;box-shadow:var(--shadow);transform:rotate(3deg);background:#e9e4d8}
+.photo-stack .old img{aspect-ratio:16/9;object-fit:cover;width:100%;filter:sepia(.25)}
+.photo-stack .old figcaption{font-size:.75rem;color:var(--muted);padding:4px 6px 2px}
+.cap{font-size:.85rem;color:var(--muted);margin-top:10px}
+.gen{font-size:clamp(1.9rem,3.6vw,2.8rem);color:var(--slate)}
+.quote{border-left:5px solid var(--amber);padding:.3em 0 .3em 1em;font-size:1.2rem;color:var(--slate);font-weight:600;margin:0 0 1.2em}
+.wire{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 16px;margin:26px 0 0;padding:0;list-style:none}
+.wire li{display:contents}
+.wire .dot{width:18px;height:18px;border-radius:50%;background:var(--amber);border:4px solid var(--slate);margin-top:4px;position:relative}
+.wire li:not(:last-child) .dot::after{content:"";position:absolute;left:50%;top:14px;width:3px;height:64px;transform:translateX(-50%);background:var(--slate)}
+.wire div{padding-bottom:22px}
+.wire b{font-family:Archivo;color:var(--slate);display:block}
+/* towns */
+.towns{background:var(--slate);color:#fff;padding:70px 0}
+.towns .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.towns h2{font-size:clamp(1.8rem,3.2vw,2.5rem)}
+.towns p{color:#d3dbe4}
+.check{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.check label{width:100%;font-weight:700;font-size:.95rem}
+.check input{flex:1 1 220px;min-height:50px;border-radius:10px;border:2px solid var(--steel);padding:0 14px;font:inherit;background:#fff;color:var(--ink)}
+.result{margin-top:14px;min-height:3.2em;padding:12px 16px;border-radius:10px;background:rgba(255,255,255,.07);font-weight:600}
+.result.yes{background:rgba(244,178,35,.18);border:1px solid var(--amber)}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips button{appearance:none;border:1px solid rgba(255,255,255,.25);background:transparent;color:#e9eef4;border-radius:999px;padding:6px 12px;font:600 .85rem "Source Sans 3";cursor:pointer;min-height:36px}
+.chips button:hover,.chips button.hit{background:var(--amber);color:var(--slate-dk);border-color:var(--amber)}
+/* contact */
+.contact{padding:80px 0}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px}
+.notes{display:grid;gap:14px}
+.note{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;display:flex;gap:16px}
+.note svg{flex:none}
+.note h3{font-size:1.1rem;margin:0 0 .25em;color:var(--slate)}
+.note p{margin:0;color:var(--muted)}
+.card{background:var(--slate-dk);color:#fff;border-radius:18px;padding:30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:var(--amber-glow)}
+.card h2{font-size:1.6rem}
+.card dl{margin:0 0 20px;display:grid;gap:12px}
+.card dt{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--steel);font-weight:700}
+.card dd{margin:0;font-weight:600}
+.card dd a{color:#fff;text-decoration-color:var(--amber)}
+.card .btn{width:100%;margin-top:8px}
+.closer{background:var(--amber);color:var(--slate-dk);text-align:center;padding:56px 0}
+.closer h2{font-size:clamp(1.7rem,3.4vw,2.6rem)}
+.closer p{max-width:40em;margin:0 auto 20px}
+.btn-slate{background:var(--slate-dk);color:#fff}
+footer{background:var(--slate-dk);color:#b8c4d1;font-size:.88rem;padding:26px 0 30px}
+.callbar{display:none}
+@media (max-width:960px){
+  .top nav{display:none}
+  .hero .wrap,.family .wrap,.towns .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .photo-stack{margin-inline:auto 40px}
+}
+@media (max-width:600px){
+  body{font-size:17px;padding-bottom:72px}
+  .brand img{height:40px}
+  .brand small{display:none}
+  .top .btn{display:none}
+  .hero .wrap{padding:26px 0 46px;gap:20px}
+  .hero h1{font-size:2.05rem}
+  .hero p.lead{font-size:1rem;margin:.4em 0 0}
+  .cta{margin-top:16px}
+  .cta .btn{flex:1 1 0;padding:.6em .8em}
+  .plate-card{padding:14px}
+  .plate-head{margin-bottom:8px}
+  .sw .rock{height:56px;width:32px}
+  .sw .rock::after{height:24px}
+  .sw[aria-pressed="true"] .rock::after{bottom:27px}
+  .panel{min-height:0}
+  .proof li{font-size:.9rem}
+  .family,.contact{padding:56px 0}
+  .photo-stack .old{right:-20px;width:52%}
+  .callbar{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--slate-dk);border-top:3px solid var(--amber)}
+  .callbar .btn{min-height:48px;padding:.5em}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="TEC Electrical Services, home">
+      <img src="https://static.wixstatic.com/media/19d86a_f11809089c6b466a8b9231e8157b5e2b~mv2.jpg/v1/fill/w_240,h_160,al_c,q_85/tec-logo.jpg" width="75" height="50" alt="TEC Electrical Services logo">
+      <span><b>TEC Electrical Services</b><small>Timm + Electrical Contractors</small></span>
+    </a>
+    <nav aria-label="Sections"><a href="#services">Services</a><a href="#family">Our family</a><a href="#towns">Service area</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn-amber" href="tel:+12625004812">Call 262-500-4812</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Mukwonago, WI · Southeast Wisconsin</span>
+      <h1>Generations of Timm electricians, <em>since the 1950s.</em></h1>
+      <p class="lead">Residential, commercial and industrial electrical work from a family-run shop. Free consultation for any project, free estimates, and available for emergency work.</p>
+      <div class="cta">
+        <a class="btn btn-amber" href="tel:+12625004812">Call 262-500-4812</a>
+        <a class="btn btn-ghost" href="sms:+12625004812">Text TEC</a>
+      </div>
+    </div>
+    <div class="plate-card" id="services">
+      <div class="plate-head">
+        <h2>Flip a switch: what kind of job?</h2>
+        <svg class="bulb" viewBox="0 0 40 40" aria-hidden="true"><path class="glass" d="M20 3a12 12 0 0 0-7 21.7c1.6 1.3 2.5 3 2.5 4.6h9c0-1.6.9-3.3 2.5-4.6A12 12 0 0 0 20 3z"/><rect x="15" y="31" width="10" height="3" rx="1" fill="#2c3a4a"/><rect x="16" y="35" width="8" height="2.5" rx="1" fill="#2c3a4a"/></svg>
+      </div>
+      <div class="plate" role="group" aria-label="Choose a job type">
+        <button class="sw" type="button" aria-pressed="false" data-k="res"><span class="rock"></span>Residential</button>
+        <button class="sw" type="button" aria-pressed="false" data-k="com"><span class="rock"></span>Commercial</button>
+        <button class="sw" type="button" aria-pressed="false" data-k="ind"><span class="rock"></span>Industrial</button>
+      </div>
+      <div class="panel" id="panel" aria-live="polite">
+        <h3>Homes, businesses and plants</h3>
+        <p>Flip one of the three switches to see the work TEC lists for that kind of customer.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="proof" aria-label="At a glance">
+  <ul class="wrap">
+    <li><span>50s</span>Family service since the 1950s</li>
+    <li><span>WI</span>WI State Licensed Contractor</li>
+    <li><span>$0</span>Free consultation and estimates</li>
+    <li><span>!</span>Available for emergency work</li>
+  </ul>
+</section>
+
+<section class="family" id="family">
+  <div class="wrap">
+    <div class="photo-stack">
+      <img class="dog" src="https://static.wixstatic.com/media/19d86a_34d1ecb3b17a457ab2de1e92851da379~mv2.jpg/v1/fill/w_960,h_1280,al_c,q_80/tec-shop-dog.jpg" width="960" height="1280" loading="lazy" alt="The TEC shop dog wearing a TEC bandana">
+      <figure class="old">
+        <img src="https://static.wixstatic.com/media/19d86a_369dd301e7594a38b5aa5d4c6663f324~mv2.png/v1/fill/w_640,h_360,al_c,q_80/timm-family.jpg" width="640" height="360" loading="lazy" alt="Older family photo from the Timm family, shared on the TEC website">
+        <figcaption>From the Timm family album</figcaption>
+      </figure>
+    </div>
+    <div>
+      <span class="eyebrow" style="color:var(--amber-dk)">What “TEC” stands for</span>
+      <h2 class="gen">Timm + Electrical Contractors.</h2>
+      <p class="quote">“A family-run small business with many generations of tradesmen, with electricians at its core.”</p>
+      <p>The name is the family name. The work is the same it has been for generations: showing up for Wisconsin homes and businesses and doing the job right.</p>
+      <ol class="wire" aria-label="The TEC story">
+        <li><span class="dot"></span><div><b>1950s</b>The Timm family starts serving Wisconsin residents and businesses.</div></li>
+        <li><span class="dot"></span><div><b>Generations of tradesmen</b>The trade passes down, with electricians at the family’s core.</div></li>
+        <li><span class="dot"></span><div><b>Today</b>TEC Electrical Services LLC, working out of Mukwonago across Southeast Wisconsin.</div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="towns" id="towns">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Service area</span>
+      <h2>Is your town on TEC’s list?</h2>
+      <p>TEC works out of Mukwonago and lists more than 35 communities, “and many other communities in the area.” Type your town or tap one below.</p>
+      <div class="check">
+        <label for="town">Your town</label>
+        <input id="town" list="townlist" autocomplete="off" placeholder="e.g. Waukesha">
+        <datalist id="townlist"></datalist>
+      </div>
+      <div class="result" id="res" aria-live="polite">Start typing to check.</div>
+    </div>
+    <div class="chips" id="chips" aria-label="Towns TEC lists"></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="notes">
+      <h2 class="gen" style="font-size:clamp(1.7rem,3vw,2.3rem)">Start with a free consultation.</h2>
+      <div class="note"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#f4b223"/><path d="M11 18l5 5 9-10" stroke="#1b2430" stroke-width="3" fill="none"/></svg><div><h3>Free consultation for any project</h3><p>From a ceiling fan to a facility distribution job, the first conversation costs nothing.</p></div></div>
+      <div class="note"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#2c3a4a"/><path d="M20 7l-8 13h6l-2 9 8-13h-6z" fill="#f4b223"/></svg><div><h3>Emergency work</h3><p>Storm damage repair and emergency service are on TEC’s list for homes, businesses and industrial sites.</p></div></div>
+      <div class="note"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#8fa1b5"/><path d="M10 25V13l8-5 8 5v12h-5v-6h-6v6z" fill="#1b2430"/></svg><div><h3>Homes to plants, one family</h3><p>Service upgrades, generators, EV charging and smart homes; fire alarm and building automation; arc flash analysis and machine wiring.</p></div></div>
+    </div>
+    <aside class="card" aria-label="Contact TEC Electrical Services">
+      <h2>TEC Electrical Services LLC</h2>
+      <dl>
+        <div><dt>Phone</dt><dd><a href="tel:+12625004812">262-500-4812</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:tecelectricalservicesllc@gmail.com">tecelectricalservicesllc@gmail.com</a></dd></div>
+        <div><dt>Based in</dt><dd>Mukwonago, WI 53149</dd></div>
+        <div><dt>Facebook</dt><dd><a href="https://www.facebook.com/TECElectricWI" rel="noopener">facebook.com/TECElectricWI</a></dd></div>
+      </dl>
+      <a class="btn btn-amber" href="tel:+12625004812">Call for a free estimate</a>
+      <a class="btn btn-ghost" href="mailto:tecelectricalservicesllc@gmail.com?subject=Free%20estimate%20request">Email TEC</a>
+    </aside>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site</h2>
+    <p>Three clear paths for homes, businesses and industry, the Timm family story up front, and a phone button on every screen.</p>
+    <a class="btn btn-slate" href="tel:+12625004812">Call 262-500-4812</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Website by Cream City Post · Independent website concept, not the official TEC Electrical Services LLC site. Logo, photos, services, towns and family history from tecelectricwi.com.</div>
+</footer>
+
+<div class="callbar" aria-label="Quick contact">
+  <a class="btn btn-amber" href="tel:+12625004812">Call 262-500-4812</a>
+  <a class="btn btn-ghost" href="sms:+12625004812">Text TEC</a>
+</div>
+
+<script>
+const S={
+ res:{t:"Residential",i:"Service Upgrades|Code updates|Emergency Service|Storm damage repair|Interior/Exterior Lighting|Remodel/Updates|Design Build|Ceiling Fans|Circuit Troubleshooting|Charging Stations|Smart Home Install|Home generators|LED upgrades and conversions"},
+ com:{t:"Commercial",i:"New Design and Remodels|Panel Repair|Emergency Service|Energy-Efficient Upgrades|Fire alarm systems|Building Automation Systems|Lighting Retrofit|Troubleshooting|Safety and Code Corrections|Rewiring|IT/Data Installations|LED upgrades and conversions"},
+ ind:{t:"Industrial",i:"Arc Flash Analysis|Industrial Motors|Facility Distribution Service|Grounding and Bonding Issues|Emergency Repair|Lighting Designs/Install|Machine & Process Control Wiring/Troubleshooting|Retrofitting & Remodels|Preventive Maintenance|Fire alarm systems"}};
+const card=document.querySelector('.plate-card'),panel=document.getElementById('panel');
+document.querySelectorAll('.sw').forEach(b=>b.addEventListener('click',()=>{
+  const on=b.getAttribute('aria-pressed')!=='true';
+  document.querySelectorAll('.sw').forEach(x=>x.setAttribute('aria-pressed','false'));
+  if(!on){card.classList.remove('on');panel.innerHTML='<h3>Homes, businesses and plants</h3><p>Flip one of the three switches to see the work TEC lists for that kind of customer.</p>';return}
+  b.setAttribute('aria-pressed','true');card.classList.add('on');
+  const s=S[b.dataset.k];
+  panel.innerHTML='<h3>'+s.t+' work TEC lists</h3><ul>'+s.i.split('|').map(x=>'<li>'+x.replace(/&/g,'&amp;')+'</li>').join('')+'<li>And more</li></ul>';
+}));
+const T="Bay View|Big Bend|Brookfield|Brown Deer|Burlington|Cedarburg|Delafield|Delavan|Eagle|East Troy|Elm Grove|Franklin|Genesee|Germantown|Grafton|Greendale|Greenfield|Hartford|Kansasville|Merton|Mequon|Milwaukee|Muskego|Mukwonago|New Berlin|Oconomowoc|Pleasant Prairie|River Hills|Union Grove|Vernon|Waterford|Waukesha|Wauwatosa|West Allis|Whitefish Bay|Wind Lake".split('|');
+const dl=document.getElementById('townlist'),chips=document.getElementById('chips'),inp=document.getElementById('town'),res=document.getElementById('res');
+T.forEach(t=>{dl.insertAdjacentHTML('beforeend','<option value="'+t+'">');const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>{inp.value=t;check()};chips.appendChild(b)});
+function check(){
+  const v=inp.value.trim().toLowerCase();
+  chips.querySelectorAll('button').forEach(b=>b.classList.toggle('hit',v&&b.textContent.toLowerCase()===v));
+  if(!v){res.className='result';res.textContent='Start typing to check.';return}
+  const m=T.find(t=>t.toLowerCase()===v);
+  if(m){res.className='result yes';res.textContent='Yes. '+m+' is on TEC’s service list. Call 262-500-4812 for a free estimate.'}
+  else{res.className='result';res.textContent='Not on the posted list yet. TEC also serves “many other communities in the area,” so give them a call to ask.'}
+}
+inp.addEventListener('input',check);
+</script>
+</body>
+</html>

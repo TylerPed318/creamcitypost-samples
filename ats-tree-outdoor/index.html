@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ATS Tree &amp; Outdoor Services LLC — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231d3b2a'/%3E%3Cpath d='M32 8L14 40h12v14h12V40h12z' fill='%23fff'/%3E%3Cpath d='M26 46h12l-6 6z' fill='%23f26b1d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#1d3b2a; --forest-dk:#12261b; --moss:#2f5a40; --leaf:#e7efe8;
+  --orange:#f26b1d; --orange-dk:#b8480a; --bark:#5b4632;
+  --white:#fff; --ink:#15201a; --muted:#4b5a50; --line:#d5ddd6;
+  --r:10px; --shadow:0 22px 44px -24px rgba(10,25,15,.6);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Barlow,system-ui,sans-serif;font-size:18px;line-height:1.55;color:var(--ink);background:var(--white)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Barlow Condensed",system-ui,sans-serif;text-transform:uppercase;line-height:.98;margin:0 0 .45em;letter-spacing:.005em}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.6em 1.4em;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s;font-size:1.02rem;clip-path:polygon(0 0,100% 0,100% 70%,calc(100% - 12px) 100%,0 100%)}
+.btn:hover{transform:translateY(-2px)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.btn-or{background:var(--orange);color:#1a0d04}
+.btn-or:hover{background:#ff8540}
+.btn-wh{background:#fff;color:var(--forest)}
+.btn-ln{border-color:rgba(255,255,255,.6);color:#fff;clip-path:none}
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--forest-dk);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo b{font-family:"Barlow Condensed";font-weight:800;font-size:1.5rem;letter-spacing:.04em;line-height:1}
+.logo b span{display:block;font-size:.62rem;letter-spacing:.16em;color:#b7cdbd;font-weight:600}
+.top nav{display:flex;gap:24px;font-weight:600;font-size:.95rem}
+.top nav a{text-decoration:none;color:#d6e2d9}
+.top nav a:hover{color:var(--orange)}
+.top .btn{min-height:44px}
+/* hero */
+.hero{background:var(--forest);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:44px;align-items:center;padding:56px 0 64px}
+.kick{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:var(--orange)}
+.hero h1{font-size:clamp(2.7rem,6.2vw,5.2rem);font-weight:800;margin-top:.25em}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero .lead{font-size:1.15rem;color:#d4e1d8;max-width:30em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;aspect-ratio:4/3.2;object-fit:cover;object-position:50% 30%;background:var(--moss);clip-path:polygon(0 0,100% 0,100% 100%,14% 100%,0 86%)}
+.notch{position:absolute;left:14%;right:-12px;bottom:-12px;height:12px;background:var(--orange)}
+.hero-photo figcaption{position:absolute;right:12px;bottom:12px;background:rgba(18,38,27,.85);color:#fff;font-size:.82rem;padding:5px 10px}
+/* proof strip */
+.proof{background:var(--orange);color:#1a0d04}
+.proof ul{list-style:none;margin:0 auto;padding:14px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;font-weight:700;font-size:.98rem}
+.proof li{display:flex;gap:8px;align-items:center}
+.proof li::before{content:"";width:0;height:0;border-left:9px solid var(--forest-dk);border-top:6px solid transparent;border-bottom:6px solid transparent;flex:none}
+/* builder */
+.builder{padding:80px 0;background:var(--leaf)}
+.builder .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:30px;align-items:start}
+.builder h2{font-size:clamp(2rem,4vw,3.1rem);color:var(--forest)}
+.jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.job{position:relative}
+.job input{position:absolute;opacity:0;width:1px;height:1px}
+.job span{display:block;min-height:100%;background:#fff;border:2px solid var(--line);padding:16px 16px 14px 52px;cursor:pointer;transition:border-color .15s,background .15s;position:relative}
+.job span::before{content:"";position:absolute;left:16px;top:18px;width:22px;height:22px;border:2px solid var(--forest);background:#fff}
+.job input:checked+span{border-color:var(--forest);background:#f4f9f5}
+.job input:checked+span::before{background:var(--orange);border-color:var(--orange);box-shadow:inset 0 0 0 4px #fff}
+.job input:focus-visible+span{outline:3px solid var(--orange);outline-offset:2px}
+.job b{font-family:"Barlow Condensed";font-size:1.25rem;text-transform:uppercase;color:var(--forest);display:block}
+.job small{color:var(--muted);font-size:.9rem;line-height:1.35;display:block;margin-top:2px}
+.toggles{display:grid;gap:10px}
+.toggles label{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);padding:12px 14px;cursor:pointer;min-height:48px;font-weight:600;font-size:.97rem}
+.toggles input{width:22px;height:22px;accent-color:var(--orange);flex:none}
+.ticket{background:var(--forest-dk);color:#fff;padding:26px;position:sticky;top:90px;box-shadow:var(--shadow)}
+.ticket h3{font-size:1.6rem;color:var(--orange)}
+.ticket ul{margin:0 0 14px;padding-left:1.1em}
+.ticket .save{border-top:1px dashed #4f6b58;padding-top:12px;margin-top:8px;font-size:.95rem;color:#d4e1d8}
+.ticket .save b{color:#ffb487}
+.ticket .btn{width:100%;margin-top:12px}
+/* photos */
+.work{padding:80px 0}
+.work h2{font-size:clamp(2rem,4vw,3rem);color:var(--forest)}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:24px}
+.row figure{margin:0}
+.row img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--leaf)}
+.row figcaption{font-weight:600;padding:10px 0 0;border-top:4px solid var(--orange);margin-top:10px;font-size:.98rem}
+/* insured band */
+.band{background:var(--forest);color:#fff;padding:60px 0;position:relative;overflow:hidden}
+.band .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+.band h3{font-size:1.5rem;color:var(--orange)}
+.band p{color:#d4e1d8;margin:0}
+/* reviews + contact */
+.say{padding:80px 0}
+.say .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px}
+.say h2{font-size:clamp(2rem,3.6vw,2.8rem);color:var(--forest)}
+blockquote{margin:0 0 18px;background:var(--leaf);padding:22px 24px;border-left:6px solid var(--orange)}
+blockquote p{margin:0 0 8px;font-size:1.1rem}
+blockquote cite{font-style:normal;font-weight:700;color:var(--forest)}
+.card{background:var(--forest-dk);color:#fff;padding:28px}
+.status{display:inline-flex;align-items:center;gap:8px;font-weight:700;padding:6px 12px;background:rgba(255,255,255,.08);margin-bottom:12px}
+.status i{width:12px;height:12px;border-radius:50%;background:#9aa;display:inline-block}
+.status.open i{background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.25)}
+.hours{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:.98rem}
+.hours td{padding:7px 0;border-bottom:1px solid #2e4a38}
+.hours td+td{text-align:right}
+.hours tr.today td{color:var(--orange);font-weight:700}
+.card a.ph{display:block;font-family:"Barlow Condensed";font-size:2.1rem;font-weight:800;color:#fff;text-decoration:none}
+.card .areas{font-size:.93rem;color:#c3d4c8}
+.card .btn{width:100%;margin-top:14px}
+.closer{background:var(--orange);color:#1a0d04;padding:54px 0;text-align:center}
+.closer h2{font-size:clamp(2rem,4vw,3rem)}
+.closer p{max-width:36em;margin:0 auto 20px;font-weight:500}
+.btn-fd{background:var(--forest-dk);color:#fff}
+footer{background:var(--forest-dk);color:#b7cdbd;font-size:.86rem;padding:24px 0 28px}
+.callbar{display:none}
+@media (max-width:960px){
+  .top nav{display:none}
+  .hero .wrap,.builder .wrap,.say .wrap{grid-template-columns:minmax(0,1fr)}
+  .band .wrap{grid-template-columns:minmax(0,1fr)}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ticket{position:static}
+}
+@media (max-width:600px){
+  body{padding-bottom:72px;font-size:17px}
+  .top .btn{display:none}
+  .hero .wrap{padding:16px 0 40px;gap:16px}
+  .hero h1{font-size:2.35rem}
+  .hero .lead{font-size:1rem;margin:.3em 0 0}
+  .cta{margin-top:14px}
+  .cta .btn{flex:1 1 0;padding:.5em .6em}
+  .hero-photo img{aspect-ratio:4/3}
+  .notch{height:8px;bottom:-8px;right:0}
+  .jobs{grid-template-columns:minmax(0,1fr)}
+  .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .row figure:first-child{grid-column:1/-1}
+  .row figure:first-child img{aspect-ratio:4/3}
+  .builder,.work,.say{padding:56px 0}
+  .callbar{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--forest-dk);border-top:3px solid var(--orange)}
+  .callbar .btn{padding:.4em}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="ATS Tree and Outdoor Services, home">
+      <svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#2f5a40"/><path d="M32 8L14 40h12v14h12V40h12z" fill="#fff"/><path d="M26 46h12l-6 6z" fill="#f26b1d"/></svg>
+      <b>ATS<span>Tree &amp; Outdoor Services LLC</span></b>
+    </a>
+    <nav aria-label="Sections"><a href="#quote">Free quote</a><a href="#work">Our work</a><a href="#reviews">Reviews</a><a href="#contact">Hours &amp; areas</a></nav>
+    <a class="btn btn-or" href="tel:+14142508062">Call (414) 250-8062</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="kick">Locally owned · Milwaukee, WI</span>
+      <h1>Free quote. <em>No big deposits.</em> Clean work sites.</h1>
+      <p class="lead">Tree removal, trimming, stump grinding and seasonal cleanups, with “no complicated contracts, fine prints, or large unnecessary deposits required.”</p>
+      <div class="cta">
+        <a class="btn btn-or" href="tel:+14142508062">Call (414) 250-8062</a>
+        <a class="btn btn-ln" href="#quote">Build my quote</a>
+      </div>
+    </div>
+    <figure class="hero-photo" style="margin:0">
+      <img src="https://primary.jwwb.nl/public/g/q/z/temp-utkinaffihaajruyclqd/485830082_1092527616221097_5904818213380069498_n-high.jpg?enable-io=true&amp;width=1400" width="1400" height="1867" alt="An ATS climber working up in a tree" fetchpriority="high">
+      <span class="notch" aria-hidden="true"></span>
+      <figcaption>ATS on the job</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="proof" aria-label="At a glance">
+  <ul class="wrap">
+    <li>Fully insured for above-ground work</li>
+    <li>No large deposits</li>
+    <li>Clean work sites</li>
+    <li>Fast availability</li>
+  </ul>
+</section>
+
+<section class="builder" id="quote">
+  <div class="wrap">
+    <div>
+      <span class="kick" style="color:var(--orange-dk)">Plan your job</span>
+      <h2>What needs doing in your yard?</h2>
+      <p style="color:var(--muted);margin:0">Pick everything on the list. ATS offers “collective discounts for larger or multi-stage projects,” plus discounts when you keep the wood on site.</p>
+      <div class="jobs" id="jobs">
+        <label class="job"><input type="checkbox" value="Tree removal"><span><b>Tree removal</b><small>Unwanted, overgrown or hazardous trees, with optional stump grinding.</small></span></label>
+        <label class="job"><input type="checkbox" value="Tree trimming and pruning"><span><b>Trimming &amp; pruning</b><small>Dead or diseased branches out, overgrown ones reduced.</small></span></label>
+        <label class="job"><input type="checkbox" value="Stump grinding"><span><b>Stump grinding</b><small>Ground below grade for a flat surface.</small></span></label>
+        <label class="job"><input type="checkbox" value="Shrub trimming and seasonal cleanup"><span><b>Shrubs &amp; cleanups</b><small>Shrub trimming, growth management, leaves and debris hauled.</small></span></label>
+      </div>
+      <div class="toggles">
+        <label><input type="checkbox" id="logs">Keep the processed logs on site</label>
+        <label><input type="checkbox" id="chips">Keep the wood chips on site</label>
+      </div>
+    </div>
+    <aside class="ticket" aria-live="polite">
+      <h3>Your job ticket</h3>
+      <div id="ticket"><p style="margin:0;color:#c3d4c8">Pick at least one job to start your ticket.</p></div>
+      <a class="btn btn-or" id="txt" href="sms:+14142508062">Text this to ATS</a>
+      <a class="btn btn-ln" href="tel:+14142508062" style="clip-path:none">Or call (414) 250-8062</a>
+    </aside>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <span class="kick" style="color:var(--orange-dk)">Real ATS jobs</span>
+    <h2>From the climb to the cleanup</h2>
+    <div class="row">
+      <figure><img src="https://primary.jwwb.nl/public/g/q/z/temp-utkinaffihaajruyclqd/484875325_1089453463195179_5826763924563481258_n-high.jpg?enable-io=true&amp;width=1100" width="1100" height="1467" loading="lazy" alt="ATS stump grinder at work on a job site"><figcaption>Stump grinding on site</figcaption></figure>
+      <figure><img src="https://primary.jwwb.nl/public/g/q/z/temp-utkinaffihaajruyclqd/562330842_1264310592376131_1684968784649869725_n-standard-zt1c7v.jpg" width="1155" height="1156" loading="lazy" alt="Tree canopy during an ATS job"><figcaption>Working up in the canopy</figcaption></figure>
+      <figure><img src="https://primary.jwwb.nl/public/g/q/z/temp-utkinaffihaajruyclqd/744358055_1487534723387049_4138128634356461422_n-high.jpg?enable-io=true&amp;width=1080" width="1080" height="1440" loading="lazy" alt="Finished lawn after an ATS job"><figcaption>The yard, finished and cleaned up</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-label="Why ATS">
+  <div class="wrap">
+    <div><h3>Insured for the climb</h3><p>Full liability and worker’s compensation, under a specific code that covers tree removals, trimming and above-ground work.</p></div>
+    <div><h3>No fine print</h3><p>No complicated contracts, fine prints, or large unnecessary deposits.</p></div>
+    <div><h3>Clean when we leave</h3><p>Clean work sites, fast availability and a hassle-free process.</p></div>
+  </div>
+</section>
+
+<section class="say" id="reviews">
+  <div class="wrap">
+    <div>
+      <h2>What customers say on the ATS site</h2>
+      <blockquote><p>“ATS did an excellent job of removing two older trees from my property… I couldn’t ask for better service. 5 stars!”</p><cite>Peter S., Waukesha</cite></blockquote>
+      <blockquote><p>“Dan had in depth knowledge about trees that set our minds at ease…”</p><cite>Helen L., Greenfield</cite></blockquote>
+    </div>
+    <aside class="card" id="contact" aria-label="Hours and contact">
+      <div class="status" id="status"><i></i><span>Checking hours…</span></div>
+      <a class="ph" href="tel:+14142508062">(414) 250-8062</a>
+      <a href="mailto:ats.serv.llc@gmail.com" style="color:#ffb487">ats.serv.llc@gmail.com</a>
+      <table class="hours" id="hours" aria-label="Posted hours">
+        <tr data-d="1,2,3,4,5"><td>Mon – Fri</td><td>8:00am – 5:00pm</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>9:00am – 3:00pm</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+      </table>
+      <p class="areas"><b style="color:#fff">Areas:</b> Milwaukee, Franklin, New Berlin, Brookfield, Waukesha, Lake Country, Waterford, Racine and Kenosha. Ask about nearby areas too.</p>
+      <a class="btn btn-or" href="tel:+14142508062">Call for a free quote</a>
+    </aside>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site</h2>
+    <p>Your phone number up top, your best job photos front and center, and a quote builder that shows off the no-deposit promise.</p>
+    <a class="btn btn-fd" href="tel:+14142508062">Call (414) 250-8062</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official ATS Tree &amp; Outdoor Services LLC site. Name set in type; services, hours, areas, reviews and photos from atsserviceswi.com.</div></footer>
+
+<div class="callbar" aria-label="Quick contact">
+  <a class="btn btn-or" href="tel:+14142508062">Call (414) 250-8062</a>
+  <a class="btn btn-wh" href="#quote">Free quote</a>
+</div>
+
+<script>
+const boxes=[...document.querySelectorAll('#jobs input')],logs=document.getElementById('logs'),chips=document.getElementById('chips'),t=document.getElementById('ticket'),txt=document.getElementById('txt');
+function upd(){
+  const j=boxes.filter(b=>b.checked).map(b=>b.value);
+  if(!j.length){t.innerHTML='<p style="margin:0;color:#c3d4c8">Pick at least one job to start your ticket.</p>';txt.href='sms:+14142508062';return}
+  let h='<ul>'+j.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+  const keep=[logs.checked&&'logs',chips.checked&&'wood chips'].filter(Boolean);
+  const s=[];
+  if(j.length>1)s.push('<b>Multi-stage job:</b> ask about ATS’s collective discount.');
+  if(keep.length)s.push('<b>Keeping the '+keep.join(' and ')+':</b> ask about the keep-it-on-site discount.');
+  if(!s.length)s.push('Add a second job or keep the wood on site to ask about ATS discounts.');
+  h+='<div class="save">'+s.join('<br>')+'</div>';
+  t.innerHTML=h;
+  const msg='Hi ATS, I would like a free quote for: '+j.join(', ')+(keep.length?'. I would like to keep the '+keep.join(' and ')+' on site':'')+'. My address is: ';
+  txt.href='sms:+14142508062?&body='+encodeURIComponent(msg);
+}
+[...boxes,logs,chips].forEach(b=>b.addEventListener('change',upd));
+(function(){
+  const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+  const g=k=>p.find(x=>x.type===k).value;
+  const d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),m=(+g('hour')%24)*60+ +g('minute');
+  const H={0:null,6:[540,900]};for(let i=1;i<6;i++)H[i]=[480,1020];
+  const h=H[d],open=h&&m>=h[0]&&m<h[1];
+  const st=document.getElementById('status');st.classList.toggle('open',!!open);
+  st.querySelector('span').textContent=open?'Open now · until '+(d===6?'3:00pm':'5:00pm'):'Closed now';
+  document.querySelectorAll('#hours tr').forEach(r=>{if(r.dataset.d.split(',').includes(String(d)))r.classList.add('today')});
+})();
+</script>
+</body>
+</html>

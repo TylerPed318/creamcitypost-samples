@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Don's Pet Containment Installation — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23111'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23fff' stroke-width='3' stroke-dasharray='6 5'/%3E%3Cpath d='M24 40c0-6 4-10 8-10s8 4 8 10z' fill='%2363b33f'/%3E%3Ccircle cx='24' cy='26' r='3.5' fill='%23fff'/%3E%3Ccircle cx='32' cy='22' r='3.5' fill='%23fff'/%3E%3Ccircle cx='40' cy='26' r='3.5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#111; --coal:#1e1e1e; --grass:#3f8f2e; --grass-lt:#63b33f; --grass-pale:#eef6e8; --turf:#2c6a20;
+  --white:#fff; --paper:#fafaf7; --ink:#141414; --muted:#545454; --line:#dcdcd4; --flag:#ffffff;
+  --r:14px; --shadow:0 22px 44px -24px rgba(0,0,0,.55);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Work Sans",system-ui,sans-serif;font-size:17.5px;line-height:1.6;color:var(--ink);background:var(--paper)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Zilla Slab",Georgia,serif;line-height:1.05;margin:0 0 .45em}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.65em 1.3em;border-radius:8px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s;font-size:1rem}
+.btn:hover{transform:translateY(-2px)}
+:focus-visible{outline:3px solid var(--grass-lt);outline-offset:3px}
+.btn-g{background:var(--grass);color:#fff}
+.btn-g:hover{background:var(--turf)}
+.btn-k{background:var(--black);color:#fff}
+.btn-o{border-color:var(--black);color:var(--black);background:#fff}
+.btn-w{border-color:rgba(255,255,255,.7);color:#fff}
+/* dashed boundary motif */
+.wire{height:14px;background:repeating-linear-gradient(90deg,var(--grass-lt) 0 22px,transparent 22px 34px);position:relative}
+/* header */
+.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:70px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:52px;height:52px;object-fit:contain}
+.brand b{font-family:"Zilla Slab";font-size:1.25rem;line-height:1.05}
+.brand b small{display:block;font-family:"Work Sans";font-weight:600;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--grass)}
+.top nav{display:flex;gap:22px;font-weight:600;font-size:.95rem}
+.top nav a{text-decoration:none}
+.top nav a:hover{color:var(--grass)}
+.top .btn{min-height:44px}
+/* hero */
+.hero{background:var(--black);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center;padding:58px 0 66px}
+.eyebrow{font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--grass-lt)}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4.3rem);margin-top:.3em}
+.hero h1 span{color:var(--grass-lt)}
+.hero .lead{font-size:1.12rem;color:#d6d6d6;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.yard{background:var(--turf);border-radius:var(--r);box-shadow:var(--shadow);padding:14px;position:relative}
+.yard svg{width:100%;height:auto;display:block;border-radius:8px}
+.yard .lbl{position:absolute;left:24px;top:24px;background:rgba(0,0,0,.72);color:#fff;font-size:.8rem;padding:4px 10px;border-radius:6px;font-weight:600}
+.flag-pole{stroke:#fff;stroke-width:1.5}
+.flag{fill:#fff}
+.bnd{fill:none;stroke:#fff;stroke-width:3;stroke-dasharray:10 7}
+@media (prefers-reduced-motion:no-preference){.bnd{animation:march 2.4s linear infinite}}
+@keyframes march{to{stroke-dashoffset:-34}}
+/* proof */
+.proof{background:#fff;border-bottom:1px solid var(--line)}
+.proof ul{list-style:none;margin:0 auto;padding:18px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.proof li{font-weight:700;font-size:.97rem;display:flex;gap:10px;align-items:center}
+.proof svg{flex:none}
+/* help picker */
+.help{padding:80px 0 60px}
+.help h2{font-size:clamp(2rem,3.8vw,2.9rem);max-width:17em}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 0}
+.tabs button{appearance:none;font:700 1rem "Work Sans";min-height:50px;padding:0 20px;border-radius:999px;border:2px solid var(--black);background:#fff;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.tabs button[aria-selected="true"]{background:var(--black);color:#fff}
+.tabpanel{margin-top:18px;background:#fff;border:2px solid var(--black);border-radius:var(--r);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);overflow:hidden}
+.tabpanel .l{padding:28px 30px}
+.tabpanel .r{background:var(--grass-pale);padding:28px 30px;border-left:2px dashed var(--grass)}
+.tabpanel h3{font-size:1.7rem}
+.tabpanel ul{margin:0;padding-left:0;list-style:none;display:grid;gap:8px}
+.tabpanel li{padding-left:28px;position:relative}
+.tabpanel li::before{content:"";position:absolute;left:0;top:.45em;width:16px;height:10px;background:var(--grass);clip-path:polygon(0 0,100% 50%,0 100%)}
+.tabpanel .r p{margin:0 0 14px}
+.tabpanel .btn{width:100%;margin-top:8px}
+/* gps */
+.gps{background:var(--coal);color:#fff;padding:76px 0}
+.gps .wrap{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:44px;align-items:center}
+.gps h2{font-size:clamp(1.9rem,3.6vw,2.7rem)}
+.gps p{color:#d0d0d0}
+.switch{display:inline-flex;background:#000;border-radius:999px;padding:5px;margin:8px 0 18px}
+.switch button{appearance:none;border:0;background:none;color:#ccc;font:700 .97rem "Work Sans";padding:0 18px;min-height:44px;border-radius:999px;cursor:pointer}
+.switch button[aria-pressed="true"]{background:var(--grass-lt);color:#0b1a06}
+.facts{display:grid;gap:10px}
+.fact{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid #3a3a3a}
+.fact b{color:var(--grass-lt);font-size:.85rem;text-transform:uppercase;letter-spacing:.08em}
+.demo{background:var(--turf);border-radius:var(--r);padding:12px}
+.demo svg{width:100%;height:auto;display:block}
+.demo figcaption{font-size:.82rem;color:#d7ecd0;padding:8px 4px 0}
+#gpsline{transition:opacity .4s}
+/* review + contact */
+.contact{padding:80px 0}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:start}
+blockquote{margin:0;background:#fff;border:2px solid var(--black);border-radius:var(--r);padding:30px;position:relative}
+blockquote::before{content:"“";font-family:"Zilla Slab";font-size:5rem;line-height:1;color:var(--grass-lt);position:absolute;top:6px;left:18px}
+blockquote p{font-family:"Zilla Slab";font-size:1.55rem;line-height:1.3;margin:28px 0 12px}
+blockquote cite{font-style:normal;color:var(--muted);font-size:.95rem}
+.steps{margin:26px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:12px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start}
+.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--grass);color:#fff;display:grid;place-items:center;font-family:"Zilla Slab";font-size:1.3rem;font-weight:700}
+.steps b{display:block}
+.card{background:var(--black);color:#fff;border-radius:var(--r);padding:30px;box-shadow:var(--shadow)}
+.card h2{font-size:1.7rem}
+.card a.ph{display:block;font-family:"Zilla Slab";font-size:2.2rem;font-weight:700;text-decoration:none;color:#fff;margin:.1em 0}
+.card a.em{color:var(--grass-lt)}
+.card p{color:#cfcfcf;font-size:.97rem}
+.card .btn{width:100%;margin-top:10px}
+.closer{background:var(--grass);color:#fff;text-align:center;padding:54px 0}
+.closer h2{font-size:clamp(1.9rem,3.6vw,2.7rem)}
+.closer p{max-width:38em;margin:0 auto 20px}
+footer{background:var(--black);color:#b4b4b4;font-size:.86rem;padding:24px 0 28px}
+.callbar{display:none}
+@media (max-width:960px){
+  .top nav{display:none}
+  .hero .wrap,.gps .wrap,.contact .wrap,.tabpanel{grid-template-columns:minmax(0,1fr)}
+  .tabpanel .r{border-left:0;border-top:2px dashed var(--grass)}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:600px){
+  body{padding-bottom:72px;font-size:16.5px}
+  .top .btn{display:none}
+  .brand img{width:44px;height:44px}
+  .brand b{font-size:1.05rem}
+  .hero .wrap{padding:24px 0 42px;gap:18px}
+  .hero h1{font-size:2.1rem}
+  .hero .lead{font-size:1rem;margin:.3em 0 0}
+  .cta{margin-top:14px}
+  .cta .btn{flex:1 1 0;padding:.55em .5em;white-space:nowrap}
+  .cta .btn-g{flex-grow:1.4}
+  .yard .lbl{position:static;display:inline-block;margin:0 0 8px;font-size:.75rem}
+  .yard{padding:8px}
+  .help,.contact{padding:56px 0}
+  .tabpanel .l,.tabpanel .r,.card,blockquote{padding:22px}
+  .fact{grid-template-columns:minmax(0,1fr);gap:2px}
+  .callbar{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--black);border-top:4px dashed var(--grass-lt)}
+  .callbar .btn{padding:.4em}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Don's Pet Containment, home">
+      <img src="https://lh3.googleusercontent.com/lN3eFEMBP3yUv-WSW6W2sDXm1GurOUxuuyagnH_dYVX2XKaD39DNxXs8cJ-Thcw9MxFzfjmrBfzb9kxyDxl_VJkJ42YYXugke9HIunFNuaVdT19LoQ9-=s200" width="52" height="52" alt="Don's Pet Containment dog badge logo">
+      <b>Don’s Pet Containment<small>Installation &amp; wire repair</small></b>
+    </a>
+    <nav aria-label="Sections"><a href="#help">Install · Repair · DIY</a><a href="#gps">Wire vs GPS</a><a href="#contact">Contact Don</a></nav>
+    <a class="btn btn-g" href="tel:+14146884821">Call 414-688-4821</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Southern &amp; Central Wisconsin since 2005</span>
+      <h1>Dog fence installs and wire repair, <span>any brand.</span></h1>
+      <p class="lead">Full and custom installs, plus wire break locating and repair on any system, Invisible Fence® and Petsafe® included. Free on-site estimates, straight from Don.</p>
+      <div class="cta">
+        <a class="btn btn-g" href="tel:+14146884821">Call 414-688-4821</a>
+        <a class="btn btn-w" href="sms:+14146884821">Text Don</a>
+      </div>
+    </div>
+    <figure class="yard" style="margin:0">
+      <span class="lbl">Illustration: a buried boundary, flagged for training</span>
+      <svg viewBox="0 0 520 330" role="img" aria-label="Top-down illustration of a yard with a house, driveway and a dashed buried wire boundary marked with small white training flags">
+        <rect width="520" height="330" fill="#3a7d2a"/>
+        <path d="M0 250h520v80H0z" fill="#357426"/>
+        <rect x="300" y="0" width="70" height="330" fill="#8c8c84"/>
+        <rect x="190" y="70" width="150" height="110" fill="#e9e6dc"/>
+        <path d="M180 70l85-48 85 48z" fill="#2a2a2a"/>
+        <rect x="246" y="140" width="26" height="40" fill="#5a4a3a"/>
+        <circle cx="90" cy="90" r="38" fill="#2c6a20"/><circle cx="440" cy="250" r="44" fill="#2c6a20"/>
+        <path class="bnd" d="M40 40 H480 V300 H40 Z"/>
+        <g id="flags"></g>
+        <g transform="translate(120 210)"><ellipse cx="0" cy="18" rx="26" ry="6" fill="rgba(0,0,0,.25)"/><path d="M-22 6c0-14 10-22 22-22s20 8 22 18l10-4 2 6-10 6c-2 8-10 12-24 12h-10z" fill="#111"/><circle cx="26" cy="-6" r="3" fill="#63b33f"/></g>
+      </svg>
+    </figure>
+  </div>
+</section>
+<div class="wire" aria-hidden="true"></div>
+
+<section class="proof" aria-label="At a glance">
+  <ul class="wrap">
+    <li><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#3f8f2e"/><path d="M7 13l4 4 8-8" stroke="#fff" stroke-width="2.5" fill="none"/></svg>Serving since 2005</li>
+    <li><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#3f8f2e"/><path d="M7 13l4 4 8-8" stroke="#fff" stroke-width="2.5" fill="none"/></svg>Free on-site estimates</li>
+    <li><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#3f8f2e"/><path d="M7 13l4 4 8-8" stroke="#fff" stroke-width="2.5" fill="none"/></svg>Repairs on any brand</li>
+    <li><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#3f8f2e"/><path d="M7 13l4 4 8-8" stroke="#fff" stroke-width="2.5" fill="none"/></svg>You control collar levels</li>
+  </ul>
+</section>
+
+<section class="help" id="help">
+  <div class="wrap">
+    <h2>New fence, broken wire, or doing it yourself?</h2>
+    <div class="tabs" role="tablist" aria-label="What do you need?">
+      <button role="tab" id="t-install" aria-controls="p" aria-selected="true" data-k="install">New install</button>
+      <button role="tab" id="t-repair" aria-controls="p" aria-selected="false" data-k="repair">Fix my system</button>
+      <button role="tab" id="t-diy" aria-controls="p" aria-selected="false" data-k="diy">DIY help</button>
+    </div>
+    <div class="tabpanel" id="p" role="tabpanel" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="gps" id="gps">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Why Don sticks with buried wire</span>
+      <h2>Wire vs GPS, in Don’s own words.</h2>
+      <p>Don doesn’t offer GPS containment right now: “GPS systems do not meet our standards of convenience and dependability.” Flip the switch to compare.</p>
+      <div class="switch" role="group" aria-label="Compare systems">
+        <button type="button" aria-pressed="true" data-m="wire">Buried wire</button>
+        <button type="button" aria-pressed="false" data-m="gps">GPS collar</button>
+      </div>
+      <div class="facts" id="facts" aria-live="polite"></div>
+    </div>
+    <figure class="demo" style="margin:0">
+      <svg viewBox="0 0 400 260" role="img" aria-label="Illustration comparing a steady buried-wire boundary with a GPS boundary that drifts near trees and buildings">
+        <rect width="400" height="260" fill="#3a7d2a"/>
+        <circle cx="70" cy="70" r="34" fill="#245a19"/><circle cx="110" cy="54" r="26" fill="#245a19"/><circle cx="330" cy="200" r="34" fill="#245a19"/>
+        <rect x="230" y="40" width="110" height="80" fill="#e9e6dc"/><path d="M222 40l63-30 63 30z" fill="#222"/>
+        <path id="wireline" d="M30 30H370V230H30Z" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="10 7"/>
+        <path id="gpsline" d="M30 40 C60 20 120 60 150 26 S240 8 270 30 380 20 372 70 390 160 360 200 300 246 240 228 140 250 90 226 20 210 34 150 12 80 30 40Z" fill="none" stroke="#ffcf4d" stroke-width="3" stroke-dasharray="4 6" opacity="0"/>
+      </svg>
+      <figcaption id="cap">Illustration: a buried wire boundary stays where it was laid.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <blockquote><p>I can’t say enough about Don’s service. He is timely, professional, affordable…</p><cite>Customer review shown on donspci.com</cite></blockquote>
+      <ol class="steps" aria-label="How it works">
+        <li><span><b>Call or text Don</b>Tell him about your yard, your dog and any system already in the ground.</span></li>
+        <li><span><b>Free on-site estimate</b>Don comes out to your property, at no charge.</span></li>
+        <li><span><b>Install or repair</b>Wire buried, transmitter mounted, and you keep full control of collar correction levels.</span></li>
+      </ol>
+    </div>
+    <aside class="card" aria-label="Contact Don">
+      <h2>Talk to Don directly</h2>
+      <a class="ph" href="tel:+14146884821">414-688-4821</a>
+      <a class="em" href="mailto:don@donspci.com">don@donspci.com</a>
+      <p>Based in Hartland, WI. Servicing Southern and Central Wisconsin since 2005.</p>
+      <a class="btn btn-g" href="tel:+14146884821">Call for a free estimate</a>
+      <a class="btn btn-w" href="sms:+14146884821">Text Don</a>
+    </aside>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site</h2>
+    <p>A clear headline and call button, three simple paths for install, repair and DIY help, and your GPS advice turned into a quick comparison.</p>
+    <a class="btn btn-k" href="tel:+14146884821">Call 414-688-4821</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Don's Pet Containment site. Logo from donspci.com; services, brands, GPS comparison and review from donspci.com; yard drawings are illustrations.</div></footer>
+
+<div class="callbar" aria-label="Quick contact">
+  <a class="btn btn-g" href="tel:+14146884821">Call 414-688-4821</a>
+  <a class="btn btn-w" href="sms:+14146884821">Text Don</a>
+</div>
+
+<script>
+// flags along the boundary
+(function(){const g=document.getElementById('flags');let h='';const pts=[];for(let x=40;x<=480;x+=55){pts.push([x,40]);pts.push([x,300])}for(let y=95;y<300;y+=55){pts.push([40,y]);pts.push([480,y])}
+pts.forEach(([x,y])=>{h+='<line class="flag-pole" x1="'+x+'" y1="'+y+'" x2="'+x+'" y2="'+(y-18)+'"/><path class="flag" d="M'+x+' '+(y-18)+'l11 4-11 4z"/>'});g.innerHTML=h})();
+const P={
+ install:{h:'Full or custom installation',l:['Burying wire around your property','Specialty burial through concrete/asphalt driveways and landscape areas','Mounting the transmitter in the garage, basement or an outbuilding near a 110 volt outlet','You keep full control of the system, including collar correction levels'],r:'Don recommends the Petsafe® YardMax and SportDog® SDF-100C and SDF-CT Contain+Train systems.',m:'Hi Don, I am interested in a new dog fence install. My town: '},
+ repair:{h:'Wire breaks and troubleshooting, any brand',l:['Wire break locating and repair, including Invisible Fence® and Petsafe® systems','System troubleshooting','Re-installation of a previous system set-up','Add-ons or modifications to an existing system'],r:'Already have wire in the ground? Tell Don the brand and what the collar or transmitter is doing.',m:'Hi Don, my pet containment system needs a repair. Brand: . What it is doing: . My town: '},
+ diy:{h:'Doing it yourself? Get Don’s help',l:['DIY consultation','Wire burial only','Wire marking'],r:'Planning your own install? Don can consult, bury the wire, or mark the lines for you.',m:'Hi Don, I am doing a DIY install and would like help with: '}};
+const tabs=[...document.querySelectorAll('[role=tab]')],panel=document.getElementById('p');
+function show(k){tabs.forEach(t=>t.setAttribute('aria-selected',t.dataset.k===k));const d=P[k];panel.setAttribute('aria-labelledby','t-'+k);
+ panel.innerHTML='<div class="l"><h3>'+d.h+'</h3><ul>'+d.l.map(x=>'<li>'+x+'</li>').join('')+'</ul></div><div class="r"><p>'+d.r+'</p><a class="btn btn-g" href="sms:+14146884821?&body='+encodeURIComponent(d.m)+'">Text Don about this</a><a class="btn btn-o" href="tel:+14146884821">Call 414-688-4821</a></div>'}
+tabs.forEach((t,i)=>{t.onclick=()=>show(t.dataset.k);t.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();show(n.dataset.k)}}});
+show('install');
+const F={
+ wire:[['Collar battery','Up to three months before charging.'],['Signal','No signal interference on any kind of terrain.'],['Cost','One collar with buried wire is in the same price range as GPS without a subscription.']],
+ gps:[['Collar battery','One to three days before charging.'],['Signal','Can be affected by wooded areas and buildings.'],['Cost','With two or more collars, GPS systems can be very expensive.']]};
+const facts=document.getElementById('facts'),gl=document.getElementById('gpsline'),cap=document.getElementById('cap');
+function mode(m){document.querySelectorAll('.switch button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));
+ facts.innerHTML=F[m].map(f=>'<div class="fact"><b>'+f[0]+'</b><span>'+f[1]+'</span></div>').join('');
+ gl.style.opacity=m==='gps'?1:0;cap.textContent=m==='gps'?'Illustration: a GPS boundary can wander near trees and buildings (yellow) while the buried wire stays put.':'Illustration: a buried wire boundary stays where it was laid.'}
+document.querySelectorAll('.switch button').forEach(b=>b.onclick=()=>mode(b.dataset.m));mode('wire');
+</script>
+</body>
+</html>
