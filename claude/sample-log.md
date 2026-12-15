@@ -13,6 +13,10 @@
 - Dec 13 scheduled run (~7 AM CT): CCP-302 v1 shipped, 0 credits (Wix photos hotlinked, hosts blocked so not viewed; local Chrome 375/390 checks; no live 200 check). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-304 (Dec 15 2:05 PM CT, scheduled run)
+in progress — CCP-305 (Dec 15 2:05 PM CT, scheduled run)
+in progress — CCP-306 (Dec 15 2:05 PM CT, scheduled run)
+in progress — CCP-307 (Dec 15 2:05 PM CT, scheduled run)
 done — CCP-302 v1 (Dec 13 scheduled run; 0 credits; ready1a26f85bba7e3c73 SENT to Tyler only; Wix crew/before-after/logo hotlinked (not viewable here), window-pane service planner with pre-filled text/email to Matthew + before/after slider; no towns/hours/rating posted; family/parade/interior photos skipped)
 done — CCP-296 v1 (Dec 12 scheduled run; 0 credits; ready1a26be1e739bf073 SENT to Tyler only; photo-free blueprint house + wish-list planner with mailto; Squarespace logo hotlinked (not viewable here); no generated images)
 done — CCP-301 v1 (Dec 12 scheduled run; 0 credits; ready1a26be1e954a2f66 SENT to Tyler only; truck 101 hero + riser photos hotlinked (not viewable here), septic help-desk picker with tank drawing; header service area used, footer mismatch + testimonial names to confirm)
