@@ -8,15 +8,15 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 12 scheduled run (~2 PM CT): CCP-296 and CCP-301 v1 shipped, 0 credits (296 photo-free; 301 hotlinked, host blocked so not viewed; local Chrome renders + 375px check; no sandbox tool for live 200s). Brief queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 13 scheduled run (~7 AM CT): CCP-302 v1 shipped, 0 credits (Wix photos hotlinked, hosts blocked so not viewed; local Chrome 375/390 checks; no live 200 check). Brief queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 15 scheduled run (~2–3 PM CT): CCP-304, 305, 306 and 307 v1 shipped, 0 credits (prospect/image hosts and github.io blocked, so photos hotlinked unseen; local Chrome 1440/390/375 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 16 scheduled run (~8–9 AM CT): CCP-308, 309, 313 and 314 v1 shipped, 0 credits (313/314 photo-free; 308/309 photos hotlinked unseen; local Chrome 1440/390/375 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-308 (8:05 AM CT Dec 16, scheduled run)
-in progress — CCP-309 (8:05 AM CT Dec 16, scheduled run)
-in progress — CCP-313 (8:05 AM CT Dec 16, scheduled run)
-in progress — CCP-314 (8:05 AM CT Dec 16, scheduled run)
+done — CCP-308 v1 (Dec 16 scheduled run; 0 credits; ready1a27f3525f15da63 SENT to Tyler only; trailer-panel design, Move/Junk switch with posted prices + 16-town text builder + open-now card; Zyro photos/logo hotlinked via cdn-cgi resize (not viewable here); named Google quotes left out)
+done — CCP-309 v1 (Dec 16 scheduled run; 0 credits; ready1a27f35265497953 SENT to Tyler only; Cream City brick motif, 6-service picker + 11-town check writing mailto to booking@; photos hotlinked unseen, generic gallery captions; booking@ vs dreyson@ noted)
+done — CCP-313 v1 (Dec 16 scheduled run; 0 credits; ready1a27f352962b519f SENT to Tyler only; photo-free, gradient brush-stroke hero, interior/exterior planner with mailto/sms; Higgsfield hero skipped (no generated images))
+done — CCP-314 v1 (Dec 16 scheduled run; 0 credits; ready1a27f352b4cd09d3 SENT to Tyler only; photo-free, tape-measure motif + illustrated shower, project explorer from FB posts + sms/mailto; street address left off)
 done — CCP-304 v1 (Dec 15 scheduled run; 0 credits; ready1a27b585ec5d3d0b SENT to Tyler only; switch-plate Res/Com/Ind service picker + 36-town checker; Wix logo/dog/family hotlinked (not viewable here); Mukwonago vs Big Bend noted; no reviews/hours on site)
 done — CCP-305 v1 (Dec 15 scheduled run; 0 credits; ready1a27b586035aa73f SENT to Tyler only; photo-free, typeset 'Milwaukee Clean', squeegee pane + plan builder with floor plan and mailto; no award/reviews; address omitted)
 done — CCP-306 v1 (Dec 15 scheduled run; 0 credits; ready1a27b5863500ce8a SENT to Tyler only; jwwb photos hotlinked (not viewable here), job-ticket builder with own discounts + pre-filled text, open-now card; brief's verbatim review excerpts)
@@ -109,6 +109,10 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-314 brief1a27efd00bcedc7d handled; v1 ready1a27f352b4cd09d3 SENT, 0 credits, photo-free.
+CCP-313 brief1a27efcd6f622d14 handled; v1 ready1a27f352962b519f SENT, 0 credits, photo-free.
+CCP-309 brief1a27efca9254a2a9 handled; v1 ready1a27f35265497953 SENT, 0 credits.
+CCP-308 brief1a27efc65455d99e handled; v1 ready1a27f3525f15da63 SENT, 0 credits.
 CCP-307 brief1a27b1c09a2d8edb handled; v1 ready1a27b5864a5bb5ac SENT, 0 credits.
 CCP-306 brief1a27b1bd74c89061 handled; v1 ready1a27b5863500ce8a SENT, 0 credits.
 CCP-305 brief1a27b1baf541cccf handled; v1 ready1a27b586035aa73f SENT, 0 credits, photo-free.
@@ -307,6 +311,10 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 
 | ID | Business | Trade / City | Source lead | Latest | Folder | Status |
 |---|---|---|---|---|---|---|
+| CCP-314 | Jeff Of All Trades | Remodeling/handyman, Menomonee Falls | brief 1a27efd00bcedc7d | v1 | jeff-of-all-trades/ | Ready emailed Dec 16; project explorer, photo-free, 0 credits |
+| CCP-313 | 1451 Dale Painting | Painting, Waukesha | brief 1a27efcd6f622d14 | v1 | 1451-dale-painting/ | Ready emailed Dec 16; interior/exterior planner, photo-free, 0 credits |
+| CCP-309 | Cream City Movers LLC | Moving, Milwaukee | brief 1a27efca9254a2a9 | v1 | cream-city-movers/ | Ready emailed Dec 16; service picker + town check, photos hotlinked, 0 credits |
+| CCP-308 | Badgerland Movers & Junk Removal | Moving/junk, Waukesha | brief 1a27efc65455d99e | v1 | badgerland-movers/ | Ready emailed Dec 16; Move/Junk switch + open-now, photos hotlinked, 0 credits |
 | CCP-294 | Big D Handyman LLC | Handyman, Waukesha/Lake Country | brief 1a26a60343b22b77 | v1 | big-d-handyman/ | Ready emailed Dec 12; quote builder + town check, photo-free, 0 credits |
 | CCP-293 | Kennedy Tile and Stone | Tile, Menomonee Falls | brief 1a26a6011d52abcb | v2 | kennedy-tile-and-stone/ | v2 emailed Dec 12 (phone hero photo above call bar); room picker, photos hotlinked, 0 credits |
 | CCP-292 | Kirch Improvements LLC | Decks, Brookfield | brief 1a26a5fea2d77bd2 | v1 | kirch-improvements/ | Ready emailed Dec 12; project planner + open-now card, photos hotlinked, 0 credits |
