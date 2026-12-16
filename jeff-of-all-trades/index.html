@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Jeff Of All Trades — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23262A2E'/%3E%3Ctext x='32' y='43' font-family='Arial Black,Arial' font-weight='900' font-size='30' text-anchor='middle' fill='%2331B3AE'%3EJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#1F8A86; --teal-lt:#31B3AE; --teal-dk:#14605D; --char:#262A2E; --char-2:#1b1e21;
+  --warm:#F7F3EC; --warm-2:#EDE6DA; --ink:#1d2023; --muted:#585e63; --tape:#F2C230; --tape-dk:#d9a90f;
+  --radius:14px; --shadow:0 20px 40px -22px rgba(20,22,24,.55);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"IBM Plex Sans",system-ui,sans-serif;background:var(--warm);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;line-height:1.02;margin:0;letter-spacing:-.01em}
+.mono{font-family:"IBM Plex Mono",monospace}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+a{color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7em 1.3em;border-radius:8px;font:inherit;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+a:focus-visible,button:focus-visible,.btn:focus-visible,select:focus-visible{outline:3px solid var(--tape-dk);outline-offset:3px}
+.btn-teal{background:var(--teal-dk);color:#fff}
+.btn-teal:hover{background:#0f4b49}
+.btn-line{border-color:currentColor;background:transparent}
+
+/* tape measure motif */
+.tape{height:34px;background-color:var(--tape);border-block:2px solid var(--tape-dk);background-image:
+  repeating-linear-gradient(90deg,var(--char) 0 2px,transparent 2px 60px),
+  repeating-linear-gradient(90deg,var(--char) 0 1px,transparent 1px 15px);
+  background-size:100% 18px,100% 9px;background-repeat:no-repeat;background-position:0 0,0 0}
+
+header{position:sticky;top:0;z-index:50;background:var(--char);color:#fff}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
+.logo .j{width:42px;height:42px;border-radius:10px;background:var(--teal-lt);color:var(--char);display:grid;place-items:center;font-family:"Archivo Black";font-size:1.5rem}
+.logo b{font-family:"Archivo Black";font-weight:400;font-size:1.2rem;line-height:1;display:block}
+.logo small{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#bfc6cb}
+nav.main{display:flex;gap:26px;font-weight:600}
+nav.main a{text-decoration:none;padding:10px 0;border-bottom:2px solid transparent}
+nav.main a:hover{border-color:var(--teal-lt)}
+.hd .btn{min-height:44px;padding:.5em 1em;background:var(--teal-lt);color:var(--char)}
+
+.hero{background:var(--warm)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:52px;align-items:center;padding:68px 0 76px}
+.kicker{font-family:"IBM Plex Mono";font-size:.85rem;color:var(--teal-dk);letter-spacing:.06em;text-transform:uppercase}
+.hero h1{font-size:clamp(2.4rem,5vw,4.3rem);margin:.35em 0 .35em;color:var(--char)}
+.hero h1 .t{color:var(--teal-dk)}
+.sub{font-size:1.12rem;color:#3c4247;max-width:32em;margin:0 0 26px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+/* illustrated shower */
+.shower{position:relative;aspect-ratio:5/4;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.shower svg{position:absolute;inset:0;width:100%;height:100%}
+.shower .label{position:absolute;left:18px;bottom:18px;right:18px;display:flex;flex-wrap:wrap;gap:8px}
+.shower .label span{background:var(--char);color:#fff;font-family:"IBM Plex Mono";font-size:.82rem;padding:.35em .7em;border-radius:6px}
+.shower .label span b{color:var(--tape)}
+
+.strip{background:var(--char);color:#fff}
+.strip ul{list-style:none;margin:0 auto;padding:20px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.strip li{border-left:3px solid var(--teal-lt);padding-left:14px}
+.strip b{display:block;font-family:"Archivo Black";font-weight:400;font-size:1.1rem}
+.strip span{font-size:.9rem;color:#c5ccd1}
+
+section{scroll-margin-top:84px}
+.explore{padding:88px 0}
+.head{max-width:40em;margin-bottom:30px}
+.head h2{font-size:clamp(2rem,4.2vw,3.3rem);color:var(--char)}
+.head p{color:var(--muted);margin:.6em 0 0;font-size:1.06rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.tabs button{font:inherit;font-weight:600;min-height:46px;padding:.5em 1em;border-radius:8px;border:2px solid var(--warm-2);background:#fff;color:var(--char);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--char);color:#fff;border-color:var(--char);box-shadow:inset 0 -4px 0 var(--teal-lt)}
+.ex-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:26px;align-items:start}
+.sheet{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.sheet .bar{background:var(--teal-dk);color:#fff;padding:14px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:"IBM Plex Mono";font-size:.85rem}
+.sheet .body{padding:26px 26px 28px}
+.sheet h3{font-size:1.8rem;color:var(--char)}
+.sheet .lead{margin:.5em 0 1em;color:#3c4247}
+.spec{list-style:none;padding:0;margin:0;border-top:1px dashed #cfc6b6}
+.spec li{display:flex;gap:12px;padding:10px 0;border-bottom:1px dashed #cfc6b6}
+.spec li::before{content:"";flex:0 0 10px;height:10px;margin-top:.55em;background:var(--teal);transform:rotate(45deg)}
+.quote{background:var(--char);color:#fff;border-radius:var(--radius);padding:26px}
+.quote h3{font-size:1.5rem;margin-bottom:10px}
+.quote label{display:block;font-weight:600;font-size:.9rem;margin:12px 0 6px;color:#d7dde1}
+.quote select{width:100%;min-height:48px;font:inherit;border-radius:8px;border:2px solid #3e454b;background:#1f2326;color:#fff;padding:.5em .7em}
+.msg{background:#1f2326;border:1px dashed #4b545b;border-radius:10px;padding:12px 14px;margin:16px 0;font-size:.95rem;color:#dfe5e8}
+.quote .ctas .btn{flex:1 1 auto}
+.quote .btn-line{color:#fff}
+
+.jobs{padding:0 0 88px}
+.job-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.ticket{position:relative;background:#fff;border-radius:var(--radius);padding:24px 22px 22px;border:1px solid var(--warm-2)}
+.ticket::before{content:"";position:absolute;left:0;top:0;right:0;height:8px;border-radius:var(--radius) var(--radius) 0 0;background:var(--teal)}
+.ticket .where{font-family:"IBM Plex Mono";font-size:.8rem;color:var(--teal-dk);text-transform:uppercase;letter-spacing:.05em}
+.ticket h3{font-size:1.3rem;margin:.4em 0 .4em;color:var(--char)}
+.ticket p{margin:0;color:#3c4247}
+
+.contact{background:var(--char);color:#fff;padding:88px 0}
+.c-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}
+.contact h2{font-size:clamp(2rem,4vw,3.2rem)}
+.contact p{color:#c5ccd1;font-size:1.08rem}
+.ccard{background:var(--warm);color:var(--ink);border-radius:18px;padding:28px}
+.ccard dl{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;margin:0 0 22px}
+.ccard dt{font-weight:700;color:var(--teal-dk)}
+.ccard dd{margin:0;overflow-wrap:anywhere}
+.ccard .ctas .btn{flex:1 1 auto}
+.closer{padding:60px 0}
+.closer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.closer h2{font-size:clamp(1.8rem,3.6vw,2.8rem);color:var(--char)}
+footer{background:var(--char-2);color:#aab2b8;font-size:.88rem;padding:28px 0 34px}
+footer p{margin:0;max-width:62em}
+.callbar{display:none}
+
+@media (max-width:900px){
+  nav.main{display:none}
+  .hero-grid,.ex-grid,.c-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-grid{padding:28px 0 56px;gap:24px}
+  .strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .job-row{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:600px){
+  .wrap{width:min(1160px,100% - 28px)}
+  .hd{min-height:62px}.hd .btn{display:none}
+  .hero-grid{padding:16px 0 48px;gap:16px}
+  .hero h1{font-size:2.05rem;margin:.3em 0 .3em}
+  .sub{font-size:1rem;margin-bottom:14px}
+  .ctas{flex-wrap:nowrap}.hero .ctas .btn{flex:1 1 auto;padding:.6em .7em;font-size:.93rem;white-space:nowrap}
+  .shower{aspect-ratio:4/3}
+  .shower .label span{font-size:.74rem}
+  .sheet .body,.quote,.ccard{padding:20px}
+  .tabs button{flex:1 1 calc(50% - 8px)}
+  body{padding-bottom:72px}
+  .callbar{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:var(--char);box-shadow:0 -6px 20px rgba(0,0,0,.25)}
+  .callbar .btn{min-height:48px;padding:.5em}
+  .callbar .btn-line{color:#fff}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top" aria-label="Jeff Of All Trades, home">
+      <span class="j" aria-hidden="true">J</span>
+      <span><b>Jeff Of All Trades</b><small>Remodeling &amp; handyman</small></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#jobs">From the job site</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="tel:+12627195838">Call (262) 719-5838</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">Menomonee Falls · remodeling &amp; handyman</span>
+      <h1>Custom baths, built-ins &amp; <span class="t">handyman work</span></h1>
+      <p class="sub">“For all of your remodeling and handyman needs!” From heated tile floors and curbless showers to built-in offices and custom furniture.</p>
+      <div class="ctas">
+        <a class="btn btn-teal" href="tel:+12627195838">Call (262) 719-5838</a>
+        <a class="btn btn-line" href="sms:+12627195838">Text Jeff</a>
+      </div>
+    </div>
+    <div class="shower" data-qa-hero role="img" aria-label="Illustration of a tiled walk-in shower with several shower heads">
+      <svg viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <pattern id="sub" width="60" height="30" patternUnits="userSpaceOnUse"><rect width="60" height="30" fill="#fbfbfa"/><path d="M0 0.5H60M0.5 0V15M30.5 15V30M0 15.5H60" stroke="#d5dbde" stroke-width="1.5"/></pattern>
+          <pattern id="floor" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#cfd5d6"/><path d="M0 .5H40M.5 0V40" stroke="#b7bfc1"/></pattern>
+        </defs>
+        <rect width="500" height="320" fill="url(#sub)"/>
+        <rect y="320" width="500" height="80" fill="url(#floor)"/>
+        <path d="M0 335 Q250 325 500 335" stroke="#F2C230" stroke-width="3" fill="none" stroke-dasharray="2 8" opacity=".9"/>
+        <g fill="#262A2E">
+          <rect x="70" y="40" width="360" height="8" rx="4"/>
+          <rect x="87" y="48" width="6" height="22"/><ellipse cx="90" cy="74" rx="14" ry="6"/><rect x="127" y="48" width="6" height="22"/><ellipse cx="130" cy="74" rx="14" ry="6"/><rect x="167" y="48" width="6" height="22"/><ellipse cx="170" cy="74" rx="14" ry="6"/><rect x="207" y="48" width="6" height="22"/><ellipse cx="210" cy="74" rx="14" ry="6"/><rect x="247" y="48" width="6" height="22"/><ellipse cx="250" cy="74" rx="14" ry="6"/><rect x="287" y="48" width="6" height="22"/><ellipse cx="290" cy="74" rx="14" ry="6"/><rect x="327" y="48" width="6" height="22"/><ellipse cx="330" cy="74" rx="14" ry="6"/><rect x="367" y="48" width="6" height="22"/><ellipse cx="370" cy="74" rx="14" ry="6"/><rect x="407" y="48" width="6" height="22"/><ellipse cx="410" cy="74" rx="14" ry="6"/>
+          <rect x="170" y="140" width="10" height="40" rx="3"/><rect x="320" y="140" width="10" height="40" rx="3"/>
+        </g>
+        <g stroke="#31B3AE" stroke-width="2.5" stroke-linecap="round" opacity=".7">
+          <path d="M85 84v30M95 84v40M125 84v40M135 84v40M165 84v50M175 84v40M205 84v30M215 84v40M245 84v40M255 84v40M285 84v50M295 84v40M325 84v30M335 84v40M365 84v40M375 84v40M405 84v50M415 84v40"/>
+        </g>
+        <rect x="455" y="60" width="45" height="260" fill="#262A2E" opacity=".08"/>
+      </svg>
+      <div class="label"><span>heated tile floors</span><span>curbless showers</span><span>custom vanities</span></div>
+    </div>
+  </div>
+  <div class="tape" aria-hidden="true"></div>
+</section>
+
+<section class="strip" aria-label="Quick facts">
+  <ul class="wrap">
+    <li><b>Bathrooms</b><span>Tile, showers, vanities</span></li>
+    <li><b>Built-ins &amp; kitchens</b><span>Offices, cabinets</span></li>
+    <li><b>Custom furniture</b><span>White oak, quartz tops</span></li>
+    <li><b>Floors &amp; more</b><span>LVP, laminate, ceramic tile</span></li>
+  </ul>
+</section>
+
+<section class="explore" id="projects">
+  <div class="wrap">
+    <div class="head">
+      <h2>Pick a project, see a real one</h2>
+      <p>Every card below comes from a job Jeff has posted. Choose what you need and send him the details.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Project types" id="tabs"></div>
+    <div class="ex-grid">
+      <article class="sheet" role="tabpanel" aria-live="polite">
+        <div class="bar"><span id="s-tag"></span><span id="s-when"></span></div>
+        <div class="body">
+          <h3 id="s-title"></h3>
+          <p class="lead" id="s-lead"></p>
+          <ul class="spec" id="s-spec"></ul>
+        </div>
+      </article>
+      <div class="quote">
+        <h3>Send Jeff your project</h3>
+        <label for="scope">How big is it?</label>
+        <select id="scope"><option>Small fix or one-day job</option><option>A full room</option><option>Custom build</option><option>Not sure yet, want to talk it through</option></select>
+        <label for="when">When are you hoping to start?</label>
+        <select id="when"><option>As soon as possible</option><option>In the next month or two</option><option>Just planning for now</option></select>
+        <div class="msg" id="msg"></div>
+        <div class="ctas">
+          <a class="btn btn-teal" id="sms" href="sms:+12627195838">Text this to Jeff</a>
+          <a class="btn btn-line" id="mail" href="mailto:jeff.ofalltrades@yahoo.com">Email</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="jobs" id="jobs">
+  <div class="wrap">
+    <div class="head"><h2>From the job site</h2></div>
+    <div class="job-row">
+      <div class="ticket"><span class="where">Bathroom remodel · Aug 2023</span><h3>Heated floor, curbless shower</h3><p>A heated under-tile floor system, curbless shower entry and a dual shower selection system.</p></div>
+      <div class="ticket"><span class="where">Bay View · built-in</span><h3>Custom built-in office</h3><p>Built with organizers, LED lighting and pull-out desk tops.</p></div>
+      <div class="ticket"><span class="where">Custom furniture</span><h3>White oak table</h3><p>A custom white-oak table finished with a black quartz top.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap c-grid">
+    <div>
+      <h2>One craftsman, start to finish</h2>
+      <p>Remodeling and handyman work out of Menomonee Falls. Call or text with a photo of what you've got in mind.</p>
+    </div>
+    <div class="ccard">
+      <dl>
+        <dt>Phone</dt><dd><a href="tel:+12627195838">(262) 719-5838</a>, call or text</dd>
+        <dt>Email</dt><dd><a href="mailto:jeff.ofalltrades@yahoo.com">jeff.ofalltrades@yahoo.com</a></dd>
+        <dt>Based in</dt><dd>Menomonee Falls, WI</dd>
+        <dt>Facebook</dt><dd><a href="https://www.facebook.com/Jeffofalltrades222/" rel="noopener">facebook.com/Jeffofalltrades222</a></dd>
+      </dl>
+      <div class="ctas">
+        <a class="btn btn-teal" href="tel:+12627195838">Call now</a>
+        <a class="btn btn-line" href="sms:+12627195838">Text</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site</h2>
+    <a class="btn btn-teal" href="tel:+12627195838">Call (262) 719-5838</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><p>Website by Cream City Post · Independent website concept, not the official Jeff Of All Trades site. Name set in type; services, project details, contact info and teal color from facebook.com/Jeffofalltrades222.</p></div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-teal" href="tel:+12627195838">Call (262) 719-5838</a>
+  <a class="btn btn-line" href="sms:+12627195838">Text</a>
+</div>
+
+<script>
+(function(){
+  var P=[
+    {k:"Bathrooms",tag:"Bathroom remodel",when:"Posted Aug 2023",title:"Heated floors & curbless showers",lead:"Full bathroom remodels with the details that make a daily difference.",spec:["Heated under-tile floor system","Curbless shower entry","Dual shower selection system","Another bath: 9 shower heads, barn-style entry door, custom vanity"]},
+    {k:"Kitchens & built-ins",tag:"Bay View",when:"Built-in work",title:"Built-in office & kitchen cabinets",lead:"Built-ins sized to the room and the way you use it.",spec:["Custom built-in office with organizers","LED lighting","Pull-out desk tops","Bay View kitchen with custom upper cabinets"]},
+    {k:"Custom furniture",tag:"Shop build",when:"Custom piece",title:"Made-to-order furniture",lead:"One-off pieces built for your space.",spec:["Custom white-oak table","Black quartz top","Custom cedar pergola and benches"]},
+    {k:"Floors",tag:"Flooring",when:"Installs",title:"LVP, laminate & ceramic tile",lead:"New floors laid right, room by room.",spec:["Luxury vinyl plank (LVP)","Laminate","Ceramic tile"]},
+    {k:"Handyman & more",tag:"Handyman",when:"Odd jobs to big ones",title:"Handyman, attics & snow",lead:"For all of your remodeling and handyman needs.",spec:["General handyman work","Attic finishing","Residential and commercial snow removal"]}
+  ];
+  var cur=P[0],$=function(i){return document.getElementById(i)};
+  P.forEach(function(p,i){var b=document.createElement("button");b.type="button";b.setAttribute("role","tab");b.textContent=p.k;b.setAttribute("aria-selected",i?"false":"true");b.onclick=function(){cur=p;$("tabs").querySelectorAll("button").forEach(function(x){x.setAttribute("aria-selected","false")});b.setAttribute("aria-selected","true");upd()};$("tabs").appendChild(b)});
+  function upd(){
+    $("s-tag").textContent=cur.tag;$("s-when").textContent=cur.when;$("s-title").textContent=cur.title;$("s-lead").textContent=cur.lead;
+    $("s-spec").innerHTML=cur.spec.map(function(x){return "<li>"+x+"</li>"}).join("");
+    var body="Hi Jeff, I found you online. I'm interested in "+cur.k.toLowerCase()+". Size: "+$("scope").value.toLowerCase()+". Timing: "+$("when").value.toLowerCase()+".";
+    $("msg").textContent=body;
+    $("sms").href="sms:+12627195838?body="+encodeURIComponent(body);
+    $("mail").href="mailto:jeff.ofalltrades@yahoo.com?subject="+encodeURIComponent("Project: "+cur.k)+"&body="+encodeURIComponent(body);
+  }
+  $("scope").onchange=upd;$("when").onchange=upd;upd();
+})();
+</script>
+</body>
+</html>
