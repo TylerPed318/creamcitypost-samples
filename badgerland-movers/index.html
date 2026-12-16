@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Badgerland Movers &amp; Junk Removal — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2313294B'/%3E%3Crect x='8' y='20' width='34' height='22' rx='3' fill='%23E8731C'/%3E%3Crect x='42' y='27' width='14' height='15' rx='3' fill='%23fff'/%3E%3Ccircle cx='18' cy='46' r='5' fill='%23fff'/%3E%3Ccircle cx='48' cy='46' r='5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#13294B; --navy-2:#0c1c35; --orange:#E8731C; --orange-dk:#B8540A; --green:#2F7D46;
+  --cream:#FBF7F1; --ink:#14181f; --muted:#4b5563; --line:#e5ddd1; --white:#fff;
+  --radius:14px; --shadow:0 18px 40px -18px rgba(12,28,53,.45);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Archivo,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;line-height:.98;margin:0;letter-spacing:.005em;text-transform:uppercase}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:.7em 1.25em;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s,box-shadow .15s;font-size:1rem;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.btn-orange{background:var(--orange-dk);color:#fff;box-shadow:0 6px 0 #7d3906}
+.btn-orange:hover{background:#a64a07}
+.btn-ghost{border-color:currentColor;color:var(--navy);background:transparent}
+.btn-ghost.light{color:#fff}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(251,247,241,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.logo{display:flex;align-items:center;text-decoration:none;min-height:44px}
+.logo img{height:44px;width:auto}
+.logo .txt{display:none;font-family:"Barlow Condensed";font-weight:800;font-size:1.5rem;color:var(--navy);text-transform:uppercase;line-height:1}
+.logo .txt span{color:var(--orange-dk)}
+.logo.noimg img{display:none}.logo.noimg .txt{display:block}
+nav.main{display:flex;gap:22px;font-weight:600;font-size:.95rem}
+nav.main a{text-decoration:none;color:var(--navy);padding:10px 2px;border-bottom:2px solid transparent}
+nav.main a:hover{border-color:var(--orange)}
+.hd .btn{min-height:44px;padding:.5em 1em}
+
+/* hero */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 2px,transparent 2px 46px);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:48px;align-items:center;padding:64px 0 84px}
+.kicker{display:inline-flex;align-items:center;gap:.6em;font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:#ffd2ad}
+.kicker::before{content:"";width:28px;height:3px;background:var(--orange)}
+.hero h1{font-size:clamp(2.7rem,6.2vw,5.4rem);margin:.28em 0 .25em}
+.hero h1 em{font-style:normal;color:var(--orange);display:block}
+.sub{font-size:1.12rem;max-width:34em;color:#dbe3ef;margin:0 0 22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px;padding:0;list-style:none}
+.chips li{background:#fff;color:var(--navy);font-weight:700;border-radius:999px;padding:.42em .95em;font-size:.95rem}
+.chips li b{color:var(--orange-dk)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+/* trailer frame */
+.trailer{position:relative;padding:14px;border-radius:18px;background:linear-gradient(180deg,#e9edf2,#c9d1dc);box-shadow:var(--shadow)}
+.trailer::before,.trailer::after{content:"";position:absolute;left:10px;right:10px;height:6px;background:radial-gradient(circle,#8b97a8 2px,transparent 2.5px) 0 0/22px 6px repeat-x}
+.trailer::before{top:3px}.trailer::after{bottom:3px}
+.trailer img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%;background:#22385c}
+.badge-route{position:absolute;left:-18px;bottom:-22px;background:var(--green);color:#fff;font-family:"Barlow Condensed";font-weight:800;text-transform:uppercase;font-size:1.25rem;padding:.55em 1em;border-radius:10px;transform:rotate(-3deg);box-shadow:var(--shadow)}
+.road{position:absolute;left:0;right:0;bottom:0;height:16px;background:#0a1629}
+.road::after{content:"";position:absolute;left:0;right:0;top:7px;height:2px;background:repeating-linear-gradient(90deg,#f3c623 0 26px,transparent 26px 50px)}
+
+/* proof */
+.proof{background:#fff;border-bottom:1px solid var(--line)}
+.proof ul{list-style:none;margin:0 auto;padding:22px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.proof li{display:flex;flex-direction:column;border-left:4px solid var(--orange);padding-left:14px}
+.proof b{font-family:"Barlow Condensed";font-size:1.55rem;text-transform:uppercase;color:var(--navy);line-height:1.05}
+.proof span{color:var(--muted);font-size:.92rem}
+
+/* planner */
+section{scroll-margin-top:80px}
+.planner{padding:84px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:30px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(2.2rem,4.4vw,3.6rem);color:var(--navy)}
+.sec-head p{max-width:30em;color:var(--muted);margin:0}
+.switch{display:inline-grid;grid-template-columns:1fr 1fr;background:#e9e1d4;border-radius:14px;padding:6px;gap:6px;margin-bottom:22px}
+.switch button{font:inherit;font-family:"Barlow Condensed";font-weight:800;font-size:1.35rem;text-transform:uppercase;border:0;border-radius:10px;min-height:52px;padding:0 1.4em;background:transparent;color:var(--navy);cursor:pointer}
+.switch button[aria-selected="true"]{background:var(--navy);color:#fff;box-shadow:0 4px 0 var(--orange)}
+.plan{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:0 1px 0 var(--line)}
+.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.price strong{font-family:"Barlow Condensed";font-size:3.4rem;color:var(--orange-dk);line-height:1}
+.price span{font-weight:600;color:var(--navy)}
+.fine{color:var(--muted);font-size:.92rem;margin:0 0 16px}
+.incl{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}
+.incl li{position:relative;padding-left:28px}
+.incl li::before{content:"";position:absolute;left:0;top:.3em;width:16px;height:16px;border-radius:4px;background:var(--green);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5l3 3 7-7' stroke='black' stroke-width='2.4' fill='none'/%3E%3C/svg%3E") center/12px no-repeat,linear-gradient(#000,#000);-webkit-mask-composite:xor;mask-composite:exclude}
+.builder h3{font-size:1.8rem;color:var(--navy);margin-bottom:14px}
+label{display:block;font-weight:700;font-size:.9rem;margin:14px 0 6px;color:var(--navy)}
+select,input{width:100%;min-height:48px;font:inherit;padding:.55em .8em;border:2px solid #d4c9b8;border-radius:10px;background:#fff;color:var(--ink)}
+.town-out{margin-top:10px;font-weight:600;min-height:1.6em}
+.town-out.yes{color:var(--green)}.town-out.no{color:#9a3412}
+.msg{background:var(--cream);border:1px dashed #cbbfac;border-radius:10px;padding:12px 14px;font-size:.95rem;margin:16px 0}
+.builder .ctas .btn{flex:1 1 auto}
+
+/* photos */
+.photos{background:var(--navy-2);color:#fff;padding:80px 0}
+.photos .sec-head h2{font-size:clamp(2rem,4vw,3.2rem);color:#fff}
+.photos .sec-head p{color:#c3cede}
+.row3{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:18px}
+.row3 figure{margin:0;background:#1b3055;border-radius:12px;overflow:hidden}
+.row3 img{width:100%;aspect-ratio:4/5;object-fit:cover}
+figcaption{padding:12px 14px;font-size:.92rem;color:#d4dceb}
+
+/* reviews + contact */
+.contact{padding:84px 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.themes{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:14px}
+.themes li{background:#fff;border:1px solid var(--line);border-left:6px solid var(--orange);border-radius:12px;padding:18px 20px;font-family:"Barlow Condensed";font-size:1.6rem;text-transform:uppercase;color:var(--navy);line-height:1.1}
+.themes small{display:block;font-family:Archivo;text-transform:none;font-size:.95rem;color:var(--muted);margin-top:4px}
+.contact h2{font-size:clamp(2rem,4vw,3.2rem);color:var(--navy)}
+.ccard{background:var(--navy);color:#fff;border-radius:18px;padding:30px;box-shadow:var(--shadow)}
+.open{display:flex;align-items:center;gap:12px;font-weight:700;margin-bottom:18px}
+.dot{width:14px;height:14px;border-radius:50%;background:#9ca3af;box-shadow:0 0 0 5px rgba(156,163,175,.25)}
+.open.is-open .dot{background:#4ade80;box-shadow:0 0 0 5px rgba(74,222,128,.25)}
+.ccard dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin:0 0 22px}
+.ccard dt{font-weight:700;color:#ffd2ad}
+.ccard dd{margin:0;overflow-wrap:anywhere}
+.ccard a{color:#fff}
+.ccard .ctas .btn{flex:1 1 auto}
+.closer{background:var(--orange-dk);color:#fff;padding:56px 0;text-align:left}
+.closer .wrap{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+.closer h2{font-size:clamp(1.9rem,3.8vw,3rem)}
+.closer .btn{background:#fff;color:var(--navy)}
+footer{background:var(--navy-2);color:#b8c4d6;font-size:.88rem;padding:28px 0 32px}
+footer p{margin:0;max-width:60em}
+.callbar{display:none}
+
+@media (max-width:900px){
+  nav.main{display:none}
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:26px;padding:28px 0 64px}
+  .plan,.two{grid-template-columns:minmax(0,1fr)}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .row3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .row3 figure:first-child{grid-column:1/-1}
+  .row3 figure:first-child img{aspect-ratio:16/10}
+}
+@media (max-width:600px){
+  .wrap{width:min(1180px,100% - 28px)}
+  .hd{min-height:62px}.logo img{height:36px}
+  .hd .btn{display:none}
+  .hero-grid{padding:18px 0 56px;gap:18px}
+  .hero h1{font-size:2.35rem;margin:.15em 0 .2em}
+  .sub{font-size:1rem;margin-bottom:12px}
+  .chips{gap:6px;margin-bottom:14px}.chips li{font-size:.85rem;padding:.34em .75em}
+  .ctas{flex-wrap:nowrap}.hero .ctas .btn{flex:1 1 0;padding:.6em .6em}
+  .badge-route{left:8px;bottom:-16px;font-size:1rem}
+  .incl{grid-template-columns:minmax(0,1fr)}
+  .switch{display:grid;width:100%}
+  .switch button{padding:0 .6em;font-size:1.15rem}
+  .card{padding:22px}
+  .row3{grid-template-columns:minmax(0,1fr)}
+  .row3 img{aspect-ratio:4/3}
+  body{padding-bottom:72px}
+  .callbar{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:var(--navy);box-shadow:0 -6px 20px rgba(0,0,0,.25)}
+  .callbar .btn{min-height:48px;padding:.5em}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top" aria-label="Badgerland Movers &amp; Junk Removal, home">
+      <img src="https://assets.zyrosite.com/CK6gaQfSVapxRioJ/badgerland-logo-2uf7DwZlNEasRtLA.png" width="1360" height="300" alt="Badgerland Movers &amp; Junk Removal logo" onerror="this.parentNode.classList.add('noimg')">
+      <span class="txt">Badgerland <span>Movers</span></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#plan">Moving</a>
+      <a href="#plan" data-go="junk">Junk removal</a>
+      <a href="#photos">Our crews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-orange" href="tel:+16085011155">Call (608) 501-1155</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">Family-owned since 2009</span>
+      <h1>Movers &amp; junk removal, <em>Waukesha to Milwaukee</em></h1>
+      <p class="sub">Local moves with an enclosed trailer, blankets and shrink wrap, plus junk hauling by the same crew. Janesville, Madison and Brookfield too.</p>
+      <ul class="chips" aria-label="Posted pricing">
+        <li><b>2 movers</b> from $185/hr</li>
+        <li>No deposit</li>
+        <li>Junk removal from <b>$75</b></li>
+      </ul>
+      <div class="ctas">
+        <a class="btn btn-orange" href="tel:+16085011155">Call (608) 501-1155</a>
+        <a class="btn btn-ghost light" href="#plan">Plan my move</a>
+      </div>
+    </div>
+    <div style="position:relative">
+      <div class="trailer" data-qa-hero>
+        <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1600/CK6gaQfSVapxRioJ/img_3633-3nGqYYeYhyIILdUB.jpeg" onerror="this.onerror=null;this.src='https://assets.zyrosite.com/CK6gaQfSVapxRioJ/img_3633-3nGqYYeYhyIILdUB.jpeg'" width="2880" height="2160" alt="Pickup truck towing an enclosed Badgerland Movers trailer" fetchpriority="high">
+      </div>
+      <span class="badge-route">Waukesha · Milwaukee · Janesville</span>
+    </div>
+  </div>
+  <div class="road" aria-hidden="true"></div>
+</section>
+
+<section class="proof" aria-label="Quick facts">
+  <ul class="wrap">
+    <li><b>Since 2009</b><span>Family-owned, southern Wisconsin</span></li>
+    <li><b>No deposit</b><span>No contract, no cancellation fee</span></li>
+    <li><b>28–40 ft trailer</b><span>Enclosed, blankets and shrink wrap included</span></li>
+    <li><b>Licensed &amp; insured</b><span>Move and haul with one crew</span></li>
+  </ul>
+</section>
+
+<section class="planner" id="plan">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Moving, hauling,<br>or both?</h2>
+      <p>Pick a job, pick your town, and we'll put together a text you can send straight to the crew.</p>
+    </div>
+    <div class="switch" role="tablist" aria-label="Choose a service">
+      <button role="tab" id="t-move" aria-controls="p-job" aria-selected="true" data-job="move">Moving</button>
+      <button role="tab" id="t-junk" aria-controls="p-job" aria-selected="false" data-job="junk">Junk removal</button>
+    </div>
+    <div class="plan">
+      <div class="card" id="p-job" role="tabpanel" aria-live="polite">
+        <div class="price"><strong id="pr">$185/hr</strong><span id="pr-l">2 movers, starting rate</span></div>
+        <p class="fine" id="pr-f">Billed hourly, including drive time. No deposit, no contract, no cancellation fee.</p>
+        <ul class="incl" id="incl"></ul>
+      </div>
+      <div class="card builder">
+        <h3>Build your text</h3>
+        <label for="town">Your town</label>
+        <input id="town" list="towns" placeholder="Start typing, e.g. Brookfield" autocomplete="off">
+        <datalist id="towns"></datalist>
+        <div class="town-out" id="town-out" aria-live="polite"></div>
+        <label for="size">What are we working with?</label>
+        <select id="size"></select>
+        <div class="msg" id="msg"></div>
+        <div class="ctas">
+          <a class="btn btn-orange" id="sms" href="sms:+16085011155">Text this to us</a>
+          <a class="btn btn-ghost" href="tel:+16085011155">Or call</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="photos" id="photos">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Real crews, real trailers</h2>
+      <p>Every load is blanketed, wrapped and strapped in the enclosed trailer before it leaves the curb.</p>
+    </div>
+    <div class="row3">
+      <figure><img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1200/CK6gaQfSVapxRioJ/img_4225-nvS7mvgtMsrLZD4u.jpeg" onerror="this.onerror=null;this.src='https://assets.zyrosite.com/CK6gaQfSVapxRioJ/img_4225-nvS7mvgtMsrLZD4u.jpeg'" width="2880" height="2160" loading="lazy" alt="Badgerland Movers trailer loading furniture at an apartment building"><figcaption>Loading at an apartment building</figcaption></figure>
+      <figure><img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1200/CK6gaQfSVapxRioJ/img_2690-2AOois8S36PuAdQT.jpeg" onerror="this.onerror=null;this.src='https://assets.zyrosite.com/CK6gaQfSVapxRioJ/img_2690-2AOois8S36PuAdQT.jpeg'" width="1620" height="2160" loading="lazy" alt="Moving truck packed with boxes and shrink-wrapped furniture"><figcaption>Boxes and shrink-wrapped furniture, packed tight</figcaption></figure>
+      <figure><img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1200/CK6gaQfSVapxRioJ/img_4226-UNgK7O0TydEmIxxR.jpeg" onerror="this.onerror=null;this.src='https://assets.zyrosite.com/CK6gaQfSVapxRioJ/img_4226-UNgK7O0TydEmIxxR.jpeg'" width="2880" height="2160" loading="lazy" alt="Badgerland Movers trailer and pickup parked outside an apartment move"><figcaption>Trailer and pickup set up for move day</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap two">
+    <div>
+      <h2>What customers mention</h2>
+      <ul class="themes">
+        <li>Speedy, efficient crews<small>Two-person crews that keep the move moving.</small></li>
+        <li>Handled with care<small>Furniture loaded and unloaded carefully.</small></li>
+        <li>On time and clear on budget<small>Polite, punctual and upfront about cost.</small></li>
+      </ul>
+    </div>
+    <div class="ccard">
+      <div class="open" id="open"><span class="dot" aria-hidden="true"></span><span id="open-t">Checking hours…</span></div>
+      <dl>
+        <dt>Phone</dt><dd><a href="tel:+16085011155">(608) 501-1155</a>, call or text</dd>
+        <dt>Email</dt><dd><a href="mailto:Badgerlandmovers@gmail.com">Badgerlandmovers@gmail.com</a></dd>
+        <dt>Hours</dt><dd>Mon–Sat 8 AM–8 PM<br>Sunday closed</dd>
+        <dt>Waukesha</dt><dd>1608 N Grandview Blvd</dd>
+        <dt>Janesville</dt><dd>327 N Palm St</dd>
+      </dl>
+      <div class="ctas">
+        <a class="btn btn-orange" href="tel:+16085011155">Call now</a>
+        <a class="btn btn-ghost light" href="sms:+16085011155">Send a text</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site</h2>
+    <a class="btn" href="tel:+16085011155">Call (608) 501-1155</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><p>Website by Cream City Post · Independent website concept, not the official Badgerland Movers &amp; Junk Removal site. Logo, photos, pricing, hours, service area and review themes from badgerlandmovers.com.</p></div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-orange" href="tel:+16085011155">Call (608) 501-1155</a>
+  <a class="btn btn-ghost light" href="#plan">Plan</a>
+</div>
+
+<script>
+(function(){
+  var TOWNS=["Waukesha","Janesville","Milwaukee","Brookfield","Madison","Pewaukee","New Berlin","Oconomowoc","Muskego","Delafield","Hartland","Beloit","Milton","Edgerton","Evansville","Whitewater"];
+  var JOBS={
+    move:{price:"$185/hr",label:"2 movers, starting rate",fine:"Billed hourly, including drive time. No deposit, no contract, no cancellation fee.",
+      incl:["2 or more movers, sized to the move","Enclosed 28–40 ft trailer","Dollies, straps and tools","Moving blankets and shrink wrap","Basic bed and table disassembly","Packing materials available (extra)"],
+      sizes:["Apartment move","House move","A few big items","Move plus junk haul-away"],verb:"a move"},
+    junk:{price:"$75",label:"junk removal, starting price",fine:"Same crew and trailer as our moves, so one call can clear out and move out.",
+      incl:["Furniture and household junk","Loaded by our crew","Hauled in the enclosed trailer","Combine with your move","Posted rates, no hidden fees","Same-day estimates"],
+      sizes:["A single item","A room's worth","Garage or basement clean-out","Clean-out before a move"],verb:"junk removal"}
+  };
+  var job="move";
+  var $=function(id){return document.getElementById(id)};
+  var dl=$("towns");TOWNS.forEach(function(t){var o=document.createElement("option");o.value=t;dl.appendChild(o)});
+  function render(){
+    var j=JOBS[job];
+    $("pr").textContent=j.price;$("pr-l").textContent=j.label;$("pr-f").textContent=j.fine;
+    $("incl").innerHTML=j.incl.map(function(x){return "<li>"+x+"</li>"}).join("");
+    var s=$("size");s.innerHTML=j.sizes.map(function(x){return "<option>"+x+"</option>"}).join("");
+    document.querySelectorAll(".switch button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.job===job?"true":"false")});
+    msg();
+  }
+  function msg(){
+    var j=JOBS[job],t=$("town").value.trim(),hit=TOWNS.filter(function(x){return x.toLowerCase()===t.toLowerCase()})[0];
+    var out=$("town-out");
+    if(!t){out.textContent="";out.className="town-out"}
+    else if(hit){out.textContent="Yes, "+hit+" is on our list.";out.className="town-out yes"}
+    else{out.textContent="Not on our posted list, but call or text and ask.";out.className="town-out no"}
+    var text="Hi Badgerland, I'm looking for "+j.verb+" ("+$("size").value.toLowerCase()+")"+(t?" in "+(hit||t):"")+". When could you fit me in?";
+    $("msg").textContent="“"+text+"”";
+    $("sms").href="sms:+16085011155?body="+encodeURIComponent(text);
+  }
+  document.querySelectorAll(".switch button").forEach(function(b){b.addEventListener("click",function(){job=b.dataset.job;render()})});
+  document.querySelectorAll("[data-go]").forEach(function(a){a.addEventListener("click",function(){job=a.dataset.go;render()})});
+  $("town").addEventListener("input",msg);$("size").addEventListener("change",msg);
+  render();
+  // open now, America/Chicago: Mon-Sat 8-20
+  try{
+    var p=new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",weekday:"short",hour:"numeric",hour12:false}).formatToParts(new Date());
+    var wd=p.filter(function(x){return x.type==="weekday"})[0].value,h=parseInt(p.filter(function(x){return x.type==="hour"})[0].value,10)%24;
+    var open=wd!=="Sun"&&h>=8&&h<20;
+    $("open").classList.toggle("is-open",open);
+    $("open-t").textContent=open?"Open now · until 8 PM":(wd==="Sun"?"Closed Sunday · open Monday 8 AM":(h<8?"Closed now · opens 8 AM":"Closed now · opens 8 AM "+(wd==="Sat"?"Monday":"tomorrow")));
+  }catch(e){$("open-t").textContent="Mon–Sat 8 AM–8 PM"}
+})();
+</script>
+</body>
+</html>
