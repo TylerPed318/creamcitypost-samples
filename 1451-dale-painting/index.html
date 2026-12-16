@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>1451 Dale Painting — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1'%3E%3Cstop offset='0' stop-color='%238B3DFF'/%3E%3Cstop offset='1' stop-color='%232F7BFF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%230B0B10'/%3E%3Cpath d='M10 40c10-14 30-20 44-16' stroke='url(%23g)' stroke-width='12' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0B0B10; --black-2:#15151d; --purple:#8B3DFF; --blue:#2F7BFF; --violet-lt:#C9B2FF;
+  --white:#fff; --soft:#C9CAD6; --muted:#9a9cad; --line:#2a2a36;
+  --grad:linear-gradient(100deg,var(--purple),var(--blue));
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"DM Sans",system-ui,sans-serif;background:var(--black);color:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Syne,system-ui,sans-serif;font-weight:800;line-height:1.02;margin:0;letter-spacing:-.02em}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+a{color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7em 1.3em;border-radius:12px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,filter .15s;cursor:pointer;font:inherit;font-weight:700}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+a:focus-visible,button:focus-visible,.btn:focus-visible{outline:3px solid var(--violet-lt);outline-offset:3px}
+.btn-grad{background:linear-gradient(100deg,#6f24e6,#1f5fd6);color:#fff}
+.btn-line{border-color:#fff;color:#fff;background:transparent}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+header{position:sticky;top:0;z-index:50;background:rgba(11,11,16,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
+.logo-mark{width:44px;height:44px}
+.logo b{font-family:Syne;font-size:1.25rem;line-height:1;display:block}
+.logo small{display:block;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+nav.main{display:flex;gap:26px;font-weight:500}
+nav.main a{text-decoration:none;padding:10px 0;border-bottom:2px solid transparent}
+nav.main a:hover{border-image:var(--grad) 1}
+.hd .btn{min-height:44px;padding:.5em 1em}
+
+.hero{position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center;padding:72px 0 96px}
+.eyebrow{font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.8rem;color:var(--violet-lt)}
+.hero h1{font-size:clamp(2.2rem,4.3vw,3.6rem);margin:.35em 0 .35em}
+.sub{font-size:1.15rem;color:var(--soft);max-width:31em;margin:0 0 28px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+/* magic swatch wall */
+.wall{position:relative;aspect-ratio:1/1;border-radius:28px;background:var(--black-2);border:1px solid var(--line);overflow:hidden}
+.wall svg{position:absolute;inset:0;width:100%;height:100%}
+.wall .stroke{stroke-dasharray:1400;stroke-dashoffset:1400;animation:paint 1.6s cubic-bezier(.6,.1,.2,1) forwards}
+.wall .s2{animation-delay:.35s}.wall .s3{animation-delay:.7s}
+@keyframes paint{to{stroke-dashoffset:0}}
+.wall .cap{position:absolute;left:24px;bottom:22px;right:24px;font-family:Syne;font-weight:800;font-size:clamp(1.4rem,2.6vw,2.1rem);line-height:1.05}
+.wall .cap span{display:block;font-family:"DM Sans";font-weight:500;font-size:.95rem;color:var(--soft);margin-top:6px}
+
+.strip{border-block:1px solid var(--line);background:var(--black-2)}
+.strip ul{list-style:none;margin:0 auto;padding:22px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.strip b{display:block;font-family:Syne;font-size:1.35rem}
+.strip span{color:var(--soft);font-size:.92rem}
+
+section{scroll-margin-top:84px}
+.plan{padding:92px 0}
+.head{max-width:40em;margin-bottom:32px}
+.head h2{font-size:clamp(2.1rem,4.4vw,3.4rem)}
+.head p{color:var(--soft);margin:.6em 0 0;font-size:1.06rem}
+.plan-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:start}
+.card{background:var(--black-2);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px;border-radius:14px;background:#0f0f16;border:1px solid var(--line);margin-bottom:22px}
+.seg button{font:inherit;font-weight:700;min-height:50px;border:0;border-radius:10px;background:transparent;color:var(--soft);cursor:pointer;font-size:1.05rem}
+.seg button[aria-selected="true"]{background:var(--grad);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips button{font:inherit;min-height:46px;padding:.5em 1em;border-radius:999px;border:1.5px solid #3a3a4a;background:transparent;color:#fff;cursor:pointer;font-weight:500}
+.chips button[aria-pressed="true"]{border-color:transparent;background:linear-gradient(#1b1b25,#1b1b25) padding-box,var(--grad) border-box;border:2px solid transparent;color:#fff}
+.chips button[aria-pressed="true"]::before{content:"✓ ";color:var(--violet-lt)}
+.preview{position:relative;border-radius:var(--radius);overflow:hidden;min-height:100%;display:flex;flex-direction:column}
+.preview .room{height:150px;background:var(--black-2);border-radius:14px;border:1px solid var(--line);position:relative;overflow:hidden;margin-bottom:18px}
+.room .wallfill{position:absolute;left:0;bottom:0;top:0;width:0;background:var(--grad);transition:width .6s ease}
+.room .lbl{position:absolute;left:16px;bottom:12px;font-family:Syne;font-weight:800;font-size:1.25rem}
+.msg{background:#0f0f16;border:1px dashed #44445a;border-radius:12px;padding:14px;font-size:.95rem;color:var(--soft);margin:0 0 16px;min-height:5.5em}
+.perk{font-size:.92rem;color:var(--violet-lt);margin:0 0 16px}
+.preview .ctas .btn{flex:1 1 auto}
+
+.family{padding:92px 0;background:radial-gradient(60% 80% at 0% 0%,rgba(139,61,255,.22),transparent 70%),radial-gradient(50% 70% at 100% 100%,rgba(47,123,255,.2),transparent 70%)}
+.fam-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:18px}
+.tile{border-radius:var(--radius);padding:26px;background:var(--black-2);border:1px solid var(--line);min-height:220px;display:flex;flex-direction:column;justify-content:flex-end}
+.tile.big{background:var(--grad);border:0}
+.tile .mono{font-family:Syne;font-weight:800;font-size:3.2rem;line-height:1;margin-bottom:auto}
+.tile h3{font-size:1.45rem;margin-top:22px}
+.tile p{margin:.4em 0 0;color:var(--soft)}
+.tile.big p{color:#eef}
+
+.talk{padding:92px 0}
+.talk-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+.themes{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:14px}
+.themes li{font-family:Syne;font-weight:700;font-size:1.45rem;line-height:1.15;padding:18px 0 18px 22px;border-left:4px solid;border-image:var(--grad) 1}
+.themes small{display:block;font-family:"DM Sans";font-weight:400;font-size:.95rem;color:var(--muted);margin-top:4px}
+.talk h2{font-size:clamp(2rem,4vw,3.1rem)}
+.ccard{background:#fff;color:#15151d;border-radius:22px;padding:30px}
+.ccard h3{font-size:1.7rem;margin-bottom:14px}
+.ccard dl{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;margin:0 0 22px}
+.ccard dt{font-weight:700;color:#5b2bc9}
+.ccard dd{margin:0;overflow-wrap:anywhere}
+.ccard .btn-line{border-color:#15151d;color:#15151d}
+.ccard .ctas .btn{flex:1 1 auto}
+.closer{padding:64px 0;border-top:1px solid var(--line)}
+.closer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.closer h2{font-size:clamp(1.9rem,3.8vw,3rem)}
+footer{background:#060609;color:var(--muted);font-size:.88rem;padding:28px 0 34px}
+footer p{margin:0;max-width:62em}
+.callbar{display:none}
+
+@media (max-width:900px){
+  nav.main{display:none}
+  .hero-grid,.plan-grid,.talk-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-grid{padding:30px 0 64px;gap:26px}
+  .strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fam-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .tile.big{grid-column:1/-1}
+}
+@media (max-width:600px){
+  .wrap{width:min(1160px,100% - 28px)}
+  .hd{min-height:62px}.hd .btn{display:none}
+  .hero-grid{padding:18px 0 56px;gap:18px}
+  .hero h1{font-size:2rem;margin:.3em 0 .3em}
+  .wall .cap{font-size:1.2rem;left:16px;bottom:14px}
+  .sub{font-size:1rem;margin-bottom:14px}
+  .ctas{flex-wrap:nowrap}.hero .ctas .btn{flex:1 1 auto;padding:.6em .7em;font-size:.93rem;white-space:nowrap}
+  .wall{aspect-ratio:4/3}
+  .card,.ccard{padding:22px}
+  .fam-grid{grid-template-columns:minmax(0,1fr)}
+  .tile{min-height:170px}
+  body{padding-bottom:72px}
+  .callbar{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:#060609;border-top:1px solid var(--line)}
+  .callbar .btn{min-height:48px;padding:.5em}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.wall .stroke{animation:none;stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top" aria-label="1451 Dale Painting, home">
+      <svg class="logo-mark" viewBox="0 0 44 44" aria-hidden="true"><defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#8B3DFF"/><stop offset="1" stop-color="#2F7BFF"/></linearGradient></defs><rect width="44" height="44" rx="11" fill="#15151d"/><path d="M8 28c7-10 20-14 29-11" stroke="url(#lg)" stroke-width="8" stroke-linecap="round" fill="none"/></svg>
+      <span><b>1451 Dale</b><small>Painting</small></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#plan">Interior &amp; exterior</a>
+      <a href="#family">The family</a>
+      <a href="#contact">Free estimate</a>
+    </nav>
+    <a class="btn btn-grad" href="tel:+12623668527">Call (262) 366-8527</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Let us create magic for you</span>
+      <h1>Family-run interior &amp; exterior painting in <span class="grad-text">Waukesha</span></h1>
+      <p class="sub">Free estimates for interior and exterior painting projects, serving Waukesha and the surrounding areas.</p>
+      <div class="ctas">
+        <a class="btn btn-grad" href="tel:+12623668527">Call (262) 366-8527</a>
+        <a class="btn btn-line" href="#plan">Plan my project</a>
+      </div>
+    </div>
+    <div class="wall" data-qa-hero role="img" aria-label="Purple and blue paint strokes across a dark wall">
+      <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#8B3DFF"/><stop offset="1" stop-color="#2F7BFF"/></linearGradient>
+          <linearGradient id="g2" x1="0" x2="1"><stop offset="0" stop-color="#2F7BFF"/><stop offset="1" stop-color="#B07CFF"/></linearGradient>
+          <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="7"/></filter>
+        </defs>
+        <g filter="url(#rough)" fill="none" stroke-linecap="round">
+          <path class="stroke" d="M-20 110 C 90 60, 230 150, 430 80" stroke="url(#g1)" stroke-width="70"/>
+          <path class="stroke s2" d="M-20 200 C 120 170, 260 240, 430 180" stroke="url(#g2)" stroke-width="46" opacity=".85"/>
+          <path class="stroke s3" d="M-20 270 C 100 250, 250 300, 430 255" stroke="url(#g1)" stroke-width="22" opacity=".7"/>
+        </g>
+              </svg>
+      <div class="cap">Interior. Exterior. Done like it's our own home.<span>Family owned · 15+ years of experience</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="strip" aria-label="Quick facts">
+  <ul class="wrap">
+    <li><b>Family owned</b><span>A true family business</span></li>
+    <li><b>15+ years</b><span>Experience, and proud of the work</span></li>
+    <li><b>Free estimates</b><span>Interior and exterior projects</span></li>
+    <li><b>Waukesha</b><span>And the surrounding areas</span></li>
+  </ul>
+</section>
+
+<section class="plan" id="plan">
+  <div class="wrap">
+    <div class="head">
+      <h2>What are we painting?</h2>
+      <p>Pick inside or outside, tap everything on your list, and send it over for a free estimate.</p>
+    </div>
+    <div class="plan-grid">
+      <div class="card">
+        <div class="seg" role="tablist" aria-label="Project type">
+          <button role="tab" aria-selected="true" data-side="in">Interior</button>
+          <button role="tab" aria-selected="false" data-side="out">Exterior</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="Areas to paint"></div>
+      </div>
+      <div class="card preview" aria-live="polite">
+        <div class="room"><div class="wallfill" id="fill"></div><div class="lbl" id="count">Pick a few areas</div></div>
+        <div class="msg" id="msg"></div>
+        <p class="perk">Ask about one free cleaning with your project, depending on price.</p>
+        <div class="ctas">
+          <a class="btn btn-grad" id="mail" href="mailto:1451dalepainting@gmail.com">Email for a free estimate</a>
+          <a class="btn btn-line" id="sms" href="sms:+12623668527">Text it</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="family" id="family">
+  <div class="wrap">
+    <div class="head"><h2>It's all in the family</h2><p>1451 Dale Painting is a family-owned crew, and it shows in how they treat a house.</p></div>
+    <div class="fam-grid">
+      <div class="tile big"><div class="mono">1451</div><h3>A family business</h3><p>Family owned, with 15+ years of experience and real pride in the work. They also team up with a family cleaning company.</p></div>
+      <div class="tile"><div class="mono grad-text">In</div><h3>Interior</h3><p>Rooms, whole floors and the upstairs, with everything protected first.</p></div>
+      <div class="tile"><div class="mono grad-text">Out</div><h3>Exterior</h3><p>Free estimates on exterior painting projects around Waukesha.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="talk" id="contact">
+  <div class="wrap talk-grid">
+    <div>
+      <h2>What homeowners say</h2>
+      <ul class="themes">
+        <li>Treated our home as if it was theirs<small>Careful, respectful family crew.</small></li>
+        <li>Took time to protect everything<small>Prep and protection before the first coat.</small></li>
+        <li>Very reasonable with cost<small>Fair pricing for the work.</small></li>
+      </ul>
+    </div>
+    <div class="ccard">
+      <h3>Get your free estimate</h3>
+      <dl>
+        <dt>Phone</dt><dd><a href="tel:+12623668527">(262) 366-8527</a></dd>
+        <dt>Email</dt><dd><a href="mailto:1451dalepainting@gmail.com">1451dalepainting@gmail.com</a></dd>
+        <dt>Serving</dt><dd>Waukesha &amp; surrounding areas</dd>
+        <dt>Facebook</dt><dd><a href="https://www.facebook.com/1451dalepainting" rel="noopener">facebook.com/1451dalepainting</a></dd>
+      </dl>
+      <div class="ctas">
+        <a class="btn btn-grad" href="tel:+12623668527">Call now</a>
+        <a class="btn btn-line" href="mailto:1451dalepainting@gmail.com">Email</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>A first look at your <span class="grad-text">new site</span></h2>
+    <a class="btn btn-grad" href="tel:+12623668527">Call (262) 366-8527</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><p>Website by Cream City Post · Independent website concept, not the official 1451 Dale Painting site. Name set in type and colors taken from their Facebook graphic; services, experience, service area and review themes from facebook.com/1451dalepainting.</p></div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-grad" href="tel:+12623668527">Call (262) 366-8527</a>
+  <a class="btn btn-line" href="#plan">Estimate</a>
+</div>
+
+<script>
+(function(){
+  var A={in:["Living room","Bedrooms","Kitchen","Bathroom","Whole upstairs","Ceilings","Trim & doors","Hallways"],out:["Siding","Exterior trim","Front door","Garage door","Shutters","Porch"]};
+  var side="in",picked={in:{},out:{}},$=function(i){return document.getElementById(i)};
+  function chips(){
+    $("chips").innerHTML="";
+    A[side].forEach(function(n){var b=document.createElement("button");b.type="button";b.textContent=n;b.setAttribute("aria-pressed",picked[side][n]?"true":"false");
+      b.onclick=function(){picked[side][n]=!picked[side][n];b.setAttribute("aria-pressed",picked[side][n]?"true":"false");upd()};$("chips").appendChild(b)});
+    document.querySelectorAll(".seg button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.side===side?"true":"false")});
+    upd();
+  }
+  function upd(){
+    var inn=Object.keys(picked.in).filter(function(k){return picked.in[k]}),out=Object.keys(picked.out).filter(function(k){return picked.out[k]});
+    var n=inn.length+out.length;
+    $("fill").style.width=Math.min(100,n*16)+"%";
+    $("count").textContent=n?n+" area"+(n>1?"s":"")+" on your list":"Pick a few areas";
+    var parts=[];if(inn.length)parts.push("Interior: "+inn.join(", ").toLowerCase());if(out.length)parts.push("Exterior: "+out.join(", ").toLowerCase());
+    var body="Hi 1451 Dale Painting, I'd like a free estimate."+(parts.length?" "+parts.join(". ")+".":"")+" I'm in the Waukesha area.";
+    $("msg").textContent=body;
+    $("mail").href="mailto:1451dalepainting@gmail.com?subject="+encodeURIComponent("Free estimate request")+"&body="+encodeURIComponent(body);
+    $("sms").href="sms:+12623668527?body="+encodeURIComponent(body);
+  }
+  document.querySelectorAll(".seg button").forEach(function(b){b.onclick=function(){side=b.dataset.side;chips()}});
+  chips();
+})();
+</script>
+</body>
+</html>
