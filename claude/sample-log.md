@@ -8,12 +8,12 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 15 scheduled run (~2–3 PM CT): CCP-304, 305, 306 and 307 v1 shipped, 0 credits (prospect/image hosts and github.io blocked, so photos hotlinked unseen; local Chrome 1440/390/375 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 16 scheduled run (~8–9 AM CT): CCP-308, 309, 313 and 314 v1 shipped, 0 credits (313/314 photo-free; 308/309 photos hotlinked unseen; local Chrome 1440/390/375 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 16 scheduled run (~2–3 PM CT): CCP-315, 320, 323 and 324 v1 shipped, 0 credits (320/324 photo-free; 315 photos hotlinked unseen; 323 real photos downloaded from storage.googleapis.com and hosted in repo; local Chrome 1440/390/375 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 16 scheduled run (~5 PM CT): CCP-315 v2 shipped (photos switched to i0.wp.com, same ?w= sizes), 0 credits; i0.wp.com blocked here so not self-hosted or viewed. Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-315 v2 (5:06 PM CT, scheduled run)
+done — CCP-315 v2 (Dec 16 ~5 PM scheduled run; 0 credits; ready1a2811ae4b4e4174 SENT to Tyler; 4 photos moved to i0.wp.com, same ?w= sizes, img width/height fixed; revision 1a280ed5fe50afb2 handled)
 done — CCP-315 v1 (Dec 16 PM scheduled run; 0 credits; ready1a2807e0b39a5c12 SENT to Tyler only; roller-stroke hero, Interior/Exterior/Barn-doors planner with sms/mailto + open-now (5am–10pm daily); WP photos hotlinked unseen; address and logo image left out)
 done — CCP-320 v1 (Dec 16 PM scheduled run; 0 credits; ready1a2807e0d1a448f3 SENT to Tyler only; photo-free, illustrated bucket truck, estimate request builder (job/count/time) to text or email; FB 100% recommend + themes, no named quote; "Ensured" not claimed)
 done — CCP-323 v1 (Dec 16 PM scheduled run; 0 credits; ready1a2807e0f67b75cf SENT to Tyler only; real photos+logo downloaded from storage.googleapis.com and hosted in repo; month-by-month season planner + county check + office open-now; 50 vs 60 properties left out)
@@ -118,6 +118,7 @@ CCP-324 brief1a2804bec05565d2 handled; v1 ready1a2807e117cd006e SENT, 0 credits,
 CCP-323 brief1a28049f62d73631 handled; v1 ready1a2807e0f67b75cf SENT, 0 credits.
 CCP-320 brief1a280474d916bbb8 handled; v1 ready1a2807e0d1a448f3 SENT, 0 credits, photo-free.
 CCP-315 brief1a28043ddbbe4f4f handled; v1 ready1a2807e0b39a5c12 SENT, 0 credits.
+CCP-315 revision1a280ed5fe50afb2 handled; v2 ready1a2811ae4b4e4174 SENT, 0 credits.
 CCP-314 brief1a27efd00bcedc7d handled; v1 ready1a27f352b4cd09d3 SENT, 0 credits, photo-free.
 CCP-313 brief1a27efcd6f622d14 handled; v1 ready1a27f352962b519f SENT, 0 credits, photo-free.
 CCP-309 brief1a27efca9254a2a9 handled; v1 ready1a27f35265497953 SENT, 0 credits.
@@ -323,7 +324,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-324 | A&M Cleaning Solutions | Commercial cleaning, Waukesha | brief 1a2804bec05565d2 | v1 | am-cleaning-solutions/ | Ready emailed Dec 16; plan builder, photo-free, 0 credits |
 | CCP-323 | Lawonn Lawn & Landscaping | Lawn care, Lannon | brief 1a28049f62d73631 | v1 | lawonn-lawn-landscaping/ | Ready emailed Dec 16; season planner + county check, real photos in repo, 0 credits |
 | CCP-320 | El Cubano Tree Services LLC | Tree service, Oak Creek (Facebook only) | brief 1a280474d916bbb8 | v1 | el-cubano-tree-services/ | Ready emailed Dec 16; estimate builder, photo-free, 0 credits |
-| CCP-315 | Chris' Custom Painting | Painting (no area posted) | brief 1a28043ddbbe4f4f | v1 | chris-custom-painting/ | Ready emailed Dec 16; project planner + open-now, photos hotlinked, 0 credits |
+| CCP-315 | Chris' Custom Painting | Painting (no area posted) | brief 1a28043ddbbe4f4f | v2 | chris-custom-painting/ | v2 ready emailed Dec 16 (photos via i0.wp.com for phones); project planner + open-now, 0 credits |
 | CCP-314 | Jeff Of All Trades | Remodeling/handyman, Menomonee Falls | brief 1a27efd00bcedc7d | v1 | jeff-of-all-trades/ | Ready emailed Dec 16; project explorer, photo-free, 0 credits |
 | CCP-313 | 1451 Dale Painting | Painting, Waukesha | brief 1a27efcd6f622d14 | v1 | 1451-dale-painting/ | Ready emailed Dec 16; interior/exterior planner, photo-free, 0 credits |
 | CCP-309 | Cream City Movers LLC | Moving, Milwaukee | brief 1a27efca9254a2a9 | v1 | cream-city-movers/ | Ready emailed Dec 16; service picker + town check, photos hotlinked, 0 credits |
