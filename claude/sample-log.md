@@ -13,6 +13,7 @@
 - Dec 16 scheduled run (~2–3 PM CT): CCP-315, 320, 323 and 324 v1 shipped, 0 credits (320/324 photo-free; 315 photos hotlinked unseen; 323 real photos downloaded from storage.googleapis.com and hosted in repo; local Chrome 1440/390/375 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-315 v2 (5:06 PM CT, scheduled run)
 done — CCP-315 v1 (Dec 16 PM scheduled run; 0 credits; ready1a2807e0b39a5c12 SENT to Tyler only; roller-stroke hero, Interior/Exterior/Barn-doors planner with sms/mailto + open-now (5am–10pm daily); WP photos hotlinked unseen; address and logo image left out)
 done — CCP-320 v1 (Dec 16 PM scheduled run; 0 credits; ready1a2807e0d1a448f3 SENT to Tyler only; photo-free, illustrated bucket truck, estimate request builder (job/count/time) to text or email; FB 100% recommend + themes, no named quote; "Ensured" not claimed)
 done — CCP-323 v1 (Dec 16 PM scheduled run; 0 credits; ready1a2807e0f67b75cf SENT to Tyler only; real photos+logo downloaded from storage.googleapis.com and hosted in repo; month-by-month season planner + county check + office open-now; 50 vs 60 properties left out)
