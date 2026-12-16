@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Cream City Movers LLC — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231E4D3A'/%3E%3Crect x='14' y='18' width='36' height='30' rx='3' fill='%23F3E7CF'/%3E%3Crect x='29' y='18' width='6' height='30' fill='%23C9A15A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#1E4D3A; --green-dk:#133426; --green-lt:#2E6B52;
+  --cream:#F3E7CF; --cream-2:#FBF5E9; --brick-line:#E3D3B3; --tape:#C9A15A; --tape-dk:#8A6A2C;
+  --ink:#1d1f1c; --muted:#555a52; --white:#fff; --radius:16px;
+  --shadow:0 22px 44px -22px rgba(19,52,38,.55);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Work Sans",system-ui,sans-serif;color:var(--ink);background:var(--cream-2);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:"Bricolage Grotesque",Georgia,sans-serif;font-weight:800;line-height:1.02;margin:0;letter-spacing:-.02em}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+a{color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7em 1.3em;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s;font-size:1rem;cursor:pointer;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,.btn:focus-visible{outline:3px solid var(--tape-dk);outline-offset:3px}
+.btn-green{background:var(--green);color:var(--cream-2)}
+.btn-green:hover{background:var(--green-dk)}
+.btn-line{border-color:var(--green);color:var(--green);background:transparent}
+.btn-cream{background:var(--cream);color:var(--green-dk)}
+
+/* brick motif: Cream City brick coursing */
+.brick{background:var(--cream) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='52'%3E%3Cpath d='M0 1h80M0 27h80M1 0v26M41 26v26' stroke='%23E1CFA9' stroke-width='2' fill='none'/%3E%3C/svg%3E")}
+.brick-mask{background:var(--cream-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='52'%3E%3Cpath d='M0 1h80M0 27h80M1 0v26M41 26v26' stroke='%23EADDC2' stroke-width='2' fill='none'/%3E%3C/svg%3E")}
+
+header{position:sticky;top:0;z-index:50;background:var(--green);color:var(--cream-2)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:74px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
+.logo-chip{background:var(--cream);border-radius:12px;padding:4px 10px;display:flex;align-items:center}
+.logo img{height:46px;width:auto}
+.logo .txt{display:none;font-family:"Bricolage Grotesque";font-weight:800;font-size:1.35rem}
+.logo.noimg .logo-chip{display:none}.logo.noimg .txt{display:block}
+nav.main{display:flex;gap:24px;font-weight:600}
+nav.main a{text-decoration:none;padding:10px 0;border-bottom:2px solid transparent}
+nav.main a:hover{border-color:var(--tape)}
+.hd .btn{min-height:44px;padding:.5em 1.1em}
+
+.hero{position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center;padding:70px 0 90px}
+.tag{display:inline-block;background:var(--green);color:var(--cream);font-weight:700;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;padding:.45em .9em;border-radius:6px}
+.hero h1{font-size:clamp(2.6rem,5.8vw,4.9rem);color:var(--green-dk);margin:.35em 0 .3em}
+.hero h1 .u{background:linear-gradient(transparent 62%,rgba(201,161,90,.55) 62%)}
+.hero p.sub{font-size:1.15rem;color:#33372f;max-width:32em;margin:0 0 26px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.box{position:relative;background:var(--cream-2);padding:14px;border-radius:10px;box-shadow:var(--shadow);transform:rotate(1.6deg)}
+.box::before{content:"";position:absolute;left:50%;top:-12px;width:90px;height:36px;margin-left:-45px;background:var(--tape);opacity:.92;transform:rotate(-2deg);border-radius:2px;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.box img{border-radius:6px;aspect-ratio:1/1;object-fit:cover;width:100%;background:#cdbb97}
+.stamp{position:absolute;right:-12px;bottom:26px;background:var(--green);color:var(--cream);border-radius:50%;width:118px;height:118px;display:grid;place-items:center;text-align:center;font-family:"Bricolage Grotesque";font-weight:800;font-size:.95rem;line-height:1.05;transform:rotate(-10deg);box-shadow:var(--shadow);border:3px dashed var(--cream)}
+
+.strip{background:var(--green-dk);color:var(--cream)}
+.strip ul{list-style:none;margin:0 auto;padding:20px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.strip li{display:flex;gap:12px;align-items:center;font-weight:600}
+.strip li::before{content:"";flex:0 0 12px;height:12px;background:var(--tape);border-radius:2px;transform:rotate(45deg)}
+
+section{scroll-margin-top:84px}
+.pick{padding:90px 0}
+.head{max-width:40em;margin-bottom:34px}
+.head h2{font-size:clamp(2.1rem,4.4vw,3.5rem);color:var(--green-dk)}
+.head p{color:var(--muted);margin:.6em 0 0;font-size:1.08rem}
+.pick-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:30px;align-items:start}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tiles button{font:inherit;text-align:left;cursor:pointer;min-height:84px;padding:16px;border-radius:14px;border:2px solid var(--brick-line);background:#fff;color:var(--green-dk);font-weight:700;font-size:1.02rem;display:flex;flex-direction:column;gap:6px;transition:border-color .15s,background .15s}
+.tiles button svg{width:30px;height:30px}
+.tiles button:hover{border-color:var(--green-lt)}
+.tiles button[aria-pressed="true"]{background:var(--green);color:var(--cream);border-color:var(--green)}
+.panel{background:#fff;border-radius:20px;padding:30px;box-shadow:var(--shadow);border-top:10px solid var(--tape)}
+.panel h3{font-size:2rem;color:var(--green-dk)}
+.panel .desc{margin:.5em 0 1.2em;color:#33372f;font-size:1.05rem}
+label{display:block;font-weight:700;font-size:.9rem;margin:14px 0 6px;color:var(--green-dk)}
+select,input{width:100%;min-height:48px;font:inherit;padding:.55em .85em;border:2px solid var(--brick-line);border-radius:12px;background:var(--cream-2)}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.check{font-weight:600;margin-top:8px;min-height:1.5em}
+.check.yes{color:var(--green-lt)}.check.no{color:#8a3b12}
+.note{background:var(--cream-2);border:1px dashed var(--tape-dk);border-radius:12px;padding:12px 14px;margin:18px 0;font-size:.95rem;white-space:pre-line}
+
+.gallery{padding:90px 0}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.gal figure{margin:0;background:#fff;padding:10px 10px 0;border-radius:10px;box-shadow:var(--shadow)}
+.gal figure:nth-child(1){transform:rotate(-1.4deg)}.gal figure:nth-child(3){transform:rotate(1.2deg)}
+.gal img{aspect-ratio:1/1;object-fit:cover;width:100%;border-radius:6px;background:#d8c7a5}
+.gal figcaption{padding:12px 4px 14px;font-size:.92rem;color:var(--muted)}
+
+.talk{background:var(--green);color:var(--cream);padding:90px 0}
+.talk-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:start}
+.talk h2{font-size:clamp(2rem,4vw,3.2rem)}
+blockquote{margin:24px 0 0;padding:22px 24px;background:var(--green-dk);border-radius:16px;border-left:6px solid var(--tape);font-size:1.12rem}
+blockquote p{margin:0 0 10px}
+blockquote cite{font-style:normal;font-weight:700;color:#e9d6ab}
+.ccard{background:var(--cream-2);color:var(--ink);border-radius:20px;padding:30px}
+.ccard h3{font-size:1.7rem;color:var(--green-dk);margin-bottom:14px}
+.ccard dl{margin:0 0 20px;display:grid;grid-template-columns:auto 1fr;gap:10px 16px}
+.ccard dt{font-weight:700;color:var(--green-dk)}
+.ccard dd{margin:0;overflow-wrap:anywhere}
+.ccard .ctas .btn{flex:1 1 auto}
+.towns{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.towns li{background:var(--cream);border-radius:999px;padding:.15em .7em;font-size:.88rem}
+.closer{padding:60px 0}
+.closer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.closer h2{font-size:clamp(1.9rem,3.8vw,3rem);color:var(--green-dk)}
+footer{background:var(--green-dk);color:#d9ccb0;font-size:.88rem;padding:28px 0 34px}
+footer p{margin:0;max-width:62em}
+.callbar{display:none}
+
+@media (max-width:900px){
+  nav.main{display:none}
+  .hero-grid,.pick-grid,.talk-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-grid{gap:28px;padding:30px 0 64px}
+  .strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:600px){
+  .wrap{width:min(1160px,100% - 28px)}
+  .hd{min-height:64px}.logo img{height:38px}
+  .hd .btn{display:none}
+  .hero-grid{padding:18px 0 56px;gap:20px}
+  .hero h1{font-size:2.35rem;margin:.3em 0 .25em}
+  .hero p.sub{font-size:1rem;margin-bottom:14px}
+  .ctas{flex-wrap:nowrap}.hero .ctas .btn{flex:1 1 auto;padding:.6em .7em;font-size:.93rem;white-space:nowrap}
+  .box{transform:none;padding:10px}
+  .box img{aspect-ratio:4/3}
+  .stamp{width:92px;height:92px;font-size:.78rem;right:6px;bottom:-14px}
+  .tiles button{min-height:72px;padding:12px;font-size:.95rem}
+  .row2{grid-template-columns:minmax(0,1fr)}
+  .panel,.ccard{padding:22px}
+  .gal{grid-template-columns:minmax(0,1fr)}
+  .gal figure{transform:none!important}
+  .gal img{aspect-ratio:4/3}
+  body{padding-bottom:72px}
+  .callbar{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:var(--green-dk);box-shadow:0 -6px 20px rgba(0,0,0,.25)}
+  .callbar .btn{min-height:48px;padding:.5em}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top" aria-label="Cream City Movers, home">
+      <span class="logo-chip"><img src="https://creamcitymovers.com/wp-content/uploads/2026/05/image-removebg-preview.png" width="593" height="311" alt="Cream City Movers logo" onerror="this.closest('.logo').classList.add('noimg')"></span>
+      <span class="txt">Cream City Movers</span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#jobs">Recent jobs</a>
+      <a href="#area">Service area</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-cream" href="tel:+16088522042">Call (608) 852-2042</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero brick">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag">South side Milwaukee · S 48th St</span>
+      <h1>Milwaukee movers who <span class="u">load it right</span> the first time</h1>
+      <p class="sub">Local and long-distance moves, junk removal and hauling, packing, furniture assembly and the heavy stuff, from safes to appliances.</p>
+      <div class="ctas">
+        <a class="btn btn-green" href="tel:+16088522042">Call (608) 852-2042</a>
+        <a class="btn btn-line" href="#services">Get an estimate</a>
+      </div>
+    </div>
+    <div style="position:relative">
+      <div class="box" data-qa-hero>
+        <img src="https://creamcitymovers.com/wp-content/uploads/2026/05/492013031_122172095216305134_3261777485068756220_n.jpg" width="1536" height="1536" alt="Two loaded Cream City Movers trucks with their ramps down" fetchpriority="high">
+      </div>
+      <div class="stamp" aria-hidden="true">Handle<br>with<br>care</div>
+    </div>
+  </div>
+</section>
+
+<section class="strip" aria-label="Quick facts">
+  <ul class="wrap">
+    <li>Local &amp; long-distance moves</li>
+    <li>Junk removal &amp; hauling</li>
+    <li>Safes, appliances, big furniture</li>
+    <li>11 Milwaukee-area communities</li>
+  </ul>
+</section>
+
+<section class="pick" id="services">
+  <div class="wrap">
+    <div class="head">
+      <h2>What are we moving?</h2>
+      <p>Tap a job, tell us where, and we'll write the estimate request for you. It opens in your email, ready to send.</p>
+    </div>
+    <div class="pick-grid">
+      <div class="tiles" role="group" aria-label="Choose a service" id="tiles"></div>
+      <div class="panel" aria-live="polite">
+        <h3 id="p-title"></h3>
+        <p class="desc" id="p-desc"></p>
+        <div class="row2">
+          <div>
+            <label for="from">Moving from</label>
+            <input id="from" list="townlist" placeholder="e.g. Wauwatosa" autocomplete="off">
+          </div>
+          <div>
+            <label for="size">Size of the job</label>
+            <select id="size">
+              <option>Studio or 1 bedroom</option><option>2 bedrooms</option><option>3+ bedrooms or a house</option><option>Office</option><option>Just a few items</option>
+            </select>
+          </div>
+        </div>
+        <datalist id="townlist"></datalist>
+        <div class="check" id="check" aria-live="polite"></div>
+        <div class="note" id="note"></div>
+        <div class="ctas">
+          <a class="btn btn-green" id="mail" href="mailto:booking@creamcitymovers.com">Email this request</a>
+          <a class="btn btn-line" href="tel:+16088522042">Call instead</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery brick-mask" id="jobs">
+  <div class="wrap">
+    <div class="head"><h2>Recent jobs</h2><p>Photos from Cream City Movers' own jobs around town.</p></div>
+    <div class="gal">
+      <figure><img loading="lazy" src="https://creamcitymovers.com/wp-content/uploads/2026/05/605121037_122206894712305134_1512962604766408834_n.jpg" alt="Cream City Movers job photo"><figcaption>On the job</figcaption></figure>
+      <figure><img loading="lazy" src="https://creamcitymovers.com/wp-content/uploads/2026/05/559011206_122196920450305134_5512965546434052052_n-1.jpg" alt="Cream City Movers job photo"><figcaption>Loaded and ready to roll</figcaption></figure>
+      <figure><img loading="lazy" src="https://creamcitymovers.com/wp-content/uploads/2026/05/605127119_122206894796305134_2444260286393235075_n.jpg" alt="Cream City Movers job photo"><figcaption>Another Milwaukee move</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="talk" id="contact">
+  <div class="wrap talk-grid">
+    <div>
+      <h2>Neighbors who've moved with us</h2>
+      <blockquote><p>“Excellent communication and very punctual! ... Dreyson asked all the right questions to make sure the estimate was accurate.”</p><cite>Jim M.</cite></blockquote>
+      <blockquote><p>“Very quick and efficient. Best price in the area too.”</p><cite>Molly K.</cite></blockquote>
+    </div>
+    <div class="ccard" id="area">
+      <h3>Get your estimate</h3>
+      <dl>
+        <dt>Phone</dt><dd><a href="tel:+16088522042">(608) 852-2042</a></dd>
+        <dt>Email</dt><dd><a href="mailto:booking@creamcitymovers.com">booking@creamcitymovers.com</a></dd>
+        <dt>Office</dt><dd>3024 S 48th St, Milwaukee, WI 53219</dd>
+        <dt>We serve</dt><dd><ul class="towns" id="towns"></ul></dd>
+      </dl>
+      <div class="ctas">
+        <a class="btn btn-green" href="tel:+16088522042">Call now</a>
+        <a class="btn btn-line" href="mailto:booking@creamcitymovers.com">Email us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closer brick">
+  <div class="wrap">
+    <h2>A first look at your new site</h2>
+    <a class="btn btn-green" href="tel:+16088522042">Call (608) 852-2042</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><p>Website by Cream City Post · Independent website concept, not the official Cream City Movers LLC site. Logo, photos, services, service area, address and customer quotes from creamcitymovers.com.</p></div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-cream" href="tel:+16088522042">Call (608) 852-2042</a>
+  <a class="btn btn-line" style="color:var(--cream);border-color:var(--cream)" href="#services">Estimate</a>
+</div>
+
+<script>
+(function(){
+  var TOWNS=["Milwaukee","West Allis","Wauwatosa","Greenfield","Brookfield","Cudahy","Oak Creek","Shorewood","Whitefish Bay","River Hills","Mequon"];
+  var I={
+    truck:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="9" width="18" height="13" rx="1"/><path d="M20 13h6l4 5v4h-10z"/><circle cx="8" cy="24" r="3"/><circle cx="24" cy="24" r="3"/></svg>',
+    road:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 30L14 2M22 30L18 2M16 6v4M16 15v4M16 24v4"/></svg>',
+    trash:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9h20M12 9V5h8v4M8 9l2 19h12l2-19"/></svg>',
+    box:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10l12-6 12 6v13l-12 6-12-6z"/><path d="M4 10l12 6 12-6M16 16v13"/></svg>',
+    wrench:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 4a7 7 0 0 0-6 10L4 24l4 4 10-10a7 7 0 0 0 10-6l-4 4-4-1-1-4z"/></svg>',
+    safe:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="24" height="22" rx="2"/><circle cx="16" cy="15" r="5"/><path d="M16 10v2M8 26v3M24 26v3"/></svg>'
+  };
+  var S=[
+    {k:"local",n:"Local moving",i:"truck",d:"Homes, apartments and offices across Milwaukee and the nearby suburbs."},
+    {k:"long",n:"Long-distance",i:"road",d:"Safe, dependable long-distance moves, planned so the whole relocation goes smoothly."},
+    {k:"junk",n:"Junk removal & hauling",i:"trash",d:"Unwanted furniture, appliances, debris and household clutter, hauled away."},
+    {k:"pack",n:"Packing",i:"box",d:"Packing help that protects your things in the truck and in storage."},
+    {k:"assembly",n:"Furniture assembly",i:"wrench",d:"Assembly for homes, offices and commercial spaces."},
+    {k:"heavy",n:"Heavy items",i:"safe",d:"Safes, appliances, large furniture and other oversized pieces."}
+  ];
+  var cur=S[0],$=function(id){return document.getElementById(id)};
+  var tiles=$("tiles");
+  S.forEach(function(s){var b=document.createElement("button");b.type="button";b.innerHTML=I[s.i]+"<span>"+s.n+"</span>";b.setAttribute("aria-pressed",s===cur?"true":"false");b.addEventListener("click",function(){cur=s;tiles.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");upd()});tiles.appendChild(b)});
+  var dl=$("townlist"),tl=$("towns");TOWNS.forEach(function(t){var o=document.createElement("option");o.value=t;dl.appendChild(o);var li=document.createElement("li");li.textContent=t;tl.appendChild(li)});
+  function upd(){
+    $("p-title").textContent=cur.n;$("p-desc").textContent=cur.d;
+    var t=$("from").value.trim(),hit=TOWNS.filter(function(x){return x.toLowerCase()===t.toLowerCase()})[0],c=$("check");
+    if(!t){c.textContent="";c.className="check"}else if(hit){c.textContent="Yes, "+hit+" is in our service area.";c.className="check yes"}else{c.textContent="Not on our listed area, but send it over and ask.";c.className="check no"}
+    var subj="Estimate request: "+cur.n;
+    var body="Hi Cream City Movers,\n\nI'd like an estimate for "+cur.n.toLowerCase()+".\nFrom: "+(hit||t||"(town)")+"\nSize: "+$("size").value+"\nPreferred date: \n\nThanks!";
+    $("note").textContent=subj+"\n\n"+body;
+    $("mail").href="mailto:booking@creamcitymovers.com?subject="+encodeURIComponent(subj)+"&body="+encodeURIComponent(body);
+  }
+  $("from").addEventListener("input",upd);$("size").addEventListener("change",upd);upd();
+})();
+</script>
+</body>
+</html>
