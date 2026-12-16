@@ -13,6 +13,10 @@
 - Dec 15 scheduled run (~2–3 PM CT): CCP-304, 305, 306 and 307 v1 shipped, 0 credits (prospect/image hosts and github.io blocked, so photos hotlinked unseen; local Chrome 1440/390/375 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-308 (8:05 AM CT Dec 16, scheduled run)
+in progress — CCP-309 (8:05 AM CT Dec 16, scheduled run)
+in progress — CCP-313 (8:05 AM CT Dec 16, scheduled run)
+in progress — CCP-314 (8:05 AM CT Dec 16, scheduled run)
 done — CCP-304 v1 (Dec 15 scheduled run; 0 credits; ready1a27b585ec5d3d0b SENT to Tyler only; switch-plate Res/Com/Ind service picker + 36-town checker; Wix logo/dog/family hotlinked (not viewable here); Mukwonago vs Big Bend noted; no reviews/hours on site)
 done — CCP-305 v1 (Dec 15 scheduled run; 0 credits; ready1a27b586035aa73f SENT to Tyler only; photo-free, typeset 'Milwaukee Clean', squeegee pane + plan builder with floor plan and mailto; no award/reviews; address omitted)
 done — CCP-306 v1 (Dec 15 scheduled run; 0 credits; ready1a27b5863500ce8a SENT to Tyler only; jwwb photos hotlinked (not viewable here), job-ticket builder with own discounts + pre-filled text, open-now card; brief's verbatim review excerpts)
