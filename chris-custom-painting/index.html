@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Chris' Custom Painting — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23012841'/%3E%3Crect x='12' y='14' width='34' height='14' rx='4' fill='%23ff9451'/%3E%3Cpath d='M46 21h6v12H32v8' fill='none' stroke='%2335ccff' stroke-width='4'/%3E%3Crect x='28' y='40' width='8' height='14' rx='2' fill='%2335ccff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#012841; --blue:#005c83; --sky:#35ccff; --orange:#ff9451; --orange-ink:#5a2300;
+  --paper:#fbf8f3; --white:#ffffff; --ink:#0d1b26; --muted:#4b5a66;
+  --display:"Fraunces",Georgia,serif; --body:"Karla",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.75em 1.35em;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s, box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 rgba(1,40,65,.18)}
+.btn-o{background:var(--orange);color:var(--orange-ink)}
+.btn-ghost{border-color:currentColor;background:transparent}
+
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:70px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{flex:none}
+.logo b{font-family:var(--display);font-size:1.25rem;line-height:1}
+.logo small{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sky);font-weight:700}
+.hd nav{display:flex;gap:22px;font-weight:500}
+.hd nav a{text-decoration:none;padding:10px 0}
+.hd nav a:hover{color:var(--sky)}
+@media (max-width:880px){.hd nav{display:none}}
+
+/* hero with roller stroke */
+.hero{position:relative;overflow:hidden;background:var(--white)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:44px;align-items:center;padding:60px 0 70px}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(2.2rem,5vw,3.9rem);line-height:1.04;margin:0 0 .35em;color:var(--navy)}
+.stroke{position:relative;white-space:nowrap;z-index:0}
+.stroke::before{content:"";position:absolute;left:-.12em;right:-.12em;bottom:.04em;height:.5em;background:var(--sky);border-radius:.2em .5em .3em .45em;z-index:-1;transform-origin:left;animation:roll 1s .3s ease-out both}
+@keyframes roll{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.hero p.sub{font-size:1.15rem;color:var(--muted);margin:0 0 1.3em;max-width:32em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn-ghost{color:var(--navy)}
+.tagline{font-style:italic;color:var(--blue);font-weight:500;margin:0 0 .8em}
+.photo{position:relative;margin:0}
+.photo img{width:100%;aspect-ratio:16/10.5;object-fit:cover;border-radius:28px 28px 28px 4px}
+.photo::before{content:"";position:absolute;inset:auto -16px -16px auto;width:62%;height:70%;background:var(--orange);border-radius:24px;z-index:-1}
+.photo{z-index:0}
+.photo figcaption{position:absolute;left:14px;top:14px;background:var(--navy);color:#fff;font-size:.82rem;font-weight:700;padding:.35em .8em;border-radius:999px}
+@media (max-width:880px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:20px;padding:26px 0 44px}
+  .hero .ctas .btn{flex:1 1 0;padding:.7em .7em}
+  .photo::before{inset:auto -8px -10px auto}
+}
+
+/* proof */
+.proof{background:var(--blue);color:#fff}
+.proof ul{list-style:none;margin:0 auto;padding:16px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.proof li{font-weight:700;display:flex;align-items:center;gap:10px}
+.proof li::before{content:"";flex:none;width:22px;height:10px;border-radius:3px;background:var(--orange)}
+@media (max-width:760px){.proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+section{padding:76px 0}
+h2{font-family:var(--display);font-weight:800;color:var(--navy);font-size:clamp(1.8rem,3.6vw,2.7rem);line-height:1.1;margin:0 0 .35em}
+.lede{color:var(--muted);max-width:40em;margin:0 0 30px}
+
+/* planner */
+.plan-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:34px;align-items:start}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tabs button{min-height:48px;padding:0 18px;border-radius:999px;border:2px solid var(--navy);background:#fff;color:var(--navy);font:700 1rem var(--body);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--navy);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.chips span{display:inline-flex;align-items:center;min-height:46px;padding:.5em 1em;border-radius:12px;background:#fff;border:2px solid #c9d6df;font-weight:500}
+.chips input:checked+span{border-color:var(--blue);background:#e3f6fd;box-shadow:inset 6px 0 0 var(--sky)}
+.chips input:focus-visible+span{outline:3px solid var(--sky);outline-offset:2px}
+.ticket{background:var(--navy);color:#fff;border-radius:22px;padding:26px;position:relative;overflow:hidden}
+.ticket::after{content:"";position:absolute;right:-30px;top:-30px;width:140px;height:60px;background:var(--orange);border-radius:16px;transform:rotate(-12deg);opacity:.9}
+.ticket h3{font-family:var(--display);font-size:1.45rem;margin:0 0 .5em;position:relative;z-index:1}
+.ticket ol{margin:0 0 1em;padding-left:1.2em;min-height:3em}
+.ticket .empty{color:#bcd0dc}
+.ticket .btns{display:flex;flex-wrap:wrap;gap:10px}
+.ticket .btn-ghost{color:#fff}
+@media (max-width:880px){.plan-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* photos */
+.gallery{background:var(--white)}
+.row{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:16px}
+.row figure{margin:0}
+.row img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px}
+.row figure:first-child img{border-radius:18px 18px 18px 4px}
+.row figcaption{font-size:.9rem;color:var(--muted);padding-top:8px}
+@media (max-width:760px){.row{grid-template-columns:minmax(0,1fr)}.row img{aspect-ratio:4/3}}
+
+/* reviews + contact */
+.rc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:34px;align-items:start}
+.quotes{display:grid;gap:16px}
+blockquote{margin:0;background:#fff;border-radius:18px;padding:20px 22px;border-left:8px solid var(--sky)}
+blockquote p{margin:0 0 .4em;font-family:var(--display);font-weight:600;font-size:1.12rem;line-height:1.35;color:var(--navy)}
+blockquote cite{font-style:normal;font-weight:700;color:var(--blue);font-size:.92rem}
+.contact{background:#fff;border-radius:22px;padding:26px;border:2px solid var(--navy)}
+.contact h3{font-family:var(--display);font-size:1.45rem;margin:0 0 .5em;color:var(--navy)}
+.status{display:inline-flex;align-items:center;gap:8px;font-weight:700;margin-bottom:12px}
+.status i{width:12px;height:12px;border-radius:50%;background:#8a8a8a}
+.status.on i{background:#1f8a4c}
+.status.off i{background:#c0392b}
+.contact dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;margin:0 0 1.2em}
+.contact dt{font-weight:700}
+.contact dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.contact .btns{display:flex;flex-wrap:wrap;gap:10px}
+.contact .btn-ghost{color:var(--navy)}
+@media (max-width:880px){.rc{grid-template-columns:minmax(0,1fr)}}
+
+.closer{background:var(--navy);color:#fff;padding:56px 0}
+.closer h2{color:#fff}
+.closer p{color:#cfe0ea;max-width:38em}
+footer{background:#00182a;color:#b9cad6;font-size:.9rem;padding:26px 0 30px}
+footer strong{color:#fff}
+
+.callbar{display:none}
+@media (max-width:600px){
+  body{padding-bottom:76px}
+  .callbar{display:grid;grid-template-columns:1.35fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--navy);padding:10px 12px}
+  .callbar .btn-ghost{color:#fff}
+  .hd .btn{padding:.5em .8em;font-size:.86rem;min-height:44px}
+  .logo b{font-size:1.05rem}
+  .hnum{display:none}
+  .hero .ctas .btn{font-size:.92rem;padding:.6em .5em}
+  .hero .ctas .btn-o{flex:1.25 1 0}
+  .hero h1{font-size:2.05rem}
+  .hero p.sub{font-size:1rem;margin-bottom:1em}
+  .tagline{margin-bottom:.5em;font-size:.95rem}
+  section{padding:54px 0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top" aria-label="Chris' Custom Painting home">
+      <svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#005c83"/><rect x="12" y="14" width="34" height="14" rx="4" fill="#ff9451"/><path d="M46 21h6v12H32v8" fill="none" stroke="#35ccff" stroke-width="4"/><rect x="28" y="40" width="8" height="14" rx="2" fill="#35ccff"/></svg>
+      <span><b>Chris' Custom Painting</b><small>Interior · Exterior</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#plan">Services</a>
+      <a href="#work">Portfolio</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Free estimate</a>
+    </nav>
+    <a class="btn btn-o" href="tel:+12625103093" aria-label="Call 262-510-3093">Call<span class="hnum">&nbsp;262-510-3093</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="tagline">Helping You Turn Your House into a Home</p>
+      <h1>Interior &amp; exterior painting by <span class="stroke">Chris Schulpius</span></h1>
+      <p class="sub">Walls, woodwork, railings, kitchen cabinets, decks and front doors, plus custom barn doors and Christmas light installation.</p>
+      <div class="ctas">
+        <a class="btn btn-o" href="tel:+12625103093">Call 262-510-3093</a>
+        <a class="btn btn-ghost" href="#plan">Plan my project</a>
+      </div>
+    </div>
+    <figure class="photo">
+      <img src="https://chriscustompaintingdotcom.wordpress.com/wp-content/uploads/2020/12/20190512_160834.jpg?w=1800" width="1800" height="1013" alt="A finished house painting job by Chris' Custom Painting" fetchpriority="high">
+      <figcaption>From Chris' portfolio</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="proof">
+  <ul class="wrap">
+    <li>Free estimates</li>
+    <li>Owner Christopher Schulpius</li>
+    <li>Interior &amp; exterior</li>
+    <li>Open 7 days, 5 am – 10 pm</li>
+  </ul>
+</div>
+
+<section id="plan">
+  <div class="wrap">
+    <h2>Plan your project in three taps</h2>
+    <p class="lede">Pick the side of the house, tap what needs paint, and send the list straight to Chris for a free estimate.</p>
+    <div class="plan-grid">
+      <div>
+        <div class="tabs" role="tablist" aria-label="Project type">
+          <button role="tab" aria-selected="true" data-k="int" id="t-int">Interior</button>
+          <button role="tab" aria-selected="false" data-k="ext" id="t-ext">Exterior</button>
+          <button role="tab" aria-selected="false" data-k="cus" id="t-cus">Barn doors &amp; lights</button>
+        </div>
+        <div class="chips" id="chips" role="tabpanel" aria-labelledby="t-int"></div>
+      </div>
+      <div class="ticket" aria-live="polite">
+        <h3>Your estimate list</h3>
+        <ol id="list"><li class="empty">Tap a service to add it.</li></ol>
+        <div class="btns">
+          <a class="btn btn-o" id="sms" href="sms:+12625103093">Text this to Chris</a>
+          <a class="btn btn-ghost" id="mail" href="mailto:christhepainter1986@yahoo.com">Email it</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="work">
+  <div class="wrap">
+    <h2>Recent work</h2>
+    <p class="lede">Job photos from Chris' own site.</p>
+    <div class="row">
+      <figure><img src="https://chriscustompaintingdotcom.wordpress.com/wp-content/uploads/2020/12/20190708_174553.jpg?w=1000" width="1000" height="1250" alt="Painting job by Chris' Custom Painting" loading="lazy"><figcaption>Portfolio photo</figcaption></figure>
+      <figure><img src="https://chriscustompaintingdotcom.wordpress.com/wp-content/uploads/2020/12/20190731_190202.jpg?w=900" width="900" height="1125" alt="Painting job by Chris' Custom Painting" loading="lazy"><figcaption>Portfolio photo</figcaption></figure>
+      <figure><img src="https://chriscustompaintingdotcom.wordpress.com/wp-content/uploads/2020/12/20200424_170249.jpg?w=900" width="900" height="1125" alt="Painting job by Chris' Custom Painting" loading="lazy"><figcaption>Portfolio photo</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap rc">
+    <div>
+      <h2>What customers say</h2>
+      <div class="quotes">
+        <blockquote><p>“Chris Schulpius is the most professional painter I have ever had paint my house.”</p><cite>Jamie &amp; Tyler B</cite></blockquote>
+        <blockquote><p>“The quality of work was excellent and we would highly recommend Chris.”</p><cite>Kevin Doherty</cite></blockquote>
+        <blockquote><p>“Very professional. Clean, tidy, reliable. Competitive pricing.”</p><cite>Ashley Hunn</cite></blockquote>
+      </div>
+    </div>
+    <div class="contact" id="contact">
+      <h3>Book a free estimate</h3>
+      <div class="status" id="status"><i></i><span>Checking hours…</span></div>
+      <dl>
+        <dt>Call</dt><dd><a href="tel:+12625103093">262-510-3093</a></dd>
+        <dt>Email</dt><dd><a href="mailto:christhepainter1986@yahoo.com">christhepainter1986@yahoo.com</a></dd>
+        <dt>Hours</dt><dd>Monday – Sunday<br>5:00 am – 10:00 pm</dd>
+      </dl>
+      <div class="btns">
+        <a class="btn btn-o" href="tel:+12625103093">Call 262-510-3093</a>
+        <a class="btn btn-ghost" href="https://chriscustompaintingdotcom.wordpress.com/schedule-your-free-estimate-now/">Estimate form</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site</h2>
+    <p>Made for Chris' Custom Painting by Cream City Post: your own domain, your best photos up front, and a quick way for homeowners to send you their project list.</p>
+    <a class="btn btn-o" href="tel:+12625103093">Call 262-510-3093</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Website by Cream City Post</strong> · Independent website concept, not the official Chris' Custom Painting site. Name and colors from the existing logo; services, hours, reviews and photos from chriscustompaintingdotcom.wordpress.com.</p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-o" href="tel:+12625103093">Call 262-510-3093</a>
+  <a class="btn btn-ghost" href="#plan">Plan project</a>
+</div>
+
+<script>
+(function(){
+  var data={
+    int:["Residential interiors","Woodwork & doors","Railings & spindles","Kitchen cabinets","Commercial staining & painting"],
+    ext:["Full 2-coat repaint","Deck restoration","Front door restoration","Pillar restoration","Metal roof","Aluminum / wood repair"],
+    cus:["Custom barn doors","Christmas light installation"]
+  };
+  var picked=[];var chips=document.getElementById("chips");
+  var tabs=document.querySelectorAll('[role="tab"]');
+  function render(k){
+    chips.setAttribute("aria-labelledby","t-"+k);
+    chips.innerHTML="";
+    data[k].forEach(function(s){
+      var l=document.createElement("label");var i=document.createElement("input");i.type="checkbox";i.checked=picked.indexOf(s)>-1;
+      var sp=document.createElement("span");sp.textContent=s;l.appendChild(i);l.appendChild(sp);
+      i.addEventListener("change",function(){var at=picked.indexOf(s);if(i.checked&&at<0)picked.push(s);if(!i.checked&&at>-1)picked.splice(at,1);update()});
+      chips.appendChild(l);
+    });
+  }
+  tabs.forEach(function(t){t.addEventListener("click",function(){tabs.forEach(function(x){x.setAttribute("aria-selected",x===t?"true":"false")});render(t.dataset.k)})});
+  function update(){
+    var ol=document.getElementById("list");
+    ol.innerHTML=picked.length?picked.map(function(p){return"<li>"+p+"</li>"}).join(""):'<li class="empty">Tap a service to add it.</li>';
+    var msg="Hi Chris, I'd like a free estimate for: "+(picked.length?picked.join(", "):"a painting project")+".";
+    document.getElementById("sms").href="sms:+12625103093?&body="+encodeURIComponent(msg);
+    document.getElementById("mail").href="mailto:christhepainter1986@yahoo.com?subject="+encodeURIComponent("Free estimate request")+"&body="+encodeURIComponent(msg+"\n\nMy address: ");
+  }
+  render("int");update();
+  var now=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Chicago"}));
+  var h=now.getHours()+now.getMinutes()/60,on=h>=5&&h<22;
+  var st=document.getElementById("status");st.className="status "+(on?"on":"off");
+  st.querySelector("span").textContent=on?"Available now, call or text":"Closed now. Back at 5 am, any day";
+})();
+</script>
+</body>
+</html>

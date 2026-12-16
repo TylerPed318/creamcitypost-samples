@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>A&amp;M Cleaning Solutions — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23343491'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='26' fill='%23ffffff'%3EA%3Ctspan fill='%232aa9e0'%3E%26amp;%3C/tspan%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --indigo:#343491; --indigo-dk:#23236a; --sky:#2aa9e0; --sky-lt:#e4f5fc; --ink:#111921; --white:#ffffff;
+  --mist:#f3f5fa; --muted:#4c5866; --line:#d6dbe6;
+  --display:"Manrope",system-ui,sans-serif; --body:"IBM Plex Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.75em 1.3em;font-family:var(--display);font-weight:700;text-decoration:none;border:2px solid transparent;border-radius:10px;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-i{background:var(--indigo);color:#fff}
+.btn-i:hover{background:var(--indigo-dk)}
+.btn-line{border-color:var(--indigo);color:var(--indigo);background:#fff}
+.btn-w{background:#fff;color:var(--indigo)}
+.btn-wl{border-color:#fff;color:#fff}
+
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:70px}
+.brand{text-decoration:none;font-family:var(--display);font-weight:800;color:var(--indigo);font-size:1.7rem;line-height:1;letter-spacing:-.01em}
+.brand .amp{color:var(--sky)}
+.brand small{display:block;font-weight:700;font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--ink);margin-top:5px}
+.hd nav{display:flex;gap:22px;font-weight:500}
+.hd nav a{text-decoration:none;padding:10px 0}
+.hd nav a:hover{color:var(--indigo)}
+@media (max-width:900px){.hd nav{display:none}}
+
+/* hero: checklist motif */
+.hero{background:var(--indigo);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:44px;align-items:center;padding:64px 0 70px}
+.eyebrow{font-family:var(--display);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:#bfe8f8}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(2.2rem,4.8vw,3.8rem);line-height:1.05;letter-spacing:-.02em;margin:.3em 0 .35em}
+.hero h1 span{color:var(--sky)}
+.hero p.sub{font-size:1.12rem;color:#dcdcf3;max-width:32em;margin:0 0 1.4em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.sheet{background:#fff;color:var(--ink);border-radius:16px;padding:22px 22px 18px;box-shadow:18px 18px 0 var(--sky);transform:rotate(1.2deg)}
+.sheet h2{font-family:var(--display);font-size:1.05rem;margin:0 0 4px;color:var(--indigo)}
+.sheet .meta{font-size:.82rem;color:var(--muted);margin-bottom:10px}
+.sheet ul{list-style:none;margin:0;padding:0}
+.sheet li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px dashed var(--line);font-size:.95rem}
+.sheet li i{flex:none;width:22px;height:22px;border-radius:6px;background:var(--sky);position:relative;margin-top:2px}
+.sheet li i::after{content:"";position:absolute;left:7px;top:3px;width:6px;height:11px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg)}
+@media (prefers-reduced-motion:no-preference){
+  .sheet li i{animation:tick .5s ease-out both}
+  .sheet li:nth-child(2) i{animation-delay:.25s}.sheet li:nth-child(3) i{animation-delay:.5s}.sheet li:nth-child(4) i{animation-delay:.75s}
+  @keyframes tick{from{transform:scale(0)}to{transform:scale(1)}}
+}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:26px;padding:28px 0 46px}
+  .sheet{transform:none;box-shadow:10px 10px 0 var(--sky)}
+}
+
+/* client strip */
+.clients{background:var(--ink);color:#fff}
+.clients .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;padding:18px 0}
+.clients small{font-family:var(--display);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.75rem;color:#9fd9f1}
+.clients b{font-family:var(--display);font-weight:700;font-size:1.02rem}
+
+section{padding:76px 0}
+h2.t{font-family:var(--display);font-weight:800;letter-spacing:-.02em;color:var(--indigo);font-size:clamp(1.8rem,3.6vw,2.7rem);line-height:1.1;margin:0 0 .35em}
+.lede{color:var(--muted);max-width:42em;margin:0 0 30px}
+
+/* plan builder */
+.builder{background:var(--mist)}
+.b-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:start}
+.step{margin-bottom:22px}
+.step h3{font-family:var(--display);font-size:1rem;margin:0 0 10px;display:flex;align-items:center;gap:10px}
+.step h3 b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--indigo);color:#fff;font-size:.85rem}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:46px;padding:0 16px;border-radius:10px;border:2px solid var(--line);background:#fff;font:500 .97rem var(--body);color:var(--ink);cursor:pointer}
+.seg button[aria-pressed="true"]{border-color:var(--indigo);background:var(--indigo);color:#fff}
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.tiers button{min-height:64px;padding:10px;border-radius:10px;border:2px solid var(--line);background:#fff;font:700 .95rem var(--display);color:var(--indigo);cursor:pointer;text-align:left;line-height:1.2}
+.tiers button small{display:block;font:400 .78rem var(--body);color:var(--muted);margin-top:4px}
+.tiers button[aria-pressed="true"]{border-color:var(--sky);box-shadow:inset 0 -5px 0 var(--sky);background:var(--sky-lt)}
+.plan{background:#fff;border-radius:16px;border:2px solid var(--indigo);padding:24px}
+.plan h3{font-family:var(--display);font-size:1.35rem;margin:0 0 4px;color:var(--indigo)}
+.plan .for{color:var(--muted);font-size:.92rem;margin:0 0 12px}
+.plan ul{list-style:none;padding:0;margin:0 0 16px}
+.plan li{padding:9px 0 9px 32px;border-top:1px solid var(--line);position:relative}
+.plan li::before{content:"";position:absolute;left:4px;top:13px;width:16px;height:16px;border-radius:4px;background:var(--sky)}
+.plan li.inh::before{background:#b7c3d4}
+.plan li b{font-weight:600}
+.plan .note{font-size:.88rem;color:var(--muted);margin:0 0 14px}
+.plan .btns{display:flex;flex-wrap:wrap;gap:10px}
+@media (max-width:900px){.b-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){.tiers{grid-template-columns:minmax(0,1fr)}}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:s}
+.steps li{list-style:none;padding:22px 20px 22px 0;border-top:4px solid var(--indigo);margin-right:16px;counter-increment:s}
+.steps li::before{content:"0" counter(s);display:block;font-family:var(--display);font-weight:800;color:var(--sky);font-size:1.6rem}
+.steps b{display:block;font-family:var(--display);font-size:1.08rem;margin:.2em 0}
+.steps span{color:var(--muted);font-size:.95rem}
+.steps{padding:0;margin:0}
+@media (max-width:800px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* reviews + contact */
+.rc{background:var(--indigo-dk);color:#fff}
+.rc h2.t{color:#fff}
+.rc-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:30px;align-items:start}
+.quotes{display:grid;gap:14px}
+blockquote{margin:0;background:rgba(255,255,255,.07);border-left:5px solid var(--sky);border-radius:10px;padding:18px 20px}
+blockquote p{margin:0 0 .4em;font-size:1.08rem}
+blockquote cite{font-style:normal;font-weight:600;color:#9fd9f1}
+.contact{background:#fff;color:var(--ink);border-radius:16px;padding:26px}
+.contact h3{font-family:var(--display);font-size:1.35rem;margin:0 0 .5em;color:var(--indigo)}
+.contact dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;margin:0 0 1.2em}
+.contact dt{font-weight:600}
+.contact dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.contact .btns{display:flex;flex-wrap:wrap;gap:10px}
+@media (max-width:900px){.rc-grid{grid-template-columns:minmax(0,1fr)}}
+
+.closer{padding:56px 0}
+.closer p{color:var(--muted);max-width:38em}
+footer{background:var(--ink);color:#b8c1cc;font-size:.9rem;padding:26px 0 30px}
+footer strong{color:#fff}
+
+.callbar{display:none}
+@media (max-width:600px){
+  body{padding-bottom:76px}
+  .callbar{display:grid;grid-template-columns:1.3fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;padding:10px 12px;border-top:3px solid var(--indigo)}
+  .callbar .btn{padding:.5em}
+  .hd .btn{padding:.5em .85em;min-height:44px;font-size:.9rem}
+  .hnum{display:none}
+  .brand{font-size:1.15rem}
+  .hero h1{font-size:2.1rem}
+  .hero p.sub{font-size:1rem;margin-bottom:1em}
+  .ctas .btn{flex:1 1 0;padding:.6em .5em;font-size:.93rem}
+  .ctas .btn-w{flex:1.3 1 0}
+  .sheet{padding:16px}
+  .sheet li{padding:7px 0;font-size:.9rem}
+  section{padding:54px 0}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#top" aria-label="A&amp;M Cleaning Solutions home">A<span class="amp">&amp;</span>M<small>Cleaning Solutions</small></a>
+    <nav aria-label="Main">
+      <a href="#plans">Services</a>
+      <a href="#process">Our process</a>
+      <a href="#reviews">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-i" href="tel:+12622449296" aria-label="Call (262) 244-9296">Call<span class="hnum">&nbsp;(262) 244-9296</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Commercial cleaning · Waukesha · since 2019</span>
+      <h1>Commercial cleaning, <span>built around your building</span></h1>
+      <p class="sub">Janitorial service for offices, auto dealerships, retail, educational centers and municipal buildings in Waukesha and surrounding communities.</p>
+      <div class="ctas">
+        <a class="btn btn-w" href="tel:+12622449296">Call (262) 244-9296</a>
+        <a class="btn btn-wl" href="#plans">Build a plan</a>
+      </div>
+    </div>
+    <div class="sheet" aria-label="Sample cleaning checklist">
+      <h2>A Daily Essentials visit</h2>
+      <div class="meta">Daily Essentials · from A&amp;M's own service list</div>
+      <ul>
+        <li><i></i><span><b>Waste management:</b> bins emptied, recycling separated, liners replaced</span></li>
+        <li><i></i><span><b>Restock:</b> restrooms and breakrooms fully stocked</span></li>
+        <li><i></i><span><b>Sanitary floor care:</b> hard floors swept and mopped</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="clients">
+  <div class="wrap">
+    <small>Names on A&amp;M's client list</small>
+    <b>City of Waukesha</b><b>City of Pewaukee</b><b>Vernon Child Development Center</b><b>Scouting America</b>
+  </div>
+</div>
+
+<section class="builder" id="plans">
+  <div class="wrap">
+    <h2 class="t">Build your cleaning plan</h2>
+    <p class="lede">A&amp;M's three tiers stack on each other, and everything is customizable. Pick your building and a tier to see what's included, then send it over for a walkthrough.</p>
+    <div class="b-grid">
+      <div>
+        <div class="step">
+          <h3><b>1</b> Your building</h3>
+          <div class="seg" id="bld" role="group" aria-label="Building type">
+            <button type="button" aria-pressed="true">Office</button>
+            <button type="button" aria-pressed="false">Auto dealership</button>
+            <button type="button" aria-pressed="false">Retail</button>
+            <button type="button" aria-pressed="false">Educational center</button>
+            <button type="button" aria-pressed="false">Municipal building</button>
+          </div>
+        </div>
+        <div class="step">
+          <h3><b>2</b> Your tier</h3>
+          <div class="tiers" id="tier" role="group" aria-label="Service tier">
+            <button type="button" aria-pressed="true" data-t="0">Daily Essentials<small>Bins, restock, floors</small></button>
+            <button type="button" aria-pressed="false" data-t="1">Professional Polish<small>+ desks, common areas</small></button>
+            <button type="button" aria-pressed="false" data-t="2">Executive Detail<small>+ high-touch &amp; glass</small></button>
+          </div>
+        </div>
+        <div class="step">
+          <h3><b>3</b> How often</h3>
+          <div class="seg" id="freq" role="group" aria-label="Frequency">
+            <button type="button" aria-pressed="true">5 days a week</button>
+            <button type="button" aria-pressed="false">Twice a week</button>
+          </div>
+        </div>
+      </div>
+      <div class="plan" aria-live="polite">
+        <h3 id="pTitle">Daily Essentials</h3>
+        <p class="for" id="pFor"></p>
+        <ul id="pList"></ul>
+        <p class="note">A&amp;M replies within 24 hours to set up an in-person walkthrough and a detailed quote.</p>
+        <div class="btns">
+          <a class="btn btn-i" id="pMail" href="mailto:support@amcleaningsolutions.net">Request a walkthrough</a>
+          <a class="btn btn-line" href="tel:+12622449296">Call instead</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <h2 class="t">How A&amp;M gets started</h2>
+    <p class="lede">The same four steps for every building.</p>
+    <ol class="steps">
+      <li><b>Contact</b><span>Call or email. A&amp;M replies within 24 hours.</span></li>
+      <li><b>Site visit &amp; quote</b><span>An in-person walkthrough and a detailed quote.</span></li>
+      <li><b>Scheduled service</b><span>Cleaning on the schedule your building needs.</span></li>
+      <li><b>Ongoing check-ins</b><span>Regular follow-ups to keep the plan right.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="rc" id="reviews">
+  <div class="wrap rc-grid">
+    <div>
+      <h2 class="t">In their clients' words</h2>
+      <div class="quotes">
+        <blockquote><p>“We have worked with Avery and A&amp;M Cleaning Solutions for 3 years and couldn't be happier.”</p><cite>Evan Hughes</cite></blockquote>
+        <blockquote><p>“A&amp;M just started cleaning at our office in Waukesha. They are doing a great job and the owner is very responsive!!”</p><cite>Andy Godwin</cite></blockquote>
+        <blockquote><p>“Avery and his A&amp;M Cleaning Solutions crew are true professionals.”</p><cite>Cotton Exchange</cite></blockquote>
+      </div>
+    </div>
+    <div class="contact" id="contact">
+      <h3>Schedule a free walkthrough</h3>
+      <dl>
+        <dt>Call</dt><dd><a href="tel:+12622449296">(262) 244-9296</a></dd>
+        <dt>Email</dt><dd><a href="mailto:support@amcleaningsolutions.net">support@amcleaningsolutions.net</a></dd>
+        <dt>Office</dt><dd>909 Blackstone Ave #209<br>Waukesha, WI 53186</dd>
+        <dt>Serving</dt><dd>Waukesha and surrounding communities</dd>
+      </dl>
+      <div class="btns">
+        <a class="btn btn-i" href="tel:+12622449296">Call (262) 244-9296</a>
+        <a class="btn btn-line" href="mailto:support@amcleaningsolutions.net?subject=Walkthrough%20request">Email A&amp;M</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2 class="t">A first look at your new site</h2>
+    <p>Made for A&amp;M Cleaning Solutions by Cream City Post: your real tiers, process and client words up front, ready for your own crew and building photos.</p>
+    <a class="btn btn-i" href="tel:+12622449296">Call (262) 244-9296</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Website by Cream City Post</strong> · Independent website concept, not the official A&amp;M Cleaning Solutions site. Name typeset in the logo's colors; services, tiers, process, client names and testimonials from amcleaningsolutions.net.</p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-i" href="tel:+12622449296">Call (262) 244-9296</a>
+  <a class="btn btn-line" href="#plans">Build a plan</a>
+</div>
+
+<script>
+(function(){
+  var tiers=[
+    {n:"Daily Essentials",items:[["Waste management","Emptying all bins, recycling separation, and liner replacement."],["Restock service","Restrooms and breakrooms always fully stocked with essentials."],["Sanitary floor care","Expert sweeping and mopping of all hard-surface flooring."]]},
+    {n:"Professional Polish",items:[["Active desk care","Wiping down and sanitizing workstations without disturbing important documents."],["Common area curation","Organizing lobbies, meeting rooms, and lounge areas to keep them guest-ready."],["Kitchenette sanitation","Thorough cleaning of sinks, countertops, and appliance exteriors."]]},
+    {n:"Executive Detail",items:[["Workspace organization","Straightening up desk supplies and communal storage for a clutter-free look."],["High-touch sanitization","Extra focus on light switches, door handles, and shared equipment."],["Glass & mirror care","Spot-cleaning interior glass partitions and mirrors for a streak-free shine."]]}
+  ];
+  var st={b:"Office",t:0,f:"5 days a week"};
+  function group(id,key,get){
+    var g=document.getElementById(id);
+    g.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
+      [].forEach.call(g.children,function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});st[key]=get(b);draw()});
+  }
+  group("bld","b",function(b){return b.textContent});
+  group("tier","t",function(b){return +b.dataset.t});
+  group("freq","f",function(b){return b.textContent});
+  function draw(){
+    var t=tiers[st.t];
+    document.getElementById("pTitle").textContent=t.n;
+    document.getElementById("pFor").textContent=st.b+" · "+st.f+" · customizable";
+    var html="";
+    for(var i=0;i<=st.t;i++){tiers[i].items.forEach(function(it){html+='<li class="'+(i<st.t?"inh":"")+'"><b>'+it[0]+':</b> '+it[1]+(i<st.t?' <small style="color:#4c5866">(from '+tiers[i].n+')</small>':'')+'</li>'})}
+    document.getElementById("pList").innerHTML=html;
+    var body="Hello A&M, I'd like to set up a walkthrough.\n\nBuilding type: "+st.b+"\nTier: "+t.n+"\nFrequency: "+st.f+"\n\nBusiness name and address: \nBest phone: ";
+    document.getElementById("pMail").href="mailto:support@amcleaningsolutions.net?subject="+encodeURIComponent("Walkthrough request: "+t.n)+"&body="+encodeURIComponent(body);
+  }
+  draw();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Lawonn Lawn &amp; Landscaping — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23ffffff'/%3E%3Ctext x='32' y='50' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='52' fill='%23ed0929' stroke='%23000' stroke-width='2'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#ed0929; --red-dk:#b5001b; --ink:#000000; --ink2:#1b1b1b; --paper:#ffffff; --cream:#f6f4ef;
+  --grass:#2f6b2a; --grass-lt:#3f8236; --grass-dk:#1f4a1c; --muted:#4a4a4a;
+  --display:"Zilla Slab",Georgia,serif; --body:"Barlow",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink2);background:var(--paper);line-height:1.55;font-size:17px}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:.75em 1.3em;border-radius:4px;font-weight:700;text-decoration:none;font-size:1rem;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--red-dk);color:#fff}
+.btn-red:hover{background:#8f0016}
+.btn-line{border-color:var(--ink);color:var(--ink);background:#fff}
+.btn-line:hover{background:var(--ink);color:#fff}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:4px solid var(--red)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.hd img{width:clamp(170px,24vw,250px)}
+.hd nav{display:flex;gap:22px;font-weight:600}
+.hd nav a{text-decoration:none;padding:10px 0}
+.hd nav a:hover{color:var(--red-dk)}
+@media (max-width:860px){.hd nav{display:none}}
+
+/* hero */
+.hero{position:relative;background:var(--grass-dk);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(100deg,var(--grass-dk) 0 70px,#24551f 70px 140px);opacity:.9}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;align-items:center;padding:64px 0 72px}
+.kicker{display:inline-block;background:var(--red-dk);color:#fff;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;padding:.35em .7em;border-radius:3px}
+.hero h1{font-family:var(--display);font-size:clamp(2.3rem,5vw,4rem);line-height:1.02;margin:.35em 0 .3em}
+.hero h1 em{font-style:normal;color:#fff;background:linear-gradient(transparent 62%,var(--red) 62% 92%,transparent 92%)}
+.hero p.sub{font-size:1.15rem;max-width:34em;color:#e9f2e6;margin:0 0 1.4em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn-line{background:transparent;border-color:#fff;color:#fff}
+.hero .btn-line:hover{background:#fff;color:var(--ink)}
+.frame{position:relative;margin:0}
+.frame img{width:100%;aspect-ratio:16/10;object-fit:cover;border:6px solid #fff;border-radius:4px;box-shadow:14px 14px 0 var(--red)}
+.frame figcaption{position:absolute;left:18px;bottom:18px;background:rgba(0,0,0,.72);color:#fff;font-size:.85rem;padding:.35em .7em;border-radius:3px}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:22px;padding:28px 0 40px}
+  .hero h1{margin:.3em 0 .25em}
+  .hero p.sub{margin-bottom:1em;font-size:1.05rem}
+  .hero .ctas .btn{flex:1 1 0;padding:.7em .8em}
+  .frame img{aspect-ratio:16/10;box-shadow:8px 8px 0 var(--red)}
+}
+
+/* proof */
+.proof{background:var(--ink);color:#fff}
+.proof ul{list-style:none;margin:0 auto;padding:18px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.proof li{display:flex;flex-direction:column;border-left:4px solid var(--red);padding-left:12px}
+.proof b{font-family:var(--display);font-size:1.35rem}
+.proof span{color:#d2d2d2;font-size:.92rem}
+@media (max-width:760px){.proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* season wheel */
+section{padding:72px 0}
+h2{font-family:var(--display);font-size:clamp(1.8rem,3.6vw,2.7rem);line-height:1.08;margin:0 0 .4em;color:var(--ink)}
+.lede{max-width:40em;color:var(--muted);margin:0 0 28px}
+.season{background:var(--cream)}
+.planner{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:36px;align-items:start}
+.months{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.months button{min-height:48px;border:2px solid var(--ink);background:#fff;font:600 .95rem var(--body);cursor:pointer;border-radius:3px;position:relative}
+.months button.inseason::after{content:"";position:absolute;left:6px;right:6px;bottom:5px;height:4px;background:var(--grass-lt);border-radius:2px}
+.months button[aria-pressed="true"]{background:var(--red-dk);border-color:var(--red-dk);color:#fff}
+.legend{font-size:.9rem;color:var(--muted);margin-top:12px;display:flex;align-items:center;gap:8px}
+.legend i{display:inline-block;width:26px;height:4px;background:var(--grass-lt);border-radius:2px}
+.card{background:#fff;border:2px solid var(--ink);border-radius:4px;padding:26px;box-shadow:8px 8px 0 var(--ink)}
+.card h3{font-family:var(--display);font-size:1.6rem;margin:0 0 .2em}
+.card .tag{font-weight:700;color:var(--red-dk);text-transform:uppercase;letter-spacing:.06em;font-size:.82rem}
+.card ul{margin:.8em 0 1.1em;padding:0;list-style:none;display:grid;gap:8px}
+.card li{padding-left:28px;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:.45em;width:16px;height:10px;background:repeating-linear-gradient(90deg,var(--grass) 0 4px,var(--grass-lt) 4px 8px);border-radius:2px}
+.card .mow{background:#eef5ec;border-left:4px solid var(--grass);padding:.6em .9em;font-weight:600;margin-bottom:1em}
+.countycheck{margin-top:26px}
+.countycheck label{font-weight:700;display:block;margin-bottom:8px}
+.countycheck select{width:100%;min-height:48px;font:500 1rem var(--body);padding:0 12px;border:2px solid var(--ink);border-radius:3px;background:#fff}
+.countycheck output{display:block;margin-top:10px;font-weight:600;min-height:1.6em}
+@media (max-width:860px){.planner{grid-template-columns:minmax(0,1fr)}.months{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* story */
+.story{background:#fff}
+.story-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.story img{border-radius:4px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.story blockquote{margin:0;font-family:var(--display);font-size:1.35rem;line-height:1.3;border-left:6px solid var(--red);padding-left:18px}
+@media (max-width:860px){.story-grid{grid-template-columns:minmax(0,1fr);gap:24px}}
+
+/* photos */
+.photos{background:var(--grass-dk);color:#fff}
+.photos h2{color:#fff}
+.photos .lede{color:#dfe9dc}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.row figure{margin:0;background:#fff;color:var(--ink2);padding:8px 8px 12px;border-radius:3px}
+.row img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.row figcaption{font-size:.92rem;padding:8px 4px 0}
+@media (max-width:760px){.row{grid-template-columns:minmax(0,1fr)}}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px}
+.panel{border:2px solid var(--ink);border-radius:4px;padding:26px}
+.panel h3{font-family:var(--display);font-size:1.45rem;margin:0 0 .5em}
+.panel dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:0 0 1.2em}
+.panel dt{font-weight:700}
+.panel dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.open{display:inline-flex;align-items:center;gap:8px;font-weight:700;margin-bottom:12px}
+.open i{width:12px;height:12px;border-radius:50%;background:#999}
+.open.yes i{background:#1f8a2a}
+.open.no i{background:var(--red)}
+.themes{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.themes li{border:2px solid var(--ink);border-radius:30px;padding:.4em .9em;font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+@media (max-width:860px){.contact-grid{grid-template-columns:minmax(0,1fr)}}
+
+.closer{background:var(--red-dk);color:#fff;text-align:left;padding:52px 0}
+.closer h2{color:#fff}
+.closer .btn{background:#fff;color:var(--ink)}
+footer{background:var(--ink);color:#cfcfcf;font-size:.9rem;padding:28px 0 32px}
+footer strong{color:#fff}
+
+.callbar{display:none}
+@media (max-width:600px){
+  body{padding-bottom:76px}
+  .callbar{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;padding:10px 12px;border-top:3px solid var(--red)}
+  .callbar .btn{min-height:50px;padding:.5em}
+  section{padding:52px 0}
+  .hd{min-height:62px}
+  .hd .btn{padding:.5em .65em;min-height:44px;font-size:.86rem}
+  .hd img{width:140px}
+  .hero h1{font-size:2rem}
+  .hero p.sub{font-size:1rem;margin-bottom:.9em}
+  .hero-grid{padding-top:20px;gap:18px}
+  .kicker{font-size:.72rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a href="#top" aria-label="Lawonn Lawn &amp; Landscaping home"><img src="img/logo.png" width="560" height="153" alt="Lawonn Lawn &amp; Landscaping logo"></a>
+    <nav aria-label="Main">
+      <a href="#seasons">Services</a>
+      <a href="#story">About</a>
+      <a href="#photos">Our work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-red" href="tel:+14143938868">Call 414-393-8868</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">Owner-operated since 2010</span>
+      <h1>Weekly lawn care for <em>north Metro Milwaukee</em></h1>
+      <p class="sub">Mowing, trimming, edging and seasonal cleanups for homes and businesses in Milwaukee, Waukesha, Ozaukee and Washington Counties.</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="tel:+14143938868">Call 414-393-8868</a>
+        <a class="btn btn-line" href="mailto:matthew@lawonnlawnlandscaping.com?subject=Free%20estimate%20request">Free estimate</a>
+      </div>
+    </div>
+    <figure class="frame">
+      <img src="img/hero-mower.jpg" width="1600" height="900" alt="Lawonn crew member behind a red Toro walk-behind mower on a freshly striped lawn lined with evergreens" fetchpriority="high">
+      <figcaption>Fresh stripes behind a Lawonn walk-behind</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="proof">
+  <ul class="wrap">
+    <li><b>Since 2010</b><span>Owner/operator Matthew Lawonn</span></li>
+    <li><b>4 counties</b><span>Northern half of Metro Milwaukee</span></li>
+    <li><b>May 1 – Nov 1</b><span>Weekly mowing season</span></li>
+    <li><b>Year-round</b><span>Snow removal, plowing &amp; salting</span></li>
+  </ul>
+</div>
+
+<section class="season" id="seasons">
+  <div class="wrap">
+    <h2>What Lawonn does, month by month</h2>
+    <p class="lede">Tap a month to see the services on Lawonn's list for that season. The green line marks weekly mowing season, May 1 to Nov 1.</p>
+    <div class="planner">
+      <div>
+        <div class="months" role="group" aria-label="Choose a month" id="months"></div>
+        <p class="legend"><i></i> Weekly mowing season</p>
+        <div class="countycheck">
+          <label for="county">Is my property in the service area?</label>
+          <select id="county">
+            <option value="">Choose your county…</option>
+            <option>Milwaukee County</option>
+            <option>Waukesha County</option>
+            <option>Ozaukee County</option>
+            <option>Washington County</option>
+            <option value="other">Somewhere else</option>
+          </select>
+          <output id="countyOut" aria-live="polite"></output>
+        </div>
+      </div>
+      <div class="card" aria-live="polite">
+        <span class="tag" id="sTag">Spring</span>
+        <h3 id="sTitle">Spring</h3>
+        <div class="mow" id="sMow"></div>
+        <ul id="sList"></ul>
+        <div class="btns">
+          <a class="btn btn-red" href="tel:+14143938868">Call 414-393-8868</a>
+          <a class="btn btn-line" id="sMail" href="mailto:matthew@lawonnlawnlandscaping.com">Email Matthew</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="wrap story-grid">
+    <img src="img/mower-lineup.jpg" width="900" height="506" alt="A row of six red Toro mowers, three push mowers and three walk-behinds, lined up on a lawn in front of a wooded lot" loading="lazy">
+    <div>
+      <h2>One owner, out on the lawns</h2>
+      <p>Matthew Lawonn started Lawonn Lawn &amp; Landscaping in 2010 and still runs it himself. The crew handles residential, commercial and industrial properties from a home base in Lannon, with weekly mowing from May through October and snow work when the season turns.</p>
+      <p>The season list runs from spring cleanup and core aeration through fall winterizer, then snow removal, plowing, salting and roof raking once the mowers are put away.</p>
+    </div>
+  </div>
+</section>
+
+<section class="photos" id="photos">
+  <div class="wrap">
+    <h2>The stripes speak for themselves</h2>
+    <p class="lede">Real job photos from lawonnlawnlandscaping.com.</p>
+    <div class="row">
+      <figure><img src="img/stripes-house.jpg" width="900" height="506" alt="Wide lawn with even diagonal mowing stripes in front of a gray house with stone accents" loading="lazy"><figcaption>Even stripes on a residential lawn</figcaption></figure>
+      <figure><img src="img/stripes-brick.jpg" width="900" height="506" alt="Brick home with a striped front lawn, trimmed shrubs and a stone retaining wall" loading="lazy"><figcaption>Front lawn and beds, freshly cut</figcaption></figure>
+      <figure><img src="img/truck-trailer.jpg" width="900" height="506" alt="Red Lawonn pickup truck towing a trailer with red mowers along a grassy lot" loading="lazy"><figcaption>Lawonn's red truck and mower trailer</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact-grid">
+    <div class="panel">
+      <h3>Every kind of property</h3>
+      <p>Lawonn's crew works on residential, commercial and industrial properties across the northern half of Metro Milwaukee.</p>
+      <ul class="themes">
+        <li>Residential</li>
+        <li>Commercial</li>
+        <li>Industrial</li>
+      </ul>
+      <p style="margin-top:1em">Weekly accounts get a regular visit through the May&nbsp;1 to Nov&nbsp;1 season, with seasonal work added as the year turns.</p>
+    </div>
+    <div class="panel">
+      <h3>Get a free estimate</h3>
+      <div class="open" id="openNow"><i></i><span>Checking office hours…</span></div>
+      <dl>
+        <dt>Phone</dt><dd><a href="tel:+14143938868">414-393-8868</a></dd>
+        <dt>Email</dt><dd><a href="mailto:matthew@lawonnlawnlandscaping.com">matthew@lawonnlawnlandscaping.com</a></dd>
+        <dt>Office</dt><dd>Mon–Fri 8 am – 5 pm<br>Sat 8 am – 12 pm</dd>
+        <dt>Based in</dt><dd>Lannon, WI</dd>
+        <dt>Serving</dt><dd>Milwaukee, Waukesha, Ozaukee &amp; Washington Counties</dd>
+      </dl>
+      <div class="btns">
+        <a class="btn btn-red" href="tel:+14143938868">Call 414-393-8868</a>
+        <a class="btn btn-line" href="mailto:matthew@lawonnlawnlandscaping.com?subject=Free%20estimate%20request">Email for an estimate</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site</h2>
+    <p>Built for Lawonn Lawn &amp; Landscaping by Cream City Post: real photos, the full season list and one-tap calling on every phone.</p>
+    <a class="btn" href="tel:+14143938868">Call 414-393-8868</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Website by Cream City Post</strong> · Independent website concept, not the official Lawonn Lawn &amp; Landscaping site. Logo, photos, services, hours and service area from lawonnlawnlandscaping.com.</p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-red" href="tel:+14143938868">Call 414-393-8868</a>
+  <a class="btn btn-line" href="mailto:matthew@lawonnlawnlandscaping.com?subject=Free%20estimate%20request">Free estimate</a>
+</div>
+
+<script>
+(function(){
+  var seasons={
+    spring:{t:"Spring",items:["Spring cleanup","Dethatching","Core aeration","Planting","Weed control & fertilizer"]},
+    summer:{t:"Summer",items:["Lawn maintenance","Hedge trimming","Edging"]},
+    fall:{t:"Fall",items:["Fall aeration","Fall cleanups","Winterizer","Gutter cleaning"]},
+    winter:{t:"Winter",items:["Snow removal","Plowing","Salting","Roof raking"]}
+  };
+  var names=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  var full=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var map=["winter","winter","spring","spring","spring","summer","summer","summer","fall","fall","fall","winter"];
+  var box=document.getElementById("months");
+  names.forEach(function(n,i){
+    var b=document.createElement("button");b.type="button";b.textContent=n;b.setAttribute("aria-pressed","false");
+    b.setAttribute("aria-label",full[i]);
+    if(i>=4&&i<=10)b.className="inseason";
+    b.addEventListener("click",function(){show(i)});box.appendChild(b);
+  });
+  function show(i){
+    [].forEach.call(box.children,function(b,j){b.setAttribute("aria-pressed",j===i?"true":"false")});
+    var s=seasons[map[i]];
+    document.getElementById("sTag").textContent=full[i];
+    document.getElementById("sTitle").textContent=s.t+" services";
+    var mow=document.getElementById("sMow");
+    mow.textContent=(i>=4&&i<=9)?"Weekly mowing is running this month.":(i===10?"Weekly mowing wraps up Nov 1.":"Weekly mowing season runs May 1 to Nov 1.");
+    document.getElementById("sList").innerHTML=s.items.map(function(x){return"<li>"+x+"</li>"}).join("");
+    document.getElementById("sMail").href="mailto:matthew@lawonnlawnlandscaping.com?subject="+encodeURIComponent(s.t+" service estimate")+"&body="+encodeURIComponent("Hi Matthew, I'd like an estimate for "+s.t.toLowerCase()+" service ("+s.items.join(", ")+"). My address is: ");
+  }
+  var now=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Chicago"}));
+  show(now.getMonth());
+  document.getElementById("county").addEventListener("change",function(){
+    var v=this.value,o=document.getElementById("countyOut");
+    if(!v){o.textContent="";return}
+    o.textContent=v==="other"?"Lawonn serves the northern half of Metro Milwaukee. Call 414-393-8868 to ask about your address.":"Yes, "+v+" is on Lawonn's service list. Call or email for a free estimate.";
+  });
+  var d=now.getDay(),h=now.getHours()+now.getMinutes()/60,open=false;
+  if(d>=1&&d<=5)open=h>=8&&h<17;else if(d===6)open=h>=8&&h<12;
+  var el=document.getElementById("openNow");el.className="open "+(open?"yes":"no");
+  el.querySelector("span").textContent=open?"Office open now":"Office closed now. Leave a message or email.";
+})();
+</script>
+</body>
+</html>
