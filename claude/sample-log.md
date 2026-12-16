@@ -13,6 +13,10 @@
 - Dec 16 scheduled run (~8–9 AM CT): CCP-308, 309, 313 and 314 v1 shipped, 0 credits (313/314 photo-free; 308/309 photos hotlinked unseen; local Chrome 1440/390/375 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-315 (2:05 PM CT Dec 16, scheduled run)
+in progress — CCP-320 (2:05 PM CT Dec 16, scheduled run)
+in progress — CCP-323 (2:05 PM CT Dec 16, scheduled run)
+in progress — CCP-324 (2:05 PM CT Dec 16, scheduled run)
 done — CCP-308 v1 (Dec 16 scheduled run; 0 credits; ready1a27f3525f15da63 SENT to Tyler only; trailer-panel design, Move/Junk switch with posted prices + 16-town text builder + open-now card; Zyro photos/logo hotlinked via cdn-cgi resize (not viewable here); named Google quotes left out)
 done — CCP-309 v1 (Dec 16 scheduled run; 0 credits; ready1a27f35265497953 SENT to Tyler only; Cream City brick motif, 6-service picker + 11-town check writing mailto to booking@; photos hotlinked unseen, generic gallery captions; booking@ vs dreyson@ noted)
 done — CCP-313 v1 (Dec 16 scheduled run; 0 credits; ready1a27f352962b519f SENT to Tyler only; photo-free, gradient brush-stroke hero, interior/exterior planner with mailto/sms; Higgsfield hero skipped (no generated images))
