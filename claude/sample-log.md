@@ -13,6 +13,7 @@
 - Dec 16 scheduled run (~5 PM CT): CCP-315 v2 shipped (photos switched to i0.wp.com, same ?w= sizes), 0 credits; i0.wp.com blocked here so not self-hosted or viewed. Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-321, CCP-322, CCP-325, CCP-326 (8:05 AM CT Dec 17, scheduled run)
 done — CCP-315 v2 (Dec 16 ~5 PM scheduled run; 0 credits; ready1a2811ae4b4e4174 SENT to Tyler; 4 photos moved to i0.wp.com, same ?w= sizes, img width/height fixed; revision 1a280ed5fe50afb2 handled)
 done — CCP-315 v1 (Dec 16 PM scheduled run; 0 credits; ready1a2807e0b39a5c12 SENT to Tyler only; roller-stroke hero, Interior/Exterior/Barn-doors planner with sms/mailto + open-now (5am–10pm daily); WP photos hotlinked unseen; address and logo image left out)
 done — CCP-320 v1 (Dec 16 PM scheduled run; 0 credits; ready1a2807e0d1a448f3 SENT to Tyler only; photo-free, illustrated bucket truck, estimate request builder (job/count/time) to text or email; FB 100% recommend + themes, no named quote; "Ensured" not claimed)
