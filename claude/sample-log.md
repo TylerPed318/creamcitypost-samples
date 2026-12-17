@@ -13,6 +13,10 @@
 - Dec 17 scheduled run (~11 AM CT): revisions CCP-321 v2 and CCP-322 v2 shipped (builder-note copy replaced), 0 credits. Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-327 (Dec 17 ~2:05 PM CT, scheduled run)
+in progress — CCP-329 (Dec 17 ~2:05 PM CT, scheduled run)
+in progress — CCP-330 (Dec 17 ~2:05 PM CT, scheduled run)
+in progress — CCP-331 (Dec 17 ~2:05 PM CT, scheduled run)
 done — CCP-322 v2 (Dec 17 ~11 AM CT scheduled run; 0 credits; ready1a284f721a8038bd SENT to Tyler only; builder-note paragraph replaced with requested copy; FB inactive since May 2022 noted; revision 1a284c32c3c4f2d7 handled)
 done — CCP-321 v2 (Dec 17 ~11 AM CT scheduled run; 0 credits; ready1a284f71f7e24eb5 SENT to Tyler only; builder-note paragraph replaced with requested copy; revision 1a284c2b71949f7e handled)
 done — CCP-326 v1 (Dec 17 scheduled run; 0 credits; ready1a28459d27189d76 SENT to Tyler only; red/cyan van-stripe, open-now card (Mon–Fri 7:30–4:30) + problem picker writing a text; vans hotlinked i0.wp.com 1280px unseen; since 1992 used, 35 years left out; DeBelak spelling noted)
