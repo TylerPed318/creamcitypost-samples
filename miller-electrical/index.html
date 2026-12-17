@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Miller Electrical Enterprises, Inc. — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111'/%3E%3Cpath d='M36 6 14 36h14l-4 22 26-32H35z' fill='%23ffba02'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#97102b; --red-dk:#740b20; --gold:#ffba02; --blue:#004b98; --blue-dk:#003a75;
+  --ink:#111214; --ink-2:#2a2c31; --paper:#f6f4ef; --line:#ddd8cc; --muted:#55585f; --white:#fff;
+  --display:"Barlow Condensed",Impact,sans-serif; --body:"Barlow",system-ui,sans-serif;
+  --wrap:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--paper);font-size:17px;line-height:1.55}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:.7em 1.25em;border-radius:4px;font-family:var(--display);font-weight:700;font-size:1.15rem;letter-spacing:.03em;text-transform:uppercase;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-dk)}
+.btn-ghost{border-color:currentColor;color:inherit;background:transparent}
+.btn-gold{background:var(--gold);color:var(--ink)}
+/* wire stripe motif */
+.wire{height:10px;background:linear-gradient(90deg,var(--red) 0 33.3%,var(--gold) 33.3% 66.6%,var(--blue) 66.6% 100%)}
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--ink);color:#fff}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.logo svg{flex:none}
+.logo b{font-family:var(--display);font-size:1.6rem;line-height:.9;letter-spacing:.02em;text-transform:uppercase}
+.logo small{display:block;font-family:var(--body);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#c9c9c9;margin-top:3px}
+nav.links{display:flex;gap:22px;font-weight:500}
+nav.links a{text-decoration:none;color:#e8e8e8;padding:10px 0}
+nav.links a:hover{color:var(--gold)}
+.hdr .btn{font-size:1.05rem}
+/* hero */
+.hero{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center;padding:56px 0 64px}
+.eyebrow{font-family:var(--display);font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-size:1rem;margin:0 0 14px}
+h1{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2.7rem,6.4vw,5.4rem);line-height:.9;margin:0 0 18px;letter-spacing:.005em}
+h1 em{font-style:normal;color:var(--gold)}
+.lead{font-size:1.15rem;color:#dedede;max-width:34em;margin:0 0 26px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.hero-photo{position:relative;margin:0}
+.hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;border:4px solid #fff;box-shadow:16px 16px 0 var(--red)}
+.badge50{position:absolute;left:-28px;bottom:28px;width:136px;height:136px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;text-align:center;font-family:var(--display);font-weight:800;text-transform:uppercase;line-height:.9;border:5px solid var(--ink);transform:rotate(-8deg)}
+.badge50 span{font-size:3.1rem;display:block}
+.badge50 small{font-size:.82rem;letter-spacing:.05em;display:block;margin-top:2px}
+/* timeline bar in hero */
+.years{display:flex;align-items:center;gap:12px;margin:30px 0 0;font-family:var(--display);font-weight:700;letter-spacing:.08em;color:#bfbfbf}
+.years .run{flex:1;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--red),var(--gold),var(--blue));position:relative}
+.years .run::after{content:"";position:absolute;right:-2px;top:50%;width:14px;height:14px;border-radius:50%;background:var(--blue);border:3px solid #fff;transform:translateY(-50%)}
+/* proof */
+.proof{background:#fff;border-bottom:1px solid var(--line)}
+.proof ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:22px 18px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:2px}
+.proof li:first-child{border-left:0}
+.proof b{font-family:var(--display);font-size:1.5rem;text-transform:uppercase;line-height:1;color:var(--red)}
+.proof span{color:var(--muted);font-size:.95rem}
+/* picker */
+section{padding:78px 0}
+h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2rem,4.2vw,3.2rem);line-height:.95;margin:0 0 12px}
+.sub{color:var(--muted);max-width:40em;margin:0 0 30px}
+.panel{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:0;background:var(--ink);color:#fff;border-radius:6px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18)}
+.switches{display:flex;flex-direction:column;background:#1b1c20;padding:18px;gap:10px}
+.switch{display:flex;align-items:center;gap:14px;width:100%;min-height:64px;padding:12px 14px;border-radius:4px;border:2px solid #34363c;background:#22242a;color:#fff;font:inherit;font-family:var(--display);font-size:1.35rem;font-weight:700;text-transform:uppercase;letter-spacing:.03em;cursor:pointer;text-align:left}
+.switch .tog{flex:none;width:30px;height:46px;border-radius:5px;background:#0c0c0e;border:2px solid #45474e;position:relative}
+.switch .tog::after{content:"";position:absolute;left:4px;right:4px;height:17px;bottom:4px;background:#5b5e66;border-radius:3px;transition:all .2s}
+.switch[aria-pressed="true"]{border-color:var(--gold)}
+.switch[aria-pressed="true"] .tog::after{bottom:21px;background:var(--gold)}
+.switch:hover{border-color:#77797f}
+.out{padding:30px 32px;display:flex;flex-direction:column;gap:16px}
+.out h3{font-family:var(--display);font-size:2rem;text-transform:uppercase;margin:0;line-height:1;color:var(--gold)}
+.out p{margin:0;color:#d9d9d9}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.chips li{border:1px solid #4b4e55;border-radius:30px;padding:7px 14px;font-size:.95rem;color:#f1f1f1}
+.out .btn{align-self:flex-start}
+/* hours card */
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:28px}
+.hours{background:#fff;border:1px solid var(--line);border-radius:6px;padding:26px;display:flex;gap:22px;align-items:center}
+.lamp{flex:none;width:74px;height:74px;border-radius:50%;background:#c9c6bd;box-shadow:inset 0 0 0 8px #e9e6de;transition:background .3s}
+.lamp.on{background:var(--gold);box-shadow:inset 0 0 0 8px #ffe08a,0 0 26px rgba(255,186,2,.7)}
+.hours h3{margin:0 0 4px;font-family:var(--display);font-size:1.6rem;text-transform:uppercase}
+.hours p{margin:0;color:var(--muted)}
+.awards{background:var(--blue);color:#fff;border-radius:6px;padding:26px;display:grid;gap:10px}
+.awards h3{margin:0;font-family:var(--display);text-transform:uppercase;font-size:1.6rem}
+.awards ul{margin:0;padding-left:1.1em}
+/* photos */
+.photos{background:#fff}
+.row3{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:18px}
+.row3 figure{margin:0;background:var(--paper);border-radius:4px;overflow:hidden}
+.row3 img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.row3 figcaption{padding:12px 14px;font-size:.95rem;color:var(--muted)}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:stretch}
+.why{background:var(--red);color:#fff;border-radius:6px;padding:34px}
+.why h2{color:#fff}
+.why ol{margin:0;padding:0;list-style:none;display:grid;gap:14px;counter-reset:n}
+.why li{display:grid;grid-template-columns:38px minmax(0,1fr);gap:12px;align-items:start}
+.why li::before{counter-increment:n;content:counter(n);width:38px;height:38px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:1.2rem}
+.card{background:#fff;border:1px solid var(--line);border-top:8px solid var(--blue);border-radius:6px;padding:30px}
+.card dl{margin:0 0 22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px}
+.card dt{font-family:var(--display);text-transform:uppercase;font-weight:700;color:var(--muted);letter-spacing:.06em}
+.card dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.card a{color:var(--blue);font-weight:600}
+/* closer */
+.closer{background:var(--ink);color:#fff;text-align:left}
+.closer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.closer h2{margin:0}
+footer{background:#000;color:#bdbdbd;font-size:.9rem;padding:26px 0 30px}
+footer p{margin:0}
+.callbar{display:none}
+@media (max-width:900px){
+  nav.links{display:none}
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:28px;padding:30px 0 40px}
+  .hero-photo{max-width:520px}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof li:nth-child(3){border-left:0}
+  .proof li{border-top:1px solid var(--line)}
+  .panel{grid-template-columns:minmax(0,1fr)}
+  .switches{flex-direction:row;overflow-x:auto}
+  .switch{min-width:0;flex:1;font-size:1.05rem;flex-direction:column;gap:6px;text-align:center;padding:10px 6px}
+  .switch .tog{width:42px;height:26px}
+  .switch .tog::after{top:4px;bottom:4px;left:4px;right:auto;width:15px;height:auto}
+  .switch[aria-pressed="true"] .tog::after{left:19px;bottom:4px}
+  .duo,.contact-grid{grid-template-columns:minmax(0,1fr)}
+  .row3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .row3 figure:first-child{grid-column:1/-1}
+}
+@media (max-width:600px){
+  body{padding-bottom:72px}
+  .hdr{min-height:60px}
+  .logo b{font-size:1.25rem}.logo small{display:none}
+  .hdr .btn{padding:.5em .8em;font-size:.95rem}
+  .hdr .btn .long{display:none}
+  .hero-grid{padding:22px 0 34px;gap:20px}
+  .lead{font-size:1.02rem;margin-bottom:18px}
+  .eyebrow{letter-spacing:.08em;font-size:.82rem}
+  .cta-row .btn{flex:1}
+  .hero-photo img{aspect-ratio:3/2;box-shadow:8px 8px 0 var(--red)}
+  .badge50{width:96px;height:96px;left:auto;right:10px;bottom:-14px}
+  .badge50 span{font-size:2.1rem}.badge50 small{font-size:.62rem}
+  .years{display:none}
+  section{padding:54px 0}
+  .out{padding:22px 20px}
+  .hours{flex-direction:column;align-items:flex-start}
+  .row3{grid-template-columns:minmax(0,1fr)}
+  .callbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--ink);border-top:4px solid var(--gold)}
+  .callbar a{min-height:60px;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:1.1rem;text-decoration:none;color:#fff}
+  .callbar a:first-child{background:var(--red)}
+}
+.wrap{padding-left:22px!important;padding-right:22px!important}
+@media (max-width:600px){.wrap{padding-left:18px!important;padding-right:18px!important}.cta,.cta-row{display:grid!important;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:10px}.cta .btn,.cta-row .btn{white-space:nowrap;padding:.6em .5em;font-size:.92rem;min-width:0}header .btn{white-space:nowrap}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wire" aria-hidden="true"></div>
+<header>
+  <div class="wrap hdr">
+    <a class="logo" href="#top" aria-label="Miller Electrical Enterprises, home">
+      <svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#97102b"/><rect x="4" y="4" width="56" height="56" rx="7" fill="none" stroke="#ffba02" stroke-width="3"/><path d="M36 9 15 36h13l-4 20 25-31H36z" fill="#ffba02"/></svg>
+      <span><b>Miller Electrical</b><small>Enterprises, Inc. · Big Bend, WI</small></span>
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="#services">Services</a><a href="#work">Our work</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-red" href="tel:+12626621900">Call <span class="long">(262) 662-1900</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Residential · Commercial · Design-build</p>
+      <h1>Big Bend electricians <em>since 1976</em></h1>
+      <p class="lead">Licensed residential and commercial electrical work from our Big Bend shop: lighting and LED, remodels, new construction, underground trenching and bucket-truck work.</p>
+      <div class="cta-row">
+        <a class="btn btn-red" href="tel:+12626621900">Call (262) 662-1900</a>
+        <a class="btn btn-ghost" href="#services">Find your service</a>
+      </div>
+      <div class="years" aria-hidden="true"><span>1976</span><span class="run"></span><span>2026</span></div>
+    </div>
+    <figure class="hero-photo">
+      <img src="https://i0.wp.com/www.millerelectricent.com/wp-content/uploads/2025/05/Joe-scaled.jpg?w=1400" width="1400" height="1750" alt="A Miller Electrical electrician on the job" fetchpriority="high">
+      <div class="badge50" aria-label="50 years, 1976 to 2026"><div><span>50</span><small>Years<br>1976–2026</small></div></div>
+    </figure>
+  </div>
+</section>
+<div class="wire" aria-hidden="true"></div>
+
+<div class="proof">
+  <ul class="wrap">
+    <li><b>50 years</b><span>1976–2026</span></li>
+    <li><b>Acuity</b><span>Safety Award 2025</span></li>
+    <li><b>Trade Ally</b><span>Focus on Energy</span></li>
+    <li><b>Big Bend</b><span>Shop on Industrial Dr</span></li>
+  </ul>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Flip to your kind of job</h2>
+    <p class="sub">Pick the switch that matches your project and see what our crew handles for it.</p>
+    <div class="panel">
+      <div class="switches" role="group" aria-label="Type of job">
+        <button class="switch" type="button" data-k="res" aria-pressed="true"><span class="tog" aria-hidden="true"></span>Residential</button>
+        <button class="switch" type="button" data-k="com" aria-pressed="false"><span class="tog" aria-hidden="true"></span>Commercial</button>
+        <button class="switch" type="button" data-k="db" aria-pressed="false"><span class="tog" aria-hidden="true"></span>Design-build</button>
+      </div>
+      <div class="out" aria-live="polite">
+        <h3 id="o-t">Residential</h3>
+        <p id="o-p"></p>
+        <ul class="chips" id="o-l"></ul>
+        <a class="btn btn-gold" href="tel:+12626621900" id="o-c">Call about a home project</a>
+      </div>
+    </div>
+    <div class="duo">
+      <div class="hours">
+        <div class="lamp" id="lamp" aria-hidden="true"></div>
+        <div>
+          <h3 id="h-state">Office hours</h3>
+          <p id="h-line">Monday–Friday, 7am–4pm</p>
+          <p style="margin-top:6px"><a href="tel:+12626621900" style="color:var(--blue);font-weight:600">(262) 662-1900</a></p>
+        </div>
+      </div>
+      <div class="awards">
+        <h3>Safety and efficiency on record</h3>
+        <ul>
+          <li>Acuity Safety Award, 2025</li>
+          <li>Focus on Energy Trade Ally</li>
+          <li>Fifty years of work out of Big Bend, 1976–2026</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="photos" id="work">
+  <div class="wrap">
+    <h2>On the job</h2>
+    <p class="sub">Our crew, our trucks and our shop.</p>
+    <div class="row3">
+      <figure><img src="https://i0.wp.com/www.millerelectricent.com/wp-content/uploads/2025/05/gs-global.jpg?w=1200" width="1200" height="900" alt="Commercial warehouse electrical job by Miller Electrical" loading="lazy"><figcaption>Commercial warehouse job</figcaption></figure>
+      <figure><img src="https://i0.wp.com/www.millerelectricent.com/wp-content/uploads/2020/06/MillerVan-1.png?w=1008" width="1008" height="756" alt="Miller Electrical service van" loading="lazy"><figcaption>One of our service vans</figcaption></figure>
+      <figure><img src="https://i0.wp.com/www.millerelectricent.com/wp-content/uploads/2020/05/Entrance_eb.jpg?w=1268" width="1268" height="951" alt="Entrance to the Miller Electrical office in Big Bend" loading="lazy"><figcaption>Our Big Bend office</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact-grid">
+    <div class="why">
+      <h2>Why call Miller</h2>
+      <ol>
+        <li><span><b>Fifty years in Big Bend.</b> Wiring homes and businesses since 1976.</span></li>
+        <li><span><b>A safety record.</b> Recognized with the Acuity Safety Award in 2025.</span></li>
+        <li><span><b>The whole job.</b> From design-build and new construction to alarm and CCTV wiring, trenching and bucket-truck work.</span></li>
+      </ol>
+    </div>
+    <div class="card">
+      <h2 style="font-size:2rem">Talk to the office</h2>
+      <dl>
+        <dt>Phone</dt><dd><a href="tel:+12626621900">(262) 662-1900</a></dd>
+        <dt>Hours</dt><dd>Monday–Friday, 7am–4pm</dd>
+        <dt>Office</dt><dd>W224S8560 Industrial Dr, Big Bend, WI 53103</dd>
+        <dt>Social</dt><dd><a href="https://www.facebook.com/millerelectricent/" rel="noopener">Facebook</a></dd>
+      </dl>
+      <a class="btn btn-red" href="tel:+12626621900">Call (262) 662-1900</a>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site</h2>
+    <a class="btn btn-gold" href="tel:+12626621900">Call (262) 662-1900</a>
+  </div>
+</section>
+</main>
+<div class="wire" aria-hidden="true"></div>
+<footer>
+  <div class="wrap"><p>Website by Cream City Post · Independent website concept, not the official Miller Electrical Enterprises, Inc. site. Name typeset with a simple bolt mark in their logo colors; services, hours, awards and photos from millerelectricent.com.</p></div>
+</footer>
+<nav class="callbar" aria-label="Quick contact">
+  <a href="tel:+12626621900">Call (262) 662-1900</a>
+  <a href="#services">Services</a>
+</nav>
+<script>
+(function(){
+  var D={
+    res:{t:"Residential",p:"Home electrical work, from a new light fixture to a full remodel.",l:["Lighting & LED upgrades","Remodels","New construction","Emergency repairs","Alarm & CCTV wiring","Underground trenching"],c:"Call about a home project"},
+    com:{t:"Commercial",p:"Electrical service for businesses and commercial buildings.",l:["Commercial service","Lighting & LED","Bucket-truck work","Underground trenching","Alarm & CCTV wiring","Emergency repairs"],c:"Call about a commercial job"},
+    db:{t:"Design-build",p:"Bring us in early on new construction and we'll plan the electrical with you.",l:["Design-build","New construction","Remodels"],c:"Call to plan a build"}
+  };
+  var bs=document.querySelectorAll('.switch');
+  function show(k){var d=D[k];document.getElementById('o-t').textContent=d.t;document.getElementById('o-p').textContent=d.p;
+    var ul=document.getElementById('o-l');ul.innerHTML='';d.l.forEach(function(x){var li=document.createElement('li');li.textContent=x;ul.appendChild(li);});
+    document.getElementById('o-c').textContent=d.c;
+    bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.k===k?'true':'false');});}
+  bs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.k);});});
+  show('res');
+  // open-now (America/Chicago), Mon-Fri 7am-4pm
+  try{
+    var f=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var g={};f.forEach(function(x){g[x.type]=x.value;});
+    var h=parseInt(g.hour,10)%24, m=parseInt(g.minute,10), mins=h*60+m;
+    var wk=['Mon','Tue','Wed','Thu','Fri'].indexOf(g.weekday)>-1;
+    var open=wk&&mins>=420&&mins<960;
+    document.getElementById('lamp').classList.toggle('on',open);
+    document.getElementById('h-state').textContent=open?'Office open now':'Office closed now';
+    document.getElementById('h-line').textContent=open?'Open until 4pm today (Mon–Fri, 7am–4pm)':'Office hours: Monday–Friday, 7am–4pm';
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Helping Hand Home Cleaners — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%231f2a44'/%3E%3Ccircle cx='32' cy='32' r='25' fill='none' stroke='%23b4aca6' stroke-width='2'/%3E%3Ctext x='32' y='41' font-family='Georgia,serif' font-size='24' font-style='italic' text-anchor='middle' fill='%23fbfbfb'%3EHH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --warm:#fbfbfb; --cream:#f3f0ec; --taupe:#b4aca6; --taupe-dk:#6f6660; --navy:#1f2a44; --navy-2:#2e3c5e; --ink:#1d1f24; --muted:#555257; --line:#e2ddd8;
+  --display:"Fraunces",Georgia,serif; --body:"Mulish",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--warm);font-size:17px;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.75em 1.35em;border-radius:3px;font-weight:800;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s;font-family:var(--body);font-size:1rem}
+.btn:hover{transform:translateY(-2px)}
+a:focus-visible,button:focus-visible,input:focus-visible+span{outline:3px solid var(--navy-2);outline-offset:3px}
+.btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--navy-2)}
+.btn-line{border-color:var(--navy);color:var(--navy)}
+header{position:sticky;top:0;z-index:20;background:rgba(251,251,251,.97);border-bottom:1px solid var(--line)}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:74px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo b{font-family:var(--display);font-weight:700;font-size:1.3rem;line-height:1.05;display:block;color:var(--navy)}
+.logo small{display:block;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--taupe-dk);font-weight:800}
+nav.links{display:flex;gap:22px;font-weight:600}
+nav.links a{text-decoration:none;padding:10px 0}
+nav.links a:hover{color:var(--navy-2);text-decoration:underline}
+/* hero */
+.hero{background:var(--cream);border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding:64px 0 70px}
+.est{font-family:var(--display);font-style:italic;color:var(--taupe-dk);font-size:1.2rem;margin:0 0 10px}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(2.4rem,5.4vw,4.4rem);line-height:1.02;margin:0 0 18px;color:var(--navy);letter-spacing:-.015em}
+h1 em{font-weight:500;color:var(--taupe-dk)}
+.lead{font-size:1.13rem;color:var(--muted);margin:0 0 26px;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+/* heritage seal + route */
+.seal-wrap{display:grid;gap:18px;justify-items:center}
+.seal{width:min(100%,330px);aspect-ratio:1}
+.route{width:100%;max-width:440px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.route p{margin:0 0 8px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:var(--taupe-dk)}
+.route .line{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--navy);font-size:.95rem}
+.route .line span{white-space:nowrap}
+.route .line i{flex:1;height:4px;border-radius:2px;background:repeating-linear-gradient(90deg,var(--navy) 0 14px,transparent 14px 22px)}
+.route .shield{flex:none;width:34px;height:34px;border-radius:6px 6px 14px 14px;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:.72rem;font-weight:800}
+/* proof */
+.proof ul{list-style:none;margin:0;padding:26px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.proof li{text-align:left;padding-left:16px;border-left:2px solid var(--taupe)}
+.proof b{display:block;font-family:var(--display);font-size:1.3rem;color:var(--navy);line-height:1.15}
+.proof span{font-size:.93rem;color:var(--muted)}
+section{padding:78px 0}
+h2.big{font-family:var(--display);font-weight:700;font-size:clamp(1.9rem,4vw,3rem);line-height:1.08;margin:0 0 12px;color:var(--navy)}
+.sub{color:var(--muted);max-width:40em;margin:0 0 30px}
+/* planner */
+.planner{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:30px;align-items:start}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:24px}
+.pc input,.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.pc span{display:flex;flex-direction:column;gap:6px;height:100%;min-height:150px;padding:18px;border:2px solid var(--line);border-radius:6px;background:#fff;cursor:pointer;transition:border-color .15s}
+.pc span b{font-family:var(--display);font-size:1.25rem;color:var(--navy)}
+.pc span small{color:var(--muted);font-size:.92rem;line-height:1.45}
+.pc input:checked+span{border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy);background:#f7f6f3}
+.pc span:hover{border-color:var(--taupe)}
+fieldset{border:0;margin:0 0 22px;padding:0}
+legend{font-family:var(--display);font-size:1.15rem;color:var(--navy);margin-bottom:12px;padding:0}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opt span{display:inline-flex;align-items:center;min-height:44px;padding:.5em 1em;border-radius:999px;border:1.5px solid var(--taupe);background:#fff;font-weight:700;cursor:pointer}
+.opt input:checked+span{background:var(--navy);border-color:var(--navy);color:#fff}
+.letter{background:#fff;border:1px solid var(--line);border-radius:6px;padding:26px;box-shadow:0 18px 40px rgba(31,42,68,.08);position:sticky;top:100px}
+.letter h3{font-family:var(--display);font-size:1.3rem;margin:0 0 12px;color:var(--navy)}
+.letter pre{white-space:pre-wrap;font-family:var(--display);font-style:italic;font-size:1.02rem;margin:0 0 16px;line-height:1.55;color:var(--ink);border-left:3px solid var(--taupe);padding-left:14px;min-height:150px}
+.letter .row{display:flex;flex-wrap:wrap;gap:10px}
+.letter .note{font-size:.88rem;color:var(--muted);margin:12px 0 0}
+/* heritage band */
+.heritage{background:var(--navy);color:#fff}
+.heritage .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.year{font-family:var(--display);font-size:clamp(5rem,14vw,10rem);line-height:.85;color:var(--taupe);font-weight:700}
+.year small{display:block;font-size:1.1rem;font-style:italic;font-weight:500;color:#d8d3cf;margin-top:10px}
+.heritage h2{color:#fff}
+.heritage p{color:#dcdde3}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.pillars div{border-top:2px solid var(--taupe);padding-top:12px}
+.pillars b{display:block;font-family:var(--display);font-size:1.15rem}
+.pillars span{font-size:.92rem;color:#c9cbd3}
+/* included tiles + contact */
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:30px;align-items:start}
+.incl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.incl div{background:#fff;border:1px solid var(--line);border-radius:6px;padding:18px;display:flex;gap:12px;align-items:flex-start}
+.incl svg{flex:none;margin-top:2px}
+.incl b{display:block;color:var(--navy)}
+.incl span{font-size:.92rem;color:var(--muted)}
+.card{background:var(--cream);border:1px solid var(--line);border-radius:6px;padding:28px}
+.card h3{font-family:var(--display);font-size:1.6rem;margin:0 0 14px;color:var(--navy)}
+.card dl{margin:0 0 20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 14px}
+.card dt{font-weight:800}
+.card dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.card a{color:var(--navy-2);font-weight:700}
+.closer{background:var(--cream);text-align:center;border-top:1px solid var(--line)}
+.closer h2{margin:0 0 18px}
+footer{background:var(--ink);color:#c9c6c3;font-size:.9rem;padding:24px 0 30px}
+footer p{margin:0}
+.callbar{display:none}
+@media (max-width:900px){
+  nav.links{display:none}
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:26px;padding:30px 0 46px}
+  .seal-wrap{grid-template-columns:auto minmax(0,1fr);justify-items:start;align-items:center}
+  .seal{width:150px}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .planner,.two,.heritage .wrap{grid-template-columns:minmax(0,1fr)}
+  .letter{position:static}
+}
+@media (max-width:600px){
+  body{padding-bottom:72px}
+  .hdr{min-height:62px}
+  .logo svg{width:38px;height:38px}
+  .logo b{font-size:1.02rem}.logo small{display:none}
+  .hdr .btn{padding:.5em .9em;font-size:.92rem}
+  .hero-grid{padding:18px 0 40px;gap:20px}
+  .est{margin-bottom:6px;font-size:1.05rem}
+  h1{margin-bottom:12px}
+  .lead{font-size:1rem;margin-bottom:18px}
+  .cta .btn{flex:1}
+  .seal-wrap{gap:12px;grid-template-columns:minmax(0,1fr)}
+  .seal{width:150px}
+  .route{padding:12px}
+  .route .line{font-size:.85rem;gap:6px}
+  section{padding:54px 0}
+  .cards{grid-template-columns:minmax(0,1fr)}
+  .pc span{min-height:0}
+  .pillars,.incl{grid-template-columns:minmax(0,1fr)}
+  .callbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--ink)}
+  .callbar a{min-height:60px;display:flex;align-items:center;justify-content:center;font-weight:800;text-decoration:none;color:#fff}
+  .callbar a:first-child{background:var(--navy)}
+}
+.wrap{padding-left:22px!important;padding-right:22px!important}
+@media (max-width:600px){.wrap{padding-left:18px!important;padding-right:18px!important}.cta,.cta-row{display:grid!important;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:10px}.cta .btn,.cta-row .btn{white-space:nowrap;padding:.6em .5em;font-size:.92rem;min-width:0}header .btn{white-space:nowrap}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hdr">
+    <a class="logo" href="#top" aria-label="Helping Hand Home Cleaners, home">
+      <svg width="46" height="46" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#1f2a44"/><circle cx="32" cy="32" r="25" fill="none" stroke="#b4aca6" stroke-width="2"/><text x="32" y="41" font-family="Georgia,serif" font-size="24" font-style="italic" text-anchor="middle" fill="#fbfbfb">HH</text></svg>
+      <span><b>Helping Hand</b><small>Home Cleaners · Est. 1951</small></span>
+    </a>
+    <nav class="links" aria-label="Sections"><a href="#plan">Plan a cleaning</a><a href="#story">Since 1951</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn-navy" href="tel:+14145291617">Call (414) 529-1617</a>
+  </div>
+</header>
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="est">Established 1951</p>
+      <h1>North Shore home cleaning <em>since 1951</em></h1>
+      <p class="lead">An owner-supervised, insured and bonded three-person crew that brings its own tools and supplies. Apartments, condos and homes, weekly, bi-weekly or monthly.</p>
+      <div class="cta">
+        <a class="btn btn-navy" href="tel:+14145291617">Call for a free estimate</a>
+        <a class="btn btn-line" href="#plan">Plan a cleaning</a>
+      </div>
+    </div>
+    <div class="seal-wrap">
+      <svg class="seal" viewBox="0 0 300 300" role="img" aria-label="Heritage seal: Helping Hand Home Cleaners, established 1951">
+        <defs><path id="arcT" d="M45 150a105 105 0 0 1 210 0"/><path id="arcB" d="M40 150a110 110 0 0 0 220 0"/></defs>
+        <circle cx="150" cy="150" r="146" fill="#1f2a44"/>
+        <circle cx="150" cy="150" r="132" fill="none" stroke="#b4aca6" stroke-width="2"/>
+        <circle cx="150" cy="150" r="84" fill="#fbfbfb"/>
+        <text font-family="Mulish,sans-serif" font-weight="800" font-size="17" letter-spacing="4" fill="#fbfbfb"><textPath href="#arcT" startOffset="50%" text-anchor="middle">HELPING HAND</textPath></text>
+        <text font-family="Mulish,sans-serif" font-weight="800" font-size="15" letter-spacing="4" fill="#b4aca6"><textPath href="#arcB" startOffset="50%" text-anchor="middle">HOME CLEANERS</textPath></text>
+        <text x="150" y="132" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-style="italic" font-size="22" fill="#6f6660">Est.</text>
+        <text x="150" y="182" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="700" font-size="54" fill="#1f2a44">1951</text>
+        <circle cx="32" cy="150" r="5" fill="#b4aca6"/><circle cx="268" cy="150" r="5" fill="#b4aca6"/>
+      </svg>
+      <div class="route" aria-label="Service area: downtown Milwaukee to Mequon Road along I-43, expanding to Wauwatosa">
+        <p>Our route</p>
+        <div class="line"><span>Downtown Milwaukee</span><i aria-hidden="true"></i><span class="shield" aria-hidden="true">I-43</span><i aria-hidden="true"></i><span>Mequon Rd</span></div>
+        <p style="margin:10px 0 0;text-transform:none;letter-spacing:0;font-weight:600;color:var(--muted);font-size:.9rem">Now expanding to Wauwatosa</p>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="proof">
+  <ul class="wrap">
+    <li><b>Since 1951</b><span>Cleaning Milwaukee-area homes</span></li>
+    <li><b>60+ years</b><span>Combined crew experience</span></li>
+    <li><b>Owner-supervised</b><span>Insured and bonded</span></li>
+    <li><b>We bring it all</b><span>Our own tools and supplies</span></li>
+  </ul>
+</div>
+
+<section id="plan" style="background:#fff">
+  <div class="wrap">
+    <h2 class="big">Plan your cleaning</h2>
+    <p class="sub">Choose a cleaning, your kind of home and any extras. We'll write a note you can email or read to us when you call for your free estimate.</p>
+    <div class="planner">
+      <div>
+        <div class="cards" role="radiogroup" aria-label="Type of cleaning">
+          <label class="pc"><input type="radio" name="plan" value="Regular cleaning" checked><span><b>Regular</b><small>Weekly, bi-weekly or monthly. Hand-washed floors and fixtures.</small></span></label>
+          <label class="pc"><input type="radio" name="plan" value="Deep spring cleaning"><span><b>Deep spring</b><small>A top-to-bottom seasonal clean.</small></span></label>
+          <label class="pc"><input type="radio" name="plan" value="Move in / move out cleaning"><span><b>Move in / out</b><small>Ready for keys on either end of a move.</small></span></label>
+        </div>
+        <fieldset id="freqf"><legend>How often?</legend>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="freq" value="weekly"><span>Weekly</span></label>
+            <label class="opt"><input type="radio" name="freq" value="bi-weekly" checked><span>Bi-weekly</span></label>
+            <label class="opt"><input type="radio" name="freq" value="monthly"><span>Monthly</span></label>
+          </div>
+        </fieldset>
+        <fieldset><legend>Your home</legend>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="home" value="house" checked><span>House</span></label>
+            <label class="opt"><input type="radio" name="home" value="condo"><span>Condo</span></label>
+            <label class="opt"><input type="radio" name="home" value="apartment"><span>Apartment</span></label>
+          </div>
+        </fieldset>
+        <fieldset><legend>Extras</legend>
+          <div class="opts">
+            <label class="opt"><input type="checkbox" name="x" value="garage"><span>Garage</span></label>
+            <label class="opt"><input type="checkbox" name="x" value="unfinished basement"><span>Unfinished basement</span></label>
+            <label class="opt"><input type="checkbox" name="x" value="inside windows"><span>Inside windows</span></label>
+            <label class="opt"><input type="checkbox" name="x" value="mattress flipping"><span>Mattress flipping</span></label>
+          </div>
+        </fieldset>
+      </div>
+      <div class="letter">
+        <h3>Your note</h3>
+        <pre id="msg" aria-live="polite"></pre>
+        <div class="row">
+          <a class="btn btn-navy" id="mail" href="mailto:helpinghandhomecleaners@gmail.com">Email this note</a>
+          <a class="btn btn-line" href="tel:+14145291617">Call instead</a>
+        </div>
+        <p class="note">Opens your own email app. Nothing is sent until you press send.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="heritage" id="story">
+  <div class="wrap">
+    <div class="year">1951<small>the year we started</small></div>
+    <div>
+      <h2 class="big">Cleaning Milwaukee homes since 1951</h2>
+      <p>Helping Hand has been cleaning Milwaukee-area homes since 1951. Today a three-person crew with more than 60 years of combined experience does the work, and the owner supervises every home.</p>
+      <div class="pillars">
+        <div><b>Three-person crew</b><span>60+ years of combined experience</span></div>
+        <div><b>Owner-supervised</b><span>Insured and bonded</span></div>
+        <div><b>Fully supplied</b><span>We bring our own tools and supplies</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap two">
+    <div>
+      <h2 class="big">What we clean</h2>
+      <div class="incl">
+        <div><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7v9H3z" fill="#b4aca6"/></svg><span><b>General house cleaning</b>Floors and fixtures washed by hand</span></div>
+        <div><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 4l9 6v10h-3v-7H6v7H3z" fill="#b4aca6"/></svg><span><b>Garages &amp; basements</b>Garages and unfinished basements</span></div>
+        <div><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zm2 2v5h5V6zm7 0v5h5V6zm-7 7v5h5v-5zm7 0v5h5v-5z" fill="#b4aca6"/></svg><span><b>Inside windows</b>Glass cleaned from the inside</span></div>
+        <div><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v4H5zm0 6h14v10H5zm4 3v4h6v-4z" fill="#b4aca6"/></svg><span><b>Move in / out</b>Plus deep spring cleaning and mattress flipping</span></div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Call for a free estimate</h3>
+      <dl>
+        <dt>Phone</dt><dd><a href="tel:+14145291617">(414) 529-1617</a></dd>
+        <dt>Email</dt><dd><a href="mailto:helpinghandhomecleaners@gmail.com">helpinghandhomecleaners@gmail.com</a></dd>
+        <dt>Area</dt><dd>Downtown Milwaukee to Mequon Rd along I-43; now expanding to Wauwatosa</dd>
+      </dl>
+      <a class="btn btn-navy" href="tel:+14145291617">Call (414) 529-1617</a>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <h2 class="big">A first look at your new site</h2>
+    <a class="btn btn-navy" href="tel:+14145291617">Call (414) 529-1617</a>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><p>Website by Cream City Post · Independent website concept, not the official Helping Hand Home Cleaners site. Name typeset with an "Est. 1951" seal; services, crew details and service area from hhhcleaners.com.</p></div></footer>
+<nav class="callbar" aria-label="Quick contact"><a href="tel:+14145291617">Call (414) 529-1617</a><a href="#plan">Plan</a></nav>
+<script>
+(function(){
+  function v(n){var e=document.querySelector('input[name="'+n+'"]:checked');return e?e.value:'';}
+  var ff=document.getElementById('freqf');
+  function upd(){var p=v('plan'),reg=p==='Regular cleaning';ff.hidden=!reg;
+    var x=[].map.call(document.querySelectorAll('input[name="x"]:checked'),function(e){return e.value;});
+    var t='Hello Helping Hand,\n\nI\'d like a free estimate for '+(reg?v('freq')+' cleaning':p.toLowerCase())+' of my '+v('home')+'.';
+    if(x.length)t+='\nExtras: '+x.join(', ')+'.';
+    t+='\n\nMy town / street:\nBest time to call me:\n\nThank you!';
+    document.getElementById('msg').textContent=t;
+    document.getElementById('mail').href='mailto:helpinghandhomecleaners@gmail.com?subject='+encodeURIComponent('Free estimate: '+p)+'&body='+encodeURIComponent(t);}
+  document.addEventListener('change',upd);upd();
+})();
+</script>
+</body>
+</html>
