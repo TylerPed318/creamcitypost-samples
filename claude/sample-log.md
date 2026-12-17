@@ -8,12 +8,15 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 16 scheduled run (~8–9 AM CT): CCP-308, 309, 313 and 314 v1 shipped, 0 credits (313/314 photo-free; 308/309 photos hotlinked unseen; local Chrome 1440/390/375 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 16 scheduled run (~2–3 PM CT): CCP-315, 320, 323 and 324 v1 shipped, 0 credits (320/324 photo-free; 315 photos hotlinked unseen; 323 real photos downloaded from storage.googleapis.com and hosted in repo; local Chrome 1440/390/375 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 16 scheduled run (~5 PM CT): CCP-315 v2 shipped (photos switched to i0.wp.com, same ?w= sizes), 0 credits; i0.wp.com blocked here so not self-hosted or viewed. Queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 17 scheduled run (~8–9 AM CT): CCP-321, 322, 325 and 326 v1 shipped, 0 credits (321/322/325 photo-free; 326 van photos hotlinked via i0.wp.com unseen; local Chrome 1440/390/375 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-321, CCP-322, CCP-325, CCP-326 (8:05 AM CT Dec 17, scheduled run)
+done — CCP-326 v1 (Dec 17 scheduled run; 0 credits; ready1a28459d27189d76 SENT to Tyler only; red/cyan van-stripe, open-now card (Mon–Fri 7:30–4:30) + problem picker writing a text; vans hotlinked i0.wp.com 1280px unseen; since 1992 used, 35 years left out; DeBelak spelling noted)
+done — CCP-325 v1 (Dec 17 scheduled run; 0 credits; ready1a28459d001a4061 SENT to Tyler only; photo-free, navy blueprint + pipe run, 3-group service finder + 4-county check writing mailto to chris@; Yelp mentioned unlinked; Menomonee Falls vs Waukesha noted)
+done — CCP-322 v1 (Dec 17 scheduled run; 0 credits; ready1a28459ce62eb12d SENT to Tyler only; photo-free, black/gold spirit-level 25+, pick-a-door (fix-it/basements/sheds) quote text; typeset ZHR; Kayla review as themes only)
+done — CCP-321 v1 (Dec 17 scheduled run; 0 credits; ready1a28459cdb8af205 SENT to Tyler only; photo-free, paint-can hero + drip edge, 6-project planner to sms/mailto; FB review not quoted; typeset logo)
 done — CCP-315 v2 (Dec 16 ~5 PM scheduled run; 0 credits; ready1a2811ae4b4e4174 SENT to Tyler; 4 photos moved to i0.wp.com, same ?w= sizes, img width/height fixed; revision 1a280ed5fe50afb2 handled)
 done — CCP-315 v1 (Dec 16 PM scheduled run; 0 credits; ready1a2807e0b39a5c12 SENT to Tyler only; roller-stroke hero, Interior/Exterior/Barn-doors planner with sms/mailto + open-now (5am–10pm daily); WP photos hotlinked unseen; address and logo image left out)
 done — CCP-320 v1 (Dec 16 PM scheduled run; 0 credits; ready1a2807e0d1a448f3 SENT to Tyler only; photo-free, illustrated bucket truck, estimate request builder (job/count/time) to text or email; FB 100% recommend + themes, no named quote; "Ensured" not claimed)
@@ -115,6 +118,10 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-326 brief1a28423adfad33f9 handled; v1 ready1a28459d27189d76 SENT, 0 credits.
+CCP-325 brief1a2842389edb63c1 handled; v1 ready1a28459d001a4061 SENT, 0 credits, photo-free.
+CCP-322 brief1a284235fd9195c5 handled; v1 ready1a28459ce62eb12d SENT, 0 credits, photo-free.
+CCP-321 brief1a2842329b0392a1 handled; v1 ready1a28459cdb8af205 SENT, 0 credits, photo-free.
 CCP-324 brief1a2804bec05565d2 handled; v1 ready1a2807e117cd006e SENT, 0 credits, photo-free.
 CCP-323 brief1a28049f62d73631 handled; v1 ready1a2807e0f67b75cf SENT, 0 credits.
 CCP-320 brief1a280474d916bbb8 handled; v1 ready1a2807e0d1a448f3 SENT, 0 credits, photo-free.
@@ -322,6 +329,10 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 
 | ID | Business | Trade / City | Source lead | Latest | Folder | Status |
 |---|---|---|---|---|---|---|
+| CCP-326 | Jon Debelak Plumbing & Heating Inc | Plumbing, Sussex | brief 1a28423adfad33f9 | v1 | jon-debelak-plumbing/ | Ready emailed Dec 17; open-now + problem picker, vans hotlinked, 0 credits |
+| CCP-325 | Urban's Plumbing | Plumbing, Menomonee Falls | brief 1a2842389edb63c1 | v1 | urbans-plumbing/ | Ready emailed Dec 17; service finder + county check, photo-free, 0 credits |
+| CCP-322 | Zombor Home Repair | Handyman, Pewaukee (Facebook only) | brief 1a284235fd9195c5 | v1 | zombor-home-repair/ | Ready emailed Dec 17; pick-a-door quote, photo-free, 0 credits |
+| CCP-321 | Zapata painting LLC | Painting, Waukesha (Facebook only) | brief 1a2842329b0392a1 | v1 | zapata-painting/ | Ready emailed Dec 17; project planner, photo-free, 0 credits |
 | CCP-324 | A&M Cleaning Solutions | Commercial cleaning, Waukesha | brief 1a2804bec05565d2 | v1 | am-cleaning-solutions/ | Ready emailed Dec 16; plan builder, photo-free, 0 credits |
 | CCP-323 | Lawonn Lawn & Landscaping | Lawn care, Lannon | brief 1a28049f62d73631 | v1 | lawonn-lawn-landscaping/ | Ready emailed Dec 16; season planner + county check, real photos in repo, 0 credits |
 | CCP-320 | El Cubano Tree Services LLC | Tree service, Oak Creek (Facebook only) | brief 1a280474d916bbb8 | v1 | el-cubano-tree-services/ | Ready emailed Dec 16; estimate builder, photo-free, 0 credits |
