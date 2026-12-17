@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Urban's Plumbing — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23051b2f'/%3E%3Cpath d='M32 10c8 12 14 20 14 28a14 14 0 0 1-28 0c0-8 6-16 14-28z' fill='%23378cbe'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='Arial' font-weight='700' font-size='16' fill='%23fff'%3EUP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#378cbe; --blue-dk:#1f6a96; --blue-lt:#d9ecf7; --navy:#051b2f; --navy-2:#0b2a45; --white:#fff; --paper:#f4f8fb; --ink:#0d1f2e; --muted:#4a5d6c; --line:#d3e2ec;
+  --display:"Barlow Condensed","Arial Narrow",sans-serif; --body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--paper);font-size:17px;line-height:1.55}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.65em 1.3em;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;font-family:inherit;font-size:1rem;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-blue{background:var(--blue-dk);color:#fff}
+.btn-blue:hover{background:var(--navy-2)}
+.btn-white{background:#fff;color:var(--navy)}
+.btn-white:hover{background:var(--blue-lt)}
+.btn-out{border-color:#fff;color:#fff}
+.btn-out:hover{background:rgba(255,255,255,.12)}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy)}
+.logo b{font-family:var(--display);font-weight:700;font-size:1.65rem;letter-spacing:.02em;line-height:1}
+.logo b span{color:var(--blue-dk)}
+.logo small{display:block;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.hd nav{display:flex;gap:22px;font-weight:600;font-size:.95rem;color:var(--navy)}
+.hd nav a{text-decoration:none}
+.hd nav a:hover{color:var(--blue-dk)}
+.hd .btn{min-height:44px;padding:.45em 1.1em}
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(55,140,190,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(55,140,190,.13) 1px,transparent 1px);background-size:32px 32px}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center;padding:60px 0 70px}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:.3em .9em;font-size:.85rem;color:var(--blue-lt)}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(2.6rem,5.8vw,4.8rem);line-height:.98;margin:.3em 0 .35em;text-transform:uppercase;letter-spacing:.01em}
+h1 em{font-style:normal;color:#8cc8ea}
+.sub{color:#c9dbe8;font-size:1.12rem;max-width:32em;margin:0 0 1.5em}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.pipes{width:min(460px,100%);justify-self:center}
+.pipes svg{width:100%;height:auto}
+.flow{stroke-dasharray:10 14;animation:flow 2.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-48}}
+/* proof */
+.proof{background:var(--blue-dk);color:#fff}
+.proof ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:18px 14px;border-left:1px solid rgba(255,255,255,.25);font-weight:600;font-size:.98rem}
+.proof li:first-child{border-left:0}
+.proof li b{display:block;font-family:var(--display);font-size:1.6rem;line-height:1}
+section{padding:76px 0}
+.eyebrow{color:var(--blue-dk);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.8rem}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(2rem,4vw,3.1rem);line-height:1.02;margin:.2em 0 .4em;text-transform:uppercase;color:var(--navy)}
+/* finder */
+.finder{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:34px;margin-top:20px;align-items:start}
+.groups{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.groups button{min-height:44px;border-radius:999px;border:2px solid var(--navy);background:#fff;color:var(--navy);font:inherit;font-weight:700;padding:0 16px;cursor:pointer}
+.groups button[aria-selected="true"]{background:var(--navy);color:#fff}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.svc button{min-height:52px;text-align:left;border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 14px;font:inherit;color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:10px}
+.svc button::before{content:"";flex:0 0 12px;height:12px;border-radius:50%;border:2px solid var(--blue)}
+.svc button[aria-pressed="true"]{border-color:var(--blue-dk);background:var(--blue-lt)}
+.svc button[aria-pressed="true"]::before{background:var(--blue-dk);border-color:var(--blue-dk)}
+.order{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 18px 40px rgba(5,27,47,.08)}
+.order h3{font-family:var(--display);font-size:1.6rem;margin:0 0 6px;text-transform:uppercase;color:var(--navy)}
+.order .chosen{min-height:2.2em;color:var(--muted)}
+.order fieldset{border:0;padding:0;margin:16px 0 0}
+.order legend{font-weight:700;margin-bottom:8px}
+.counties{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.counties label{display:flex;align-items:center;gap:10px;min-height:46px;border:1px solid var(--line);border-radius:10px;padding:0 12px;cursor:pointer}
+.counties input{width:20px;height:20px;accent-color:var(--blue-dk)}
+.verdict{margin:14px 0;padding:12px 14px;border-radius:10px;background:var(--paper);font-weight:600}
+.verdict.yes{background:#e3f3ea;color:#145c34}
+.order .cta .btn{flex:1 1 160px}
+/* chris */
+.chris{background:#fff}
+.chris-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:44px;align-items:center}
+.badge{aspect-ratio:1;max-width:340px;width:100%;margin:auto;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;text-align:center;position:relative;box-shadow:0 0 0 12px var(--blue-lt),0 0 0 14px var(--blue)}
+.badge b{font-family:var(--display);font-size:clamp(4rem,10vw,6.5rem);line-height:.9;display:block}
+.badge span{display:block;font-size:.9rem;letter-spacing:.2em;text-transform:uppercase;color:#8cc8ea}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.facts div{border-left:4px solid var(--blue);padding:6px 12px}
+.facts b{display:block;color:var(--navy)}
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:34px;align-items:start}
+.map{background:var(--navy);border-radius:16px;padding:20px;color:#fff}
+.map svg{width:100%;height:auto}
+.map p{margin:10px 0 0;color:#c9dbe8;font-size:.92rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.card h3{font-family:var(--display);font-size:1.7rem;margin:0 0 12px;text-transform:uppercase;color:var(--navy)}
+.card dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;margin:0 0 18px}
+.card dt{font-weight:700}
+.card dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.card .btn-out{border-color:var(--navy);color:var(--navy)}
+.card .btn-out:hover{background:var(--blue-lt)}
+.closer{background:var(--blue-dk);color:#fff;text-align:center;padding:56px 0}
+.closer h2{color:#fff}
+.closer p{max-width:36em;margin:0 auto 1.2em;color:#e6f2fa}
+footer{background:var(--navy);color:#b7cad8;font-size:.85rem;padding:26px 0 30px}
+footer b{color:#fff}
+.callbar{display:none}
+@media (max-width:900px){
+  .hd nav{display:none}
+  .hero-grid,.finder,.chris-grid,.contact{grid-template-columns:minmax(0,1fr)}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof li:nth-child(3){border-left:0}
+}
+@media (max-width:600px){
+  body{font-size:16px;padding-bottom:70px}
+  .hd .btn span{display:none}
+  .hero-grid{padding:16px 0 40px;gap:8px}
+  h1{font-size:2.5rem}
+  .sub{font-size:1rem}
+  .cta .btn{padding:.6em .7em}
+  .sub{margin-bottom:1em}
+  .cta .btn{flex:1 1 0}
+  .pipes{width:min(300px,86%)}
+  .svc,.counties,.facts{grid-template-columns:minmax(0,1fr)}
+  section{padding:52px 0}
+  .callbar{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:8px;background:var(--navy)}
+  .callbar .btn{min-height:50px;padding:.5em}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important;animation:none!important}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top" aria-label="Urban's Plumbing, home">
+      <svg width="42" height="42" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#051b2f"/><path d="M32 10c8 12 14 20 14 28a14 14 0 0 1-28 0c0-8 6-16 14-28z" fill="#378cbe"/><text x="32" y="46" text-anchor="middle" font-family="Arial" font-weight="700" font-size="16" fill="#fff">UP</text></svg>
+      <span><b>Urban’s <span>Plumbing</span></b><small>Menomonee Falls, WI</small></span>
+    </a>
+    <nav aria-label="Page sections"><a href="#services">Services</a><a href="#chris">About Chris</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn-blue" href="tel:+12628949695">📞 <span>&nbsp;(262) 894-9695</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill">Licensed &amp; insured · Locally owned</span>
+      <h1>Master plumber for <em>Menomonee Falls</em> &amp; four counties</h1>
+      <p class="sub">Water heaters, boilers, softeners, sewer and drain cleaning, remodels and new construction. Residential, commercial and industrial, from Master Plumber Chris Urban.</p>
+      <div class="cta">
+        <a class="btn btn-white" href="tel:+12628949695">Call (262) 894-9695</a>
+        <a class="btn btn-out" href="#services">Find your service</a>
+      </div>
+    </div>
+    <div class="pipes">
+      <svg viewBox="0 0 460 330" role="img" aria-label="Illustration: a blue pipe run with a valve, elbow joints and flowing water">
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 70h170a40 40 0 0 1 40 40v90a40 40 0 0 0 40 40h170" stroke="#378cbe" stroke-width="34"/>
+          <path d="M20 70h170a40 40 0 0 1 40 40v90a40 40 0 0 0 40 40h170" stroke="#5aa6d3" stroke-width="12" opacity=".7"/>
+          <path class="flow" d="M20 70h170a40 40 0 0 1 40 40v90a40 40 0 0 0 40 40h170" stroke="#d9ecf7" stroke-width="5"/>
+        </g>
+        <g fill="#0b2a45" stroke="#8cc8ea" stroke-width="3">
+          <rect x="84" y="44" width="26" height="52" rx="4"/>
+          <rect x="350" y="214" width="26" height="52" rx="4"/>
+          <rect x="204" y="130" width="52" height="24" rx="4"/>
+        </g>
+        <g transform="translate(300 116)">
+          <rect x="-8" y="0" width="16" height="44" fill="#0b2a45" stroke="#8cc8ea" stroke-width="3"/>
+          <circle cx="0" cy="-6" r="30" fill="none" stroke="#fff" stroke-width="8"/>
+          <path d="M0-36v60M-30-6h60" stroke="#fff" stroke-width="6"/>
+        </g>
+        <path d="M440 240c0 0 10 18 10 26a10 10 0 0 1-20 0c0-8 10-26 10-26z" fill="#8cc8ea"/>
+        <text x="20" y="320" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="700" font-size="22" letter-spacing="4" fill="#8cc8ea">27+ YEARS OF EXPERIENCE</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="proof">
+  <ul class="wrap" aria-label="Quick facts">
+    <li><b>27+ yrs</b>experience</li>
+    <li><b>Master</b>plumber owner</li>
+    <li><b>4</b>counties served</li>
+    <li><b>Res · Com · Ind</b>all three</li>
+  </ul>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <span class="eyebrow">Service finder</span>
+    <h2>What do you need Chris for?</h2>
+    <p style="max-width:42em">Pick a group, tap the jobs on your list, then check your county. You’ll get an email to Chris ready to send.</p>
+    <div class="finder">
+      <div>
+        <div class="groups" role="tablist" aria-label="Service groups">
+          <button role="tab" aria-selected="true" data-g="0">Repair &amp; drains</button>
+          <button role="tab" aria-selected="false" data-g="1">Water &amp; heat</button>
+          <button role="tab" aria-selected="false" data-g="2">Remodel &amp; new build</button>
+        </div>
+        <div class="svc" id="svc" role="group" aria-label="Services in this group"></div>
+      </div>
+      <div class="order" aria-live="polite">
+        <h3>Your job list</h3>
+        <p class="chosen" id="chosen">Nothing picked yet.</p>
+        <fieldset>
+          <legend>Which county is the job in?</legend>
+          <div class="counties">
+            <label><input type="radio" name="county" value="Milwaukee County"> Milwaukee</label>
+            <label><input type="radio" name="county" value="Waukesha County"> Waukesha</label>
+            <label><input type="radio" name="county" value="Washington County"> Washington</label>
+            <label><input type="radio" name="county" value="Ozaukee County"> Ozaukee</label>
+            <label style="grid-column:1/-1"><input type="radio" name="county" value="other"> Somewhere else</label>
+          </div>
+        </fieldset>
+        <p class="verdict" id="verdict">Pick a county to check.</p>
+        <div class="cta">
+          <a class="btn btn-blue" id="mail" href="mailto:chris@urbansplumbing.com">Email Chris</a>
+          <a class="btn btn-out" style="border-color:var(--navy);color:var(--navy)" href="tel:+12628949695">Call instead</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="chris" id="chris">
+  <div class="wrap chris-grid">
+    <div class="badge" aria-hidden="true"><div><b>27+</b><span>years experience</span></div></div>
+    <div>
+      <span class="eyebrow">Meet the owner</span>
+      <h2>Locally owned and run by Master Plumber Chris Urban</h2>
+      <p>Urban’s Plumbing is a locally owned, licensed and insured shop based in Menomonee Falls. Chris brings over 27 years of experience to homes, businesses and industrial sites across Milwaukee, Waukesha, Washington and Ozaukee Counties.</p>
+      <div class="facts">
+        <div><b>Licensed &amp; insured</b>Locally owned</div>
+        <div><b>Menomonee Falls</b>Home base</div>
+        <div><b>Homes &amp; businesses</b>Residential, commercial, industrial</div>
+        <div><b>Owner-run</b>By Master Plumber Chris Urban</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <div class="map">
+      <svg viewBox="0 0 400 300" role="img" aria-label="Simplified map of the four counties served: Ozaukee, Washington, Waukesha and Milwaukee">
+        <g stroke="#051b2f" stroke-width="4">
+          <path d="M40 20h160v130H40z" fill="#1f6a96"/>
+          <path d="M200 20h110l10 130H200z" fill="#378cbe"/>
+          <path d="M40 150h160v130H40z" fill="#378cbe"/>
+          <path d="M200 150h120l20 130H200z" fill="#1f6a96"/>
+        </g>
+        <g font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="700" font-size="22" fill="#fff" text-anchor="middle">
+          <text x="120" y="90">WASHINGTON</text><text x="258" y="90">OZAUKEE</text>
+          <text x="120" y="222">WAUKESHA</text><text x="268" y="222">MILWAUKEE</text>
+        </g>
+        <circle cx="196" cy="160" r="9" fill="#fff" stroke="#051b2f" stroke-width="3"/>
+        <text x="210" y="176" font-family="Source Sans 3,Arial,sans-serif" font-size="14" fill="#fff">Menomonee Falls</text>
+      </svg>
+      <p>Simplified map, not to scale. Service area as listed on urbansplumbing.com.</p>
+    </div>
+    <div class="card">
+      <h3>Talk to Chris</h3>
+      <dl>
+        <dt>Phone</dt><dd><a href="tel:+12628949695">(262) 894-9695</a></dd>
+        <dt>Email</dt><dd><a href="mailto:chris@urbansplumbing.com">chris@urbansplumbing.com</a></dd>
+        <dt>Based in</dt><dd>Menomonee Falls, WI</dd>
+        <dt>Serving</dt><dd>Milwaukee, Waukesha, Washington &amp; Ozaukee Counties</dd>
+      </dl>
+      <p style="margin:0 0 16px">Urban’s Plumbing points customers to its 5-star rating on Yelp. Read what reviewers say there.</p>
+      <div class="cta">
+        <a class="btn btn-blue" href="tel:+12628949695">Call now</a>
+        <a class="btn btn-out" href="mailto:chris@urbansplumbing.com">Email</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site</h2>
+    <p>Urban’s Plumbing with every service in one place, Chris front and center, and a page that fits any screen.</p>
+    <a class="btn btn-white" href="tel:+12628949695">Call (262) 894-9695</a>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Website by Cream City Post</b> · Independent website concept, not the official Urban’s Plumbing site. Logo set in type in their blue and navy; owner, services, service area, phone and email from urbansplumbing.com. Illustrations stand in for job photos.</p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-white" href="tel:+12628949695">Call (262) 894-9695</a>
+  <a class="btn btn-out" href="mailto:chris@urbansplumbing.com">Email</a>
+</div>
+
+<script>
+(function(){
+  var groups=[
+    ['Sewer & drain cleaning','Sump pumps','Disposals','Fixtures & faucets','Re-piping','Gas lines'],
+    ['Water heaters','Boilers','Water softeners & iron filters','RO drinking water','Well pressure tanks'],
+    ['Bath remodeling','Kitchen remodeling','New construction']
+  ];
+  var picked={}, g=0;
+  var svc=document.getElementById('svc'), chosen=document.getElementById('chosen'), verdict=document.getElementById('verdict'), mail=document.getElementById('mail');
+  var tabs=[].slice.call(document.querySelectorAll('.groups button'));
+  function drawGroup(){
+    svc.innerHTML='';
+    groups[g].forEach(function(name){
+      var b=document.createElement('button');b.type='button';b.textContent=name;b.setAttribute('aria-pressed',picked[name]?'true':'false');
+      b.addEventListener('click',function(){picked[name]=!picked[name];if(!picked[name])delete picked[name];b.setAttribute('aria-pressed',picked[name]?'true':'false');update();});
+      svc.appendChild(b);
+    });
+  }
+  function county(){var r=document.querySelector('input[name=county]:checked');return r?r.value:null}
+  function update(){
+    var list=Object.keys(picked);
+    chosen.textContent=list.length?list.join(' · '):'Nothing picked yet.';
+    var c=county();
+    if(!c){verdict.className='verdict';verdict.textContent='Pick a county to check.';}
+    else if(c==='other'){verdict.className='verdict';verdict.textContent='Urban’s lists Milwaukee, Waukesha, Washington and Ozaukee Counties. Call Chris to ask about your location.';}
+    else{verdict.className='verdict yes';verdict.textContent='Yes, '+c+' is in Urban’s Plumbing’s service area.';}
+    var body='Hi Chris,\n\nI need help with: '+(list.length?list.join(', '):'a plumbing job')+'.\nLocation: '+(c&&c!=='other'?c:'(my town)')+'.\n\nThanks!';
+    mail.href='mailto:chris@urbansplumbing.com?subject='+encodeURIComponent('Plumbing request: '+(list[0]||'service'))+'&body='+encodeURIComponent(body);
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(o){o.setAttribute('aria-selected','false')});t.setAttribute('aria-selected','true');g=+t.dataset.g;drawGroup();});});
+  [].forEach.call(document.querySelectorAll('input[name=county]'),function(r){r.addEventListener('change',update)});
+  drawGroup();update();
+})();
+</script>
+</body>
+</html>

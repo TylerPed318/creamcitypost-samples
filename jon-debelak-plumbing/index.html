@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Jon Debelak Plumbing &amp; Heating Inc — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23111'/%3E%3Cpath d='M0 46 64 30v10L0 56z' fill='%23c01112'/%3E%3Cpath d='M0 56 64 40v6L0 62z' fill='%2329bed1'/%3E%3Ctext x='32' y='30' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='22' fill='%23fff'%3EJD%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600;800&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#c01112; --red-dk:#9a0d0e; --cyan:#29bed1; --cyan-dk:#0f7f8e; --cyan-lt:#dff6f9; --black:#111; --white:#fff; --paper:#fafafa; --ink:#161616; --muted:#555; --line:#e4e4e4;
+  --display:"Roboto Slab",Georgia,serif; --body:"Rubik",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--paper);font-size:17px;line-height:1.55}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cyan-dk);outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.65em 1.25em;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid transparent;font-family:inherit;font-size:1rem;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-dk)}
+.btn-ink{background:var(--black);color:#fff}
+.btn-line{border-color:var(--black);color:var(--black);background:#fff}
+.btn-line:hover{background:var(--cyan-lt)}
+.stripe{height:12px;background:linear-gradient(var(--red) 0 58%,#fff 58% 70%,var(--cyan) 70%)}
+header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 1px 0 var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo b{font-family:var(--display);font-weight:800;font-size:1.3rem;line-height:1;display:block}
+.logo small{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--red);font-weight:700}
+.hd nav{display:flex;gap:20px;font-weight:500;font-size:.95rem}
+.hd nav a{text-decoration:none}
+.hd nav a:hover{color:var(--red)}
+.hd .btn{min-height:44px;padding:.45em 1em}
+/* hero */
+.hero{background:#fff}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center;padding:54px 0 64px}
+.since{display:inline-flex;align-items:center;gap:10px;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:.14em;font-size:.82rem}
+.since::before{content:"";width:34px;height:4px;background:var(--cyan)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2.3rem,5vw,4rem);line-height:1.04;margin:.3em 0 .35em}
+h1 mark{background:linear-gradient(transparent 62%,rgba(41,190,209,.45) 62%);color:inherit}
+.sub{color:var(--muted);font-size:1.1rem;max-width:32em;margin:0 0 1.4em}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.vanframe{position:relative;margin:0}
+.vanframe img{width:100%;height:auto;background:var(--cyan-lt);aspect-ratio:4/3;object-fit:cover;border-radius:10px;box-shadow:14px 14px 0 var(--cyan)}
+.vanframe::before{content:"";position:absolute;left:-14px;top:-14px;width:90px;height:90px;border-left:8px solid var(--red);border-top:8px solid var(--red);border-radius:10px 0 0 0}
+.vanframe figcaption{font-size:.85rem;color:var(--muted);margin-top:22px}
+/* proof */
+.proof{background:var(--black);color:#fff}
+.proof ul{list-style:none;margin:0 auto;padding:16px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.proof li{font-weight:500;display:flex;gap:10px;align-items:center}
+.proof li b{color:var(--cyan)}
+section{padding:74px 0}
+.eyebrow{color:var(--red);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(1.9rem,3.6vw,2.8rem);line-height:1.08;margin:.25em 0 .45em}
+/* today */
+.today{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:30px;align-items:stretch}
+.status{background:var(--black);color:#fff;border-radius:14px;padding:26px;position:relative;overflow:hidden}
+.status::after{content:"";position:absolute;right:-40px;bottom:-30px;width:220px;height:80px;background:linear-gradient(var(--red) 0 60%,var(--cyan) 60%);transform:rotate(-14deg)}
+.lamp{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem;padding:.4em .9em;border-radius:999px;background:#2a2a2a}
+.lamp i{width:12px;height:12px;border-radius:50%;background:#888}
+.lamp.open i{background:#3bd16f;box-shadow:0 0 0 4px rgba(59,209,111,.25)}
+.lamp.closed i{background:var(--red)}
+.status h3{font-family:var(--display);font-size:1.7rem;margin:16px 0 6px}
+.status p{color:#cfcfcf;margin:0 0 6px;position:relative;z-index:1}
+.week{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:4px;position:relative;z-index:1}
+.week li{display:flex;justify-content:space-between;gap:10px;padding:5px 10px;border-radius:6px;font-size:.95rem}
+.week li.now{background:#2a2a2a;color:var(--cyan)}
+.picker{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px}
+.picker h3{font-family:var(--display);font-size:1.5rem;margin:0 0 4px}
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.opt{min-height:84px;border:2px solid var(--line);border-radius:10px;background:#fff;font:inherit;color:inherit;cursor:pointer;padding:10px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;text-align:left}
+.opt svg{width:30px;height:30px}
+.opt b{font-size:.95rem}
+.opt[aria-pressed="true"]{border-color:var(--red);background:#fff4f4}
+.out{background:var(--cyan-lt);border-radius:10px;padding:14px;font-size:.95rem;overflow-wrap:anywhere}
+.out b{display:block;margin-bottom:4px}
+.picker .cta{margin-top:14px}
+.picker .cta .btn{flex:1 1 150px}
+/* reviews */
+.reviews{background:#fff}
+.wall{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:start;margin-top:14px}
+.quote{background:var(--paper);border-radius:12px;padding:24px;border-top:6px solid var(--red)}
+.quote+.quote{border-top-color:var(--cyan);margin-top:18px}
+.quote p{font-family:var(--display);font-weight:600;font-size:1.2rem;line-height:1.4;margin:0 0 10px}
+.quote cite{font-style:normal;color:var(--muted);font-size:.92rem}
+.photo2 img{width:100%;height:auto;background:var(--cyan-lt);aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.photo2 figcaption{font-size:.85rem;color:var(--muted);margin-top:8px}
+.themes{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.themes span{border:1px solid var(--line);border-radius:999px;padding:.3em .9em;font-size:.9rem;background:#fff}
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:start}
+.card{background:#fff;border:2px solid var(--black);border-radius:14px;padding:24px}
+.card h3{font-family:var(--display);font-size:1.6rem;margin:0 0 12px}
+.card dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;margin:0 0 18px}
+.card dt{font-weight:700}
+.card dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.why{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.why li{padding-left:34px;position:relative}
+.why li::before{content:"";position:absolute;left:0;top:6px;width:20px;height:12px;background:linear-gradient(var(--red) 0 55%,var(--cyan) 55%);transform:skewY(-14deg)}
+.closer{background:var(--red);color:#fff;text-align:center;padding:56px 0}
+.closer p{max-width:36em;margin:0 auto 1.2em}
+.closer .btn{background:#fff;color:var(--red)}
+footer{background:var(--black);color:#bbb;font-size:.85rem;padding:26px 0 30px}
+footer b{color:#fff}
+.callbar{display:none}
+@media (max-width:900px){
+  .hd nav{display:none}
+  .hero-grid,.today,.wall,.contact{grid-template-columns:minmax(0,1fr)}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:600px){
+  body{font-size:16px;padding-bottom:70px}
+  .logo b{font-size:1.05rem}
+  .hd .btn span{display:none}
+  .hero-grid{padding:20px 0 40px;gap:14px}
+  h1{margin:.25em 0 .3em}
+  .sub{margin-bottom:1em}
+  .cta .btn{flex:1 1 0}
+  .vanframe img{box-shadow:8px 8px 0 var(--cyan)}
+  .vanframe::before{left:-8px;top:-8px;width:60px;height:60px;border-width:6px}
+  .opts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  section{padding:52px 0}
+  .callbar{display:grid;grid-template-columns:1.3fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:8px;background:var(--black)}
+  .callbar .btn{min-height:50px;padding:.5em}
+  .callbar .btn-line{background:transparent;color:#fff;border-color:var(--cyan)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="stripe" aria-hidden="true"></div>
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top" aria-label="Jon Debelak Plumbing and Heating, home">
+      <svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#111"/><path d="M0 46 64 30v10L0 56z" fill="#c01112"/><path d="M0 56 64 40v6L0 62z" fill="#29bed1"/><text x="32" y="30" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="22" fill="#fff">JD</text></svg>
+      <span><b>Jon Debelak</b><small>Plumbing &amp; Heating Inc</small></span>
+    </a>
+    <nav aria-label="Page sections"><a href="#today">Same-day help</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn-red" href="tel:+12623704005">📞 <span>&nbsp;(262) 370-4005</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="since">Since 1992 · Sussex, WI</span>
+      <h1>Sussex plumber since 1992, with <mark>same-day service</mark> available</h1>
+      <p class="sub">Plumbing repair, water heaters, sewer and drain cleaning, bathroom remodeling and new construction across Southeastern Wisconsin. Fastest way to reach Jon: call or text.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="tel:+12623704005">Call (262) 370-4005</a>
+        <a class="btn btn-line" href="sms:+12623704005">Text Jon</a>
+      </div>
+    </div>
+    <figure class="vanframe">
+      <img src="https://i0.wp.com/jondebelakplumbingwi.com/wp-content/uploads/2020/10/Jon-Debelak-1.jpg?w=1280" width="1280" height="960" alt="A Jon Debelak Plumbing &amp; Heating work van with the company lettering on its side" fetchpriority="high">
+      <figcaption>One of the Jon Debelak Plumbing &amp; Heating vans.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="proof">
+  <ul class="wrap" aria-label="Quick facts">
+    <li><b>1992</b> serving SE Wisconsin</li>
+    <li><b>Master Plumber</b> ID 223840</li>
+    <li><b>Insured</b> &amp; bonded</li>
+    <li><b>Free</b> estimates</li>
+  </ul>
+</div>
+
+<section id="today">
+  <div class="wrap">
+    <span class="eyebrow">Same-day help</span>
+    <h2>Is Jon’s shop open right now?</h2>
+    <div class="today">
+      <div class="status" aria-live="polite">
+        <span class="lamp" id="lamp"><i></i><span id="lampText">Checking…</span></span>
+        <h3 id="statusHead">Mon–Fri 7:30am–4:30pm</h3>
+        <p id="statusLine">Hours vary by appointment. Same-day service available.</p>
+        <ul class="week" id="week"></ul>
+      </div>
+      <div class="picker">
+        <h3>What’s going on?</h3>
+        <p style="margin:0;color:var(--muted)">Tap the closest match. We’ll write the text for you.</p>
+        <div class="opts" role="group" aria-label="Problem type">
+          <button class="opt" type="button" aria-pressed="true" data-m="plumbing repair"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 4c5 7 8 11 8 15a8 8 0 0 1-16 0c0-4 3-8 8-15z" fill="#29bed1"/></svg><b>Leak or repair</b></button>
+          <button class="opt" type="button" aria-pressed="false" data-m="my water heater"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="8" y="3" width="14" height="24" rx="4" fill="#111"/><path d="M15 12c2 3 3 4 3 6a3 3 0 0 1-6 0c0-2 1-3 3-6z" fill="#c01112"/></svg><b>Water heater</b></button>
+          <button class="opt" type="button" aria-pressed="false" data-m="a slow or clogged sewer or drain"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="11" fill="none" stroke="#111" stroke-width="3"/><path d="M9 15h12M15 9v12" stroke="#111" stroke-width="2.5"/></svg><b>Sewer or drain</b></button>
+          <button class="opt" type="button" aria-pressed="false" data-m="a bathroom remodel"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M4 15h22v4a6 6 0 0 1-6 6h-10a6 6 0 0 1-6-6z" fill="#29bed1"/><path d="M7 15V7a3 3 0 0 1 6 0" fill="none" stroke="#111" stroke-width="2.5"/></svg><b>Bathroom remodel</b></button>
+          <button class="opt" type="button" aria-pressed="false" data-m="new fixtures"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M6 10h12a6 6 0 0 1 6 6v2h-4v-2a2 2 0 0 0-2-2H6z" fill="#111"/><path d="M22 21c1 2 2 3 2 4a2 2 0 0 1-4 0c0-1 1-2 2-4z" fill="#29bed1"/></svg><b>Fixtures</b></button>
+          <button class="opt" type="button" aria-pressed="false" data-m="a new construction install"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M4 14 15 5l11 9v12H4z" fill="none" stroke="#111" stroke-width="2.5"/><path d="M12 26v-7h6v7" fill="#c01112"/></svg><b>New construction</b></button>
+        </div>
+        <div class="out"><b>Your text to Jon</b><span id="msg"></span></div>
+        <div class="cta">
+          <a class="btn btn-red" id="sms" href="sms:+12623704005">Send this text</a>
+          <a class="btn btn-ink" href="tel:+12623704005">Call now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <span class="eyebrow">From their testimonials page</span>
+    <h2>What customers say about Jon</h2>
+    <div class="wall">
+      <div>
+        <div class="quote"><p>“Responsive, very fast work. Of three plumbing companies I’ve used in the area, definitely the best. Will use again.”</p><cite>Angie’s List Review</cite></div>
+        <div class="quote"><p>“Skilled and creative plumbing saved me thousands of dollars…”</p><cite>Judy B., Google Review</cite></div>
+        <div class="themes" aria-label="Themes from their testimonials"><span>Fast, same-day response</span><span>Honest pricing</span><span>Repairs explained clearly</span></div>
+      </div>
+      <figure class="photo2" style="margin:0">
+        <img src="https://i0.wp.com/jondebelakplumbingwi.com/wp-content/uploads/2020/10/Jon-Debelak-3.jpg?w=1280" width="1280" height="960" loading="lazy" alt="Jon Debelak Plumbing &amp; Heating lettered work vans">
+        <figcaption>On the road across Southeastern Wisconsin.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <div>
+      <span class="eyebrow">Why call Jon</span>
+      <h2>A Sussex shop with a master plumber’s name on the van</h2>
+      <ul class="why">
+        <li>Serving Southeastern Wisconsin since 1992, based in Sussex.</li>
+        <li>Master Plumber ID 223840; fully insured and bonded.</li>
+        <li>Free estimates and same-day appointments.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Call or text</h3>
+      <dl>
+        <dt>Phone</dt><dd><a href="tel:+12623704005">(262) 370-4005</a></dd>
+        <dt>Also</dt><dd><a href="tel:+12622464460">(262) 246-4460</a></dd>
+        <dt>Hours</dt><dd>Mon–Fri 7:30am–4:30pm<br>Hours vary by appointment<br>Same-day service available</dd>
+        <dt>Based in</dt><dd>Sussex, WI · serving Southeastern Wisconsin</dd>
+      </dl>
+      <div class="cta">
+        <a class="btn btn-red" href="tel:+12623704005">Call now</a>
+        <a class="btn btn-line" href="sms:+12623704005">Text</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site</h2>
+    <p>Jon Debelak Plumbing &amp; Heating with your real vans, your own reviews and a fast way to call or text you.</p>
+    <a class="btn" href="tel:+12623704005">Call (262) 370-4005</a>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Website by Cream City Post</b> · Independent website concept, not the official Jon Debelak Plumbing &amp; Heating Inc site. Logo set in type in their red and cyan; services, hours, license ID, testimonials and van photos from jondebelakplumbingwi.com.</p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-red" href="tel:+12623704005">Call (262) 370-4005</a>
+  <a class="btn btn-line" href="sms:+12623704005">Text Jon</a>
+</div>
+
+<script>
+(function(){
+  // Hours as posted: Mon–Fri 7:30am–4:30pm (America/Chicago)
+  var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));
+  var d=now.getDay(), mins=now.getHours()*60+now.getMinutes();
+  var open=d>=1&&d<=5&&mins>=450&&mins<990;
+  var lamp=document.getElementById('lamp'),lt=document.getElementById('lampText'),head=document.getElementById('statusHead');
+  lamp.className='lamp '+(open?'open':'closed');
+  lt.textContent=open?'Open now':'Closed now';
+  if(open){head.textContent='Open until 4:30pm today';}
+  else{
+    var next=d, label;
+    if(d>=1&&d<=5&&mins<450){label='today at 7:30am';}
+    else{do{next=(next+1)%7}while(next===0||next===6);label=(next===(d+1)%7?'tomorrow':days[next])+' at 7:30am';}
+    head.textContent='Opens '+label;
+  }
+  var week=document.getElementById('week');
+  [1,2,3,4,5].forEach(function(i){
+    var li=document.createElement('li');if(i===d)li.className='now';
+    var a=document.createElement('span');a.textContent=days[i];
+    var b=document.createElement('span');b.textContent='7:30am–4:30pm';
+    li.appendChild(a);li.appendChild(b);week.appendChild(li);
+  });
+  var opts=[].slice.call(document.querySelectorAll('.opt')),msg=document.getElementById('msg'),sms=document.getElementById('sms');
+  function render(){
+    var p=opts.filter(function(o){return o.getAttribute('aria-pressed')==='true'}).map(function(o){return o.dataset.m});
+    var t='Hi Jon, I need help with '+(p.length?p.join(' and '):'a plumbing problem')+'. Is a same-day appointment possible?';
+    msg.textContent=t;sms.href='sms:+12623704005?&body='+encodeURIComponent(t);
+  }
+  opts.forEach(function(o){o.addEventListener('click',function(){o.setAttribute('aria-pressed',o.getAttribute('aria-pressed')==='true'?'false':'true');render();});});
+  render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Zombor Home Repair — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23000'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' font-size='24' fill='%23c89830'%3EZHR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#000; --ink:#111; --coal:#161616; --gold:#c89830; --gold-lt:#e3bd5f; --gold-dk:#8a6413; --white:#fff; --paper:#f6f3ec; --muted:#55514a; --line:#e3dccb;
+  --display:"Archivo Black","Arial Black",Arial,sans-serif; --body:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--paper);font-size:17px;line-height:1.55}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7em 1.3em;border-radius:4px;font-weight:700;text-decoration:none;border:2px solid transparent;font-family:inherit;font-size:1rem;cursor:pointer;transition:transform .15s,background .15s,color .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:#000}
+.btn-gold:hover{background:var(--gold-lt)}
+.btn-ghost{border-color:var(--gold);color:var(--gold);background:transparent}
+.btn-ghost:hover{background:var(--gold);color:#000}
+.btn-dark{background:#000;color:var(--gold)}
+header{position:sticky;top:0;z-index:20;background:#000;color:#fff;border-bottom:3px solid var(--gold)}
+.hd{display:flex;align-items:center;justify-content:space-between;min-height:66px;gap:12px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo .mark{font-family:var(--display);color:#000;background:var(--gold);padding:.15em .45em;font-size:1.3rem;letter-spacing:.04em;border-radius:3px}
+.logo b{font-family:var(--display);font-weight:400;font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;line-height:1.1}
+.logo small{display:block;font-family:var(--body);font-size:.7rem;letter-spacing:.22em;color:var(--gold-lt)}
+.hd nav{display:flex;gap:20px;font-size:.92rem}
+.hd nav a{text-decoration:none}
+.hd nav a:hover{color:var(--gold-lt)}
+.hd .btn{min-height:44px;padding:.5em 1em}
+/* hero */
+.hero{background:#000;color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:14px;background:repeating-linear-gradient(90deg,var(--gold) 0 2px,transparent 2px 16px),repeating-linear-gradient(90deg,var(--gold) 0 2px,transparent 2px 80px);background-size:auto 7px,auto 14px;background-repeat:repeat-x;background-position:0 100%,0 100%}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:44px;align-items:center;padding:56px 0 72px}
+.tag{color:var(--gold-lt);font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.8rem}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(2.4rem,5.6vw,4.6rem);line-height:1;margin:.3em 0 .35em}
+h1 em{font-style:normal;color:var(--gold)}
+.sub{color:#d9d4c8;font-size:1.1rem;max-width:32em;margin:0 0 1.5em}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.years{position:relative;justify-self:center;width:min(400px,100%)}
+.years svg{width:100%;height:auto}
+/* proof */
+.proof{background:var(--gold);color:#000}
+.proof ul{list-style:none;margin:0 auto;padding:16px 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;font-weight:700}
+.proof li{display:flex;align-items:center;gap:10px}
+.proof li::before{content:"";width:10px;height:10px;background:#000;transform:rotate(45deg)}
+section{padding:76px 0}
+.eyebrow{color:var(--gold-dk);font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.8rem}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(1.9rem,3.8vw,3rem);line-height:1.05;margin:.25em 0 .45em}
+/* doors */
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.door{position:relative;background:#fff;border:3px solid #000;border-radius:10px 10px 4px 4px;padding:22px 20px 20px;text-align:left;font:inherit;color:inherit;cursor:pointer;min-height:180px;display:flex;flex-direction:column;justify-content:flex-end;transition:transform .2s, box-shadow .2s}
+.door::before{content:"";position:absolute;right:18px;top:50%;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px #000}
+.door svg{width:56px;height:56px;margin-bottom:auto}
+.door b{font-family:var(--display);font-weight:400;font-size:1.3rem;display:block;margin-top:18px}
+.door span{color:var(--muted);font-size:.95rem}
+.door:hover{transform:translateY(-3px)}
+.door[aria-selected="true"]{background:#000;color:#fff;box-shadow:8px 8px 0 var(--gold)}
+.door[aria-selected="true"] span{color:#d9d4c8}
+.door[aria-selected="true"] svg *{stroke:var(--gold)}
+.room{margin-top:26px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:28px;background:#fff;border:2px solid var(--line);border-radius:12px;padding:26px}
+.room h3{font-family:var(--display);font-weight:400;font-size:1.5rem;margin:0 0 8px}
+.room ul{margin:10px 0 0;padding-left:1.1em}
+.note{background:var(--paper);border-left:5px solid var(--gold);padding:16px;border-radius:6px}
+.note label{display:block;font-weight:700;margin-bottom:6px;font-size:.92rem}
+.note select{width:100%;min-height:46px;border:2px solid #000;border-radius:4px;font:inherit;padding:0 10px;background:#fff}
+.note .msg{font-size:.9rem;color:var(--muted);margin:12px 0;overflow-wrap:anywhere}
+.note .cta .btn{flex:1 1 140px}
+/* story */
+.story{background:var(--coal);color:#fff}
+.story-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.story h2{color:#fff}
+.story p{color:#d9d4c8}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.step{border:2px solid var(--gold);border-radius:8px;padding:18px}
+.step i{font-style:normal;font-family:var(--display);color:var(--gold);font-size:1.8rem;display:block}
+.step b{display:block;margin:4px 0}
+.step span{font-size:.92rem;color:#cfc9bb}
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px;align-items:start}
+.themes{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:12px}
+.themes li{background:#fff;border:2px solid var(--line);border-radius:8px;padding:14px 16px 14px 48px;position:relative}
+.themes li::before{content:"✓";position:absolute;left:16px;top:12px;width:22px;height:22px;border-radius:50%;background:var(--gold);color:#000;font-weight:700;display:grid;place-items:center;font-size:.85rem}
+.card{background:#000;color:#fff;border-radius:12px;padding:26px;border-top:8px solid var(--gold)}
+.card h3{font-family:var(--display);font-weight:400;font-size:1.6rem;margin:0 0 12px}
+.card dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:0 0 20px}
+.card dt{color:var(--gold-lt);font-weight:700}
+.card dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.closer{background:var(--gold);text-align:center;padding:56px 0}
+.closer p{max-width:36em;margin:0 auto 1.2em}
+footer{background:#000;color:#bdb7a8;font-size:.85rem;padding:26px 0 30px}
+footer b{color:var(--gold-lt)}
+.callbar{display:none}
+@media (max-width:900px){
+  .hd nav{display:none}
+  .hero-grid,.room,.story-grid,.contact{grid-template-columns:minmax(0,1fr)}
+  .doors{grid-template-columns:minmax(0,1fr)}
+  .door{min-height:0;flex-direction:row;align-items:center;gap:16px;justify-content:flex-start;padding-right:44px}
+  .door svg{margin:0;flex:0 0 48px;width:48px;height:48px}
+  .door b{margin-top:0}
+}
+@media (max-width:600px){
+  body{font-size:16px;padding-bottom:70px}
+  .logo b{font-size:.92rem}
+  .hd .btn span{display:none}
+  .hero-grid{padding:16px 0 40px;gap:8px}
+  h1{font-size:2.3rem;margin:.25em 0 .3em}
+  .sub{font-size:1rem}
+  .cta .btn{padding:.6em .8em}
+  .sub{margin-bottom:1em}
+  .cta .btn{flex:1 1 0}
+  .years{width:min(270px,78%)}
+  .steps{grid-template-columns:minmax(0,1fr)}
+  section{padding:52px 0}
+  .callbar{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:8px;background:#000;border-top:3px solid var(--gold)}
+  .callbar .btn{min-height:50px;padding:.5em}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.btn:hover,.door:hover{transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top" aria-label="Zombor Home Repair, home">
+      <span class="mark">ZHR</span>
+      <span><b>Zombor</b><small>HOME REPAIR</small></span>
+    </a>
+    <nav aria-label="Page sections"><a href="#services">Services</a><a href="#how">How it works</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn-gold" href="tel:+12626138621">📞 <span>&nbsp;262-613-8621</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag">Pewaukee, WI · Handyman service</span>
+      <h1>Home repair &amp; basements, <em>done right</em> in Pewaukee</h1>
+      <p class="sub">A handyman service with 25+ years of experience. Have something that needs fixing? Contact Zombor Home Repair for a free quote.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="tel:+12626138621">Call 262-613-8621</a>
+        <a class="btn btn-ghost" href="#services">Free quote</a>
+      </div>
+    </div>
+    <div class="years">
+      <svg viewBox="0 0 400 300" role="img" aria-label="Illustration: a gold spirit level reading 25 plus years">
+        <rect x="10" y="110" width="380" height="84" rx="10" fill="#c89830"/>
+        <rect x="10" y="110" width="380" height="84" rx="10" fill="none" stroke="#e3bd5f" stroke-width="3"/>
+        <g stroke="#000" stroke-width="3"><path d="M40 110v18M70 110v12M100 110v18M130 110v12M270 110v12M300 110v18M330 110v12M360 110v18"/></g>
+        <rect x="140" y="126" width="120" height="52" rx="26" fill="#1c1c1c" stroke="#000" stroke-width="4"/>
+        <rect x="146" y="132" width="108" height="40" rx="20" fill="#b9d98a"/>
+        <ellipse cx="200" cy="152" rx="20" ry="12" fill="#f2f8e4"/>
+        <path d="M178 132v40M222 132v40" stroke="#000" stroke-width="3"/>
+        <text x="200" y="88" text-anchor="middle" font-family="Archivo Black,Arial Black,sans-serif" font-size="70" fill="#fff">25+</text>
+        <text x="200" y="240" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-weight="700" font-size="20" letter-spacing="6" fill="#c89830">YEARS OF EXPERIENCE</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="proof">
+  <ul class="wrap" aria-label="Quick facts">
+    <li>25+ years of experience</li>
+    <li>Free quotes</li>
+    <li>Basements &amp; sheds</li>
+    <li>Based in Pewaukee</li>
+  </ul>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <span class="eyebrow">Pick a door</span>
+    <h2>What needs doing at your place?</h2>
+    <p style="max-width:40em">Open the door that fits your job. You’ll see the kind of work Zombor posts, and a ready-to-send note for a free quote.</p>
+    <div class="doors" role="tablist" aria-label="Kinds of work">
+      <button class="door" role="tab" id="t-fix" aria-controls="room" aria-selected="true" data-k="fix">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M14 42 34 22m4-8a8 8 0 0 0-8 10l-16 16 4 4 16-16a8 8 0 0 0 10-8l-5 5-5-1-1-5z" fill="none" stroke="#000" stroke-width="3.5" stroke-linejoin="round"/></svg>
+        <span><b>Fix-it list</b><span>Something around the house that needs fixing</span></span>
+      </button>
+      <button class="door" role="tab" id="t-base" aria-controls="room" aria-selected="false" data-k="base">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M8 48h40M12 48V20M22 48V20M32 48V20M42 48V20M8 20h40M8 14h40" fill="none" stroke="#000" stroke-width="3.5"/></svg>
+        <span><b>Basements</b><span>Framing and finishing a basement</span></span>
+      </button>
+      <button class="door" role="tab" id="t-shed" aria-controls="room" aria-selected="false" data-k="shed">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M8 26 28 10l20 16M12 24v24h32V24M22 48V34h12v14" fill="none" stroke="#000" stroke-width="3.5" stroke-linejoin="round"/></svg>
+        <span><b>Sheds</b><span>A new shed built in your yard</span></span>
+      </button>
+    </div>
+    <div class="room" id="room" role="tabpanel" aria-live="polite">
+      <div>
+        <h3 id="r-title"></h3>
+        <p id="r-body"></p>
+        <ul id="r-list"></ul>
+      </div>
+      <div class="note">
+        <label for="when">How soon?</label>
+        <select id="when">
+          <option>Soon, it’s bugging me</option>
+          <option>In the next few weeks</option>
+          <option>Planning ahead</option>
+        </select>
+        <p class="msg" id="msg"></p>
+        <div class="cta">
+          <a class="btn btn-dark" id="sms" href="sms:+12626138621">Text it</a>
+          <a class="btn btn-gold" id="mail" href="mailto:Zomborhomerepair@gmail.com">Email it</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="how">
+  <div class="wrap story-grid">
+    <div>
+      <span class="eyebrow" style="color:var(--gold-lt)">Local and hands-on</span>
+      <h2>One call to a Pewaukee handyman</h2>
+      <p>Zombor Home Repair has shared its basement framing and finishing jobs and a shed build on Facebook. On the finished site, those real project photos and the ZHR logo fill this space.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><i>1</i><b>Call or text</b><span>Tell Zombor what needs fixing or building.</span></div>
+      <div class="step"><i>2</i><b>Free quote</b><span>Get a price before any work starts.</span></div>
+      <div class="step"><i>3</i><b>Job done</b><span>Your repair, basement or shed, finished.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <div>
+      <span class="eyebrow">What customers mention</span>
+      <h2>Patient, easy to work with</h2>
+      <ul class="themes">
+        <li>Great to work with from start to finish</li>
+        <li>Patient when a project changes along the way</li>
+      </ul>
+      <p style="margin-top:20px"><a href="https://www.facebook.com/profile.php?id=107993374301648&amp;sk=reviews">Read reviews on Facebook ↗</a></p>
+    </div>
+    <div class="card">
+      <h3>Get a free quote</h3>
+      <dl>
+        <dt>Phone</dt><dd><a href="tel:+12626138621">(262) 613-8621</a></dd>
+        <dt>Email</dt><dd><a href="mailto:Zomborhomerepair@gmail.com">Zomborhomerepair@gmail.com</a></dd>
+        <dt>Based in</dt><dd>Pewaukee, WI 53072</dd>
+      </dl>
+      <div class="cta">
+        <a class="btn btn-gold" href="tel:+12626138621">Call now</a>
+        <a class="btn btn-ghost" href="sms:+12626138621">Send a text</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="closer">
+  <div class="wrap">
+    <h2>A first look at your new site</h2>
+    <p>Zombor Home Repair’s own website: what you do, where you work, and a fast way to ask for a free quote.</p>
+    <a class="btn btn-dark" href="tel:+12626138621">Call 262-613-8621</a>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Website by Cream City Post</b> · Independent website concept, not the official Zombor Home Repair site. ZHR logo set in type in its black and gold; services, phone, email and town from the Zombor Home Repair Facebook page; review themes summarized from Facebook reviews. Illustrations stand in for their job photos.</p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-gold" href="tel:+12626138621">Call 262-613-8621</a>
+  <a class="btn btn-ghost" href="sms:+12626138621">Text</a>
+</div>
+
+<script>
+(function(){
+  var data={
+    fix:{t:'Fix-it list',b:'Have something that needs fixing? Send Zombor the list and get a free quote.',l:['Handyman repairs around the house','Free quote before work starts'],m:'a few things around the house that need fixing'},
+    base:{t:'Basement framing & finishing',b:'Zombor’s Facebook page shows basement framing going up, stud wall by stud wall, on the way to a finished space.',l:['Basement framing','Basement finishing'],m:'framing or finishing my basement'},
+    shed:{t:'Shed builds',b:'A shed built from the ground up is one of the projects Zombor has shared.',l:['New shed builds'],m:'building a shed'}
+  };
+  var doors=[].slice.call(document.querySelectorAll('.door')), cur='fix';
+  var T=document.getElementById('r-title'),B=document.getElementById('r-body'),L=document.getElementById('r-list');
+  var when=document.getElementById('when'),msg=document.getElementById('msg'),sms=document.getElementById('sms'),mail=document.getElementById('mail');
+  function render(){
+    var d=data[cur];T.textContent=d.t;B.textContent=d.b;L.innerHTML='';
+    d.l.forEach(function(x){var li=document.createElement('li');li.textContent=x;L.appendChild(li);});
+    var text='Hi Zombor Home Repair, I\'d like a free quote for '+d.m+'. Timing: '+when.value.replace('’','\'').toLowerCase()+'.';
+    msg.textContent='“'+text+'”';
+    sms.href='sms:+12626138621?&body='+encodeURIComponent(text);
+    mail.href='mailto:Zomborhomerepair@gmail.com?subject='+encodeURIComponent('Free quote: '+d.t)+'&body='+encodeURIComponent(text);
+    document.getElementById('room').setAttribute('aria-labelledby','t-'+cur);
+  }
+  doors.forEach(function(dr,i){
+    dr.addEventListener('click',function(){doors.forEach(function(o){o.setAttribute('aria-selected','false');o.tabIndex=-1});dr.setAttribute('aria-selected','true');dr.tabIndex=0;cur=dr.dataset.k;render();});
+    dr.addEventListener('keydown',function(e){var n=e.key==='ArrowRight'||e.key==='ArrowDown'?1:e.key==='ArrowLeft'||e.key==='ArrowUp'?-1:0;if(n){e.preventDefault();var t=doors[(i+n+doors.length)%doors.length];t.focus();t.click();}});
+    dr.tabIndex=i===0?0:-1;
+  });
+  when.addEventListener('change',render);
+  render();
+})();
+</script>
+</body>
+</html>
