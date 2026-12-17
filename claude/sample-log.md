@@ -13,6 +13,8 @@
 - Dec 17 scheduled run (~8–9 AM CT): CCP-321, 322, 325 and 326 v1 shipped, 0 credits (321/322/325 photo-free; 326 van photos hotlinked via i0.wp.com unseen; local Chrome 1440/390/375 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-321 v2 (11:05 AM CT Dec 17, scheduled run)
+in progress — CCP-322 v2 (11:05 AM CT Dec 17, scheduled run)
 done — CCP-326 v1 (Dec 17 scheduled run; 0 credits; ready1a28459d27189d76 SENT to Tyler only; red/cyan van-stripe, open-now card (Mon–Fri 7:30–4:30) + problem picker writing a text; vans hotlinked i0.wp.com 1280px unseen; since 1992 used, 35 years left out; DeBelak spelling noted)
 done — CCP-325 v1 (Dec 17 scheduled run; 0 credits; ready1a28459d001a4061 SENT to Tyler only; photo-free, navy blueprint + pipe run, 3-group service finder + 4-county check writing mailto to chris@; Yelp mentioned unlinked; Menomonee Falls vs Waukesha noted)
 done — CCP-322 v1 (Dec 17 scheduled run; 0 credits; ready1a28459ce62eb12d SENT to Tyler only; photo-free, black/gold spirit-level 25+, pick-a-door (fix-it/basements/sheds) quote text; typeset ZHR; Kayla review as themes only)
