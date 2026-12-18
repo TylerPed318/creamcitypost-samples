@@ -13,6 +13,10 @@
 - Dec 17 scheduled run (~2 PM CT): CCP-327, 329, 330 and 331 v1 shipped, 0 credits (329/330/331 photo-free; 327 photos hotlinked via i0.wp.com unseen). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-332 (Dec 18 ~8:05 AM CT, scheduled run)
+in progress — CCP-334 (Dec 18 ~8:05 AM CT, scheduled run)
+in progress — CCP-336 (Dec 18 ~8:05 AM CT, scheduled run)
+in progress — CCP-338 (Dec 18 ~8:05 AM CT, scheduled run)
 done — CCP-327 v1 (Dec 17 ~2 PM CT scheduled run; 0 credits; ready1a285a350df653e3 SENT to Tyler only; wire-stripe + 50-year seal, Res/Com/Design-build switch panel + open-now office card (Mon–Fri 7–4); 4 photos hotlinked i0.wp.com unseen; 24/7, guarantee, template testimonials left out; typeset name + bolt)
 done — CCP-329 v1 (Dec 17 ~2 PM CT scheduled run; 0 credits; ready1a285a353be4e6f3 SENT to Tyler only; photo-free, mint indicator-tape motif, who/kind/add-on planner to mailto help@; FRESHSTART code shown (site © 2022, confirm); 'healthcare-trained' instead of 'hospital-trained')
 done — CCP-330 v1 (Dec 17 ~2 PM CT scheduled run; 0 credits; ready1a285a3569a70b20 SENT to Tyler only; photo-free, navy vacuum-line stripes, posted-price estimator with $50 trip charge + mailto; Gena K./Cara M. own-site quotes; typeset name (logo host blocked))
