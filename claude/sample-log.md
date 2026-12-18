@@ -8,15 +8,15 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 17 scheduled run (~8–9 AM CT): CCP-321, 322, 325 and 326 v1 shipped, 0 credits (321/322/325 photo-free; 326 van photos hotlinked via i0.wp.com unseen; local Chrome 1440/390/375 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 17 scheduled run (~11 AM CT): revisions CCP-321 v2 and CCP-322 v2 shipped (builder-note copy replaced), 0 credits. Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 17 scheduled run (~2 PM CT): CCP-327, 329, 330 and 331 v1 shipped, 0 credits (329/330/331 photo-free; 327 photos hotlinked via i0.wp.com unseen). Brief queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 18 scheduled run (~8 AM CT): CCP-332, 334, 336 and 338 v1 shipped, 0 credits (built by Sonnet helpers; all photos hotlinked unseen; local Chrome 390/375/1440 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-332 (Dec 18 ~8:05 AM CT, scheduled run)
-in progress — CCP-334 (Dec 18 ~8:05 AM CT, scheduled run)
-in progress — CCP-336 (Dec 18 ~8:05 AM CT, scheduled run)
-in progress — CCP-338 (Dec 18 ~8:05 AM CT, scheduled run)
+done — CCP-332 v1 (Dec 18 ~8 AM CT scheduled run; 0 credits; ready1a2897cdde7e157a SENT to Tyler only; squeegee-wipe hero, Res/Com service switch to mailto + ResponsiBid + open-now Mon–Fri 7–4; GoDaddy photos hotlinked unseen; Brookfield/262 used, Franklin/414 conflict flagged; typeset name)
+done — CCP-334 v1 (Dec 18 ~8 AM CT scheduled run; 0 credits; ready1a2897cde468e8e6 SENT to Tyler only; mower-stripe bands, season planner to mailto + 6-point fertilization explorer; Wix renditions hotlinked unseen; Sussex PO box vs Lannon noted; typeset name)
+done — CCP-336 v1 (Dec 18 ~8 AM CT scheduled run; 0 credits; ready1a2897ce052bbaff SENT to Tyler only; diagonal cut-line + rope rule, tree-need picker (Remove/Trim/Stump/Emergency) to sms/mailto; 3 own-site reviews verbatim; i0.wp.com photos unseen; Lake Geneva vs Milwaukee and info@ vs gmail flagged)
+done — CCP-338 v1 (Dec 18 ~8 AM CT scheduled run; 0 credits; ready1a2897ce5753d302 SENT to Tyler only; board-seam + grit counter, stairs before/after slider, grit stepper, open-now card, HoneyBook CTA; GoDaddy photos unseen; no town named)
 done — CCP-327 v1 (Dec 17 ~2 PM CT scheduled run; 0 credits; ready1a285a350df653e3 SENT to Tyler only; wire-stripe + 50-year seal, Res/Com/Design-build switch panel + open-now office card (Mon–Fri 7–4); 4 photos hotlinked i0.wp.com unseen; 24/7, guarantee, template testimonials left out; typeset name + bolt)
 done — CCP-329 v1 (Dec 17 ~2 PM CT scheduled run; 0 credits; ready1a285a353be4e6f3 SENT to Tyler only; photo-free, mint indicator-tape motif, who/kind/add-on planner to mailto help@; FRESHSTART code shown (site © 2022, confirm); 'healthcare-trained' instead of 'hospital-trained')
 done — CCP-330 v1 (Dec 17 ~2 PM CT scheduled run; 0 credits; ready1a285a3569a70b20 SENT to Tyler only; photo-free, navy vacuum-line stripes, posted-price estimator with $50 trip charge + mailto; Gena K./Cara M. own-site quotes; typeset name (logo host blocked))
@@ -128,6 +128,10 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-332 brief1a2894bc903cd422 handled; v1 ready1a2897cdde7e157a SENT, 0 credits.
+CCP-334 brief1a2894bc30f60f59 handled; v1 ready1a2897cde468e8e6 SENT, 0 credits.
+CCP-336 brief1a2894bc3e714698 handled; v1 ready1a2897ce052bbaff SENT, 0 credits.
+CCP-338 brief1a2894bc252ff2ec handled; v1 ready1a2897ce5753d302 SENT, 0 credits.
 CCP-322 revision1a284c32c3c4f2d7 handled; v2 ready1a284f721a8038bd SENT, 0 credits.
 CCP-321 revision1a284c2b71949f7e handled; v2 ready1a284f71f7e24eb5 SENT, 0 credits.
 CCP-327 brief1a2856ab9a749300 handled; v1 ready1a285a350df653e3 SENT, 0 credits.
@@ -350,6 +354,10 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-329 | Dust Bunnies Cleaning Company | Cleaning, Franklin | brief 1a2856b06c039406 | v1 | dust-bunnies-cleaning/ | Ready emailed Dec 17; photo-free, clean planner, 0 credits |
 | CCP-330 | Berens Home Cleaning Service | Carpet cleaning, West Allis | brief 1a2856b34938ff59 | v1 | berens-home-cleaning/ | Ready emailed Dec 17; photo-free, price estimator, 0 credits |
 | CCP-331 | Helping Hand Home Cleaners | Cleaning, North Shore | brief 1a2856b646347c0b | v1 | helping-hand-home-cleaners/ | Ready emailed Dec 17; photo-free, plan builder, address conflict flagged, 0 credits |
+| CCP-332 | Exquisite Exteriors | Exterior cleaning, Brookfield | brief 1a2894bc903cd422 | v1 | exquisite-exteriors/ | Ready emailed Dec 18; photos hotlinked, Franklin/414 conflict flagged, 0 credits |
+| CCP-334 | Carl's Lawn Maintenance | Lawn & snow, Sussex | brief 1a2894bc30f60f59 | v1 | carls-lawn-maintenance/ | Ready emailed Dec 18; Wix photos hotlinked, season planner, 0 credits |
+| CCP-336 | Angel's Tree Service LLC | Tree service, Lake Geneva | brief 1a2894bc3e714698 | v1 | angels-tree-service/ | Ready emailed Dec 18; photos hotlinked, city/email conflict flagged, 0 credits |
+| CCP-338 | A&M Floors | Hardwood floors | brief 1a2894bc252ff2ec | v1 | am-floors/ | Ready emailed Dec 18; before/after slider + open-now, 0 credits |
 | CCP-325 | Urban's Plumbing | Plumbing, Menomonee Falls | brief 1a2842389edb63c1 | v1 | urbans-plumbing/ | Ready emailed Dec 17; service finder + county check, photo-free, 0 credits |
 | CCP-322 | Zombor Home Repair | Handyman, Pewaukee (Facebook only) | brief 1a284235fd9195c5 | v2 | zombor-home-repair/ | v2 ready emailed Dec 17 (builder note removed); pick-a-door quote, photo-free, 0 credits |
 | CCP-321 | Zapata painting LLC | Painting, Waukesha (Facebook only) | brief 1a2842329b0392a1 | v2 | zapata-painting/ | v2 ready emailed Dec 17 (builder note removed); project planner, photo-free, 0 credits |

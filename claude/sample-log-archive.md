@@ -247,3 +247,4 @@ Old handoff and "done" lines moved out of `sample-log.md` on Dec 2, 2026 so each
 - Dec 16 scheduled run (~2–3 PM CT): CCP-315, 320, 323 and 324 v1 shipped, 0 credits (320/324 photo-free; 315 photos hotlinked unseen; 323 real photos downloaded from storage.googleapis.com and hosted in repo; local Chrome 1440/390/375 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 - Dec 16 scheduled run (~5 PM CT): CCP-315 v2 shipped (photos switched to i0.wp.com, same ?w= sizes), 0 credits; i0.wp.com blocked here so not self-hosted or viewed. Queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 17 scheduled run (~8–9 AM CT): CCP-321, 322, 325 and 326 v1 shipped, 0 credits (321/322/325 photo-free; 326 van photos hotlinked via i0.wp.com unseen; local Chrome 1440/390/375 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
