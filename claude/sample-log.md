@@ -8,12 +8,12 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 18 scheduled run (~8 AM CT): CCP-332, 334, 336 and 338 v1 shipped, 0 credits (built by Sonnet helpers; all photos hotlinked unseen; local Chrome 390/375/1440 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 18 scheduled run (~9 AM CT): revision CCP-332 v2 shipped (two non-job images swapped for their real commercial and window-cleaning photos), 0 credits. Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 18 scheduled run (~2 PM CT): CCP-340, 341, 342 and 343 v1 shipped, 0 credits (Sonnet helpers; 340/343 photo-free, 341/342 photos hotlinked unseen). Queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 18 scheduled run (~5 PM CT): revision CCP-340 v2 shipped (six builder-note picker lines replaced with the requested copy), 0 credits. Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-340 v2 (Dec 18 5:05 PM CT, scheduled run)
+done — CCP-340 v2 (Dec 18 ~5 PM CT scheduled run; 0 credits; ready1a28b67530eb6f91 SENT to Tyler only; six builder-note picker descriptions replaced word for word; github.io blocked so live check not run, main confirmed via API; revision 1a28b341bf4fc860 handled)
 done — CCP-340 v1 (Dec 18 ~2 PM CT scheduled run; 0 credits; ready1a28ac835171415d SENT to Tyler only; photo-free, perimeter-barrier house hero, 12-pest 'What's bugging you?' picker + Res/Com/WDI cards; coupon $ left out; logo i0.wp.com unseen)
 done — CCP-341 v1 (Dec 18 ~2 PM CT scheduled run; 0 credits; ready1a28ac837224a4f7 SENT to Tyler only; panel-rib motif, door-problem troubleshooter with roll-up door, typeset 6-brand bar, Dennis + Steve & Amy verbatim; site name 'Overhead Doors' vs company-ids 'Overhead Door Service' flagged; photo/logo i0.wp.com unseen)
 done — CCP-342 v1 (Dec 18 ~2 PM CT scheduled run; 0 credits; ready1a28ac839909c646 SENT to Tyler only; key-bitting dividers, locked-out chooser + 8-town check building a pre-filled text; Stephanie G./Kari B. verbatim; 10% coupon to confirm; Wix photos unseen, typeset wordmark)
@@ -140,6 +140,7 @@ CCP-334 brief1a2894bc30f60f59 handled; v1 ready1a2897cde468e8e6 SENT, 0 credits.
 CCP-336 brief1a2894bc3e714698 handled; v1 ready1a2897ce052bbaff SENT, 0 credits.
 CCP-338 brief1a2894bc252ff2ec handled; v1 ready1a2897ce5753d302 SENT, 0 credits.
 CCP-340 brief1a28a8cc3577fa2e handled; v1 ready1a28ac835171415d SENT, 0 credits.
+CCP-340 revision1a28b341bf4fc860 handled; v2 ready1a28b67530eb6f91 SENT, 0 credits.
 CCP-341 brief1a28a8cc3a1bc66b handled; v1 ready1a28ac837224a4f7 SENT, 0 credits.
 CCP-342 brief1a28a8cc39433a0d handled; v1 ready1a28ac839909c646 SENT, 0 credits.
 CCP-343 brief1a28a8cc7c6ff98c handled; v1 ready1a28ac83af1f7a04 SENT, 0 credits.
@@ -369,7 +370,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-334 | Carl's Lawn Maintenance | Lawn & snow, Sussex | brief 1a2894bc30f60f59 | v1 | carls-lawn-maintenance/ | Ready emailed Dec 18; Wix photos hotlinked, season planner, 0 credits |
 | CCP-336 | Angel's Tree Service LLC | Tree service, Lake Geneva | brief 1a2894bc3e714698 | v1 | angels-tree-service/ | Ready emailed Dec 18; photos hotlinked, city/email conflict flagged, 0 credits |
 | CCP-338 | A&M Floors | Hardwood floors | brief 1a2894bc252ff2ec | v1 | am-floors/ | Ready emailed Dec 18; before/after slider + open-now, 0 credits |
-| CCP-340 | Midwest Pest Control | Pest control, Waukesha | brief 1a28a8cc3577fa2e | v1 | midwest-pest-control/ | Ready emailed Dec 18; photo-free, pest picker + Res/Com/WDI, 0 credits |
+| CCP-340 | Midwest Pest Control | Pest control, Waukesha | brief 1a28a8cc3577fa2e | v2 | midwest-pest-control/ | v2 ready emailed Dec 18 (picker copy fixed); photo-free, pest picker + Res/Com/WDI, 0 credits |
 | CCP-341 | Keith and Sons Overhead Door Service | Garage doors, Menomonee Falls | brief 1a28a8cc3a1bc66b | v1 | keith-and-sons-overhead-door/ | Ready emailed Dec 18; door troubleshooter, name mismatch flagged, 0 credits |
 | CCP-342 | Amazing Tim Locksmith | Locksmith, Elm Grove | brief 1a28a8cc39433a0d | v1 | amazing-tim-locksmith/ | Ready emailed Dec 18; lockout chooser + town check, Wix photos unseen, 0 credits |
 | CCP-343 | The Mosquito Eaters | Mosquito & tick, Waukesha | brief 1a28a8cc7c6ff98c | v1 | mosquito-eaters/ | Ready emailed Dec 18; photo-free, Specialized/Natural plan picker + open-now, 0 credits |
