@@ -13,6 +13,7 @@
 - Dec 18 scheduled run (~8 AM CT): CCP-332, 334, 336 and 338 v1 shipped, 0 credits (built by Sonnet helpers; all photos hotlinked unseen; local Chrome 390/375/1440 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-332 v2 (Dec 18 ~9:05 AM CT, scheduled run)
 done — CCP-332 v1 (Dec 18 ~8 AM CT scheduled run; 0 credits; ready1a2897cdde7e157a SENT to Tyler only; squeegee-wipe hero, Res/Com service switch to mailto + ResponsiBid + open-now Mon–Fri 7–4; GoDaddy photos hotlinked unseen; Brookfield/262 used, Franklin/414 conflict flagged; typeset name)
 done — CCP-334 v1 (Dec 18 ~8 AM CT scheduled run; 0 credits; ready1a2897cde468e8e6 SENT to Tyler only; mower-stripe bands, season planner to mailto + 6-point fertilization explorer; Wix renditions hotlinked unseen; Sussex PO box vs Lannon noted; typeset name)
 done — CCP-336 v1 (Dec 18 ~8 AM CT scheduled run; 0 credits; ready1a2897ce052bbaff SENT to Tyler only; diagonal cut-line + rope rule, tree-need picker (Remove/Trim/Stump/Emergency) to sms/mailto; 3 own-site reviews verbatim; i0.wp.com photos unseen; Lake Geneva vs Milwaukee and info@ vs gmail flagged)
