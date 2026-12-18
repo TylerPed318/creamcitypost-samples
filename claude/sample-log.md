@@ -8,12 +8,12 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 17 scheduled run (~11 AM CT): revisions CCP-321 v2 and CCP-322 v2 shipped (builder-note copy replaced), 0 credits. Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 17 scheduled run (~2 PM CT): CCP-327, 329, 330 and 331 v1 shipped, 0 credits (329/330/331 photo-free; 327 photos hotlinked via i0.wp.com unseen). Brief queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 18 scheduled run (~8 AM CT): CCP-332, 334, 336 and 338 v1 shipped, 0 credits (built by Sonnet helpers; all photos hotlinked unseen; local Chrome 390/375/1440 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 18 scheduled run (~9 AM CT): revision CCP-332 v2 shipped (two non-job images swapped for their real commercial and window-cleaning photos), 0 credits. Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-332 v2 (Dec 18 ~9:05 AM CT, scheduled run)
+done — CCP-332 v2 (Dec 18 ~9 AM CT scheduled run; 0 credits; ready1a289afcd53c3e3d SENT to Tyler only; Photos section IMS logo + cartoon replaced with Office Landscape and window-cleaning photos, ph.b frame 420px tall; hotlinked unseen; revision 1a28985944aa7ac1 handled)
 done — CCP-332 v1 (Dec 18 ~8 AM CT scheduled run; 0 credits; ready1a2897cdde7e157a SENT to Tyler only; squeegee-wipe hero, Res/Com service switch to mailto + ResponsiBid + open-now Mon–Fri 7–4; GoDaddy photos hotlinked unseen; Brookfield/262 used, Franklin/414 conflict flagged; typeset name)
 done — CCP-334 v1 (Dec 18 ~8 AM CT scheduled run; 0 credits; ready1a2897cde468e8e6 SENT to Tyler only; mower-stripe bands, season planner to mailto + 6-point fertilization explorer; Wix renditions hotlinked unseen; Sussex PO box vs Lannon noted; typeset name)
 done — CCP-336 v1 (Dec 18 ~8 AM CT scheduled run; 0 credits; ready1a2897ce052bbaff SENT to Tyler only; diagonal cut-line + rope rule, tree-need picker (Remove/Trim/Stump/Emergency) to sms/mailto; 3 own-site reviews verbatim; i0.wp.com photos unseen; Lake Geneva vs Milwaukee and info@ vs gmail flagged)
@@ -130,6 +130,7 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 
 ## Handled emails (don't reprocess)
 CCP-332 brief1a2894bc903cd422 handled; v1 ready1a2897cdde7e157a SENT, 0 credits.
+CCP-332 revision1a28985944aa7ac1 handled; v2 ready1a289afcd53c3e3d SENT, 0 credits.
 CCP-334 brief1a2894bc30f60f59 handled; v1 ready1a2897cde468e8e6 SENT, 0 credits.
 CCP-336 brief1a2894bc3e714698 handled; v1 ready1a2897ce052bbaff SENT, 0 credits.
 CCP-338 brief1a2894bc252ff2ec handled; v1 ready1a2897ce5753d302 SENT, 0 credits.
@@ -355,7 +356,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-329 | Dust Bunnies Cleaning Company | Cleaning, Franklin | brief 1a2856b06c039406 | v1 | dust-bunnies-cleaning/ | Ready emailed Dec 17; photo-free, clean planner, 0 credits |
 | CCP-330 | Berens Home Cleaning Service | Carpet cleaning, West Allis | brief 1a2856b34938ff59 | v1 | berens-home-cleaning/ | Ready emailed Dec 17; photo-free, price estimator, 0 credits |
 | CCP-331 | Helping Hand Home Cleaners | Cleaning, North Shore | brief 1a2856b646347c0b | v1 | helping-hand-home-cleaners/ | Ready emailed Dec 17; photo-free, plan builder, address conflict flagged, 0 credits |
-| CCP-332 | Exquisite Exteriors | Exterior cleaning, Brookfield | brief 1a2894bc903cd422 | v1 | exquisite-exteriors/ | Ready emailed Dec 18; photos hotlinked, Franklin/414 conflict flagged, 0 credits |
+| CCP-332 | Exquisite Exteriors | Exterior cleaning, Brookfield | brief 1a2894bc903cd422 | v2 | exquisite-exteriors/ | v2 emailed Dec 18 (Photos section swapped to real job photos); Franklin/414 conflict flagged, 0 credits |
 | CCP-334 | Carl's Lawn Maintenance | Lawn & snow, Sussex | brief 1a2894bc30f60f59 | v1 | carls-lawn-maintenance/ | Ready emailed Dec 18; Wix photos hotlinked, season planner, 0 credits |
 | CCP-336 | Angel's Tree Service LLC | Tree service, Lake Geneva | brief 1a2894bc3e714698 | v1 | angels-tree-service/ | Ready emailed Dec 18; photos hotlinked, city/email conflict flagged, 0 credits |
 | CCP-338 | A&M Floors | Hardwood floors | brief 1a2894bc252ff2ec | v1 | am-floors/ | Ready emailed Dec 18; before/after slider + open-now, 0 credits |
