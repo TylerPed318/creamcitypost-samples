@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>The Mosquito Eaters — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b3b2b'/%3E%3Cpath d='M10 46a22 22 0 0 1 44 0' fill='none' stroke='%23e07a38' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M20 46a12 12 0 0 1 24 0' fill='none' stroke='%234a9d5b' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='46' r='4' fill='%23f9fbf9'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f9fbf9;--paper-2:#eaf2ec;--forest:#1b3b2b;--forest-2:#264d39;--leaf:#4a9d5b;--leaf-text:#2a7040;--sun:#e07a38;--sun-lt:#f3a064;--sun-ink:#8f4311;--ink:#14291e;--muted:#4a5e52;--line:#d3e0d7;--focus:#0b57d0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Nunito Sans',system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper)}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;margin:0;line-height:1.06;letter-spacing:-.015em}
+p{margin:0}a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1160px;margin:0 auto;padding-left:22px;padding-right:22px}
+[hidden]{display:none!important}
+a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.6em 1.25em;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s;cursor:pointer;font-size:1rem;font-family:inherit;text-align:center}
+.btn:hover{transform:translateY(-2px)}
+.btn-sun{background:var(--sun);color:#1a1006}.btn-sun:hover{background:var(--sun-lt)}
+.btn-forest{background:var(--forest);color:#fff}.btn-forest:hover{background:var(--forest-2)}
+.btn-ghost{border-color:#cfe3d5;color:#fff}.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn-out{border-color:var(--forest);color:var(--forest)}.btn-out:hover{background:var(--forest);color:#fff}
+/* header */
+.hd{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:3px solid var(--sun)}
+.hd .wrap{display:flex;align-items:center;gap:18px;min-height:64px}
+.hd img{height:56px;width:auto;aspect-ratio:896/546;background:var(--paper-2);border-radius:6px}
+.hd nav{margin-left:auto;display:flex;gap:4px;align-items:center}
+.hd nav a.nl{padding:10px 12px;font-weight:700;font-size:.93rem;text-decoration:none;color:var(--forest);border-radius:8px;min-height:44px;display:inline-flex;align-items:center}
+.hd nav a.nl:hover{background:var(--paper-2)}
+.hd .btn{min-height:44px;padding:.4em 1.1em;font-size:.95rem}
+/* hero */
+.hero{background:var(--forest);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:34px;align-items:center;padding-top:44px;padding-bottom:44px}
+.kick{display:inline-block;font-weight:800;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--sun-lt);margin-bottom:12px}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.7rem);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--sun-lt)}
+.hero .sub{margin-top:14px;font-size:1.08rem;color:#d9eadf;max-width:34em}
+.hero .sub b{color:#fff}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.shield{width:100%;height:auto;display:block;border-radius:18px;background:#e9a45f}
+.hero .from{margin-top:16px;font-size:.92rem;color:#cfe3d5}
+@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(5px,-7px)}}
+@keyframes pulse{0%{opacity:.25}50%{opacity:.9}100%{opacity:.25}}
+.bug{animation:drift 3.4s ease-in-out infinite}.bug:nth-of-type(2n){animation-delay:-1.4s}
+.arc{animation:pulse 4s ease-in-out infinite}.arc.a2{animation-delay:-1.3s}.arc.a3{animation-delay:-2.6s}
+/* proof */
+.proof{background:var(--sun);color:#1a1006}
+.proof .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.proof .wrap>div{padding:16px 14px;border-left:2px solid rgba(26,16,6,.25);font-weight:700;line-height:1.3;font-size:.95rem}
+.proof .wrap>div:first-child{border-left:0;padding-left:0}
+.proof b{display:block;font:800 1.6rem Fraunces,serif;line-height:1.1}
+/* pricing */
+section{padding-top:60px;padding-bottom:60px}
+.sec-h{font-size:clamp(1.8rem,3.6vw,2.7rem);font-weight:800;color:var(--forest)}
+.sec-p{margin-top:10px;color:var(--muted);max-width:40em}
+.pricing .head{display:flex;flex-wrap:wrap;gap:12px 30px;align-items:end;justify-content:space-between}
+.tool{margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);border-radius:20px;overflow:hidden;box-shadow:0 18px 0 -8px var(--paper-2),0 0 0 2px var(--forest)}
+.ctl{background:var(--paper-2);padding:26px}
+.ctl h3{font-size:1.05rem;font-family:'Nunito Sans',sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--leaf-text);font-weight:800;margin-bottom:10px}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:24px}
+.seg.three{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:0}
+.seg button{min-height:52px;border:2px solid var(--forest);background:#fff;color:var(--forest);border-radius:12px;font:800 1rem 'Nunito Sans',sans-serif;cursor:pointer;padding:6px 8px;line-height:1.2}
+.seg button small{display:block;font-weight:600;font-size:.76rem;opacity:.9}
+.seg button:hover{background:#dff0e4}
+.seg button[aria-pressed=true]{background:var(--forest);color:#fff}
+.out{background:var(--forest);color:#fff;padding:26px;display:flex;flex-direction:column;gap:6px}
+.out .lab{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--sun-lt)}
+.out .price{font:800 clamp(3rem,7vw,4.4rem)/1 Fraunces,serif}
+.out .price span{font:700 1.1rem 'Nunito Sans',sans-serif;color:#cfe3d5;margin-left:6px}
+.out .add{display:inline-block;align-self:flex-start;background:var(--sun);color:#1a1006;font-weight:800;border-radius:999px;padding:3px 12px;font-size:.92rem}
+.out ul{margin:6px 0 0;padding-left:20px;color:#e3f0e7}
+.out li{margin:3px 0}
+.out .cta{margin-top:14px}
+.note{margin-top:14px;font-size:.9rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin-top:22px;font-size:.95rem;background:#fff;border-radius:12px;overflow:hidden}
+caption{text-align:left;font-weight:800;color:var(--forest);padding:0 0 8px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:var(--forest);color:#fff}
+tbody th{font-weight:700}
+td.on{background:#fdebdc;font-weight:800}
+/* assurance band */
+.assure{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.assure .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.card{border-radius:20px;padding:28px;position:relative;overflow:hidden}
+.card.g{background:#fff;border:2px solid var(--forest)}
+.card.r{background:var(--forest);color:#fff}
+.card h3{font-size:1.6rem;font-weight:800}
+.card.r h3{color:var(--sun-lt)}
+.card p{margin-top:10px}
+.card .big{font:800 3.6rem/1 Fraunces,serif;color:var(--sun)}
+.card a.lnk{display:inline-flex;min-height:44px;align-items:center;margin-top:8px;font-weight:800}
+.card.g a.lnk{color:var(--sun-ink)}.card.r a.lnk{color:#fff}
+/* process */
+.steps{margin:28px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;position:relative}
+.steps li{position:relative;padding:0 22px 0 0}
+.steps .n{width:56px;height:56px;border-radius:50%;background:var(--forest);color:#fff;font:800 1.5rem Fraunces,serif;display:grid;place-items:center;border:4px solid var(--sun);position:relative;z-index:1}
+.steps li::before{content:"";position:absolute;top:26px;left:56px;right:0;border-top:3px dashed var(--leaf)}
+.steps li:last-child::before{display:none}
+.steps h3{font-size:1.3rem;margin:14px 0 4px;color:var(--forest)}
+.steps p{color:var(--muted);font-size:.98rem}
+/* pests */
+.pests{background:var(--forest);color:#fff}
+.pests .sec-h{color:#fff}
+.pests .sec-p{color:#cfe3d5}
+.chips{margin:24px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.chips li{background:var(--forest-2);border:1px solid #3d6a50;border-radius:14px;padding:16px;font-weight:800;min-height:64px;display:flex;align-items:center}
+.chips li.more{background:var(--sun);color:#1a1006;border-color:var(--sun)}
+.who{margin-top:18px;color:#d9eadf}
+.who b{color:var(--sun-lt)}
+/* contact */
+.contact .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;align-items:start}
+.open{border-radius:20px;padding:26px;background:var(--paper-2);border:2px solid var(--forest)}
+.pill{display:inline-flex;align-items:center;gap:8px;font-weight:800;border-radius:999px;padding:6px 14px;font-size:.95rem}
+.pill::before{content:"";width:10px;height:10px;border-radius:50%;background:currentColor}
+.pill.on{background:#d3efdb;color:#145a2a}.pill.off{background:#fde3d0;color:#7a3508}
+.open h3{font-size:1.5rem;margin:12px 0 4px}
+.hours{margin:12px 0 0;padding:0;list-style:none}
+.hours li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--line)}
+.hours li.today{font-weight:800;color:var(--forest)}
+.cl{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:12px}
+.cl li{min-width:0}
+.cl a:not(.btn){display:flex;min-height:48px;align-items:center;min-width:0;overflow-wrap:anywhere;font-weight:800;text-decoration:none;color:var(--forest);padding:6px 0}
+.cl a:not(.btn):hover{text-decoration:underline}
+.cl .ad{overflow-wrap:anywhere}
+.closer{background:var(--paper-2);border-top:1px solid var(--line);padding-top:48px;padding-bottom:48px}
+.closer p{font:800 clamp(1.4rem,3vw,2rem) Fraunces,serif;color:var(--forest);max-width:24em}
+.closer span{display:block;margin-top:8px;color:var(--muted);font-size:.95rem}
+footer{background:var(--forest);color:#d4e6da;padding:26px 0 34px;font-size:.88rem}
+footer b{color:#fff}
+.callbar{display:none}
+@media(max-width:900px){
+ .hero .wrap,.tool,.assure .grid,.contact .grid{grid-template-columns:minmax(0,1fr)}
+ .hd nav a.nl{display:none}
+ .chips{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .proof .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .proof .wrap>div{border-left:0;border-top:2px solid rgba(26,16,6,.25);padding-left:0}
+ .proof .wrap>div:nth-child(-n+2){border-top:0}
+ .steps{grid-template-columns:minmax(0,1fr);gap:22px}
+ .steps li{padding:0 0 0 76px;min-height:56px}
+ .steps .n{position:absolute;left:0;top:0}
+ .steps li::before{top:60px;left:27px;bottom:-22px;right:auto;border-top:0;border-left:3px dashed var(--leaf)}
+ .steps h3{margin-top:0}
+}
+@media(max-width:600px){
+ body{font-size:16px;padding-bottom:72px}
+ .hd img{height:46px}
+ .hero .wrap{padding-top:22px;padding-bottom:26px;gap:18px}
+ .hero h1{font-size:2rem}
+ .hero .sub{font-size:1rem;margin-top:10px}
+ .kick{margin-bottom:8px}
+ .cta{margin-top:14px}
+ .hero .cta{flex-wrap:nowrap}
+ .hero .cta .btn{flex:1 1 0;padding:.4em .5em;font-size:.95rem;white-space:nowrap}
+ .hero .from{display:none}
+ section{padding-top:44px;padding-bottom:44px}
+ .ctl,.out,.card,.open{padding:20px}
+ .seg.three button small{display:none}
+ th,td{padding:9px 8px;font-size:.88rem}
+ .callbar{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--forest);padding:8px 10px;padding-bottom:max(8px,env(safe-area-inset-bottom));border-top:3px solid var(--sun)}
+ .callbar .btn{min-height:48px;padding:.4em .6em}
+}
+@media(prefers-reduced-motion:reduce){
+ *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+
+<header class="hd"><div class="wrap">
+ <a href="#top" aria-label="The Mosquito Eaters home"><img src="https://i0.wp.com/www.themosquitoeaters.com/wp-content/uploads/2019/04/Mosquito-Eater-Logo.png?w=600" width="896" height="546" alt="The Mosquito Eaters"></a>
+ <nav aria-label="Main">
+  <a class="nl" href="#pricing">Pricing</a>
+  <a class="nl" href="#guarantee">Guarantee</a>
+  <a class="nl" href="#how">How it works</a>
+  <a class="nl" href="#contact">Contact</a>
+  <a class="btn btn-sun" href="tel:+14143860113">Call (414) 386-0113</a>
+ </nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+ <div>
+  <span class="kick">Waukesha &amp; SE Wisconsin</span>
+  <h1>Take back your Waukesha backyard. <em>Mosquito &amp; tick spraying from $125.</em></h1>
+  <p class="sub">Locally owned and operated. <b>Dries in 30 minutes; safe for kids and pets once dry.</b> Residential, commercial and special-event spraying.</p>
+  <div class="cta">
+   <a class="btn btn-sun" href="tel:+14143860113">Call (414) 386-0113</a>
+   <a class="btn btn-ghost" href="mailto:CustomerService@TheMosquitoEaters.com?subject=Free%20estimate%20request">Free Estimate</a>
+  </div>
+  <p class="from">From $125 per application, standard pricing for yards up to 3/4 acre.</p>
+ </div>
+ <svg class="shield" viewBox="0 0 600 420" role="img" aria-labelledby="st sd">
+  <title id="st">Backyard protected by a spray shield</title>
+  <desc id="sd">A house and trees at dusk under a dome of spray arcs, with mosquitoes kept outside the arcs. The arcs are labeled 21 to 30 days.</desc>
+  <defs>
+   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e07a38"/><stop offset=".55" stop-color="#f3a064"/><stop offset="1" stop-color="#f7cf9d"/></linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#sky)"/>
+  <circle cx="300" cy="300" r="62" fill="#fbe3b8"/>
+  <path d="M0 300 Q120 270 230 300 T420 296 T600 290 V420 H0Z" fill="#2f6b42"/>
+  <path d="M0 340 Q200 312 330 338 T600 330 V420 H0Z" fill="#1b3b2b"/>
+  <!-- trees -->
+  <g fill="#143023"><path d="M62 340 L90 250 L118 340Z"/><path d="M80 340 L112 228 L144 340Z"/><path d="M486 340 L514 246 L542 340Z"/><path d="M516 340 L546 236 L576 340Z"/></g>
+  <!-- house -->
+  <g><rect x="232" y="268" width="136" height="72" fill="#f9fbf9"/><path d="M220 270 L300 212 L380 270Z" fill="#102a1d"/><rect x="288" y="298" width="24" height="42" fill="#e07a38"/><rect x="246" y="284" width="26" height="22" fill="#f3a064"/><rect x="328" y="284" width="26" height="22" fill="#f3a064"/></g>
+  <!-- spray arcs -->
+  <g fill="none" stroke-linecap="round">
+   <path class="arc a1" d="M120 340 A180 180 0 0 1 480 340" stroke="#f9fbf9" stroke-width="7" stroke-dasharray="2 16"/>
+   <path class="arc a2" d="M80 340 A220 220 0 0 1 520 340" stroke="#4a9d5b" stroke-width="7" stroke-dasharray="2 16"/>
+   <path class="arc a3" d="M40 340 A260 260 0 0 1 560 340" stroke="#1b3b2b" stroke-width="7" stroke-dasharray="2 16"/>
+  </g>
+  <!-- nozzle spray -->
+  <g stroke="#f9fbf9" stroke-width="3" stroke-linecap="round" opacity=".9"><path d="M170 372 L196 350"/><path d="M178 380 L210 356"/><path d="M186 388 L222 364"/></g>
+  <!-- bugs outside shield -->
+  <g fill="#102a1d">
+   <g class="bug"><ellipse cx="46" cy="120" rx="9" ry="4"/><path d="M40 114l-8-6M52 114l8-6" stroke="#102a1d" stroke-width="2"/></g>
+   <g class="bug"><ellipse cx="110" cy="76" rx="9" ry="4"/><path d="M104 70l-8-6M116 70l8-6" stroke="#102a1d" stroke-width="2"/></g>
+   <g class="bug"><ellipse cx="540" cy="110" rx="9" ry="4"/><path d="M534 104l-8-6M546 104l8-6" stroke="#102a1d" stroke-width="2"/></g>
+   <g class="bug"><ellipse cx="470" cy="60" rx="9" ry="4"/><path d="M464 54l-8-6M476 54l8-6" stroke="#102a1d" stroke-width="2"/></g>
+   <g class="bug"><ellipse cx="300" cy="46" rx="9" ry="4"/><path d="M294 40l-8-6M306 40l8-6" stroke="#102a1d" stroke-width="2"/></g>
+  </g>
+  <g><rect x="206" y="392" width="188" height="28" rx="14" fill="#1b3b2b"/><text x="300" y="411" text-anchor="middle" font-family="Nunito Sans,sans-serif" font-weight="800" font-size="15" fill="#fff">Lasts 21–30 days</text></g>
+ </svg>
+</div></div>
+
+<div class="proof"><div class="wrap">
+ <div><b>Up to 95%</b>mosquito reduction</div>
+ <div><b>21–30 days</b>between sprays</div>
+ <div><b>30 min</b>to dry</div>
+ <div><b>21 days</b>free re-spray if unsatisfied</div>
+</div></div>
+
+<section class="pricing wrap" id="pricing">
+ <div class="head">
+  <div>
+   <h2 class="sec-h">Prices posted up front. Pick yours.</h2>
+   <p class="sec-p">Specialized Formula or the water-safe Natural Formula for yards near lakes and ponds. Choose a formula and a plan.</p>
+  </div>
+ </div>
+
+ <div class="tool">
+  <div class="ctl">
+   <h3 id="fl">1. Formula</h3>
+   <div class="seg" role="group" aria-labelledby="fl" id="formula">
+    <button type="button" data-f="spec" aria-pressed="true">Specialized<small>Standard formula</small></button>
+    <button type="button" data-f="nat" aria-pressed="false">Natural<small>Water-safe near lakes/ponds</small></button>
+   </div>
+   <h3 id="pl">2. Plan</h3>
+   <div class="seg three" role="group" aria-labelledby="pl" id="plan">
+    <button type="button" data-p="full" aria-pressed="true">Full Season<small>7 sprays</small></button>
+    <button type="button" data-p="half" aria-pressed="false">Half Season<small>3 minimum</small></button>
+    <button type="button" data-p="one" aria-pressed="false">1-Time<small>Single spray</small></button>
+   </div>
+  </div>
+  <div class="out" aria-live="polite">
+   <span class="lab" id="o-lab">Specialized Formula · Full Season</span>
+   <div class="price"><span style="margin:0;font:inherit;color:inherit" id="o-price">$125</span><span>per application</span></div>
+   <span class="add" id="o-add" hidden>+$50 inhibitor</span>
+   <ul id="o-terms"></ul>
+   <div class="cta">
+    <a class="btn btn-sun" id="o-call" href="tel:+14143860113">Call about this plan</a>
+    <a class="btn btn-ghost" id="o-mail" href="#">Email about this plan</a>
+   </div>
+  </div>
+ </div>
+
+ <table>
+  <caption>All six options at a glance (per application)</caption>
+  <thead><tr><th scope="col">Plan</th><th scope="col">Specialized</th><th scope="col">Natural</th></tr></thead>
+  <tbody>
+   <tr><th scope="row">Full Season</th><td data-c="spec-full">$125</td><td data-c="nat-full">$145</td></tr>
+   <tr><th scope="row">Half Season</th><td data-c="spec-half">$140</td><td data-c="nat-half">$160</td></tr>
+   <tr><th scope="row">1-Time</th><td data-c="spec-one">$150</td><td data-c="nat-one">$170 (+$50 inhibitor)</td></tr>
+  </tbody>
+ </table>
+ <p class="note">Standard pricing for yards up to 3/4 acre — call for larger properties. Source: themosquitoeaters.com/pricing.</p>
+</section>
+
+<div class="assure" id="guarantee"><section class="wrap">
+ <div class="grid">
+  <div class="card g">
+   <div class="big">21</div>
+   <h3>Day Free Re-Spray Guarantee</h3>
+   <p>Not satisfied? The Mosquito Eaters will re-spray free within 21 days.</p>
+   <a class="lnk" href="https://www.themosquitoeaters.com/the-mosquito-eaters-guarantee/" target="_blank" rel="noopener">Read the guarantee →</a>
+  </div>
+  <div class="card r">
+   <h3>Neighbor Referral Program</h3>
+   <p><b>1 free spray</b> for every new 3- or 7-spray referral, plus <b>50% off 1 spray</b> each renewal year.</p>
+   <a class="lnk" href="https://www.themosquitoeaters.com/waukesha-referral-program/" target="_blank" rel="noopener">See the referral program →</a>
+  </div>
+ </div>
+</section></div>
+
+<section class="wrap" id="how">
+ <h2 class="sec-h">Three steps to a usable yard</h2>
+ <ol class="steps">
+  <li><div class="n">1</div><h3>Call</h3><p>Call (414) 386-0113 or email for a free estimate.</p></li>
+  <li><div class="n">2</div><h3>Spray</h3><p>Your yard is sprayed. It dries in 30 minutes; safe for kids and pets once dry.</p></li>
+  <li><div class="n">3</div><h3>Re-spray free</h3><p>Not satisfied within 21 days? They re-spray free.</p></li>
+ </ol>
+</section>
+
+<div class="pests"><section class="wrap">
+ <h2 class="sec-h">More than mosquitoes and ticks</h2>
+ <p class="sec-p">Residential, commercial and special-event spraying. They also treat:</p>
+ <ul class="chips">
+  <li>Fleas</li><li>Wasps &amp; hornets</li><li>Ants</li><li>Cockroaches</li><li>Termites</li><li class="more">70+ other bugs</li>
+  <li class="more">Special events</li><li class="more">Commercial</li>
+ </ul>
+</section></div>
+
+<section class="contact wrap" id="contact">
+ <div class="grid">
+  <div class="open">
+   <span class="pill off" id="state">Checking hours…</span>
+   <h3 id="stateh">Office hours</h3>
+   <p id="statep">Mon–Fri 8:30 AM–4:00 PM (Central time).</p>
+   <ul class="hours" id="hrs"></ul>
+  </div>
+  <div>
+   <h2 class="sec-h">Ready for a mosquito-free yard?</h2>
+   <ul class="cl">
+    <li><a class="btn btn-forest" href="tel:+14143860113">Call (414) 386-0113</a></li>
+    <li><a href="mailto:CustomerService@TheMosquitoEaters.com?subject=Free%20estimate%20request">CustomerService@TheMosquitoEaters.com</a></li>
+    <li class="ad">W226N781 Eastmound Dr, Suite D, Waukesha, WI 53186</li>
+   </ul>
+   <p class="note"><a href="https://www.themosquitoeaters.com/faq-page/" target="_blank" rel="noopener">FAQ</a> · <a href="https://www.themosquitoeaters.com/contact-us/" target="_blank" rel="noopener">Contact page</a></p>
+  </div>
+ </div>
+</section>
+
+<div class="closer"><div class="wrap"><p>A first look at your new website.<span>Same prices, same promises, one clear place to call.</span></p></div></div>
+</main>
+
+<footer><div class="wrap"><p><b>Website by Cream City Post</b> · Independent website concept, not the official The Mosquito Eaters site. Logo, services, pricing, hours and guarantee from themosquitoeaters.com. The Mosquito Eaters is a Penguin Pools company.</p></div></footer>
+
+<div class="callbar"><a class="btn btn-sun" href="tel:+14143860113">Call (414) 386-0113</a><a class="btn btn-ghost" href="mailto:CustomerService@TheMosquitoEaters.com?subject=Free%20estimate%20request">Free Estimate</a></div>
+
+<script>
+(function(){
+ var P={spec:{name:'Specialized Formula',full:125,half:140,one:150},nat:{name:'Natural Formula',full:145,half:160,one:170}};
+ var PN={full:'Full Season',half:'Half Season',one:'1-Time'};
+ var f='spec',p='full';
+ function terms(){
+  var t=[];
+  if(p==='full'){t.push('7 sprays per season');if(f==='spec')t.push('Growth inhibitor included');}
+  if(p==='half')t.push('3 spray minimum');
+  if(p==='one')t.push('A single spray');
+  if(f==='nat')t.push('Water-safe: for yards near lakes and ponds');
+  if(f==='nat'&&p==='one')t.push('Growth inhibitor is an extra $50');
+  t.push('Dries in 30 minutes; safe for kids and pets once dry');
+  t.push('Standard pricing for yards up to 3/4 acre — call for larger properties');
+  return t;
+ }
+ function upd(){
+  var label=P[f].name+' · '+PN[p];
+  document.getElementById('o-lab').textContent=label;
+  document.getElementById('o-price').textContent='$'+P[f][p];
+  document.getElementById('o-add').hidden=!(f==='nat'&&p==='one');
+  document.getElementById('o-terms').innerHTML=terms().map(function(x){return '<li>'+x+'</li>'}).join('');
+  var subj='Question about '+P[f].name+' '+PN[p]+' ($'+P[f][p]+' per application)';
+  document.getElementById('o-mail').href='mailto:CustomerService@TheMosquitoEaters.com?subject='+encodeURIComponent(subj);
+  document.getElementById('o-call').setAttribute('aria-label','Call about '+label);
+  document.querySelectorAll('td[data-c]').forEach(function(td){td.classList.toggle('on',td.getAttribute('data-c')===f+'-'+p)});
+  document.querySelectorAll('#formula button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.f===f)});
+  document.querySelectorAll('#plan button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.p===p)});
+ }
+ document.getElementById('formula').addEventListener('click',function(e){var b=e.target.closest('button');if(b){f=b.dataset.f;upd()}});
+ document.getElementById('plan').addEventListener('click',function(e){var b=e.target.closest('button');if(b){p=b.dataset.p;upd()}});
+ upd();
+
+ // open now, America/Chicago, Mon-Fri 8:30-16:00
+ var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+ function chi(){
+  var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'long',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+  var o={};parts.forEach(function(x){o[x.type]=x.value});
+  return {d:days.indexOf(o.weekday),m:(parseInt(o.hour,10)%24)*60+parseInt(o.minute,10)};
+ }
+ var n=chi(),open=n.d>=1&&n.d<=5&&n.m>=510&&n.m<960;
+ var s=document.getElementById('state');
+ s.textContent=open?'Open now':'Closed now';
+ s.className='pill '+(open?'on':'off');
+ var nextDay=n.d;
+ var msg;
+ if(open){msg='Open until 4:00 PM today. Call (414) 386-0113.';}
+ else if(n.d>=1&&n.d<=5&&n.m<510){msg='Opens today at 8:30 AM.';}
+ else{var nd=(n.d===5)?1:(n.d===6?1:(n.d===0?1:n.d+1));msg='Opens '+(nd===1&&n.d!==0&&n.d!==6&&n.d!==5?'tomorrow':days[nd])+' at 8:30 AM. Email anytime and they will reply when the office reopens.';}
+ document.getElementById('stateh').textContent=open?'Pick up the phone':'Office is closed';
+ document.getElementById('statep').textContent=msg;
+ document.getElementById('hrs').innerHTML=['Monday','Tuesday','Wednesday','Thursday','Friday'].map(function(d){return '<li'+(days[n.d]===d?' class="today"':'')+'><span>'+d+'</span><span>8:30 AM–4:00 PM</span></li>'}).join('')+'<li'+(n.d===0||n.d===6?' class="today"':'')+'><span>Saturday &amp; Sunday</span><span>Closed</span></li>';
+})();
+</script>
+</body>
+</html>

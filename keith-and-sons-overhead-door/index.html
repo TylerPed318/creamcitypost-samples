@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Keith and Sons Overhead Doors — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231c2430'/%3E%3Cg fill='%23f8f7f4'%3E%3Crect x='12' y='14' width='40' height='8' rx='1'/%3E%3Crect x='12' y='25' width='40' height='8' rx='1'/%3E%3Crect x='12' y='36' width='40' height='8' rx='1'/%3E%3C/g%3E%3Crect x='12' y='47' width='40' height='6' rx='1' fill='%23b8292f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f8f7f4; --paper-2:#eceae4; --navy:#1c2430; --navy-2:#2a3544; --navy-3:#3a4759;
+  --red:#b8292f; --red-dk:#8f1f24; --red-lt:#ff9a9e;
+  --ink:#1c2430; --muted:#4b5563; --line:#d9d6cd;
+  --disp:'Barlow Condensed','Arial Narrow',sans-serif; --body:'Barlow',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.55;font-size:1.05rem}
+a{color:inherit}
+img{max-width:100%;height:auto}
+.wrap{max-width:1160px;margin:0 auto;padding-left:24px;padding-right:24px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:3px}
+.dark :focus-visible{outline-color:#fff}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:99}
+h1,h2,h3{font-family:var(--disp);line-height:1;margin:0;text-transform:uppercase;letter-spacing:.01em}
+.eyebrow{font-weight:700;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+.dark .eyebrow{color:var(--red-lt)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;font-family:var(--disp);font-weight:700;font-size:1.25rem;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;border:2px solid var(--red);background:var(--red);color:#fff;border-radius:3px;transition:background .15s,color .15s,transform .15s}
+.btn:hover{background:var(--red-dk);border-color:var(--red-dk)}
+.btn.ghost{background:transparent;color:var(--navy);border-color:var(--navy)}
+.btn.ghost:hover{background:var(--navy);color:#fff}
+.dark .btn.ghost{color:#fff;border-color:#fff}.dark .btn.ghost:hover{background:#fff;color:var(--navy)}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:var(--paper);border-bottom:1px solid var(--line)}
+header::after{content:"";display:block;height:6px;background:repeating-linear-gradient(90deg,var(--navy) 0 64px,var(--red) 64px 72px)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.logo{display:flex;align-items:center;min-height:44px}
+.logo img{display:block;height:50px;width:auto;background:var(--paper)}
+nav.main{display:flex;align-items:center;gap:26px}
+nav.main a{font-weight:600;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+nav.main a:hover{color:var(--red)}
+.hcall{padding:0 18px;min-height:46px;font-size:1.15rem;white-space:nowrap}
+
+/* hero */
+.hero{padding-top:44px;padding-bottom:56px;position:relative}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,6vw,4.9rem);font-weight:800;margin:12px 0 18px}
+.hero h1 em{font-style:normal;color:var(--red);position:relative;white-space:nowrap}
+.hero p.lead{font-size:1.18rem;max-width:34em;margin:0 0 26px;color:var(--navy-2)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.photo{position:relative;justify-self:end;width:100%;max-width:530px}
+.photo .frame{background:var(--navy);padding:10px 10px 0;border-radius:4px 4px 0 0;box-shadow:12px 12px 0 var(--red)}
+.photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--navy-3)}
+.photo .rail{height:14px;background:repeating-linear-gradient(90deg,var(--navy-3) 0 6px,var(--navy) 6px 12px)}
+.photo figcaption{position:absolute;left:-14px;bottom:30px;background:var(--paper);border:2px solid var(--navy);padding:6px 12px;font-weight:700;font-size:.9rem}
+.photo figure,.photo{margin:0}
+
+/* proof strip - rolled-door ribs */
+.proof{background:var(--navy);color:#fff;position:relative}
+.proof::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:repeating-linear-gradient(0deg,rgba(255,255,255,.14) 0 2px,transparent 2px 4px)}
+.proof ul{list-style:none;margin:0;padding:30px 0 26px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.proof li{padding:4px 22px;border-left:2px solid var(--navy-3)}
+.proof li:first-child{border-left:0;padding-left:0}
+.proof b{display:block;font-family:var(--disp);font-size:1.7rem;text-transform:uppercase;line-height:1.05}
+.proof span{color:#cbd3df;font-size:.95rem}
+
+/* services */
+.services{padding-top:68px;padding-bottom:30px}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.sec-head h2{font-size:clamp(2rem,4.2vw,3.3rem);margin-top:8px}
+.sec-head p{max-width:30em;margin:0;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-top:0;padding:0 20px 24px;position:relative;box-shadow:0 2px 0 var(--line)}
+.card::before{content:"";display:block;height:30px;margin:0 -20px 18px;background:repeating-linear-gradient(0deg,var(--navy) 0 9px,var(--navy-3) 9px 10px);}
+.card:nth-child(1)::before{background:repeating-linear-gradient(0deg,var(--red) 0 9px,var(--red-dk) 9px 10px)}
+.card svg{width:44px;height:44px;margin-bottom:10px;color:var(--navy)}
+.card h3{font-size:1.65rem;margin-bottom:8px}
+.card p{margin:0;color:var(--muted);font-size:.98rem}
+.card:hover{transform:translateY(-3px)}
+.card{transition:transform .2s}
+
+/* brands */
+.brands{padding-top:26px;padding-bottom:50px}
+.brands .row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border:2px solid var(--navy);background:#fff}
+.brands .row span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:68px;padding:8px;border-left:2px solid var(--navy);font-family:var(--disp);font-weight:800;font-size:1.55rem;letter-spacing:.06em;text-transform:uppercase;color:var(--navy)}
+.brands .row span:first-child{border-left:0}
+.brands p.k{margin:0 0 10px;font-weight:700;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+
+/* door troubleshooter */
+.fix{background:var(--navy);color:#fff;padding-top:64px;padding-bottom:70px}
+.fix .sec-head p{color:#cbd3df}
+.fix-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:36px;align-items:start}
+.opts{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.opts button{width:100%;text-align:left;min-height:54px;padding:10px 16px;background:var(--navy-2);color:#fff;border:2px solid var(--navy-3);border-radius:3px;font:600 1.05rem var(--body);cursor:pointer;display:flex;align-items:center;gap:12px;transition:background .15s,border-color .15s}
+.opts button i{flex:0 0 28px;height:28px;border-radius:50%;background:var(--navy);display:grid;place-items:center;font:700 .85rem var(--disp);font-style:normal;color:var(--red-lt)}
+.opts button:hover{border-color:#fff}
+.opts button[aria-pressed="true"]{background:#fff;color:var(--navy);border-color:#fff}
+.opts button[aria-pressed="true"] i{background:var(--red);color:#fff}
+.stage{position:relative;overflow:hidden;background:var(--paper);color:var(--ink);border:6px solid #fff;border-bottom-width:0;min-height:340px;border-radius:3px 3px 0 0}
+.result{padding:26px 26px 28px}
+.result h3{font-size:2.1rem;margin:8px 0 10px}
+.result p{margin:0 0 18px;color:var(--navy-2)}
+.result .tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.result .tags li{background:var(--paper-2);border:1px solid var(--line);padding:4px 10px;font-weight:600;font-size:.88rem;border-radius:2px}
+.door{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;transform:translateY(0);transition:transform .9s cubic-bezier(.6,.05,.3,1);pointer-events:none}
+.door.up{transform:translateY(-100%)}
+.door i{flex:1;background:linear-gradient(#e9e7e1,#cfccc3);border-bottom:3px solid #a8a498;position:relative}
+.door i::after{content:"";position:absolute;left:12%;right:12%;top:22%;bottom:22%;border:2px solid #b9b5a9;border-radius:2px}
+.door i:last-child{border-bottom:8px solid var(--red)}
+.door-label{position:absolute;inset:0;z-index:3;display:grid;place-items:center;pointer-events:none;transition:opacity .3s}
+.door-label span{background:var(--navy);color:#fff;padding:10px 16px;font-family:var(--disp);font-size:1.3rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.door-label.hide{opacity:0}
+.sill{height:14px;background:repeating-linear-gradient(90deg,#fff 0 18px,#cbd3df 18px 20px)}
+.note{margin:14px 0 0;font-size:.9rem;color:#cbd3df}
+
+/* reviews + contact */
+.rev{padding-top:70px;padding-bottom:70px}
+.rev-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:36px;align-items:start}
+.quotes{display:grid;gap:22px;margin-top:26px}
+blockquote{margin:0;background:#fff;border-left:8px solid var(--red);padding:22px 24px;box-shadow:6px 6px 0 var(--paper-2)}
+blockquote p{margin:0 0 10px;font-size:1.18rem;line-height:1.5}
+blockquote cite{font-style:normal;font-weight:700;color:var(--red);font-size:1rem}
+.contact{background:var(--navy);color:#fff;padding:28px 26px;position:sticky;top:104px}
+.contact h3{font-size:2rem;margin:8px 0 14px}
+.contact dl{margin:0 0 20px;display:grid;gap:12px}
+.contact dt{font-weight:700;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--red-lt)}
+.contact dd{margin:2px 0 0;min-width:0;overflow-wrap:anywhere}
+.contact a.tel{display:block;font-family:var(--disp);font-weight:800;font-size:2.3rem;line-height:1.1;text-decoration:none;min-height:44px}
+.contact .btn{width:100%;margin-top:8px}
+
+.closer{background:var(--red);color:#fff;padding-top:44px;padding-bottom:44px}
+.closer .in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.closer h2{font-size:clamp(1.8rem,3.5vw,2.8rem)}
+.closer p{margin:8px 0 0;max-width:36em}
+.closer .btn{background:#fff;color:var(--red-dk);border-color:#fff}
+.closer .btn:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+footer{background:var(--navy);color:#cbd3df;font-size:.88rem;padding:26px 0 30px}
+footer a{color:#fff}
+.mbar{display:none}
+
+@media (max-width:900px){
+  nav.main a:not(.hcall){display:none}
+  .hero{padding-top:22px;padding-bottom:40px}
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:20px}
+  .hero h1{margin:8px 0 12px}
+  .hero p.lead{margin-bottom:18px;font-size:1.08rem}
+  .photo{justify-self:center;max-width:none}
+  .photo .frame{box-shadow:8px 8px 0 var(--red);margin-right:8px}
+  .photo figcaption{left:-6px}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}
+  .proof li:nth-child(3){border-left:0;padding-left:0}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .brands .row{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .brands .row span:nth-child(4){border-left:0}
+  .brands .row span:nth-child(n+4){border-top:2px solid var(--navy)}
+  .fix-grid,.rev-grid{grid-template-columns:minmax(0,1fr)}
+  .contact{position:static}
+}
+@media (max-width:600px){
+  .wrap{padding-left:18px;padding-right:18px}
+  body{padding-bottom:68px}
+  .hbar{min-height:62px}
+  .logo img{height:42px}
+  .hcall{font-size:1rem;padding:0 12px}
+  .hero h1{font-size:2.5rem}
+  .hero p.lead{display:none}
+  .cta .btn{flex:1 1 100%;min-height:48px}
+  .cta .btn.ghost{display:none}
+  .cards{grid-template-columns:minmax(0,1fr)}
+  .brands .row span{font-size:1.2rem}
+  .result{padding:20px 18px 22px}
+  .mbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--navy);padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
+  .mbar a{display:flex;align-items:center;justify-content:center;min-height:48px;font-family:var(--disp);font-weight:700;font-size:1.2rem;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;background:var(--red);color:#fff;border-radius:3px}
+  .mbar a+a{background:#fff;color:var(--navy)}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .door{transition:none}.card,.btn,.door-label{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#fix">Skip to door troubleshooter</a>
+
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="#top" aria-label="Keith and Sons Overhead Doors, home"><img src="https://i0.wp.com/keithandsonsohd.com/wp-content/uploads/2024/03/keithandsonslogo.png?w=700" width="114" height="50" alt="Keith and Sons Overhead Doors"></a>
+    <nav class="main" aria-label="Main">
+      <a href="https://keithandsonsohd.com/our-services/">Services</a>
+      <a href="https://keithandsonsohd.com/about-us/">About us</a>
+      <a class="btn hcall" href="tel:+12622500805">Call (262) 250-0805</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero wrap">
+  <div class="hero-grid">
+    <div>
+      <div class="eyebrow">Family-owned &amp; operated · Menomonee Falls, WI</div>
+      <h1>Menomonee Falls &amp; SE Wisconsin garage doors <em>since 1989</em></h1>
+      <p class="lead">Residential and commercial garage door repair, maintenance, new installation, upgrades and openers, with 24/7 emergency door service and same-day repairs.</p>
+      <div class="cta">
+        <a class="btn" href="tel:+12622500805">Call (262) 250-0805</a>
+        <a class="btn ghost" href="https://form.jotform.com/240857734338061">Request a free quote</a>
+      </div>
+    </div>
+    <figure class="photo">
+      <div class="frame"><img src="https://i0.wp.com/keithandsonsohd.com/wp-content/uploads/2024/03/IMG_0927.jpeg" width="800" height="600" alt="Carriage-style garage door on a home" fetchpriority="high"></div>
+      <div class="rail" aria-hidden="true"></div>
+      <figcaption>Carriage-style door</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="proof dark" aria-label="At a glance">
+  <div class="wrap">
+    <ul>
+      <li><b>Since 1989</b><span>Serving Southeastern Wisconsin</span></li>
+      <li><b>Family-owned</b><span>Operated from Menomonee Falls</span></li>
+      <li><b>24/7 emergency</b><span>Door service &amp; same-day repairs</span></li>
+      <li><b>Free quotes</b><span>Residential &amp; commercial</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="services wrap" aria-labelledby="svc">
+  <div class="sec-head">
+    <div><div class="eyebrow">What we do</div><h2 id="svc">Four ways we get you a working door</h2></div>
+    <p>Garage door repair, maintenance, new installation, upgrades, openers and Lifestyle garage screen doors, for homes and businesses.</p>
+  </div>
+  <div class="cards">
+    <article class="card">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M26 4 12 26h10l-4 18 18-24H25z" stroke-linejoin="round"/></svg>
+      <h3>Emergency repair</h3><p>24/7 emergency door service and same-day repairs for residential and commercial doors.</p>
+    </article>
+    <article class="card">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><rect x="6" y="8" width="36" height="32" rx="2"/><path d="M6 18h36M6 28h36"/></svg>
+      <h3>New doors</h3><p>New garage door installation and upgrades, plus openers, from brands like LiftMaster and Clopay.</p>
+    </article>
+    <article class="card">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 42V20l14-8v8l14-8v8l10-6v28zM12 42V32h8v10"/></svg>
+      <h3>Commercial</h3><p>Garage door repair, maintenance and installation for businesses across Southeastern Wisconsin.</p>
+    </article>
+    <article class="card">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><rect x="8" y="6" width="32" height="36" rx="2"/><path d="M8 18h32M8 30h32M20 6v36M32 6v36" stroke-width="2"/></svg>
+      <h3>Lifestyle screens</h3><p>Lifestyle garage screen doors, so the garage can open up to the outdoors.</p>
+    </article>
+  </div>
+</section>
+
+<section class="brands wrap" aria-label="Brands">
+  <p class="k">Brands we work with</p>
+  <div class="row"><span>C.H.I.</span><span>Clopay</span><span>Garaga</span><span>Haas</span><span>LiftMaster</span><span>Safe-Way</span></div>
+</section>
+
+<section class="fix dark" id="fix" aria-labelledby="fixh">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">Garage door help</div><h2 id="fixh">What is your door doing?</h2></div>
+      <p>Pick the closest match and the door rolls up on the service to ask about.</p>
+    </div>
+    <div class="fix-grid">
+      <ul class="opts" id="opts">
+        <li><button type="button" data-k="stuck" aria-pressed="false"><i>1</i>It won’t open or close</button></li>
+        <li><button type="button" data-k="noisy" aria-pressed="false"><i>2</i>It’s noisy or running rough</button></li>
+        <li><button type="button" data-k="opener" aria-pressed="false"><i>3</i>The opener has problems</button></li>
+        <li><button type="button" data-k="new" aria-pressed="false"><i>4</i>I want a new or upgraded door</button></li>
+        <li><button type="button" data-k="biz" aria-pressed="false"><i>5</i>It’s for a business</button></li>
+        <li><button type="button" data-k="screen" aria-pressed="false"><i>6</i>I want a garage screen door</button></li>
+      </ul>
+      <div>
+        <div class="stage" aria-live="polite">
+          <div class="result" id="result">
+            <div class="eyebrow">Pick a problem</div>
+            <h3>Start on the left</h3>
+            <p>Choose what your door is doing and we’ll point you to the right service. When it’s urgent, call: there is 24/7 emergency door service.</p>
+          </div>
+          <div class="door" id="door" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <div class="door-label" id="dlabel" aria-hidden="true"><span>Choose a problem</span></div>
+        </div>
+        <div class="sill" aria-hidden="true"></div>
+        <p class="note">Free quotes are available for your door project.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rev wrap" aria-labelledby="revh">
+  <div class="rev-grid">
+    <div>
+      <div class="eyebrow">From the homepage reviews</div>
+      <h2 id="revh" style="font-size:clamp(2rem,4.2vw,3.3rem);margin-top:8px">Customers on Keith and Sons</h2>
+      <div class="quotes">
+        <blockquote><p>“I've been using this family owned business for over 10 years... The 'Son's' Chris &amp; Chad give good prompt service with fair prices.”</p><cite>Dennis</cite></blockquote>
+        <blockquote><p>“Our new garage doors look great. They run smoothly and quietly... Best of all your price was the lowest... and well worth it!”</p><cite>Steve &amp; Amy</cite></blockquote>
+      </div>
+    </div>
+    <aside class="contact dark" aria-label="Contact">
+      <div class="eyebrow">Talk to the family</div>
+      <h3>Call anytime</h3>
+      <dl>
+        <div><dt>Phone</dt><dd><a class="tel" href="tel:+12622500805">(262) 250-0805</a></dd></div>
+        <div><dt>Emergencies</dt><dd>24/7 emergency door service and same-day repairs</dd></div>
+        <div><dt>Based in</dt><dd>Menomonee Falls, WI 53051, serving Southeastern Wisconsin</dd></div>
+      </dl>
+      <a class="btn ghost" href="https://form.jotform.com/240857734338061">Request a free quote</a>
+    </aside>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap in">
+    <div><h2>A first look at your new website</h2><p>A clear service list, a big call button and your real door photo up front, built around your family-owned story.</p></div>
+    <a class="btn" href="tel:+12622500805">Call (262) 250-0805</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Website by Cream City Post · Independent website concept, not the official Keith and Sons Overhead Doors site. Logo, door photo, services, contact details and homepage reviews from <a href="https://keithandsonsohd.com/">keithandsonsohd.com</a>. Brand names typeset from the logo strip on their site.</div>
+</footer>
+
+<nav class="mbar" aria-label="Quick contact">
+  <a href="tel:+12622500805">Call (262) 250-0805</a>
+  <a href="#fix">Door help</a>
+</nav>
+
+<script>
+(function(){
+  var data={
+    stuck:{e:'Repair',h:'Garage door repair',p:'A door that will not open or close needs eyes on it. Call for same-day repair; if it is after hours, 24/7 emergency door service is available.',t:['Garage door repair','Same-day repairs','24/7 emergency service']},
+    noisy:{e:'Maintenance & repair',h:'Maintenance or repair',p:'Noise and rough running are worth having looked at. Ask about garage door maintenance, or repair if something is already failing.',t:['Garage door maintenance','Garage door repair']},
+    opener:{e:'Openers',h:'Opener service',p:'Openers are part of what the family handles. Ask about openers, including LiftMaster, one of the brands they work with.',t:['Openers','LiftMaster']},
+    'new':{e:'New doors',h:'New door installation & upgrades',p:'Thinking about a new door or an upgrade? Ask for a free quote on installation. Brands include C.H.I., Clopay, Garaga, Haas and Safe-Way.',t:['New installation','Upgrades','Free quotes']},
+    biz:{e:'Commercial',h:'Commercial garage doors',p:'Keith and Sons works on commercial as well as residential doors: repair, maintenance and installation. Call to talk through what your building needs.',t:['Commercial','Repair','Maintenance','Installation']},
+    screen:{e:'Lifestyle screens',h:'Lifestyle garage screen doors',p:'Lifestyle garage screen doors are on the service list. Ask for a free quote to see what would fit your garage.',t:['Lifestyle screens','Free quotes']}
+  };
+  var res=document.getElementById('result'),door=document.getElementById('door'),lab=document.getElementById('dlabel'),btns=document.querySelectorAll('#opts button');
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches,timer;
+  function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  function show(k){
+    var d=data[k];
+    res.innerHTML='<div class="eyebrow">'+esc(d.e)+'</div><h3>'+esc(d.h)+'</h3><p>'+esc(d.p)+'</p><ul class="tags">'+d.t.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul><a class="btn" href="tel:+12622500805">Call (262) 250-0805</a>';
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    lab.classList.add('hide');clearTimeout(timer);
+    if(rm){show(b.dataset.k);door.classList.add('up');return}
+    door.classList.remove('up');
+    timer=setTimeout(function(){show(b.dataset.k);door.classList.add('up')},door.classList.contains('up')?650:30);
+    /* if door was open, it drops quickly first */
+    if(door.getBoundingClientRect().height){door.style.transitionDuration='.6s';setTimeout(function(){door.style.transitionDuration=''},700)}
+  })});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Amazing Tim Locksmith — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c8322b'/%3E%3Ccircle cx='32' cy='24' r='10' fill='none' stroke='%23fff' stroke-width='6'/%3E%3Cpath d='M32 34v22M32 44h8M32 52h6' stroke='%23fff' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#c8322b;--red-d:#a32621;--char:#181a1f;--char-2:#262a31;--paper:#fafaf8;--paper-2:#f0eee8;--muted:#555a63;--line:rgba(24,26,31,.14);--brass:#e2b65a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Barlow",system-ui,sans-serif;background:var(--paper);color:var(--char);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1200px;margin:0 auto;padding-left:clamp(18px,4vw,48px);padding-right:clamp(18px,4vw,48px)}
+.disp{font-family:"Barlow Condensed",Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.92}
+.kick{font-family:"Barlow Condensed",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.18em;font-size:14px;color:var(--red)}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:var(--char);color:#fff;border-bottom:3px solid var(--red)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}
+.mark svg{width:34px;height:34px;flex:none}
+.mark b{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:24px;text-transform:uppercase;letter-spacing:.03em;line-height:1}
+.mark b span{color:#ff6a60}
+.mark small{display:block;font-family:"Barlow",sans-serif;font-weight:600;font-size:10.5px;letter-spacing:.22em;color:#c9ccd2;margin-top:3px}
+.hcall{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;border-radius:6px;white-space:nowrap}
+.hcall:hover{background:var(--red-d)}
+/* key bitting divider */
+.bit{height:18px;background:var(--char);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='18' viewBox='0 0 120 18'%3E%3Cpath d='M0 0H120V6L110 6 104 16 96 16 90 6 80 6 74 12 66 12 60 4 50 4 44 14 36 14 30 8 20 8 14 16 6 16 0 6Z'/%3E%3C/svg%3E") repeat-x 0 0/120px 18px;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='18' viewBox='0 0 120 18'%3E%3Cpath d='M0 0H120V6L110 6 104 16 96 16 90 6 80 6 74 12 66 12 60 4 50 4 44 14 36 14 30 8 20 8 14 16 6 16 0 6Z'/%3E%3C/svg%3E") repeat-x 0 0/120px 18px}
+.bit.red{background:var(--red)}
+.bit.paper{background:var(--paper)}
+.bit.flip{transform:scaleY(-1)}
+/* hero */
+.hero{background:var(--char);color:#fff;position:relative;overflow:hidden}
+.hero-in{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(24px,5vw,64px);align-items:center;padding-top:clamp(28px,5vw,64px);padding-bottom:clamp(36px,5vw,72px)}
+.hero h1{font-size:clamp(46px,7vw,100px);font-weight:800;margin-top:12px}
+.hero h1 em{font-style:normal;color:#ff6a60;display:block}
+.lede{margin-top:16px;font-size:clamp(16px,1.4vw,19px);color:#d8dae0;max-width:46ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.bigcall{display:inline-flex;flex-direction:column;justify-content:center;min-height:64px;padding:8px 26px;background:var(--red);color:#fff;text-decoration:none;border-radius:8px;box-shadow:6px 6px 0 var(--brass)}
+.bigcall small{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+.bigcall b{font-family:"Barlow Condensed",sans-serif;font-size:clamp(30px,3.4vw,40px);font-weight:800;line-height:1.05;letter-spacing:.02em}
+.bigcall:hover{background:var(--red-d)}
+.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:64px;padding:0 22px;border:2px solid #fff;color:#fff;text-decoration:none;font-weight:700;border-radius:8px}
+.btn2:hover{background:#fff;color:var(--char)}
+.hero-fig{position:relative;justify-self:center;width:100%;max-width:520px}
+.frame{position:relative;border-radius:10px;overflow:hidden;border:4px solid #fff;background:#3a3f48;aspect-ratio:1000/1037;box-shadow:12px 12px 0 var(--red)}
+.frame img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;left:-14px;bottom:26px;width:112px;height:112px;border-radius:50%;background:var(--brass);color:var(--char);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(-8deg);border:3px solid var(--char);box-shadow:0 0 0 3px var(--brass)}
+.badge b{font-family:"Barlow Condensed",sans-serif;font-size:40px;font-weight:800;line-height:.9}
+.badge span{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;line-height:1.15;margin-top:2px}
+/* exact price band */
+.promise{background:var(--red);color:#fff}
+.promise .wrap{display:flex;flex-wrap:wrap;gap:6px 36px;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px}
+.promise p.big{font-family:"Barlow Condensed",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(24px,3.2vw,38px);line-height:1}
+.promise ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 22px;font-weight:600;font-size:15px}
+.promise li::before{content:"✓ ";font-weight:800}
+/* chooser */
+.sect{padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(40px,6vw,80px)}
+.sect h2{font-size:clamp(36px,5vw,64px);font-weight:800;margin-top:6px}
+.sect .sub{margin-top:12px;color:var(--muted);max-width:56ch}
+.tool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);margin-top:28px;align-items:start}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tile{font:inherit;text-align:left;cursor:pointer;background:#fff;border:2px solid var(--char);border-radius:8px;padding:12px 14px;min-height:84px;display:flex;flex-direction:column;gap:6px;color:var(--char);transition:transform .15s,box-shadow .15s}
+.tile svg{width:30px;height:30px;stroke:var(--red);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tile span{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:21px;text-transform:uppercase;line-height:1}
+.tile:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--char)}
+.tile[aria-pressed="true"]{background:var(--char);color:#fff;box-shadow:4px 4px 0 var(--red)}
+.tile[aria-pressed="true"] svg{stroke:#ff8a80}
+.panel{background:var(--char);color:#fff;border-radius:10px;padding:clamp(20px,3vw,32px);border-top:6px solid var(--red);min-height:100%}
+.panel h3{font-size:clamp(28px,3vw,38px);font-weight:800}
+.panel p{margin-top:10px;color:#d8dae0}
+.panel .msg{margin-top:14px;background:#0f1114;border-left:4px solid var(--brass);padding:10px 12px;font-size:15px;color:#fff;border-radius:0 6px 6px 0}
+.panel .msg small{display:block;color:#b9bdc6;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;margin-bottom:3px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.acts a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:6px;font-weight:700;text-decoration:none}
+.acts .a1{background:var(--red);color:#fff}
+.acts .a1:hover{background:var(--red-d)}
+.acts .a2{border:2px solid #fff;color:#fff}
+.acts .a2:hover{background:#fff;color:var(--char)}
+.towns{margin-top:clamp(36px,5vw,60px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start;border-top:2px dashed var(--line);padding-top:clamp(28px,4vw,48px)}
+.towns h3{font-size:clamp(30px,3.6vw,46px);font-weight:800;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.chip{font:inherit;font-weight:600;cursor:pointer;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--char);background:#fff;color:var(--char)}
+.chip:hover{background:var(--paper-2)}
+.chip[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.tres{background:var(--paper-2);border:2px solid var(--char);border-radius:10px;padding:clamp(18px,2.6vw,28px)}
+.tres h4{font-family:"Barlow Condensed",sans-serif;font-size:28px;text-transform:uppercase;line-height:1}
+.tres p{margin-top:8px;color:var(--muted)}
+.tres .acts a.a2{border-color:var(--char);color:var(--char)}
+.tres .acts a.a2:hover{background:var(--char);color:#fff}
+.tres .msg{margin-top:12px;font-size:15px;border-left:4px solid var(--red);padding:8px 12px;background:#fff;color:var(--char)}
+/* tim */
+.tim{background:var(--paper-2);position:relative}
+.tim-in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.tim .fig{max-width:560px;width:100%}
+.tim .frame{aspect-ratio:1000/988;box-shadow:-12px 12px 0 var(--char);border-color:var(--char)}
+.tim h2{font-size:clamp(36px,5vw,62px);font-weight:800;margin-top:6px}
+.tim p{margin-top:14px;max-width:52ch;color:#30343b}
+.svcs{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.svcs li{background:#fff;border:1.5px solid var(--char);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+/* reviews + contact */
+.rc{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,4vw,56px);align-items:start}
+.quote{background:#fff;border:2px solid var(--char);border-radius:10px;padding:clamp(18px,2.6vw,28px);margin-top:16px;position:relative}
+.quote+.quote{margin-top:16px}
+.quote blockquote{font-size:clamp(17px,1.6vw,20px);line-height:1.45;font-weight:500}
+.quote cite{display:block;margin-top:12px;font-style:normal;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:18px;letter-spacing:.06em;text-transform:uppercase;color:var(--red-d)}
+.contact{background:var(--char);color:#fff;border-radius:10px;padding:clamp(20px,3vw,32px);border-top:6px solid var(--red)}
+.contact h3{font-size:34px;font-weight:800}
+.contact ul{list-style:none;margin-top:14px;display:grid;gap:12px}
+.contact li{min-width:0;overflow-wrap:anywhere;color:#d8dae0}
+.contact li b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#ffb0a8}
+.contact a{color:#fff;font-weight:600}
+.contact .tel{font-family:"Barlow Condensed",sans-serif;font-size:36px;font-weight:800;text-decoration:none;line-height:1}
+/* closer */
+.closer{background:var(--red);color:#fff;text-align:left}
+.closer .wrap{padding-top:clamp(34px,5vw,60px);padding-bottom:clamp(34px,5vw,60px);display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+.closer h2{font-size:clamp(30px,4.4vw,56px);font-weight:800}
+.closer p{max-width:44ch;margin-top:8px}
+.closer a.btn2{background:#fff;color:var(--char);border-color:#fff}
+.closer a.btn2:hover{background:var(--char);color:#fff;border-color:var(--char)}
+footer{background:var(--char);color:#c3c6cd;font-size:13px}
+footer .wrap{padding-top:20px;padding-bottom:96px}
+footer b{color:#fff}
+.cbar{display:none}
+@media (max-width:900px){
+ .hero-in,.tool,.towns,.tim-in,.rc{grid-template-columns:minmax(0,1fr)}
+ .tim .fig{order:2}
+}
+@media (max-width:600px){
+ .mark small{display:none}
+ .mark b{font-size:20px}
+ .hcall{padding:0 12px;font-size:14px}
+ .hero-in{gap:18px;padding-top:20px;padding-bottom:30px}
+ .hero h1{font-size:clamp(40px,12.5vw,52px)}
+ .lede{margin-top:10px;font-size:15px}
+ .ctas{margin-top:14px}
+ .ctas .btn2{display:none}
+ .bigcall{width:100%;min-height:58px}
+ .hero-fig{max-width:340px}
+ .badge{width:92px;height:92px;left:-6px;bottom:14px}
+ .badge b{font-size:32px}
+ .badge span{font-size:10px}
+ .frame{box-shadow:8px 8px 0 var(--red)}
+ .cbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--char);padding:8px 10px calc(8px + env(safe-area-inset-bottom));border-top:3px solid var(--red)}
+ .cbar a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:6px;font-weight:700;text-decoration:none;color:#fff}
+ .cbar a:first-child{background:var(--red)}
+ .cbar a:last-child{border:2px solid #fff}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap top">
+  <a class="mark" href="#top" aria-label="Amazing Tim Locksmith — home">
+   <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#c8322b"/><circle cx="32" cy="24" r="10" fill="none" stroke="#fff" stroke-width="6"/><path d="M32 34v22M32 44h8M32 52h6" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>
+   <span><b>Amazing <span>Tim</span> Locksmith</b><small>YOU CALL I COME</small></span>
+  </a>
+  <a class="hcall" href="tel:+12624427711">Call (262) 442-7711</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap hero-in">
+  <div>
+   <p class="kick" style="color:#ffb0a8">Mobile locksmith · Elm Grove, WI</p>
+   <h1 class="disp">Locked out?<em>Exact price upfront. Never raised.</em></h1>
+   <p class="lede">You call, I come. Tim is a locally owned, solo mobile locksmith. Open holidays, weekends and late nights.</p>
+   <div class="ctas">
+    <a class="bigcall" href="tel:+12624427711"><small>Tap to call Tim</small><b>(262) 442-7711</b></a>
+    <a class="btn2" href="#chooser">What are you locked out of?</a>
+   </div>
+  </div>
+  <div class="hero-fig">
+   <div class="frame"><img src="https://static.wixstatic.com/media/90a441_04c55c9db6284ec484d903a21302ce19~mv2.jpg/v1/fill/w_1000,h_1037,al_c,q_85/90a441_04c55c9db6284ec484d903a21302ce19~mv2.jpg" width="1000" height="1037" alt="Tim, the owner of Amazing Tim Locksmith, in his Amazing Tim Locksmith t-shirt" fetchpriority="high"></div>
+   <div class="badge" aria-label="10% off any lockout"><b>10%</b><span>off any lockout</span></div>
+  </div>
+ </div>
+</section>
+<div class="bit red" aria-hidden="true" style="background:var(--char);margin-top:-1px"></div>
+<div class="promise">
+ <div class="wrap">
+  <p class="big">Exact price for lockouts. Never raised.</p>
+  <ul><li>No “starting at” price</li><li>Locally owned, solo locksmith</li><li>10% off any lockout — mention the coupon when you call</li></ul>
+ </div>
+</div>
+
+<section class="sect wrap" id="chooser">
+ <p class="kick">Pick your problem</p>
+ <h2 class="disp">What are you locked out of?</h2>
+ <p class="sub">Tap one. We'll set up a text to Tim you can send in one tap, or just call.</p>
+ <div class="tool">
+  <div class="tiles" role="group" aria-label="What are you locked out of?">
+   <button class="tile" type="button" data-k="car" aria-pressed="true"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 20v-4l3-6h18l3 6v4zM4 20v3h4v-3M24 20v3h4v-3M9 16h14"/></svg><span>Car</span></button>
+   <button class="tile" type="button" data-k="trunk" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 21v-5l5-5h14l7 6v4zM14 11v6h12M5 21v3h4v-3M23 21v3h4v-3"/></svg><span>Trunk</span></button>
+   <button class="tile" type="button" data-k="house" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 16 5l12 10M7 13v14h18V13M14 27v-8h4v8"/></svg><span>House</span></button>
+   <button class="tile" type="button" data-k="business" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 27V8h12v19M18 14h8v13M3 27h26M10 12h4M10 17h4M10 22h4"/></svg><span>Business</span></button>
+   <button class="tile" type="button" data-k="safe" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="6" width="22" height="19" rx="2"/><circle cx="16" cy="15.5" r="4"/><path d="M9 25v2M23 25v2"/></svg><span>Safe or suitcase</span></button>
+   <button class="tile" type="button" data-k="club" aria-pressed="false"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 5h6v22H6zM9 9v3M21 12a5 5 0 1 1 6 4v8h-6v-8M21 20h6"/></svg><span>Club or gas cap removal</span></button>
+  </div>
+  <div class="panel" id="res" aria-live="polite">
+   <p class="kick" style="color:#ffb0a8">Tim can help</p>
+   <h3 class="disp" id="rt"></h3>
+   <p id="rp"></p>
+   <div class="msg"><small>Your text, ready to send</small><span id="rm"></span></div>
+   <div class="acts"><a class="a1" id="rsms" href="#">Text Tim this</a><a class="a2" href="tel:+12624427711">Call (262) 442-7711</a></div>
+  </div>
+ </div>
+
+ <div class="towns" id="towns">
+  <div>
+   <p class="kick">Service area</p>
+   <h3 class="disp">Is my town covered?</h3>
+   <div class="chips" role="group" aria-label="Pick your town">
+    <button class="chip" type="button" aria-pressed="true">Elm Grove</button>
+    <button class="chip" type="button" aria-pressed="false">Brookfield</button>
+    <button class="chip" type="button" aria-pressed="false">Milwaukee</button>
+    <button class="chip" type="button" aria-pressed="false">Waukesha</button>
+    <button class="chip" type="button" aria-pressed="false">Mequon</button>
+    <button class="chip" type="button" aria-pressed="false">Wauwatosa</button>
+    <button class="chip" type="button" aria-pressed="false">Menomonee Falls</button>
+    <button class="chip" type="button" aria-pressed="false">New Berlin</button>
+   </div>
+  </div>
+  <div class="tres" aria-live="polite">
+   <h4 id="tt"></h4>
+   <p id="tp"></p>
+   <div class="msg"><span id="tm"></span></div>
+   <div class="acts"><a class="a1" id="tsms" href="#">Text Tim from here</a><a class="a2" href="tel:+12624427711">Call (262) 442-7711</a></div>
+   <p style="font-size:14px">Not on the list? Call and ask. Tim will tell you straight.</p>
+  </div>
+ </div>
+</section>
+
+<div class="bit paper flip" aria-hidden="true" style="background:var(--paper-2)"></div>
+<section class="tim">
+ <div class="wrap sect tim-in">
+  <div class="fig"><div class="frame"><img src="https://static.wixstatic.com/media/90a441_f0689677603a4a5985ed5bcbac90ebb9~mv2.jpg/v1/fill/w_1000,h_988,al_c,q_85/90a441_f0689677603a4a5985ed5bcbac90ebb9~mv2.jpg" width="1000" height="988" alt="Tim with his locksmith cases at his car" loading="lazy"></div></div>
+  <div>
+   <p class="kick">One locksmith. Comes to you.</p>
+   <h2 class="disp">Meet Tim. YOU CALL I COME.</h2>
+   <p>Tim is a locally owned, solo mobile locksmith based at 740 Terrace Drive in Elm Grove. When you call, you get Tim. About 15 minutes to most of Elm Grove.</p>
+   <ul class="svcs">
+    <li>Residential lockouts &amp; lock-ins</li><li>Automotive lockouts</li><li>Business lockouts &amp; lock-ins</li><li>Car, trunk &amp; house</li><li>Some key replacement</li><li>Opening some safes &amp; suitcases</li><li>Club removal</li><li>Gas cap removal</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="sect wrap">
+ <div class="rc">
+  <div>
+   <p class="kick">What customers say</p>
+   <h2 class="disp">Quoted price. Quick arrival.</h2>
+   <figure class="quote"><blockquote>“he was there in 20 minutes... Tim charged me exactly what he quoted me and it was way less than what I've paid all the other times”</blockquote><cite>Stephanie G., Waukesha</cite></figure>
+   <figure class="quote"><blockquote>“he has arrived at our house within a half hour... super quick”</blockquote><cite>Kari B., Milwaukee</cite></figure>
+  </div>
+  <div class="contact">
+   <p class="kick" style="color:#ffb0a8">Call or text Tim</p>
+   <h3 class="disp">Get him on the line</h3>
+   <ul>
+    <li><b>Phone</b><a class="tel" href="tel:+12624427711">(262) 442-7711</a></li>
+    <li><b>Email</b><a href="mailto:amazingtimlocksmith@yahoo.com">amazingtimlocksmith@yahoo.com</a></li>
+    <li><b>Hours</b>Open holidays, weekends and late nights</li>
+    <li><b>Based at</b>740 Terrace Drive, Elm Grove, WI 53122</li>
+    <li><b>Coupon</b>10% off any lockout — mention the coupon when you call (coupon on amazingtimlocksmith.net)</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="closer">
+ <div class="wrap">
+  <div><h2 class="disp">A first look at your new site.</h2><p>This is a concept preview of what amazingtimlocksmith.net could look like: clear, fast, and built around the exact price.</p></div>
+  <a class="btn2" href="mailto:amazingtimlocksmith@yahoo.com">Email Tim</a>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span><b>Website by Cream City Post</b> · Independent website concept, not the official Amazing Tim Locksmith site. Wordmark typeset; services, hours, towns, reviews, coupon and photos from amazingtimlocksmith.net.</span></div></footer>
+
+<nav class="cbar" aria-label="Quick contact"><a href="tel:+12624427711">Call (262) 442-7711</a><a id="cbsms" href="sms:+12624427711">Text Tim</a></nav>
+
+<script>
+(function(){
+ var P='+12624427711';
+ var S={
+  car:{t:'Car lockout',p:'Locked out of your car? Tim comes to you with an exact price for the lockout, quoted up front and never raised.',w:'locked out of my car'},
+  trunk:{t:'Trunk lockout',p:'Keys stuck in the trunk or it won\u2019t open? Tim handles trunk lockouts, with the exact price quoted before he starts.',w:'locked out of my trunk'},
+  house:{t:'House lockout',p:'Residential lockouts and lock-ins: locked out, or locked in. Exact price quoted up front, no \u201cstarting at.\u201d',w:'locked out of my house'},
+  business:{t:'Business lockout',p:'Business lockouts and lock-ins are on Tim\u2019s list too. Call and he\u2019ll give you the exact price.',w:'locked out of my business'},
+  safe:{t:'Safe or suitcase',p:'Tim can open some safes and suitcases. Tell him what you\u2019ve got when you call and he\u2019ll tell you straight if he can.',w:'locked out of a safe or suitcase'},
+  club:{t:'Club or gas cap removal',p:'Stuck steering wheel club or a gas cap that won\u2019t come off? Tim does club removal and gas cap removal.',w:'stuck with a club or gas cap I need removed'}
+ };
+ var cur='car',town='';
+ function sms(body){return 'sms:'+P+'?&body='+encodeURIComponent(body)}
+ function msg(){return 'Hi Tim, I\u2019m '+S[cur].w+(town?' in '+town:'')+'. Can you give me the exact price?'}
+ function draw(){
+  var s=S[cur];
+  document.getElementById('rt').textContent=s.t;
+  document.getElementById('rp').textContent=s.p;
+  document.getElementById('rm').textContent=msg();
+  var h=sms(msg());
+  document.getElementById('rsms').href=h;
+  document.getElementById('cbsms').href=h;
+ }
+ function drawTown(){
+  var t=town||'Elm Grove';
+  document.getElementById('tt').textContent='Yes, Tim covers '+t+'.';
+  document.getElementById('tp').textContent=(t==='Elm Grove')?'About 15 minutes to most of Elm Grove. Tim is based right here at 740 Terrace Drive. Ask about the 10% off lockout coupon.':'Tim comes to '+t+'. Call or text and he\u2019ll give you the exact price for your lockout.';
+  var m='Hi Tim, I\u2019m in '+t+' and need a locksmith. Can you give me the exact price?';
+  document.getElementById('tm').textContent=m;
+  document.getElementById('tsms').href=sms(m);
+ }
+ [].forEach.call(document.querySelectorAll('.tile'),function(b){b.addEventListener('click',function(){
+  cur=b.getAttribute('data-k');
+  [].forEach.call(document.querySelectorAll('.tile'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+  draw();
+ })});
+ [].forEach.call(document.querySelectorAll('.chip'),function(b){b.addEventListener('click',function(){
+  town=b.textContent;
+  [].forEach.call(document.querySelectorAll('.chip'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+  drawTown();draw();
+ })});
+ draw();drawTown();
+})();
+</script>
+</body>
+</html>

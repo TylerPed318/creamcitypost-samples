@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2a34'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23c0392b' stroke-width='5' stroke-dasharray='9 5'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='900' font-size='26' text-anchor='middle' fill='%23f9fafb'%3EM%3C/text%3E%3C/svg%3E">
+<title>Midwest Pest Control — Website concept by Cream City Post</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--white:#f9fafb;--slate:#1b2a34;--slate2:#26394a;--red:#c0392b;--red-d:#a22f23;--sage:#2e7d5b;--sage-d:#1f5c42;--sage-l:#e3f1ea;--muted:#4d5d69;--line:#d9e0e5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Source Sans 3",system-ui,sans-serif;color:var(--slate);background:var(--white);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding-left:clamp(16px,4vw,48px);padding-right:clamp(16px,4vw,48px)}
+.disp{font-family:"Archivo",sans-serif;font-stretch:112%;font-weight:900;letter-spacing:-.01em;text-transform:uppercase}
+.k{font-family:"Archivo",sans-serif;text-transform:uppercase;letter-spacing:.14em;font-weight:700;font-size:12px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.dark :focus-visible{outline-color:#fff}
+/* header */
+header{position:sticky;top:0;z-index:50;background:var(--white);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:60px}
+.top img{display:block;width:min(260px,52vw);height:auto;aspect-ratio:312/53;background:#e9eef1}
+.nav{display:flex;gap:22px;font-weight:600;font-size:15px}
+.nav a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.nav a:hover{color:var(--red)}
+.callbtn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;border-radius:8px;white-space:nowrap}
+.callbtn:hover{background:var(--red-d)}
+/* hero */
+.hero{background:var(--slate);color:var(--white);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;padding-top:clamp(18px,4vw,56px);padding-bottom:clamp(22px,4vw,56px)}
+.eyebrow{color:#f0a79e;display:flex;align-items:center;gap:10px}
+.eyebrow i{width:26px;height:3px;background:var(--red)}
+h1{font-size:clamp(30px,4.6vw,62px);line-height:1;margin-top:10px}
+h1 em{font-style:normal;color:#ff8d7e}
+.lede{margin-top:12px;font-size:clamp(16px,1.4vw,19px);color:#d4dde3;max-width:46ch}
+.ctas{display:flex;gap:10px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 20px;font-weight:700;font-size:16px;text-decoration:none;border-radius:8px;text-align:center}
+.btn-r{background:var(--red);color:#fff;flex:1.25}
+.btn-r:hover{background:var(--red-d)}
+.btn-o{border:2px solid #cfd9df;color:#fff;flex:1}
+.btn-o:hover{background:#fff;color:var(--slate)}
+.diagram{width:100%;height:auto;display:block;max-height:430px}
+.ring{stroke-dasharray:14 9;animation:march 14s linear infinite}
+@keyframes march{to{stroke-dashoffset:-230}}
+.bug{animation:bob 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.bug:nth-child(2n){animation-delay:-1.3s}.bug:nth-child(3n){animation-delay:-2.6s}
+@keyframes bob{50%{transform:translate(0,-5px)}}
+/* proof strip */
+.proof{background:var(--red);color:#fff}
+.proof ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:14px 14px;font-weight:600;font-size:15px;line-height:1.3;border-left:1px solid rgba(255,255,255,.35)}
+.proof li:first-child{border-left:0;padding-left:0}
+.proof b{display:block;font-family:"Archivo",sans-serif;font-stretch:112%;font-weight:900;text-transform:uppercase;font-size:17px}
+/* picker */
+section{padding-top:clamp(40px,6vw,76px);padding-bottom:clamp(40px,6vw,76px)}
+h2{font-size:clamp(28px,3.6vw,46px);line-height:1.02;margin-top:8px}
+.sub{color:var(--muted);margin-top:10px;max-width:56ch}
+.picker{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);margin-top:26px;align-items:start}
+.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.chip{font:inherit;font-weight:600;text-align:left;min-height:48px;padding:8px 12px;background:#fff;border:2px solid var(--line);border-radius:8px;cursor:pointer;color:var(--slate);display:flex;align-items:center;gap:9px;line-height:1.2}
+.chip svg{flex:none;width:22px;height:22px}
+.chip:hover{border-color:var(--sage)}
+.chip[aria-pressed=true]{background:var(--slate);border-color:var(--slate);color:#fff}
+.chip[aria-pressed=true] svg{color:#ff8d7e}
+.answer{background:#fff;border:2px solid var(--slate);border-radius:12px;padding:22px;box-shadow:8px 8px 0 var(--sage);position:sticky;top:78px}
+.answer h3{font-size:24px;line-height:1.05;margin-top:6px}
+.answer p{margin-top:10px;color:#34454f}
+.answer .btn{margin-top:16px;width:100%}
+.tag{display:inline-block;background:var(--sage-l);color:var(--sage-d);font-weight:700;font-size:13px;padding:3px 9px;border-radius:99px;margin-top:12px}
+/* routes */
+.band{background:#eef2f4}
+.routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:26px;border:2px solid var(--slate);border-radius:12px;overflow:hidden;background:#fff}
+.route{padding:24px;border-left:2px solid var(--slate)}
+.route:first-child{border-left:0}
+.route .n{font-family:"Archivo",sans-serif;font-weight:900;font-size:44px;line-height:1;color:var(--red)}
+.route h3{font-size:22px;margin-top:6px;line-height:1.05}
+.route p{margin-top:10px;color:#34454f}
+.route a.l{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;font-weight:700;color:var(--red-d);text-decoration:none;border-bottom:2px solid currentColor;align-self:flex-start}
+.route a.l:hover{color:var(--slate)}
+.route{display:flex;flex-direction:column}
+/* promise / contact */
+.dark{background:var(--slate);color:var(--white)}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.facts{list-style:none;margin-top:20px;display:grid;gap:0}
+.facts li{padding:13px 0 13px 34px;border-top:1px solid rgba(255,255,255,.2);position:relative;color:#dfe7ec}
+.facts li:last-child{border-bottom:1px solid rgba(255,255,255,.2)}
+.facts li:before{content:"";position:absolute;left:4px;top:19px;width:16px;height:16px;border:3px solid #ff8d7e;border-radius:50%}
+.facts b{color:#fff}
+.card{background:var(--white);color:var(--slate);border-radius:12px;padding:26px;border-top:8px solid var(--red)}
+.card .big{display:block;font-family:"Archivo",sans-serif;font-stretch:112%;font-weight:900;font-size:clamp(28px,3.4vw,38px);color:var(--slate);text-decoration:none;margin-top:6px;line-height:1.05}
+.card dl{margin-top:16px;display:grid;gap:12px}
+.card dt{font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--sage-d)}
+.card dd{min-width:0;overflow-wrap:anywhere}
+.card .btn{width:100%;margin-top:18px}
+.card a.p{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--red-d)}
+.closer{text-align:left;padding-top:34px;padding-bottom:34px;background:var(--sage-l)}
+.closer p{max-width:70ch;color:#25423a}
+footer{background:#10191f;color:#b6c2ca;font-size:13px}
+footer .wrap{padding-top:18px;padding-bottom:18px}
+footer b{color:#fff}
+.bar{display:none}
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr)}
+  .nav{display:none}
+  .picker,.two{grid-template-columns:minmax(0,1fr)}
+  .answer{position:static}
+  .routes{grid-template-columns:minmax(0,1fr)}
+  .route{border-left:0;border-top:2px solid var(--slate)}
+  .route:first-child{border-top:0}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof li:nth-child(3){border-left:0;padding-left:0}
+  .proof li:nth-child(n+3){border-top:1px solid rgba(255,255,255,.35)}
+}
+@media (max-width:600px){
+  .callbtn{padding:0 12px;font-size:15px}
+  .hero .lede{display:none}
+  .diagram{max-height:300px}
+  .bar{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:var(--slate);border-top:2px solid var(--red)}
+  .bar a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:8px;font-weight:700;text-decoration:none;text-align:center}
+  .bar .a{background:var(--red);color:#fff}
+  .bar .b{border:2px solid #cfd9df;color:#fff}
+  footer{padding-bottom:76px}
+  .chips{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){.ring,.bug{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a href="https://midwestpestcontrol.com/" aria-label="Midwest Pest Control home"><img src="https://i0.wp.com/midwestpestcontrol.com/wp-content/uploads/2024/11/logo.png?w=624" width="312" height="53" alt="Midwest Pest Control"></a>
+    <nav class="nav" aria-label="Site">
+      <a href="#bugging">What's bugging you?</a>
+      <a href="#routes">Residential · Commercial · WDI</a>
+      <a href="https://midwestpest.pestconnect.com/login">Customer portal</a>
+    </nav>
+    <a class="callbtn" href="tel:+12625479900">Call (262) 547-9900</a>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <div class="k eyebrow"><i></i>Waukesha &amp; Milwaukee metro</div>
+      <h1 class="disp">Waukesha &amp; Milwaukee pest control. <em>Phone quotes, 1–2 day service.</em></h1>
+      <p class="lede">General pest control, rodents, bed bugs, mosquitoes and ticks, and WDI inspections from a locally owned family business.</p>
+      <div class="ctas">
+        <a class="btn btn-r" href="tel:+12625479900">Call (262) 547-9900</a>
+        <a class="btn btn-o" href="tel:+12625479900">Free evaluation</a>
+      </div>
+    </div>
+    <svg class="diagram" viewBox="0 0 420 380" role="img" aria-labelledby="dt dd">
+      <title id="dt">House with a perimeter barrier treatment</title>
+      <desc id="dd">Top-down drawing of a house with a dashed crimson ring around it, representing a perimeter barrier treatment, with pests held outside the ring.</desc>
+      <rect x="4" y="4" width="412" height="372" rx="14" fill="#223645"/>
+      <g stroke="#2f4658" stroke-width="1"><path d="M4 64H416M4 124H416M4 184H416M4 244H416M4 304H416M64 4V376M124 4V376M184 4V376M244 4V376M304 4V376M364 4V376"/></g>
+      <rect class="ring" x="82" y="88" width="256" height="204" rx="22" fill="none" stroke="#e8564a" stroke-width="7"/>
+      <rect x="120" y="124" width="180" height="132" fill="#f9fafb"/>
+      <path d="M110 128 210 70 310 128Z" fill="#2e7d5b"/>
+      <rect x="196" y="204" width="28" height="52" fill="#1b2a34"/>
+      <rect x="140" y="152" width="34" height="30" fill="#bcd0dc"/><rect x="246" y="152" width="34" height="30" fill="#bcd0dc"/>
+      <text x="210" y="108" text-anchor="middle" font-family="Archivo,Arial" font-weight="900" font-size="15" fill="#fff" letter-spacing="1.5">YOUR HOME</text>
+      <g fill="#1b2a34" transform="translate(120,230)"><circle cx="210" cy="0" r="0"/></g>
+      <g font-family="Archivo,Arial" font-weight="800" font-size="12" letter-spacing="1" fill="#f9fafb">
+        <rect x="102" y="304" width="216" height="26" rx="13" fill="#c0392b"/>
+        <text x="210" y="322" text-anchor="middle">PERIMETER BARRIER TREATMENT</text>
+      </g>
+      <!-- bugs held outside -->
+      <g fill="#f0a79e" stroke="#f0a79e">
+        <g class="bug"><ellipse cx="46" cy="70" rx="9" ry="13"/><path d="M37 66 28 60M37 72 27 74M55 66 64 60M55 72 65 74" stroke-width="2.5" fill="none"/></g>
+        <g class="bug"><ellipse cx="372" cy="104" rx="9" ry="13" transform="rotate(30 372 104)"/><path d="M364 100 354 96M365 108 355 112M380 100 390 96M379 108 389 112" stroke-width="2.5" fill="none"/></g>
+        <g class="bug"><ellipse cx="46" cy="214" rx="9" ry="13" transform="rotate(-25 46 214)"/><path d="M38 210 28 206M38 218 28 224M54 210 64 206M54 218 64 224" stroke-width="2.5" fill="none"/></g>
+        <g class="bug"><ellipse cx="378" cy="262" rx="9" ry="13" transform="rotate(15 378 262)"/><path d="M370 258 360 254M370 266 360 272M386 258 396 254M386 266 396 272" stroke-width="2.5" fill="none"/></g>
+        <g class="bug"><ellipse cx="150" cy="44" rx="9" ry="13"/><path d="M141 40 132 34M141 46 131 48M159 40 168 34M159 46 169 48" stroke-width="2.5" fill="none"/></g>
+        <g class="bug"><ellipse cx="350" cy="340" rx="9" ry="13" transform="rotate(-20 290 340)"/><path d="M342 336 332 332M342 344 332 348M358 336 368 332M358 344 368 348" stroke-width="2.5" fill="none"/></g>
+      </g>
+      <g stroke="#e8564a" stroke-width="4" stroke-linecap="round"><path d="M64 104l10 6M356 150l-10 4M62 258l12-4M336 322l-10-8"/></g>
+    </svg>
+  </div>
+</div>
+
+<div class="proof"><div class="wrap"><ul>
+  <li><b>Since 2010</b>Locally owned family business</li>
+  <li><b>1–2 day</b>Turnaround on phone quotes</li>
+  <li><b>Certified</b>Technicians</li>
+  <li><b>Warranties</b>Honored</li>
+</ul></div></div>
+
+<section id="bugging"><div class="wrap">
+  <div class="k" style="color:var(--red-d)">Pick your problem</div>
+  <h2 class="disp">What's bugging you?</h2>
+  <p class="sub">Tap what you're dealing with. You'll see what Midwest Pest Control handles, then one call gets you a quote.</p>
+  <div class="picker">
+    <div class="chips" id="chips" role="group" aria-label="Pick a pest or service"></div>
+    <div class="answer" id="answer" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section class="band" id="routes"><div class="wrap">
+  <div class="k" style="color:var(--red-d)">Who you are</div>
+  <h2 class="disp">Home, business or buying?</h2>
+  <div class="routes">
+    <div class="route"><div class="n">01</div><h3 class="disp">Residential</h3><p>General pest control, ant remediations, rodent control, bees and wasps, plus monthly yard control for mosquitoes, ticks and fleas. Perimeter barrier treatment, with monthly, quarterly and combo plans.</p><a class="l" href="tel:+12625479900">Call for a phone quote</a></div>
+    <div class="route"><div class="n">02</div><h3 class="disp">Commercial</h3><p>Bed bug service for commercial properties and hotels, plus general pest and rodent control. Ask about a multi-location commercial discount when you call.</p><a class="l" href="tel:+12625479900">Call about your property</a></div>
+    <div class="route"><div class="n">03</div><h3 class="disp">WDI inspection</h3><p>NPMA-33 wood-destroying insect (termite) inspections for mortgages and real estate closings.</p><a class="l" href="tel:+12625479900">Call to schedule</a></div>
+  </div>
+  <p class="sub" style="margin-top:16px">Ask about current specials when you call.</p>
+</div></section>
+
+<section class="dark"><div class="wrap two">
+  <div>
+    <div class="k" style="color:#f0a79e">Local, not national</div>
+    <h2 class="disp">A phone call, then a pro at your door.</h2>
+    <ul class="facts">
+      <li><b>Quotes by phone.</b> Phone quotes come with a 1–2 day turnaround.</li>
+      <li><b>Locally owned and operated.</b> A family business serving the Waukesha and Milwaukee metro since 2010.</li>
+      <li><b>Certified technicians</b> and warranties honored.</li>
+      <li><b>Customer portal.</b> Existing customers can <a href="https://midwestpest.pestconnect.com/login" style="text-decoration:underline;font-weight:700;color:#fff">log in to PestConnect</a>.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <div class="k" style="color:var(--red-d)">Call for a free evaluation</div>
+    <a class="big" href="tel:+12625479900">(262) 547-9900</a>
+    <dl>
+      <dt>Address</dt><dd>W246 S3244 Industrial Lane Unit B, Waukesha, WI 53189</dd>
+      <dt>Service area</dt><dd>Waukesha and the Milwaukee metro</dd>
+      <dt>Existing customers</dt><dd><a class="p" href="https://midwestpest.pestconnect.com/login">Customer portal login</a></dd>
+    </dl>
+    <a class="btn btn-r" href="tel:+12625479900">Call (262) 547-9900</a>
+  </div>
+</div></section>
+
+<div class="closer"><div class="wrap"><p><b>A first look at your new site.</b> Same phone number and services, built to get a nervous homeowner to the call button in one tap.</p></div></div>
+</main>
+
+<footer><div class="wrap"><b>Website by Cream City Post</b> · Independent website concept, not the official Midwest Pest Control site. Logo, services, address and customer portal link from midwestpestcontrol.com.</div></footer>
+
+<div class="bar"><a class="a" href="tel:+12625479900">Call (262) 547-9900</a><a class="b" href="https://midwestpest.pestconnect.com/login">Customer portal</a></div>
+
+<script>
+(function(){
+  var P="tel:+12625479900";
+  var items=[
+    ["General pests","General pest control","Covers the 75 most common Wisconsin insect pests, with a perimeter barrier treatment.","Monthly, quarterly and combo plans"],
+    ["Ants","Ant remediations","Midwest Pest Control offers dedicated ant remediations.","Call for a phone quote"],
+    ["Mice &amp; rats","Rodent control","Rodent control for mice and Norway rats.","Ask about current specials when you call"],
+    ["Bed bugs","Bed bugs","Bed bug service for homes, and for commercial properties and hotels.","Residential &amp; commercial"],
+    ["Termites &amp; WDI","WDI / termite inspections","NPMA-33 wood-destroying insect inspections for mortgages.","Mortgage inspections"],
+    ["Mosquitoes, ticks &amp; fleas","Yard control","Monthly mosquito, tick and flea control for your yard.","Monthly service"],
+    ["Bees &amp; wasps","Bees &amp; wasps","Bee and wasp service is on their services list.","Ask about current specials when you call"],
+    ["Boxelder &amp; stink bugs","Boxelder and stink bugs","Boxelder bugs and stink bugs are on their services list, alongside general pest control.","Call for a phone quote"],
+    ["Cockroaches","Cockroaches","Cockroach control is on their services list.","Call for a phone quote"],
+    ["Spiders","Spiders","Spider control is on their services list.","Call for a phone quote"],
+    ["Silverfish","Silverfish","Silverfish control is on their services list.","Call for a phone quote"],
+    ["Flies &amp; millipedes","Flies and millipedes","Fly and millipede control are on their services list.","Call for a phone quote"]
+  ];
+  var icon='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="13" rx="5" ry="7"/><path d="M7 9 3 6M7 14H2M8 18l-4 3M17 9l4-3M17 14h5M16 18l4 3" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>';
+  var chips=document.getElementById("chips"),ans=document.getElementById("answer"),btns=[];
+  function show(i){
+    var d=items[i];
+    btns.forEach(function(b,j){b.setAttribute("aria-pressed",j===i?"true":"false")});
+    ans.innerHTML='<div class="k" style="color:var(--red-d)">Midwest Pest Control handles</div><h3 class="disp">'+d[1]+'</h3><p>'+d[2]+'</p><span class="tag">'+d[3]+'</span><a class="btn btn-r" href="'+P+'">Call (262) 547-9900</a>';
+  }
+  items.forEach(function(d,i){
+    var b=document.createElement("button");
+    b.type="button";b.className="chip";b.setAttribute("aria-pressed","false");
+    b.innerHTML=icon+"<span>"+d[0]+"</span>";
+    b.addEventListener("click",function(){show(i)});
+    chips.appendChild(b);btns.push(b);
+  });
+  show(0);
+})();
+</script>
+</body>
+</html>
