@@ -13,6 +13,7 @@
 - Dec 18 scheduled run (~2 PM CT): CCP-340, 341, 342 and 343 v1 shipped, 0 credits (Sonnet helpers; 340/343 photo-free, 341/342 photos hotlinked unseen). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-340 v2 (Dec 18 5:05 PM CT, scheduled run)
 done — CCP-340 v1 (Dec 18 ~2 PM CT scheduled run; 0 credits; ready1a28ac835171415d SENT to Tyler only; photo-free, perimeter-barrier house hero, 12-pest 'What's bugging you?' picker + Res/Com/WDI cards; coupon $ left out; logo i0.wp.com unseen)
 done — CCP-341 v1 (Dec 18 ~2 PM CT scheduled run; 0 credits; ready1a28ac837224a4f7 SENT to Tyler only; panel-rib motif, door-problem troubleshooter with roll-up door, typeset 6-brand bar, Dennis + Steve & Amy verbatim; site name 'Overhead Doors' vs company-ids 'Overhead Door Service' flagged; photo/logo i0.wp.com unseen)
 done — CCP-342 v1 (Dec 18 ~2 PM CT scheduled run; 0 credits; ready1a28ac839909c646 SENT to Tyler only; key-bitting dividers, locked-out chooser + 8-town check building a pre-filled text; Stephanie G./Kari B. verbatim; 10% coupon to confirm; Wix photos unseen, typeset wordmark)
