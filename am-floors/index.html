@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>A &amp; M Floors — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232c1e16'/%3E%3Cpath d='M6 20h52M6 32h52M6 44h52' stroke='%23a86b32' stroke-width='3'/%3E%3Cpath d='M30 8v12M44 20v12M20 32v12M38 44v12' stroke='%23faf8f5' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#faf8f5;--paper-2:#f1ece4;--walnut:#2c1e16;--walnut-2:#3d2b20;--oak:#a86b32;--oak-text:#8a5523;--oak-lt:#d9a066;--line:#e0d6c8;--muted:#5d4d41;--focus:#1b5fa8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Figtree,system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--walnut);background:var(--paper)}
+h1,h2,h3{font-family:'Bricolage Grotesque',Georgia,sans-serif;margin:0;line-height:1.04;letter-spacing:-.02em}
+p{margin:0}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+a:focus-visible,button:focus-visible,[role=slider]:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7em 1.3em;border-radius:4px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn-main{background:#8f5622;color:#fff}.btn-main:hover{background:#74441a}
+.btn-line{border-color:var(--walnut);color:var(--walnut);background:transparent}.btn-line:hover{background:var(--walnut);color:var(--paper)}
+.dark .btn-line{border-color:var(--paper);color:var(--paper)}.dark .btn-line:hover{background:var(--paper);color:var(--walnut)}
+/* seam motif: staggered board lines */
+.seams{background-image:repeating-linear-gradient(90deg,transparent 0 119px,rgba(44,30,22,.09) 119px 120px)}
+.dark.seams{background-image:repeating-linear-gradient(90deg,transparent 0 119px,rgba(250,248,245,.08) 119px 120px)}
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgba(250,248,245,.96);border-bottom:2px solid var(--walnut)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.mark{display:flex;align-items:baseline;gap:.08em;text-decoration:none;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.55rem;letter-spacing:-.03em;line-height:1}
+.mark i{font-style:normal;color:var(--oak-text);padding:0 .12em;position:relative;top:-.04em}
+.mark small{font:600 .68rem Figtree,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-left:.7em;align-self:center}
+.hd nav{display:flex;align-items:center;gap:22px;font-weight:600;font-size:.95rem}
+.hd nav a.nl{text-decoration:none;padding:10px 0}.hd nav a.nl:hover{color:var(--oak-text);text-decoration:underline}
+/* hero */
+.hero{padding:44px 0 56px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:center}
+.eyebrow{font-weight:700;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--oak-text);margin-bottom:14px}
+h1{font-size:clamp(2.1rem,5.4vw,4.3rem);font-weight:800}
+h1 em{font-style:normal;color:var(--oak-text);background:linear-gradient(transparent 82%,rgba(168,107,50,.28) 82%)}
+.sub{font-size:1.12rem;margin:18px 0 24px;max-width:34em;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.grits{display:flex;gap:8px;margin-top:28px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.05rem}
+.grits span{border-top:3px solid var(--walnut);padding-top:4px;min-width:3.2em;color:var(--walnut)}
+.grits span:nth-child(1){opacity:.35}.grits span:nth-child(2){opacity:.55}.grits span:nth-child(3){opacity:.8}.grits span:nth-child(4){border-color:var(--oak)}
+.heroph{position:relative;justify-self:end;width:100%;max-width:520px}
+.heroph img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:4px;box-shadow:14px 14px 0 var(--walnut)}
+.heroph figcaption,.cap{font-size:.85rem;color:var(--muted);margin-top:10px}
+.heroph{margin:0}
+/* proof strip */
+.proof{background:var(--walnut);color:var(--paper)}
+.proof ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:22px 18px;border-left:1px solid rgba(250,248,245,.2);font-size:.95rem;line-height:1.35}
+.proof li:first-child{border-left:0;padding-left:0}
+.proof b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:1.5rem;color:var(--oak-lt);margin-bottom:2px}
+/* slider */
+.band{padding:68px 0}
+.dark{background:var(--walnut-2);color:var(--paper)}
+.split{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:center}
+.split h2{font-size:clamp(1.8rem,3.6vw,2.8rem);margin-bottom:14px}
+.split p{color:inherit;opacity:.92}
+.ba{position:relative;aspect-ratio:1.22/1;max-width:680px;width:100%;overflow:hidden;border-radius:4px;background:#1c130d;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:ew-resize;--p:50%}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .after{clip-path:inset(0 0 0 var(--p))}
+.ba .tag{position:absolute;top:10px;padding:4px 10px;background:var(--walnut);color:var(--paper);font-weight:700;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;border-radius:2px}
+.ba .t1{left:10px}.ba .t2{right:10px;background:#8f5622}
+.ba .knob{position:absolute;top:0;bottom:0;left:var(--p);width:44px;margin-left:-22px;display:flex;align-items:center;justify-content:center}
+.ba .knob::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1.5px;background:var(--paper)}
+.ba .knob span{position:relative;width:44px;height:44px;border-radius:50%;background:var(--paper);color:var(--walnut);display:flex;align-items:center;justify-content:center;font-weight:800;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+.ba:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.dark .cap{color:#d9cdbf}
+/* grit stepper */
+.grit{background:var(--paper-2)}
+.grit h2{font-size:clamp(1.8rem,3.6vw,2.8rem);max-width:16em}
+.grit .lead{margin:12px 0 28px;max-width:40em;color:var(--muted)}
+.seq{display:inline-flex;border:2px solid var(--walnut);border-radius:4px;overflow:hidden;margin-bottom:22px}
+.seq button{min-height:44px;padding:8px 16px;border:0;background:transparent;font:700 .95rem Figtree,sans-serif;color:var(--walnut);cursor:pointer}
+.seq button[aria-pressed=true]{background:var(--walnut);color:var(--paper)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:3px solid var(--walnut)}
+.steps button{all:unset;box-sizing:border-box;cursor:pointer;padding:16px 14px 18px;border-right:1px solid var(--line);min-height:96px;position:relative}
+.steps button:last-child{border-right:0}
+.steps button:focus-visible{outline:3px solid var(--focus);outline-offset:-3px}
+.steps .n{display:block;font:800 clamp(1.9rem,4.4vw,3.2rem)/1 'Bricolage Grotesque',sans-serif;letter-spacing:-.03em;color:#9c8c7e}
+.steps .l{display:block;font-size:.85rem;font-weight:600;color:var(--muted);margin-top:4px}
+.steps button[aria-pressed=true]{background:var(--walnut)}
+.steps button[aria-pressed=true] .n{color:var(--oak-lt)}.steps button[aria-pressed=true] .l{color:var(--paper)}
+.gbar{height:10px;background:var(--line);margin-top:0}
+.gbar i{display:block;height:100%;width:25%;background:var(--oak);transition:width .3s}
+.gnote{margin-top:16px;max-width:44em;min-height:3.2em}
+/* craft grid */
+.craft h2{font-size:clamp(1.8rem,3.6vw,2.8rem);margin-bottom:28px;max-width:15em}
+.cg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--walnut);border-left:1px solid var(--walnut)}
+.cg div{padding:24px 22px 26px;border-right:1px solid var(--walnut);border-bottom:1px solid var(--walnut)}
+.cg b{display:block;font:800 .8rem Figtree,sans-serif;letter-spacing:.16em;color:var(--oak-text);margin-bottom:8px}
+.cg h3{font-size:1.2rem;margin-bottom:6px}
+.cg p{font-size:.95rem;color:var(--muted)}
+/* photos */
+.ph{padding:0 0 68px}
+.row{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:end}
+.row figure{margin:0}
+.row img{width:100%;object-fit:cover;border-radius:4px}
+.row .a img{aspect-ratio:1208/815}.row .b img{aspect-ratio:4/3}.row .c img{aspect-ratio:1013/848}
+.row .b{margin-bottom:34px}
+/* contact */
+.contact .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.hours{background:var(--paper);color:var(--walnut);border-radius:4px;padding:26px;box-shadow:12px 12px 0 var(--oak)}
+.status{display:flex;align-items:center;gap:10px;font:800 1.5rem 'Bricolage Grotesque',sans-serif}
+.dot{width:14px;height:14px;border-radius:50%;background:#8a8a8a;flex:none}
+.hours.open .dot{background:#1f7a3d}.hours.closed .dot{background:#a23b2a}
+.hours .until{color:var(--muted);font-size:.95rem;margin:2px 0 14px}
+.hours table{width:100%;border-collapse:collapse;font-size:.98rem}
+.hours td{padding:8px 0;border-top:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr.today td{font-weight:800;color:var(--oak-text)}
+.ct h2{font-size:clamp(1.8rem,3.6vw,2.8rem);margin-bottom:14px}
+.ct p{margin-bottom:18px;opacity:.92}
+.ct .lines{display:grid;gap:4px;margin:0 0 22px}
+.ct .lines a{font-weight:700;font-size:1.2rem;text-decoration:none;display:inline-block;min-height:44px;padding:8px 0;overflow-wrap:anywhere}
+.ct .lines a:hover{text-decoration:underline}
+/* closer + footer */
+.closer{padding:56px 0;text-align:left;border-top:1px solid var(--line)}
+.closer p{font:700 clamp(1.4rem,3vw,2rem) 'Bricolage Grotesque',sans-serif;letter-spacing:-.01em;max-width:22em}
+footer{background:var(--walnut);color:#e3d6c6;padding:26px 0 34px;font-size:.88rem}
+footer b{color:var(--oak-lt)}
+.callbar{display:none}
+@media(max-width:900px){
+ .hero .wrap,.split,.contact .grid{grid-template-columns:minmax(0,1fr)}
+ .heroph{justify-self:start}
+ .cg{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.row .a{grid-column:1/-1}.row .b{margin-bottom:0}
+ .hd nav a.nl{display:none}
+}
+@media(max-width:600px){
+ body{font-size:16px;padding-bottom:72px}
+ .wrap{padding:0 16px}
+ .hd{min-height:54px}.mark{font-size:1.3rem}.mark small{display:none}
+ .hd .btn{display:none}
+ .hero{padding:18px 0 34px}
+ .hero .wrap{gap:16px}
+ .eyebrow{margin-bottom:8px;font-size:.72rem}
+ h1{font-size:2rem}
+ .sub{font-size:1rem;margin:10px 0 14px}
+ .cta{flex-wrap:nowrap;gap:8px}.cta .btn{flex:1;padding:.6em .5em;font-size:.95rem}
+ .grits{display:none}
+ .heroph img{box-shadow:8px 8px 0 var(--walnut)}
+ .heroph{padding-right:8px;padding-bottom:8px}
+ .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .proof li{padding:16px 12px;border-left:0;border-top:1px solid rgba(250,248,245,.2)}
+ .proof li:nth-child(-n+2){border-top:0}.proof li:nth-child(odd){padding-left:0}
+ .band{padding:44px 0}.ph{padding-bottom:44px}
+ .cg{grid-template-columns:minmax(0,1fr)}
+ .steps button{padding:12px 8px;min-height:84px}
+ .row{grid-template-columns:minmax(0,1fr)}
+ .hours{padding:20px;box-shadow:8px 8px 0 var(--oak)}
+ .callbar{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--walnut);padding:8px 10px;padding-bottom:max(8px,env(safe-area-inset-bottom))}
+ .callbar .btn{min-height:48px}
+ .callbar .btn-line{border-color:var(--paper);color:var(--paper)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap hd">
+  <a class="mark" href="#top" aria-label="A &amp; M Floors">A<i>&amp;</i>M Floors<small>Hardwood</small></a>
+  <nav>
+   <a class="nl" href="#craft">Our standards</a>
+   <a class="nl" href="#hours">Hours</a>
+   <a class="btn btn-main" href="tel:+12626939689">Call (262) 693-9689</a>
+  </nav>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero seams">
+ <div class="wrap">
+  <div>
+   <p class="eyebrow">Local, family-owned hardwood floor specialists</p>
+   <h1>Hardwood floors, sanded and finished <em>the slow, right way.</em></h1>
+   <p class="sub">Installing, sanding and refinishing hardwood, from a team led by Mike, who spent 20+ years at other flooring companies before opening A &amp; M Floors in 2018.</p>
+   <div class="cta">
+    <a class="btn btn-main" href="tel:+12626939689">Call (262) 693-9689</a>
+    <a class="btn btn-line" href="https://amfloors.hbportal.co/schedule/6650e5ad58d1bd002ceb78ad" target="_blank" rel="noopener">Book Estimate</a>
+   </div>
+   <div class="grits" aria-hidden="true"><span>50</span><span>60</span><span>80</span><span>120</span></div>
+  </div>
+  <figure class="heroph">
+   <img src="https://img1.wsimg.com/isteam/ip/4e5e90c7-c747-475f-8275-5c5495df0043/20211219_210259.jpg/:/rs=w:1400" width="1400" height="1400" alt="Refinished hardwood floor">
+   <figcaption>Refinished hardwood floor</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="proof" aria-label="At a glance">
+ <div class="wrap"><ul>
+  <li><b>2018</b>A &amp; M Floors LLC opened</li>
+  <li><b>20+ yrs</b>Mike's earlier flooring experience</li>
+  <li><b>Family-owned</b>Local business</li>
+  <li><b>Hardwood only</b>Install, sand, refinish</li>
+ </ul></div>
+</section>
+
+<section class="band dark seams" id="stairs">
+ <div class="wrap split">
+  <div>
+   <p class="eyebrow" style="color:var(--oak-lt)">Before and after</p>
+   <h2>Drag to see the stairs refinished.</h2>
+   <p>Slide the handle, or focus it and use the arrow keys. Before on the left, after on the right.</p>
+  </div>
+  <div>
+   <div class="ba" id="ba" role="slider" tabindex="0" aria-label="Before and after comparison of stairs" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50 percent after">
+    <img src="https://img1.wsimg.com/isteam/ip/4e5e90c7-c747-475f-8275-5c5495df0043/stairs%20before.png/:/rs=w:1000" width="1000" height="797" alt="Stairs before refinishing" loading="lazy" draggable="false">
+    <img class="after" src="https://img1.wsimg.com/isteam/ip/4e5e90c7-c747-475f-8275-5c5495df0043/stairs%20after.png/:/rs=w:1000" width="1000" height="836" alt="Stairs after refinishing" loading="lazy" draggable="false">
+    <span class="tag t1">Before</span><span class="tag t2">After</span>
+    <div class="knob"><span aria-hidden="true">&#8644;</span></div>
+   </div>
+   <p class="cap">Before and after photos may be framed slightly differently.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band grit" id="grit">
+ <div class="wrap">
+  <p class="eyebrow">Sanding, one grit at a time</p>
+  <h2>Four passes, never skipping a step.</h2>
+  <p class="lead">A &amp; M Floors follows the NWFA four-pass grit sequence and never jumps from 36 to 80. Pick a sequence, then tap each pass.</p>
+  <div class="seq" role="group" aria-label="Grit sequence">
+   <button type="button" data-seq="50" aria-pressed="true">50-60-80-120</button>
+   <button type="button" data-seq="40" aria-pressed="false">40-60-80-120</button>
+  </div>
+  <div class="steps" id="steps" role="group" aria-label="Sanding passes"></div>
+  <div class="gbar" aria-hidden="true"><i id="gfill"></i></div>
+  <p class="gnote" id="gnote" aria-live="polite"></p>
+ </div>
+</section>
+
+<section class="band craft seams" id="craft">
+ <div class="wrap">
+  <h2>Six standards behind every floor.</h2>
+  <div class="cg">
+   <div><b>01</b><h3>NWFA 4-pass sanding</h3><p>50-60-80-120 or 40-60-80-120, and never a jump from 36 to 80.</p></div>
+   <div><b>02</b><h3>Base shoe off, then back on</h3><p>Base shoe is removed and reinstalled so edges can be fully stained.</p></div>
+   <div><b>03</b><h3>Bona and Pallmann finishes</h3><p>Floors are finished with products from Bona and Pallmann.</p></div>
+   <div><b>04</b><h3>Stain samples on your floor</h3><p>See stain samples on the actual floor before you decide.</p></div>
+   <div><b>05</b><h3>No markup on wood</h3><p>No markup on wood, through a partnership with Blake Stevens in Waukesha.</p></div>
+   <div><b>06</b><h3>Pay when it is done</h3><p>No payment until job completion, a HoneyBook project portal, and a 100% satisfaction guarantee.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="ph" aria-label="Photos">
+ <div class="wrap row">
+  <figure class="a"><img src="https://img1.wsimg.com/isteam/ip/4e5e90c7-c747-475f-8275-5c5495df0043/after%20terrible%20floor.png/:/rs=w:1000" width="1000" height="675" alt="Refinished hardwood floor" loading="lazy"><figcaption class="cap">Refinished hardwood floor</figcaption></figure>
+  <figure class="b"><img src="https://img1.wsimg.com/isteam/ip/4e5e90c7-c747-475f-8275-5c5495df0043/566a7ea5-738b-4ada-bd67-67f92802fa22.jpg/:/rs=w:1000" width="1000" height="750" alt="Hardwood floor job" loading="lazy"><figcaption class="cap">Hardwood floor job</figcaption></figure>
+  <figure class="c"><img src="https://img1.wsimg.com/isteam/ip/4e5e90c7-c747-475f-8275-5c5495df0043/blob.png/:/rs=w:1000" width="1000" height="837" alt="Hardwood floor job" loading="lazy"><figcaption class="cap">Hardwood floor job</figcaption></figure>
+ </div>
+</section>
+
+<section class="band dark contact seams" id="hours">
+ <div class="wrap grid">
+  <div class="hours closed" id="hcard">
+   <div class="status"><span class="dot"></span><span id="stat">Hours</span></div>
+   <p class="until" id="until">Central Time</p>
+   <table id="tbl"><tbody>
+    <tr data-d="1"><td>Monday</td><td>8AM–6PM</td></tr>
+    <tr data-d="2"><td>Tuesday</td><td>8AM–6PM</td></tr>
+    <tr data-d="3"><td>Wednesday</td><td>8AM–6PM</td></tr>
+    <tr data-d="4"><td>Thursday</td><td>8AM–6PM</td></tr>
+    <tr data-d="5"><td>Friday</td><td>8AM–6PM</td></tr>
+    <tr data-d="6"><td>Saturday</td><td>8AM–6PM</td></tr>
+    <tr data-d="0"><td>Sunday</td><td>12–5PM</td></tr>
+   </tbody></table>
+  </div>
+  <div class="ct">
+   <h2>Ready for a hardwood estimate?</h2>
+   <p>Call or email, or pick a time yourself through the online scheduler.</p>
+   <div class="lines">
+    <a href="tel:+12626939689">(262) 693-9689</a>
+    <a href="mailto:hardwood@aandmflooring.org">hardwood@aandmflooring.org</a>
+   </div>
+   <div class="cta">
+    <a class="btn btn-main" href="tel:+12626939689">Call (262) 693-9689</a>
+    <a class="btn btn-line" href="https://amfloors.hbportal.co/schedule/6650e5ad58d1bd002ceb78ad" target="_blank" rel="noopener">Book Estimate</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="closer"><div class="wrap"><p>A first look at your new site: your craft, your standards, your phone number, front and center.</p></div></section>
+</main>
+
+<footer><div class="wrap"><p><b>Website by Cream City Post</b> · Independent website concept, not the official A &amp; M Floors LLC site. Name typeset; services, hours, standards and photos from aandmflooring.org.</p></div></footer>
+
+<div class="callbar"><a class="btn btn-main" href="tel:+12626939689">Call (262) 693-9689</a><a class="btn btn-line" href="https://amfloors.hbportal.co/schedule/6650e5ad58d1bd002ceb78ad" target="_blank" rel="noopener">Book Estimate</a></div>
+
+<script>
+(function(){
+ // before/after slider
+ var ba=document.getElementById('ba'),val=50;
+ function setV(v){val=Math.max(0,Math.min(100,v));ba.style.setProperty('--p',val+'%');ba.setAttribute('aria-valuenow',Math.round(val));ba.setAttribute('aria-valuetext',Math.round(val)+' percent')}
+ function fromX(x){var r=ba.getBoundingClientRect();setV((x-r.left)/r.width*100)}
+ var drag=false;
+ ba.addEventListener('pointerdown',function(e){drag=true;ba.setPointerCapture(e.pointerId);fromX(e.clientX);ba.focus()});
+ ba.addEventListener('pointermove',function(e){if(drag)fromX(e.clientX)});
+ ['pointerup','pointercancel'].forEach(function(n){ba.addEventListener(n,function(){drag=false})});
+ ba.addEventListener('keydown',function(e){
+  var k=e.key,s=e.shiftKey?10:4;
+  if(k==='ArrowLeft'||k==='ArrowDown'){setV(val-s)}else if(k==='ArrowRight'||k==='ArrowUp'){setV(val+s)}
+  else if(k==='Home'){setV(0)}else if(k==='End'){setV(100)}else return;
+  e.preventDefault();
+ });
+ setV(50);
+ ba.setAttribute('aria-valuetext','50 percent');
+
+ // grit stepper
+ var seqs={50:[50,60,80,120],40:[40,60,80,120]};
+ var notes=['First pass: the coarsest grit works through the old finish.','Second pass: a step finer, smoothing out the first pass.','Third pass: finer again, with no big jumps between grits.','Final pass: 120 grit leaves the floor ready for stain and finish.'];
+ var cur='50',idx=0,steps=document.getElementById('steps'),fill=document.getElementById('gfill'),note=document.getElementById('gnote');
+ function render(){
+  steps.innerHTML='';
+  seqs[cur].forEach(function(g,i){
+   var b=document.createElement('button');b.type='button';
+   b.setAttribute('aria-pressed',i===idx);
+   b.innerHTML='<span class="n">'+g+'</span><span class="l">Pass '+(i+1)+' of 4</span>';
+   b.onclick=function(){idx=i;render()};
+   steps.appendChild(b);
+  });
+  fill.style.width=((idx+1)*25)+'%';
+  note.textContent=notes[idx];
+ }
+ document.querySelectorAll('[data-seq]').forEach(function(b){
+  b.onclick=function(){cur=b.dataset.seq;document.querySelectorAll('[data-seq]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});render()};
+ });
+ render();
+
+ // open-now card (America/Chicago)
+ var H={0:[12,17],1:[8,18],2:[8,18],3:[8,18],4:[8,18],5:[8,18],6:[8,18]};
+ var names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+ function fmt(h){var s=h>=12?'PM':'AM',x=h%12||12;return x+s}
+ function now(){
+  try{
+   var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date()),o={};
+   p.forEach(function(x){o[x.type]=x.value});
+   var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday);
+   return {d:d,m:(parseInt(o.hour,10)%24)*60+parseInt(o.minute,10)};
+  }catch(e){var n=new Date();return {d:n.getDay(),m:n.getHours()*60+n.getMinutes()}}
+ }
+ function upd(){
+  var t=now(),h=H[t.d],card=document.getElementById('hcard'),st=document.getElementById('stat'),un=document.getElementById('until');
+  document.querySelectorAll('#tbl tr').forEach(function(r){r.classList.toggle('today',+r.dataset.d===t.d)});
+  var open=t.m>=h[0]*60&&t.m<h[1]*60;
+  card.classList.toggle('open',open);card.classList.toggle('closed',!open);
+  if(open){st.textContent='Open now';un.textContent='Open today until '+fmt(h[1])+' (Central Time)'}
+  else{
+   st.textContent='Closed now';
+   var d=t.d,nxt;
+   if(t.m<h[0]*60){nxt='today at '+fmt(h[0])}
+   else{d=(t.d+1)%7;nxt=(d===(t.d+1)%7&&true?names[d]:'')+' at '+fmt(H[d][0]);if(d===(t.d+1)%7)nxt='tomorrow ('+names[d]+') at '+fmt(H[d][0])}
+   un.textContent='Opens '+nxt+' (Central Time)';
+  }
+ }
+ upd();setInterval(upd,60000);
+})();
+</script>
+</body>
+</html>

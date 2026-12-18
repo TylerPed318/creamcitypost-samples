@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Carl's Lawn Maintenance — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231b5e20'/%3E%3Cpath d='M0 40h64v8H0z' fill='%23287a2d'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='38' fill='%23f7f7f4'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --turf:#1b5e20; --turf-lt:#2a7a30; --turf-dk:#12431a; --stone:#f7f7f4; --stone2:#ecece6; --ink:#1c191c; --muted:#4b484b;
+  --stripe:repeating-linear-gradient(90deg,var(--turf) 0 56px,var(--turf-lt) 56px 112px);
+  --display:"Bricolage Grotesque",Georgia,serif; --body:"Figtree",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--stone);line-height:1.55;font-size:17px;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid #f2b705;outline-offset:3px}
+.wrap{width:min(1160px,100% - 36px);margin-inline:auto}
+.stripe{height:14px;background:var(--stripe)}
+.stripe.tall{height:34px}
+h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7em 1.3em;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-g{background:var(--turf);color:#fff}.btn-g:hover{background:var(--turf-dk)}
+.btn-o{border-color:var(--ink);color:var(--ink);background:transparent}.btn-o:hover{background:var(--ink);color:#fff}
+.btn-w{background:var(--stone);color:var(--turf-dk)}.btn-w:hover{background:#fff}
+
+header{position:sticky;top:0;z-index:50;background:var(--stone);border-bottom:1px solid #d9d9d2}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.mark{font-family:var(--display);font-weight:800;font-size:1.35rem;letter-spacing:-.02em;text-decoration:none;color:var(--turf);line-height:1;display:flex;flex-direction:column}
+.mark small{font-family:var(--body);font-weight:700;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ink);margin-top:3px}
+.nav{display:flex;align-items:center;gap:22px}
+.nav a.l{text-decoration:none;font-weight:600;font-size:.95rem;min-height:44px;display:inline-flex;align-items:center}
+.nav a.l:hover{color:var(--turf)}
+
+.hero{padding:28px 0 0}
+.hero h1{font-weight:800;font-size:clamp(2rem,5.6vw,4.4rem);letter-spacing:-.03em;max-width:15ch}
+.hero h1 em{font-style:normal;color:var(--turf);background:linear-gradient(transparent 62%,#cfe6c6 62%)}
+.hero p.sub{font-size:1.1rem;max-width:46ch;color:var(--muted);margin:14px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.heroimg{margin-top:24px;position:relative}
+.heroimg img{width:100%;aspect-ratio:20/7;object-fit:cover;background:var(--turf-lt)}
+.heroimg figcaption,.ph figcaption{font-size:.82rem;color:var(--muted);padding:8px 0}
+
+.proof{background:var(--turf-dk);color:#fff}
+.proof ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:18px 16px;font-weight:600;border-left:2px solid rgba(255,255,255,.2);font-size:.95rem}
+.proof li:first-child{border-left:0}
+.proof b{display:block;font-family:var(--display);font-size:1.45rem;line-height:1.1}
+
+section{padding:64px 0}
+.eyebrow{font-weight:700;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--turf)}
+h2{font-size:clamp(1.8rem,4vw,2.9rem);letter-spacing:-.02em;margin-top:8px}
+.lead{max-width:58ch;color:var(--muted);margin:12px 0 0}
+
+/* planner */
+.planner{background:var(--stone2)}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:26px 0 0;border:2px solid var(--ink);border-radius:8px;overflow:hidden}
+.tabs button{font:700 1rem var(--body);min-height:52px;border:0;background:var(--stone);color:var(--ink);cursor:pointer;border-left:2px solid var(--ink)}
+.tabs button:first-child{border-left:0}
+.tabs button[aria-selected=true]{background:var(--turf);color:#fff}
+.tabs button:hover:not([aria-selected=true]){background:#dfe9da}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px;margin-top:20px}
+.pl{background:#fff;border-radius:10px;padding:8px;border:1px solid #d9d9d2}
+.pl label{display:flex;gap:14px;align-items:flex-start;min-height:56px;padding:12px;border-radius:8px;cursor:pointer}
+.pl label:nth-child(odd){background:#f1f5ee}
+.pl input{width:22px;height:22px;margin-top:2px;accent-color:var(--turf);flex:none}
+.pl b{display:block}.pl span{font-size:.92rem;color:var(--muted)}
+.pl .none{padding:14px;color:var(--muted)}
+.sum{background:var(--ink);color:#fff;border-radius:10px;padding:22px;align-self:start}
+.sum h3{font-size:1.4rem}
+.sum ul{margin:12px 0 16px;padding-left:20px;min-height:24px}
+.sum .note{font-size:.85rem;color:#d4d4d0;margin:12px 0 0}
+.sum .btn{width:100%}
+.sum .btn[aria-disabled=true]{opacity:.55}
+
+/* fert */
+.fert{background:var(--turf-dk);color:#fff;position:relative}
+.fert .eyebrow{color:#a9d6a0}
+.fert .lead{color:#dbe9d6}
+.fgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;margin-top:28px;align-items:start}
+.fl{list-style:none;margin:0;padding:0;counter-reset:f}
+.fl li{counter-increment:f}
+.fl button{width:100%;text-align:left;font:600 1.02rem var(--body);color:#fff;background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.22);min-height:56px;padding:10px 8px;display:flex;gap:14px;align-items:center;cursor:pointer}
+.fl button::before{content:counter(f);font:800 1.3rem var(--display);width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.14);display:grid;place-items:center;flex:none}
+.fl button:hover{background:rgba(255,255,255,.08)}
+.fl button[aria-pressed=true]{background:var(--stone);color:var(--turf-dk)}
+.fl button[aria-pressed=true]::before{background:var(--turf);color:#fff}
+.fd{background:var(--stone);color:var(--ink);border-radius:10px;padding:26px;border-top:12px solid var(--turf-lt)}
+.fd h3{font-size:1.7rem}
+.fd p{margin:12px 0 0}
+.fd .cnt{font-weight:700;font-size:.85rem;color:var(--turf);letter-spacing:.12em;text-transform:uppercase}
+
+/* story + photos */
+.story{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:36px;align-items:center}
+.story blockquote{margin:22px 0 0;padding:4px 0 4px 20px;border-left:10px solid var(--turf);font-family:var(--display);font-size:1.35rem;line-height:1.25}
+.tl{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:14px;padding:12px 0;border-top:2px solid var(--ink)}
+.tl b{font-family:var(--display);font-size:1.4rem;color:var(--turf)}
+.ph img{width:100%;object-fit:cover;background:var(--turf-lt)}
+.ph.p img{aspect-ratio:2/3}
+.row3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:20px}
+.row3 img{aspect-ratio:3/2}
+
+/* contact */
+.contact{background:var(--stone2)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:stretch}
+.card{background:#fff;border:2px solid var(--ink);border-radius:10px;padding:26px;box-shadow:8px 8px 0 var(--turf)}
+.card dl{margin:14px 0 20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px}
+.card dt{font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.1em;color:var(--turf)}
+.card dd{margin:0;overflow-wrap:anywhere}
+.card a.t{font-family:var(--display);font-weight:800;font-size:1.8rem;text-decoration:none;color:var(--ink)}
+.card .acts{display:flex;flex-wrap:wrap;gap:10px}
+.close{display:flex;flex-direction:column;justify-content:center}
+.close p{color:var(--muted);max-width:44ch}
+
+footer{background:var(--ink);color:#d6d6d2;font-size:.9rem;padding:26px 0 30px}
+footer strong{color:#fff}
+.callbar{display:none}
+
+@media(max-width:900px){
+  .nav a.l{display:none}
+  .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof li:nth-child(3){border-left:0}
+  .pgrid,.fgrid,.story,.cgrid{grid-template-columns:minmax(0,1fr)}
+  .heroimg img{aspect-ratio:16/7}
+}
+@media(max-width:600px){
+  body{font-size:16px;padding-bottom:64px}
+  section{padding:44px 0}
+  .hd{min-height:54px}
+  .mark{font-size:1.15rem}
+  .nav .btn{display:none}
+  .hero{padding-top:14px}
+  .hero h1{font-size:1.95rem}
+  .hero p.sub{font-size:1rem;margin-top:8px}
+  .cta{margin-top:12px}
+  .cta{flex-wrap:nowrap}.cta .btn{min-height:46px;padding:.5em .6em;white-space:nowrap;font-size:.95rem}.cta .btn-g{flex:1.7}.cta .btn-o{flex:1}
+  .heroimg{margin-top:12px}
+  .heroimg img{aspect-ratio:4/3}
+  .tabs button{font-size:.9rem}
+  .row3{grid-template-columns:minmax(0,1fr)}
+  .card{padding:20px}
+  .card a.t{font-size:1.5rem}
+  .callbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:8px 10px;background:var(--ink)}
+  .callbar a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:6px;font-weight:700;text-decoration:none}
+  .callbar a:first-child{background:#fff;color:var(--turf-dk)}
+  .callbar a:last-child{border:2px solid #fff;color:#fff}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="mark" href="#top" aria-label="Carl's Lawn Maintenance">Carl&rsquo;s Lawn<small>Maintenance</small></a>
+    <nav class="nav" aria-label="Sections">
+      <a class="l" href="#planner">Season planner</a>
+      <a class="l" href="#fert">Fertilization</a>
+      <a class="l" href="#story">Our story</a>
+      <a class="btn btn-g" href="tel:+12623648283">Call (262) 364-8283</a>
+    </nav>
+  </div>
+  <div class="stripe"></div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <h1>Milwaukee &amp; Waukesha County <em>Lawn Care</em> &amp; Snow Since 1992</h1>
+    <p class="sub">Let us handle the work&hellip;. You enjoy the results.</p>
+    <div class="cta">
+      <a class="btn btn-g" href="tel:+12623648283">Call (262) 364-8283</a>
+      <a class="btn btn-o" href="mailto:Carl@carlslawn.com?subject=Free%20quote%20request">Free quote</a>
+    </div>
+    <figure class="heroimg" style="margin-left:0;margin-right:0">
+      <img src="https://static.wixstatic.com/media/91a33a_699b65364ab14cd1830188d6c9851caf~mv2_d_5870_2050_s_2.jpg/v1/fill/w_2000,h_700,al_c,q_80,enc_auto/carls-lawn-hero.jpg" width="2000" height="700" alt="Lawn maintained by Carl's Lawn Maintenance">
+      <figcaption>A Carl&rsquo;s Lawn property</figcaption>
+    </figure>
+  </div>
+  <div class="stripe tall"></div>
+</div>
+
+<div class="proof">
+  <div class="wrap">
+    <ul>
+      <li><b>Since 1992</b>Lawn care &amp; snow</li>
+      <li><b>Milwaukee &amp; Waukesha</b>Counties, WI</li>
+      <li><b>Commercial</b>&amp; Residential</li>
+      <li><b>State-certified</b> licensed applicators</li>
+    </ul>
+  </div>
+</div>
+
+<section class="planner" id="planner">
+  <div class="wrap">
+    <div class="eyebrow">Season planner</div>
+    <h2>What does your property need this season?</h2>
+    <p class="lead">Pick a season, tick what you want to talk about, and send Carl&rsquo;s a ready-made email for a free quote.</p>
+    <div class="tabs" role="tablist" aria-label="Season">
+      <button role="tab" aria-selected="true" data-s="Spring" id="t-Spring">Spring</button>
+      <button role="tab" aria-selected="false" data-s="Summer" id="t-Summer">Summer</button>
+      <button role="tab" aria-selected="false" data-s="Fall" id="t-Fall">Fall</button>
+      <button role="tab" aria-selected="false" data-s="Winter" id="t-Winter">Winter</button>
+    </div>
+    <div class="pgrid">
+      <div class="pl" id="plist" role="tabpanel" aria-live="polite"></div>
+      <div class="sum">
+        <h3>Your list</h3>
+        <ul id="sumlist"></ul>
+        <a class="btn btn-w" id="send" href="mailto:Carl@carlslawn.com" aria-disabled="true">Email Carl&rsquo;s for a free quote</a>
+        <p class="note">Prefer to talk it through? Call (262) 364-8283. Timing is a planning guide; Carl&rsquo;s will confirm what fits your property.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="fert" id="fert">
+  <div class="wrap">
+    <div class="eyebrow">Fertilization</div>
+    <h2>The 6-point fertilization standard</h2>
+    <p class="lead">Tap each point to see what it means for your lawn.</p>
+    <div class="fgrid">
+      <ul class="fl" id="fl"></ul>
+      <div class="fd" id="fd" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap story">
+    <div>
+      <div class="eyebrow">Our story</div>
+      <h2>Mowing since age 15. In business since 1992.</h2>
+      <ul class="tl">
+        <li><b>Age 15</b><span>Our founder started mowing lawns with his brother.</span></li>
+        <li><b>1992</b><span>Carl&rsquo;s Lawn Maintenance was established.</span></li>
+        <li><b>Then</b><span>A plow and salt truck were added, so the work runs through winter too.</span></li>
+      </ul>
+      <blockquote>Let us handle the work&hellip;. You enjoy the results.</blockquote>
+      <div class="row3">
+        <figure class="ph" style="margin:0"><img loading="lazy" src="https://static.wixstatic.com/media/91a33a_bbc1f3c2ae894d7eb0715d1fe30f373a~mv2.jpg/v1/fill/w_1200,h_800,al_c,q_80,enc_auto/carls-lawn-1.jpg" width="1200" height="800" alt="Lawn maintained by Carl's Lawn Maintenance"><figcaption>A Carl&rsquo;s Lawn property</figcaption></figure>
+        <figure class="ph" style="margin:0"><img loading="lazy" src="https://static.wixstatic.com/media/91a33a_f81b444cd2444c3ca1be948c5a2e8628~mv2.jpg/v1/fill/w_1200,h_800,al_c,q_80,enc_auto/carls-lawn-2.jpg" width="1200" height="800" alt="Lawn maintained by Carl's Lawn Maintenance"><figcaption>A Carl&rsquo;s Lawn property</figcaption></figure>
+      </div>
+    </div>
+    <figure class="ph p" style="margin:0"><img loading="lazy" src="https://static.wixstatic.com/media/91a33a_35e7a6d3806c4afd80d22e6b7f0fc47e~mv2.jpg/v1/fill/w_800,h_1200,al_c,q_80,enc_auto/carls-lawn-3.jpg" width="800" height="1200" alt="Lawn maintained by Carl's Lawn Maintenance"><figcaption>A Carl&rsquo;s Lawn property</figcaption></figure>
+  </div>
+</section>
+
+<div class="stripe tall"></div>
+<section class="contact" id="contact">
+  <div class="wrap cgrid">
+    <div class="close">
+      <div class="eyebrow">A first look at your new site</div>
+      <h2>Get a free quote from Carl&rsquo;s.</h2>
+      <p>Lawn care, fertilization, mosquito control, mulch, aeration, spring and fall cleanups, and snow removal and salting, for commercial and residential properties in Milwaukee and Waukesha Counties.</p>
+    </div>
+    <div class="card">
+      <h3>Contact Carl&rsquo;s Lawn Maintenance</h3>
+      <dl>
+        <dt>Call</dt><dd><a class="t" href="tel:+12623648283">(262) 364-8283</a></dd>
+        <dt>Email</dt><dd><a href="mailto:Carl@carlslawn.com">Carl@carlslawn.com</a></dd>
+        <dt>Serving</dt><dd>Milwaukee and Waukesha Counties, WI &middot; Commercial &amp; Residential</dd>
+        <dt>Mailing</dt><dd>PO Box 203, Sussex, WI 53089</dd>
+      </dl>
+      <div class="acts">
+        <a class="btn btn-g" href="tel:+12623648283">Call now</a>
+        <a class="btn btn-o" href="mailto:Carl@carlslawn.com?subject=Free%20quote%20request">Email for a quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><strong>Website by Cream City Post</strong> &middot; Independent website concept, not the official Carl&rsquo;s Lawn Maintenance site. Name typeset; services, story and photos from carlslawn.com.</div>
+</footer>
+
+<div class="callbar">
+  <a href="tel:+12623648283">Call (262) 364-8283</a>
+  <a href="mailto:Carl@carlslawn.com?subject=Free%20quote%20request">Free quote</a>
+</div>
+
+<script>
+(function(){
+  var S={
+    Spring:[["Spring cleanup","Spring cleanups."],["Aeration","Offered in spring and early fall."],["Fertilization","State-certified licensed applicators, natural granular products."],["Lawn care","Regular cutting, trimming and cleanup."],["Mulch","Shredded Oak Hardwood or Red Environmental, delivered or installed."],["Mosquito control","Ask about the season for your property."]],
+    Summer:[["Lawn care","Regular cutting, trimming and cleanup, or vacation cuts."],["Fertilization","State-certified licensed applicators, natural granular products."],["Mosquito control","Ask about the season for your property."],["Mulch","Shredded Oak Hardwood or Red Environmental, delivered or installed."]],
+    Fall:[["Fall cleanup","Fall cleanups."],["Aeration","Offered in spring and early fall."],["Fertilization","State-certified licensed applicators, natural granular products."],["Lawn care","Regular cutting, trimming and cleanup."],["Mulch","Shredded Oak Hardwood or Red Environmental, delivered or installed."]],
+    Winter:[["Snow removal","Plowing from the plow and salt truck."],["Salting","Salting service."]]
+  };
+  var cur="Spring",picked={};
+  var list=document.getElementById("plist"),sum=document.getElementById("sumlist"),send=document.getElementById("send");
+  function render(){
+    list.innerHTML="";
+    S[cur].forEach(function(it,i){
+      var l=document.createElement("label"),c=document.createElement("input");
+      c.type="checkbox";c.checked=!!picked[it[0]];
+      c.addEventListener("change",function(){if(c.checked)picked[it[0]]=cur;else delete picked[it[0]];summary();});
+      var d=document.createElement("div");d.innerHTML="<b></b><span></span>";
+      d.firstChild.textContent=it[0];d.lastChild.textContent=it[1];
+      l.appendChild(c);l.appendChild(d);list.appendChild(l);
+    });
+    document.querySelectorAll(".tabs button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.s===cur)});
+    list.setAttribute("aria-labelledby","t-"+cur);
+  }
+  function summary(){
+    var k=Object.keys(picked);sum.innerHTML="";
+    if(!k.length){var li=document.createElement("li");li.textContent="Nothing ticked yet.";sum.appendChild(li);send.setAttribute("aria-disabled","true");send.href="mailto:Carl@carlslawn.com?subject=Free%20quote%20request";return;}
+    k.forEach(function(n){var li=document.createElement("li");li.textContent=n+" ("+picked[n]+")";sum.appendChild(li);});
+    var body="Hello Carl's Lawn Maintenance,\n\nI'd like a free quote for:\n"+k.map(function(n){return "- "+n+" ("+picked[n]+")"}).join("\n")+"\n\nProperty address / town:\nCommercial or residential:\nBest phone number:\n\nThank you";
+    send.removeAttribute("aria-disabled");
+    send.href="mailto:Carl@carlslawn.com?subject="+encodeURIComponent("Free quote request")+"&body="+encodeURIComponent(body);
+  }
+  document.querySelectorAll(".tabs button").forEach(function(b){b.addEventListener("click",function(){cur=b.dataset.s;render();});});
+  render();summary();
+
+  var F=[["State-certified licensed applicators","Fertilization is handled by state-certified licensed applicators."],["Property survey","A property survey is part of the fertilization standard."],["Natural, eco-friendly granular products","Natural, eco-friendly granular products are used."],["Patio and driveway clean-off","Patio and driveway clean-off is part of the standard."],["Driveway flag and door-hanger sheet","A driveway flag and a door-hanger sheet are part of the standard."],["Written estimate","You get a written estimate."]];
+  var fl=document.getElementById("fl"),fd=document.getElementById("fd");
+  function show(i){
+    fl.querySelectorAll("button").forEach(function(b,j){b.setAttribute("aria-pressed",i===j)});
+    fd.innerHTML='<div class="cnt"></div><h3></h3><p></p>';
+    fd.children[0].textContent="Point "+(i+1)+" of 6";fd.children[1].textContent=F[i][0];fd.children[2].textContent=F[i][1];
+  }
+  F.forEach(function(f,i){var li=document.createElement("li"),b=document.createElement("button");b.type="button";b.textContent=f[0];b.setAttribute("aria-pressed","false");b.addEventListener("click",function(){show(i)});li.appendChild(b);fl.appendChild(li);});
+  show(0);
+})();
+</script>
+</body>
+</html>
