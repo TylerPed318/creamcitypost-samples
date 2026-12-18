@@ -13,6 +13,10 @@
 - Dec 18 scheduled run (~9 AM CT): revision CCP-332 v2 shipped (two non-job images swapped for their real commercial and window-cleaning photos), 0 credits. Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-340 (Dec 18 2:05 PM CT, scheduled run)
+in progress — CCP-341 (Dec 18 2:05 PM CT, scheduled run)
+in progress — CCP-342 (Dec 18 2:05 PM CT, scheduled run)
+in progress — CCP-343 (Dec 18 2:05 PM CT, scheduled run)
 done — CCP-332 v2 (Dec 18 ~9 AM CT scheduled run; 0 credits; ready1a289afcd53c3e3d SENT to Tyler only; Photos section IMS logo + cartoon replaced with Office Landscape and window-cleaning photos, ph.b frame 420px tall; hotlinked unseen; revision 1a28985944aa7ac1 handled)
 done — CCP-332 v1 (Dec 18 ~8 AM CT scheduled run; 0 credits; ready1a2897cdde7e157a SENT to Tyler only; squeegee-wipe hero, Res/Com service switch to mailto + ResponsiBid + open-now Mon–Fri 7–4; GoDaddy photos hotlinked unseen; Brookfield/262 used, Franklin/414 conflict flagged; typeset name)
 done — CCP-334 v1 (Dec 18 ~8 AM CT scheduled run; 0 credits; ready1a2897cde468e8e6 SENT to Tyler only; mower-stripe bands, season planner to mailto + 6-point fertilization explorer; Wix renditions hotlinked unseen; Sussex PO box vs Lannon noted; typeset name)
