@@ -13,6 +13,10 @@
 - Dec 18 scheduled run (~5 PM CT): revision CCP-340 v2 shipped (six builder-note picker lines replaced with the requested copy), 0 credits. Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-333 (Dec 19 ~8 AM CT, scheduled run)
+in progress — CCP-335 (Dec 19 ~8 AM CT, scheduled run)
+in progress — CCP-345 (Dec 19 ~8 AM CT, scheduled run)
+in progress — CCP-347 (Dec 19 ~8 AM CT, scheduled run)
 done — CCP-340 v2 (Dec 18 ~5 PM CT scheduled run; 0 credits; ready1a28b67530eb6f91 SENT to Tyler only; six builder-note picker descriptions replaced word for word; github.io blocked so live check not run, main confirmed via API; revision 1a28b341bf4fc860 handled)
 done — CCP-340 v1 (Dec 18 ~2 PM CT scheduled run; 0 credits; ready1a28ac835171415d SENT to Tyler only; photo-free, perimeter-barrier house hero, 12-pest 'What's bugging you?' picker + Res/Com/WDI cards; coupon $ left out; logo i0.wp.com unseen)
 done — CCP-341 v1 (Dec 18 ~2 PM CT scheduled run; 0 credits; ready1a28ac837224a4f7 SENT to Tyler only; panel-rib motif, door-problem troubleshooter with roll-up door, typeset 6-brand bar, Dennis + Steve & Amy verbatim; site name 'Overhead Doors' vs company-ids 'Overhead Door Service' flagged; photo/logo i0.wp.com unseen)
