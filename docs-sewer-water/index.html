@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Doc's Sewer &amp; Water Co Inc — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231f3a68'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23b10500' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='8' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1f3a68;--navy-d:#152a4d;--red:#b10500;--white:#fff;--gray:#f4f4f4;--char:#222;--line:#d9dde4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Barlow,system-ui,sans-serif;color:var(--char);background:#fff;line-height:1.5;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding-left:20px;padding-right:20px}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:1;margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;font:700 18px 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.05em;text-decoration:none;border:2px solid var(--red);background:var(--red);color:#fff;border-radius:3px;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:3px 3px 0 var(--navy)}
+.btn.alt{background:#fff;color:var(--navy);border-color:var(--navy)}
+:focus-visible{outline:3px solid #ffb703;outline-offset:2px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:4px solid var(--red)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+header img{height:48px;width:auto}
+nav{display:flex;gap:22px;align-items:center}
+nav a.l{font:600 17px 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;color:var(--navy);padding:12px 0}
+nav a.l:hover{color:var(--red)}
+.hcall{padding:0 16px;min-height:44px;font-size:17px}
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:44px;align-items:center;padding-top:52px;padding-bottom:64px}
+.kick{font:700 16px 'Barlow Condensed',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#ffd0cc;margin:0 0 12px}
+.hero h1{font-size:clamp(40px,6.4vw,76px);font-weight:800}
+.hero h1 em{font-style:normal;color:#fff;box-shadow:inset 0 -.18em 0 var(--red)}
+.hero p.sub{font-size:19px;max-width:34em;margin:16px 0 22px;color:#e6ecf7}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn.alt{background:transparent;color:#fff;border-color:#fff}
+.hero .btn.alt:hover{box-shadow:3px 3px 0 var(--red)}
+.audience{margin:20px 0 0;font:600 17px 'Barlow Condensed',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#cfd9ec}
+.frame{position:relative;border:6px solid #fff;border-radius:50% 50% 6px 6px/22% 22% 6px 6px;overflow:hidden;box-shadow:12px 12px 0 var(--red);background:#0d1c36}
+.frame{max-width:520px;width:100%;justify-self:end}
+.frame img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:30% 30%}
+.ring{position:absolute;right:-120px;top:-120px;width:420px;height:420px;opacity:.12;pointer-events:none}
+.pipe{height:22px;background:linear-gradient(#e8ecf3 0 18%,#b9c2d1 18% 52%,#8793a8 52% 100%);border-top:2px solid #6b778c;border-bottom:2px solid #55607a;position:relative}
+.pipe::before,.pipe::after{content:"";position:absolute;top:-4px;bottom:-4px;width:14px;background:var(--red);border-radius:2px}
+.pipe::before{left:6%}.pipe::after{right:6%}
+/* proof */
+.proof{background:var(--gray)}
+.proof ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:18px 16px;border-left:4px solid var(--red);margin:14px 0;font-weight:600;line-height:1.25}
+.proof li b{display:block;font:700 22px 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--navy);letter-spacing:.02em}
+/* picker */
+section.picker{padding:64px 0 56px}
+.sec-h{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+.sec-h h2{font-size:clamp(32px,4.4vw,52px);color:var(--navy)}
+.sec-h p{margin:0;max-width:30em;color:#444}
+.switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border:3px solid var(--navy);border-radius:4px;overflow:hidden;max-width:640px}
+.switch button{font:700 22px 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.05em;min-height:60px;padding:8px 14px;border:0;background:#fff;color:var(--navy);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
+.switch button small{font:500 14px Barlow,sans-serif;letter-spacing:0;text-transform:none;opacity:.85}
+.switch button[aria-pressed=true]{background:var(--navy);color:#fff}
+.switch button+button{border-left:3px solid var(--navy)}
+.switch button:hover:not([aria-pressed=true]){background:var(--gray)}
+.pathnote{margin:18px 0 0;padding:14px 18px;background:var(--gray);border-left:6px solid var(--red);max-width:760px;font-weight:500;min-height:3em}
+.pathnote strong{color:var(--red)}
+.groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+.g{border:2px solid var(--line);border-top:8px solid var(--navy);padding:18px 16px;background:#fff;transition:transform .2s,border-color .2s,box-shadow .2s}
+.g svg{width:44px;height:44px;margin-bottom:8px}
+.g h3{font-size:26px;color:var(--navy);margin-bottom:10px}
+.g ul{margin:0;padding:0;list-style:none}
+.g li{padding:7px 0 7px 18px;position:relative;border-top:1px solid #eceff4;font-size:16px;line-height:1.3}
+.g li::before{content:"";position:absolute;left:0;top:14px;width:8px;height:8px;border-radius:50%;border:2px solid var(--navy)}
+.g li.hot{font-weight:700}
+.g li.hot::before{background:var(--red);border-color:var(--red)}
+.g.hl{border-color:var(--red);border-top-color:var(--red);box-shadow:6px 6px 0 var(--navy);transform:translate(-3px,-3px)}
+.cap{margin:14px 0 0;font-weight:600;color:var(--navy)}
+.emerg{display:none;margin-top:22px;background:var(--red);color:#fff;padding:16px 20px;border-radius:3px;font:700 24px/1.15 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.03em}
+.emerg.on{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.emerg a{background:#fff;color:var(--red);padding:10px 18px;text-decoration:none;border-radius:3px;min-height:44px;display:inline-flex;align-items:center}
+/* dealer band */
+.dealer{background:var(--char);color:#fff;padding:56px 0}
+.dealer .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.dealer h2{font-size:clamp(30px,4vw,46px)}
+.dealer p{color:#d5d9e0;margin:12px 0 0;max-width:30em}
+.badges{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.badge{border:3px solid #fff;border-radius:50%;aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px;position:relative;max-width:220px;width:100%;margin:0 auto}
+.badge::before{content:"";position:absolute;inset:8px;border:2px dashed var(--red);border-radius:50%}
+.badge b{font:800 clamp(24px,3vw,32px)/1 'Barlow Condensed',sans-serif;text-transform:uppercase}
+.badge span{font:600 15px 'Barlow Condensed',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#ffd0cc;margin-top:8px}
+/* counties + contact */
+.contact{padding:64px 0;background:#fff}
+.contact .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:36px}
+.counties{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.counties li{font:700 22px 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.04em;padding:10px 18px;border:2px solid var(--navy);color:var(--navy);border-radius:999px}
+.countynote{margin-top:16px;max-width:34em}
+.card{background:var(--navy);color:#fff;padding:28px;border-radius:4px;box-shadow:10px 10px 0 var(--red);align-self:start}
+.card h3{font-size:30px;margin-bottom:14px}
+.card p{margin:0 0 6px}
+.card .big{font:800 clamp(34px,5vw,44px)/1.05 'Barlow Condensed',sans-serif;display:block;text-decoration:none;margin:6px 0 14px}
+.card a.mail{overflow-wrap:anywhere;font-weight:600;display:inline-block;padding:10px 0}
+.card .btns{margin-top:12px}
+.card .btn.alt{color:#fff;border-color:#fff;background:transparent}
+.closer{background:var(--gray);padding:44px 0;text-align:left}
+.closer h2{font-size:clamp(28px,3.6vw,42px);color:var(--navy)}
+.closer p{margin:10px 0 0;max-width:40em}
+footer{background:var(--navy-d);color:#cfd6e4;padding:28px 0 36px;font-size:14px;line-height:1.55}
+footer a{color:#fff}
+.callbar{display:none}
+@media(max-width:900px){
+ .hero .grid,.dealer .grid,.contact .grid{grid-template-columns:minmax(0,1fr)}
+ .groups{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ nav a.l{display:none}
+}
+@media(max-width:600px){
+ body{font-size:16px;padding-bottom:72px}
+ header img{height:42px}
+ .hcall{display:none}
+ .hero .grid{gap:20px;padding-top:22px;padding-bottom:36px}
+ .hero h1{font-size:38px}
+ .hero p.sub{font-size:16px;margin:10px 0 16px}
+ .audience{display:none}
+ .frame{box-shadow:7px 7px 0 var(--red);border-width:4px}
+ .frame{justify-self:stretch;max-width:none}.frame img{aspect-ratio:4/3}
+ .groups{grid-template-columns:minmax(0,1fr)}
+ .badges{grid-template-columns:minmax(0,1fr)}
+ .btns .btn{flex:1 1 140px;font-size:16px;letter-spacing:.02em;white-space:nowrap;padding:0 10px}
+ .callbar{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;padding:8px 10px calc(8px + env(safe-area-inset-bottom));border-top:3px solid var(--red);box-shadow:0 -4px 14px rgba(0,0,0,.18)}
+ .callbar .btn{padding:0 8px}
+ .card{padding:22px;box-shadow:6px 6px 0 var(--red)}
+ .switch button{font-size:19px}
+ .proof li{padding:12px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a href="https://www.docssewerandwater.com/" aria-label="Doc's Sewer &amp; Water Company, Inc home"><img src="https://i0.wp.com/www.docssewerandwater.com/members/11527885-docs-sewer-and-water-company-inc/wp-content/uploads/2016/05/logo.png?w=360" width="94" height="48" alt="Doc's Sewer &amp; Water Company, Inc logo"></a>
+  <nav aria-label="Site">
+   <a class="l" href="https://www.docssewerandwater.com/">Home</a>
+   <a class="l" href="https://www.docssewerandwater.com/service-areas/index.htm">Service Areas</a>
+   <a class="btn hcall" href="tel:+12625945005">Call 262-594-5005</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <svg class="ring" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#fff"><circle cx="100" cy="100" r="96" stroke-width="6"/><circle cx="100" cy="100" r="80" stroke-width="3" stroke-dasharray="4 6"/><circle cx="100" cy="100" r="62" stroke-width="6"/><path d="M100 38v124M38 100h124M56 56l88 88M144 56l-88 88" stroke-width="3"/><circle cx="100" cy="100" r="14" stroke-width="6"/></g></svg>
+ <div class="wrap grid">
+  <div>
+   <p class="kick">Eagle, Wisconsin</p>
+   <h1>Septic, Sewer &amp; Drain Service — <em>Southeastern Wisconsin</em></h1>
+   <p class="sub">Full service sewer and septic solution provider serving all of Southeastern Wisconsin.</p>
+   <div class="btns">
+    <a class="btn" href="tel:+12625945005">Call 262-594-5005</a>
+    <a class="btn alt" href="mailto:info@docssewerandwater.com?subject=Service%20request">Request Service</a>
+   </div>
+   <p class="audience">Residential · Commercial · Municipal · Industrial</p>
+  </div>
+  <div class="frame"><img src="https://i0.wp.com/www.docssewerandwater.com/wp-content/uploads/2016/05/20160411_105105-2.jpg?w=1600" width="1600" height="1200" alt="Red Doc's Sewer &amp; Water service truck"></div>
+ </div>
+ <div class="pipe" aria-hidden="true"></div>
+</section>
+
+<section class="proof" aria-label="At a glance">
+ <div class="wrap"><ul>
+  <li><b>Eagle, WI</b>555 Anton Court</li>
+  <li><b>6 counties</b>Southeastern Wisconsin</li>
+  <li><b>1,000–5,500 gal</b>pumping capacities</li>
+  <li><b>4 customer types</b>Residential to industrial</li>
+ </ul></div>
+</section>
+
+<section class="picker" id="services">
+ <div class="wrap">
+  <div class="sec-h">
+   <h2>What do you need pumped, jetted or fixed?</h2>
+   <p>Pick who you are and the services that fit move to the front.</p>
+  </div>
+  <div class="switch" role="group" aria-label="Customer type">
+   <button type="button" data-p="res" aria-pressed="true">Residential<small>Home &amp; property owners</small></button>
+   <button type="button" data-p="com" aria-pressed="false">Commercial / Municipal<small>Business, industrial &amp; city</small></button>
+  </div>
+  <p class="pathnote" id="note" aria-live="polite"></p>
+  <div class="groups" id="groups">
+   <div class="g" data-g="pump">
+    <svg viewBox="0 0 48 48" fill="none" stroke="#1f3a68" stroke-width="3" aria-hidden="true"><rect x="6" y="14" width="32" height="22" rx="11"/><path d="M38 25h6M44 25v-9" stroke="#b10500"/><path d="M14 22v6M22 22v6M30 22v6"/></svg>
+    <h3>Pumping</h3>
+    <ul>
+     <li data-k="res">Septic tank pumping</li>
+     <li data-k="res">Septic &amp; holding tanks cleaned</li>
+     <li data-k="com">Catch basin &amp; grease trap pumping</li>
+    </ul>
+   </div>
+   <div class="g" data-g="jet">
+    <svg viewBox="0 0 48 48" fill="none" stroke="#1f3a68" stroke-width="3" aria-hidden="true"><path d="M4 18h24v12H4z"/><path d="M28 24h8" stroke="#b10500"/><path d="M38 18l6-4M38 24h7M38 30l6 4" stroke="#b10500"/></svg>
+    <h3>Jetting &amp; Drain</h3>
+    <ul>
+     <li data-k="res">Drain cleaning &amp; jetting</li>
+     <li data-k="com">Underground pipe jetting &amp; thawing</li>
+     <li data-k="com">Hydro excavation (SoilSurgeon)</li>
+    </ul>
+   </div>
+   <div class="g" data-g="insp">
+    <svg viewBox="0 0 48 48" fill="none" stroke="#1f3a68" stroke-width="3" aria-hidden="true"><circle cx="21" cy="21" r="13"/><path d="M31 31l12 12" stroke="#b10500" stroke-width="4"/><circle cx="21" cy="21" r="5" stroke="#b10500"/></svg>
+    <h3>Inspection</h3>
+    <ul>
+     <li data-k="com">Video inspection</li>
+     <li data-k="res">Septic &amp; well inspection</li>
+    </ul>
+   </div>
+   <div class="g" data-g="inst">
+    <svg viewBox="0 0 48 48" fill="none" stroke="#1f3a68" stroke-width="3" aria-hidden="true"><path d="M6 38V24l18-14 18 14v14z"/><path d="M18 38V28h12v10" stroke="#b10500"/></svg>
+    <h3>Install &amp; Repair</h3>
+    <ul>
+     <li data-k="res">Septic &amp; mound systems</li>
+     <li data-k="res">Aero-Stream® septic restoration</li>
+     <li data-k="com">Sewage pump install/repair (E-1 grinder pump)</li>
+     <li data-k="res">Sewer &amp; water laterals</li>
+     <li data-k="res">Custom fiberglass swimming pool installation</li>
+    </ul>
+   </div>
+  </div>
+  <p class="cap">Custom maintenance programs available. Call to talk through yours.</p>
+  <div class="emerg" id="emerg"><span>24 hour, 7-day emergency response to our commercial, industrial and municipal customers</span><a href="tel:+12625945005">Call 262-594-5005</a></div>
+ </div>
+</section>
+
+<section class="dealer">
+ <div class="wrap grid">
+  <div>
+   <h2>Authorized dealer</h2>
+   <p>Authorized dealer for Aero-Stream® septic restoration and E-1 grinder pumps. Pumping capacities run from 1,000 to 5,500 gallons.</p>
+  </div>
+  <div class="badges">
+   <div class="badge"><b>Aero-Stream®</b><span>Authorized dealer</span></div>
+   <div class="badge"><b>E-1 Grinder Pump</b><span>Authorized dealer</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap grid">
+  <div>
+   <div class="sec-h" style="margin-bottom:0"><h2>Counties we serve</h2></div>
+   <ul class="counties">
+    <li>Jefferson</li><li>Kenosha</li><li>Milwaukee</li><li>Racine</li><li>Walworth</li><li>Waukesha</li>
+   </ul>
+   <p class="countynote">Based in Eagle, Wisconsin. See the full <a href="https://www.docssewerandwater.com/service-areas/index.htm">service areas page</a> on the current site.</p>
+  </div>
+  <div class="card">
+   <h3>Talk to Doc's</h3>
+   <a class="big" href="tel:+12625945005">262-594-5005</a>
+   <p><a class="mail" href="mailto:info@docssewerandwater.com">info@docssewerandwater.com</a></p>
+   <p>555 Anton Court<br>Eagle, WI 53119</p>
+   <div class="btns"><a class="btn" href="tel:+12625945005">Call now</a><a class="btn alt" href="mailto:info@docssewerandwater.com?subject=Service%20request">Email us</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="closer">
+ <div class="wrap">
+  <h2>A first look at your new site</h2>
+  <p>This is a concept homepage: your services, counties and equipment dealer status up front, with a call button always within reach.</p>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">Website by Cream City Post · Independent website concept, not the official Doc's Sewer &amp; Water Co Inc site. Services, counties, address, phone and photo from <a href="https://www.docssewerandwater.com/">docssewerandwater.com</a>; layout, icons and badge lettering by Cream City Post.</div>
+</footer>
+
+<div class="callbar"><a class="btn" href="tel:+12625945005">Call 262-594-5005</a><a class="btn alt" href="mailto:info@docssewerandwater.com?subject=Service%20request">Email</a></div>
+
+<script>
+(function(){
+ var notes={
+  res:'<strong>Residential:</strong> septic and well services are highlighted below, from tank pumping to mound systems.',
+  com:'<strong>Commercial / Municipal:</strong> catch basin and grease trap pumping, pipe jetting, hydro excavation, video inspection and grinder pumps are highlighted below.'
+ };
+ var btns=document.querySelectorAll('.switch button'),note=document.getElementById('note'),em=document.getElementById('emerg');
+ function set(p){
+  btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.p===p)});
+  note.innerHTML=notes[p];
+  em.classList.toggle('on',p==='com');
+  document.querySelectorAll('.g').forEach(function(g){
+   var hot=0;
+   g.querySelectorAll('li').forEach(function(li){var h=li.dataset.k===p;li.classList.toggle('hot',h);if(h)hot++});
+   g.classList.toggle('hl',hot>0);
+  });
+ }
+ btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.p)})});
+ set('res');
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Jessup Tree Service — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23161616'/%3E%3Cpath d='M12 30l20-14 20 14v8L32 24 12 38z' fill='%23c3cfd8'/%3E%3Cpath d='M12 44l20-14 20 14v8L32 38 12 52z' fill='%232f5d3a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#161616; --ink2:#232628; --white:#fff; --slate:#8597a6; --mist:#c3cfd8; --fog:#eef2f5;
+  --green:#2f5d3a; --green-lt:#7fb08a; --text:#2a2f33;
+  --display:'Barlow Condensed','Arial Narrow',sans-serif; --body:'Barlow',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--text);background:var(--white);line-height:1.55;font-size:17px;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1180px,100%);margin-inline:auto;padding-inline:20px}
+h1,h2,h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.02em;line-height:1}
+:focus-visible{outline:3px solid var(--green-lt);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;font-family:var(--display);font-weight:700;font-size:1.2rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s,color .15s;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px)}
+.btn:hover{transform:translateY(-2px)}
+.btn-green{background:var(--green);color:#fff}.btn-green:hover{background:#3b7448}
+.btn-ghost{background:transparent;color:#fff;border-color:var(--mist);clip-path:none}.btn-ghost:hover{background:#fff;color:var(--ink)}
+.btn-white{background:#fff;color:var(--ink)}.btn-white:hover{background:var(--mist)}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:var(--ink);border-bottom:3px solid var(--green)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.logo svg{width:40px;height:40px;flex:none}
+.logo b{font-family:var(--display);font-size:1.5rem;letter-spacing:.08em;text-transform:uppercase;line-height:.95;display:block}
+.logo small{font-family:var(--display);font-size:.8rem;letter-spacing:.3em;color:var(--mist);text-transform:uppercase;display:block}
+nav{display:flex;gap:4px}
+nav a{color:var(--mist);text-decoration:none;font-family:var(--display);font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:12px 12px;font-size:1.05rem}
+nav a:hover{color:#fff;box-shadow:inset 0 -3px var(--green-lt)}
+.hd .btn{min-height:44px;padding:0 18px;font-size:1.1rem}
+@media(max-width:900px){nav{display:none}}
+@media(max-width:600px){.logo small{display:none}.hd .btn{padding:0 14px;font-size:1rem}.logo b{font-size:1.25rem}}
+
+/* hero */
+.hero{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.rings{position:absolute;right:-180px;top:-120px;width:760px;height:760px;opacity:.9;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;padding-block:56px 64px;align-items:center}
+.stencil{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--mist);font-size:.95rem}
+.chev{display:inline-block;width:22px;height:20px}
+.hero h1{font-size:clamp(3rem,7.2vw,6rem);font-weight:800;margin:14px 0 16px}
+.hero h1 em{font-style:normal;color:var(--green-lt);display:block}
+.hero p.sub{color:var(--mist);max-width:34ch;font-size:1.15rem}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.frame{position:relative}
+.frame::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:3px solid var(--green);z-index:0}
+.frame img{height:auto;position:relative;z-index:1;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--ink2)}
+.tag{position:absolute;z-index:2;left:0;bottom:0;background:var(--green);color:#fff;font-family:var(--display);font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:6px 14px;font-size:.95rem}
+@media(max-width:860px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr);gap:22px;padding-block:24px 36px}
+  .hero h1{font-size:clamp(2.6rem,12vw,3.6rem);margin:8px 0 10px}
+  .hero p.sub{font-size:1.02rem}
+  .hero .cta{margin-top:16px}
+  .rings{width:520px;height:520px;right:-200px;top:-80px;opacity:.6}
+  .frame::before{inset:10px -8px -10px 8px}
+}
+
+/* proof strip */
+.strip{background:var(--mist);border-block:3px solid var(--ink)}
+.strip ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.strip li{padding:18px 16px;border-left:3px solid var(--ink);font-family:var(--display);font-weight:700;font-size:1.25rem;text-transform:uppercase;letter-spacing:.05em;line-height:1.1;color:var(--ink);display:flex;flex-direction:column;justify-content:center}
+.strip li:first-child{border-left:0}
+.strip li span{font-family:var(--body);font-weight:500;text-transform:none;letter-spacing:0;font-size:.92rem;margin-top:4px;color:#2f3a42}
+@media(max-width:760px){.strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}.strip li:nth-child(3){border-left:0}.strip li:nth-child(n+3){border-top:3px solid var(--ink)}}
+
+/* planner */
+.planner{background:var(--fog);padding:72px 0;position:relative}
+.sec-h{display:flex;align-items:flex-end;gap:16px;margin-bottom:28px;flex-wrap:wrap}
+.sec-h h2{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:800;color:var(--ink)}
+.sec-h p{max-width:46ch;color:#47525a}
+.plan{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:0;border:3px solid var(--ink);background:#fff;box-shadow:12px 12px 0 var(--green)}
+.plan>div{padding:28px}
+.plan .pick{border-right:3px solid var(--ink)}
+.plan h3{font-size:1.3rem;letter-spacing:.14em;color:var(--green);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chip{min-height:44px;padding:0 16px;font:600 1.05rem var(--display);letter-spacing:.06em;text-transform:uppercase;background:#fff;color:var(--ink);border:2px solid var(--ink);cursor:pointer}
+.chip:hover{background:var(--mist)}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink);box-shadow:inset 0 -4px var(--green-lt)}
+.tog{display:flex;align-items:center;gap:12px;min-height:44px;font-weight:600;cursor:pointer}
+.tog input{width:24px;height:24px;accent-color:var(--green)}
+.plan .out{background:var(--ink);color:#fff;display:flex;flex-direction:column;gap:14px}
+.plan .out h3{color:var(--green-lt)}
+.sel{min-height:2.6em;color:var(--mist)}
+.sel b{color:#fff}
+.disc{display:none;border-left:5px solid var(--green-lt);padding:8px 12px;background:#202a23;font-weight:500}
+.disc.on{display:block}
+.fw{display:none}
+.fw.on{display:block}
+.fw svg{width:100%;height:auto;max-width:360px}
+.fw p{font-size:.95rem;color:var(--mist);margin-top:6px}
+.out .btn{width:100%}
+.out .btn-ghost{clip-path:none}
+.note{font-size:.88rem;color:var(--slate)}
+@media(max-width:860px){.plan{grid-template-columns:minmax(0,1fr);box-shadow:8px 8px 0 var(--green)}.plan .pick{border-right:0;border-bottom:3px solid var(--ink)}.plan>div{padding:20px}}
+
+/* photos */
+.photos{padding:72px 0;background:#fff}
+.ph{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start}
+.ph figure{position:relative}
+.ph figure:nth-child(2){margin-top:34px}
+.ph img{height:auto;width:100%;aspect-ratio:3/4;object-fit:cover;background:var(--mist);border:3px solid var(--ink)}
+.ph figcaption{font-family:var(--display);font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:8px 0 0;color:var(--ink);font-size:1.05rem;border-top:6px solid var(--green);margin-top:-3px;position:relative;background:#fff}
+@media(max-width:700px){.ph{grid-template-columns:minmax(0,1fr)}.ph figure:nth-child(2){margin-top:0}.ph img{aspect-ratio:4/3}}
+
+/* services + vets band */
+.svc{background:var(--ink);color:#fff;padding:72px 0;position:relative;overflow:hidden}
+.svc .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px}
+.svc h2{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:800;margin-bottom:20px}
+.svc ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}
+.svc li{padding:12px 0 12px 32px;border-bottom:1px solid #3a3f43;position:relative;font-weight:500}
+.svc li::before{content:"";position:absolute;left:0;top:17px;width:18px;height:16px;background:var(--green-lt);clip-path:polygon(0 55%,50% 0,100% 55%,100% 100%,50% 45%,0 100%)}
+.vet{background:var(--green);padding:32px;position:relative;align-self:start;clip-path:polygon(0 0,calc(100% - 28px) 0,100% 28px,100% 100%,0 100%)}
+.vet .big{font-family:var(--display);font-weight:800;font-size:clamp(4.5rem,12vw,7.5rem);line-height:.85}
+.vet h3{font-size:1.5rem;letter-spacing:.1em;margin:10px 0}
+.vet p{font-weight:500}
+.vet .sat{margin-top:18px;padding-top:14px;border-top:2px solid rgba(255,255,255,.5);font-family:var(--display);font-weight:700;font-size:1.3rem;letter-spacing:.04em;text-transform:uppercase;line-height:1.15}
+@media(max-width:860px){.svc .grid{grid-template-columns:minmax(0,1fr);gap:32px}.svc ul{grid-template-columns:minmax(0,1fr)}}
+
+/* review + contact */
+.rc{padding:72px 0;background:var(--fog)}
+.rc .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:start}
+blockquote{border-left:8px solid var(--green);padding:6px 0 6px 24px;font-size:1.2rem;color:var(--ink);font-weight:500}
+blockquote cite{display:block;margin-top:14px;font-family:var(--display);font-style:normal;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:1.1rem;color:var(--green)}
+.rc small{display:block;margin-top:10px;color:#47525a;font-size:.9rem;padding-left:32px}
+.card{background:var(--ink);color:#fff;padding:28px;border-top:8px solid var(--green)}
+.card h3{font-size:1.9rem;margin-bottom:6px}
+.card .row{display:flex;gap:10px;flex-direction:column;margin:16px 0}
+.card .row .btn{width:100%}
+.card dl{display:grid;gap:10px;color:var(--mist);font-size:.98rem}
+.card dt{font-family:var(--display);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--green-lt);font-size:.9rem}
+.card dd{margin:0;overflow-wrap:anywhere}
+.card dd a{text-decoration-color:var(--green-lt)}
+@media(max-width:860px){.rc .grid{grid-template-columns:minmax(0,1fr)}}
+
+/* closer + footer */
+.closer{background:var(--green);color:#fff;text-align:left;padding:44px 0}
+.closer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+.closer h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800}
+.closer p{max-width:46ch;margin-top:6px}
+footer{background:var(--ink);color:var(--mist);padding:28px 0 28px;font-size:.88rem}
+footer a{color:#fff}
+footer p+p{margin-top:8px}
+
+.callbar{display:none}
+@media(max-width:600px){
+  body{padding-bottom:68px}
+  .callbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;inset:auto 0 0 0;z-index:60;background:var(--ink);padding:8px 10px;border-top:3px solid var(--green)}
+  .callbar .btn{min-height:48px;padding:0 8px;font-size:1.1rem}
+  .planner,.photos,.svc,.rc{padding:48px 0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap hd">
+  <a class="logo" href="#top" aria-label="Jessup Tree Service home">
+   <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#8597a6" stroke-width="2"/><circle cx="32" cy="32" r="22" fill="none" stroke="#2f5d3a" stroke-width="3"/><path d="M14 30l18-12 18 12v7L32 25 14 37z" fill="#c3cfd8"/><path d="M14 42l18-12 18 12v7L32 37 14 49z" fill="#7fb08a"/></svg>
+   <span><b>Jessup</b><small>Tree Service</small></span>
+  </a>
+  <nav aria-label="Site pages">
+   <a href="https://jessupservices.com/">Home</a>
+   <a href="https://jessupservices.com/services">Services</a>
+   <a href="https://jessupservices.com/about-us">About Us</a>
+   <a href="https://jessupservices.com/contact-us">Contact</a>
+  </nav>
+  <a class="btn btn-green" href="tel:+12628937311">Call 262-893-7311</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <svg class="rings" viewBox="0 0 400 400" aria-hidden="true" fill="none" stroke="#8597a6">
+  <circle cx="200" cy="200" r="195" stroke-opacity=".18" stroke-width="2"/>
+  <circle cx="200" cy="200" r="165" stroke="#2f5d3a" stroke-width="6" stroke-opacity=".7"/>
+  <circle cx="200" cy="200" r="140" stroke-opacity=".22" stroke-width="2"/>
+  <circle cx="200" cy="200" r="118" stroke-opacity=".3" stroke-width="3"/>
+  <circle cx="200" cy="200" r="92" stroke="#2f5d3a" stroke-width="4" stroke-opacity=".6"/>
+  <circle cx="200" cy="200" r="68" stroke-opacity=".25" stroke-width="2"/>
+  <circle cx="200" cy="200" r="44" stroke-opacity=".3" stroke-width="3"/>
+  <circle cx="200" cy="200" r="20" stroke="#2f5d3a" stroke-width="4" stroke-opacity=".7"/>
+ </svg>
+ <div class="wrap">
+  <div>
+   <div class="stencil">
+    <svg class="chev" viewBox="0 0 22 20" aria-hidden="true"><path d="M0 9l11-8 11 8v5L11 6 0 14z" fill="#c3cfd8"/><path d="M0 15l11-8 11 8v5l-11-8L0 20z" fill="#7fb08a"/></svg>
+    Waterford, WI
+   </div>
+   <h1>Veteran Owned &amp; Operated <em>Tree Service</em></h1>
+   <p class="sub">Being former military, we pay special attention to the details.</p>
+   <div class="cta">
+    <a class="btn btn-green" href="tel:+12628937311">Call 262-893-7311</a>
+    <a class="btn btn-ghost" href="mailto:charles@jessupservices.com?subject=Tree%20service%20quote%20request">Request a Quote</a>
+   </div>
+  </div>
+  <div class="frame">
+   <img src="https://img1.wsimg.com/isteam/ip/6cca06bc-2f38-4335-936e-da14081d80e5/IMG_9355.jpg/:/rs=w:1600" width="1600" height="1200" alt="Tree work on a lakeside property, photographed by Jessup Tree Service">
+   <span class="tag">Lakeside tree job</span>
+  </div>
+ </div>
+</section>
+
+<section class="strip" aria-label="At a glance">
+ <div class="wrap"><ul>
+  <li>Veteran Owned<span>and operated</span></li>
+  <li>10% Off<span>for veterans and seniors</span></li>
+  <li>Waterford, WI<span>by appointment</span></li>
+  <li>100% Satisfaction<span>or you don't pay</span></li>
+ </ul></div>
+</section>
+
+<section class="planner" id="plan">
+ <div class="wrap">
+  <div class="sec-h"><h2>Plan your job</h2><p>Pick what you need done. We'll build the message — you send it by email or give us a call.</p></div>
+  <div class="plan">
+   <div class="pick">
+    <h3>1 · What do you need?</h3>
+    <div class="chips" id="chips" role="group" aria-label="Services">
+     <button class="chip" aria-pressed="false" data-s="Tree cutting / removal">Tree removal</button>
+     <button class="chip" aria-pressed="false" data-s="Tree trimming">Trimming</button>
+     <button class="chip" aria-pressed="false" data-s="Stump grinding">Stump grinding</button>
+     <button class="chip" aria-pressed="false" data-s="Chipping / brush removal">Chipping &amp; brush</button>
+     <button class="chip" aria-pressed="false" data-s="Firewood">Firewood</button>
+     <button class="chip" aria-pressed="false" data-s="Mulch">Mulch</button>
+     <button class="chip" aria-pressed="false" data-s="Lot clearing">Lot clearing</button>
+     <button class="chip" aria-pressed="false" data-s="Grading">Grading</button>
+    </div>
+    <h3>2 · Any discount?</h3>
+    <label class="tog"><input type="checkbox" id="vs"> I'm a veteran or a senior</label>
+   </div>
+   <div class="out">
+    <h3>Your request</h3>
+    <p class="sel" id="sel" aria-live="polite">Tap one or more services on the left.</p>
+    <p class="disc" id="disc"><b>Veterans and seniors receive a 10% discount</b> on all tree service, tree removal or tree cutting.</p>
+    <div class="fw" id="fw">
+     <svg viewBox="0 0 360 150" role="img" aria-label="A face cord of firewood is stacked 4 feet high and 8 feet long"><rect x="30" y="10" width="300" height="110" fill="#2a2f33" stroke="#7fb08a" stroke-width="3"/>
+      <g fill="#8597a6" stroke="#161616" stroke-width="2"><circle cx="50" cy="30" r="16"/><circle cx="84" cy="30" r="16"/><circle cx="118" cy="30" r="16"/><circle cx="152" cy="30" r="16"/><circle cx="186" cy="30" r="16"/><circle cx="220" cy="30" r="16"/><circle cx="254" cy="30" r="16"/><circle cx="288" cy="30" r="16"/><circle cx="310" cy="64" r="16"/><circle cx="67" cy="64" r="16"/><circle cx="101" cy="64" r="16"/><circle cx="135" cy="64" r="16"/><circle cx="169" cy="64" r="16"/><circle cx="203" cy="64" r="16"/><circle cx="237" cy="64" r="16"/><circle cx="271" cy="64" r="16"/><circle cx="50" cy="98" r="16"/><circle cx="84" cy="98" r="16"/><circle cx="118" cy="98" r="16"/><circle cx="152" cy="98" r="16"/><circle cx="186" cy="98" r="16"/><circle cx="220" cy="98" r="16"/><circle cx="254" cy="98" r="16"/><circle cx="288" cy="98" r="16"/></g>
+      <text x="180" y="143" fill="#c3cfd8" font-family="Barlow Condensed,sans-serif" font-size="15" text-anchor="middle" letter-spacing="2">8 FT LONG</text>
+      <text x="14" y="70" fill="#c3cfd8" font-family="Barlow Condensed,sans-serif" font-size="15" text-anchor="middle" letter-spacing="2" transform="rotate(-90 14 65)">4 FT</text></svg>
+     <p>Firewood comes cut and split on site, or by the face cord — a stack 4' x 8'. Illustration only.</p>
+    </div>
+    <a class="btn btn-green" id="mail" href="mailto:charles@jessupservices.com">Email this request</a>
+    <a class="btn btn-ghost" href="tel:+12628937311">Or call 262-893-7311</a>
+    <p class="note">Every quote comes with a Certificate of Liability Insurance.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="photos" id="work">
+ <div class="wrap">
+  <div class="sec-h"><h2>On the job</h2><p>Real photos from Jessup Tree Service.</p></div>
+  <div class="ph">
+   <figure><img src="https://img1.wsimg.com/isteam/ip/6cca06bc-2f38-4335-936e-da14081d80e5/IMG_2736.JPG/:/rs=w:900" width="900" height="1200" alt="A climber working up in a tree" loading="lazy"><figcaption>Up in the canopy</figcaption></figure>
+   <figure><img src="https://img1.wsimg.com/isteam/ip/6cca06bc-2f38-4335-936e-da14081d80e5/C3461B81-668B-420E-B3E7-A84E7E475950.jpeg/:/rs=w:900" width="900" height="1200" alt="A bucket truck set up for tree work" loading="lazy"><figcaption>Bucket truck</figcaption></figure>
+   <figure><img src="https://img1.wsimg.com/isteam/ip/6cca06bc-2f38-4335-936e-da14081d80e5/IMG_9732.jpeg/:/rs=w:900" width="900" height="675" alt="The Jessup crew with their truck" loading="lazy"><figcaption>The crew and truck</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="svc" id="services">
+ <div class="wrap grid">
+  <div>
+   <h2>What we do</h2>
+   <ul>
+    <li>Tree cutting &amp; removal</li><li>Tree trimming</li><li>Stump grinding</li><li>Chipping &amp; brush removal</li>
+    <li>Firewood — cut &amp; split on site, or by the face cord</li><li>Mulch</li><li>Lot clearing</li><li>Grading</li>
+   </ul>
+  </div>
+  <div class="vet">
+   <div class="big">10%</div>
+   <h3>Veterans &amp; Seniors</h3>
+   <p>Veterans and Seniors receive a 10% discount on all tree service, tree removal or tree cutting!</p>
+   <div class="sat">"If you're not 100% satisfied.... you don't pay!"</div>
+  </div>
+ </div>
+</section>
+
+<section class="rc" id="contact">
+ <div class="wrap grid">
+  <div>
+   <div class="sec-h"><h2>Straight from a customer</h2></div>
+   <blockquote>“Jessup tree services was an outstanding company to deal with. Charles Jessup was not only very informative he also treated me and my property with respect. Every single piece of saw dust and brush was swept up, picked up and cleaned up before the job was done. We had a very difficult terrain to work with but Jessup tree services did not let us down. Highly recommend this very professional company. 5 stars across the board for Jessup tree services..”<cite>— Jesse B</cite></blockquote>
+   <small>Testimonial as published on jessupservices.com.</small>
+  </div>
+  <aside class="card">
+   <h3>Request a quote</h3>
+   <p style="color:var(--mist)">Jessup Tree Service · Waterford, WI</p>
+   <div class="row">
+    <a class="btn btn-green" href="tel:+12628937311">Call 262-893-7311</a>
+    <a class="btn btn-white" href="mailto:charles@jessupservices.com?subject=Tree%20service%20quote%20request">Email us</a>
+   </div>
+   <dl>
+    <div><dt>Email</dt><dd><a href="mailto:charles@jessupservices.com">charles@jessupservices.com</a></dd></div>
+    <div><dt>Hours</dt><dd>By Appointment</dd></div>
+   </dl>
+  </aside>
+ </div>
+</section>
+
+<section class="closer">
+ <div class="wrap">
+  <div><h2>A first look at your new site</h2><p>Same details, same crew, a cleaner front door for Jessup Tree Service.</p></div>
+  <a class="btn btn-white" href="tel:+12628937311">Call 262-893-7311</a>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p>Website by Cream City Post · Independent website concept, not the official Jessup Tree Service site. Logo redrawn as a simple typeset mark; services, discount, testimonial, contact details and photos from <a href="https://jessupservices.com/">jessupservices.com</a>.</p>
+ </div>
+</footer>
+
+<div class="callbar">
+ <a class="btn btn-green" href="tel:+12628937311">Call 262-893-7311</a>
+ <a class="btn btn-ghost" href="mailto:charles@jessupservices.com?subject=Tree%20service%20quote%20request">Get a Quote</a>
+</div>
+
+<script>
+(function(){
+  var chips=[].slice.call(document.querySelectorAll('.chip')),sel=document.getElementById('sel'),
+      vs=document.getElementById('vs'),disc=document.getElementById('disc'),fw=document.getElementById('fw'),mail=document.getElementById('mail');
+  function upd(){
+    var s=chips.filter(function(c){return c.getAttribute('aria-pressed')==='true'}).map(function(c){return c.dataset.s});
+    sel.innerHTML=s.length?'You need: <b>'+s.join(', ')+'</b>':'Tap one or more services on the left.';
+    var treeWork=s.some(function(x){return /Tree/.test(x)});
+    disc.classList.toggle('on',vs.checked);
+    if(vs.checked&&!treeWork&&s.length){disc.innerHTML='<b>Veterans and seniors receive a 10% discount</b> on all tree service, tree removal or tree cutting. Ask us how it applies to your job.'}
+    else{disc.innerHTML='<b>Veterans and seniors receive a 10% discount</b> on all tree service, tree removal or tree cutting.'}
+    fw.classList.toggle('on',s.indexOf('Firewood')>-1);
+    var body='Hello,\n\nI would like a quote for: '+(s.length?s.join(', '):'(tell me what you need)')+'.\n'+(vs.checked?'I am a veteran or senior.\n':'')+'\nMy name:\nMy address in or near Waterford, WI:\nBest time to reach me:\n';
+    mail.href='mailto:charles@jessupservices.com?subject='+encodeURIComponent('Tree service quote request')+'&body='+encodeURIComponent(body);
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(){c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')==='true'?'false':'true');upd()})});
+  vs.addEventListener('change',upd);upd();
+})();
+</script>
+</body>
+</html>
