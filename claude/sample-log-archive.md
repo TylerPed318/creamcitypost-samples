@@ -252,3 +252,4 @@ Old handoff and "done" lines moved out of `sample-log.md` on Dec 2, 2026 so each
 - Dec 17 scheduled run (~11 AM CT): revisions CCP-321 v2 and CCP-322 v2 shipped (builder-note copy replaced), 0 credits. Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 17 scheduled run (~2 PM CT): CCP-327, 329, 330 and 331 v1 shipped, 0 credits (329/330/331 photo-free; 327 photos hotlinked via i0.wp.com unseen). Brief queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 18 scheduled run (~8 AM CT): CCP-332, 334, 336 and 338 v1 shipped, 0 credits (built by Sonnet helpers; all photos hotlinked unseen; local Chrome 390/375/1440 checks only). Brief queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 18 scheduled run (~9 AM CT): revision CCP-332 v2 shipped (two non-job images swapped for their real commercial and window-cleaning photos), 0 credits. Queue empty; CCP-219/228/264 v2 still blocked.
