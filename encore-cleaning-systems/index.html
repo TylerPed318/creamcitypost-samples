@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Encore Cleaning Systems LLC — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230d2739'/%3E%3Cg fill='%23ffe9a3'%3E%3Cpath d='M6 7h8v7H6zM18 7h8v7h-8z'/%3E%3C/g%3E%3Cg fill='%2355ba62'%3E%3Cpath d='M6 18h8v7H6zM18 18h8v7h-8z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#1391c9;--blue-d:#0b6590;--green:#55ba62;--green-d:#2a7236;--night:#0d2739;--dark:#32373c;--gray:#555;--mist:#eef6f9;--white:#fff;--lamp:#ffe9a3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:'Public Sans',system-ui,sans-serif;color:var(--dark);background:var(--white);line-height:1.6;font-size:16px}
+h1,h2,h3{font-family:'Bricolage Grotesque','Public Sans',sans-serif;line-height:1.05;font-weight:800;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(1.9rem,4.2vw,3rem)}
+h3{font-size:1.35rem}
+a{color:var(--blue-d)}
+.wrap{width:100%;max-width:1180px;margin-inline:auto;padding-inline:20px}
+:focus-visible{outline:3px solid #b4530a;outline-offset:3px}
+.night :focus-visible,.hero-art :focus-visible{outline-color:var(--lamp)}
+header{position:sticky;top:0;z-index:20;background:var(--white);border-bottom:4px solid var(--blue)}
+.bar{display:flex;align-items:center;gap:16px;min-height:72px}
+.logo{display:flex;align-items:center;min-height:44px;margin-right:auto;font-weight:700;color:var(--blue-d);text-decoration:none;font-size:14px}
+.logo img{width:117px;height:56px;object-fit:contain}
+nav{display:flex;gap:4px}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 12px;color:var(--dark);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--blue-d);text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 20px;border-radius:4px;border:2px solid var(--green-d);background:var(--green-d);color:#fff;font:700 1rem 'Public Sans',sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer}
+.btn:hover{background:#1f5929;border-color:#1f5929}
+.btn.alt{background:#fff;color:var(--blue-d);border-color:var(--blue-d)}
+.btn.alt:hover{background:var(--mist)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--mist)}
+.hero-copy{padding:clamp(40px,6vw,88px) clamp(20px,4vw,56px) 56px max(20px,calc((100vw - 1140px)/2));align-self:center}
+h1{font-size:clamp(2.5rem,4.4vw,4rem);color:var(--night)}
+.hero-copy p{margin-top:18px;max-width:34em;font-size:1.08rem;color:var(--gray)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-copy .mbe-line{margin-top:22px;font-size:.95rem;color:var(--dark);font-weight:600;border-left:5px solid var(--green);padding-left:12px}
+.hero-art{position:relative;background:var(--night);min-height:520px;display:flex;flex-direction:column}
+.hero-art svg{flex:1;width:100%;height:100%;min-height:0;display:block}
+.hero-art .again{position:absolute;right:14px;bottom:12px;min-height:44px;padding:8px 16px;border:2px solid var(--lamp);border-radius:40px;background:#081b29;color:var(--lamp);font:700 .9rem 'Public Sans',sans-serif;cursor:pointer}
+.again:hover{background:var(--lamp);color:var(--night)}
+.floor .lit{animation:on .5s ease-out both;animation-delay:calc(.35s + var(--f)*.45s)}
+@keyframes on{from{opacity:0}to{opacity:1}}
+.off .lit{animation:none;opacity:0}
+.proof{background:var(--blue-d);color:#fff}
+.proof ul{list-style:none;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:20px;padding-block:22px}
+.proof strong{display:block;font:800 1.3rem/1.15 'Bricolage Grotesque',sans-serif}
+.proof span{font-size:.92rem}
+section.block{padding-block:clamp(56px,8vw,96px)}
+.lead{margin-top:12px;max-width:40em;color:var(--gray)}
+/* planner */
+.night{background:var(--night);color:#fff}
+.night .lead{color:#cfe0ea}
+.night .ticket .note{color:var(--gray)}
+fieldset{border:0;min-width:0}
+legend{font-weight:700;margin-bottom:10px;float:left;width:100%}
+legend+*{clear:both}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;width:100%;height:100%;cursor:pointer}
+.chips span{display:flex;align-items:center;min-height:44px;padding:6px 16px;border:2px solid #7fa6bd;border-radius:40px;font-weight:600;pointer-events:none}
+.chips input:checked+span{background:var(--lamp);border-color:var(--lamp);color:var(--night)}
+.chips input:focus-visible+span{outline:3px solid #fff;outline-offset:3px}
+.types{margin-top:30px}
+.planner{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px;margin-top:30px;align-items:start}
+.roofline{height:18px;margin-inline:-10px;background:#3a6d8b}
+.building{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:8px;background:#24506b;border-bottom:10px solid var(--blue)}
+.room{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-height:132px;padding:14px;text-align:left;background:#12344a;color:#fff;border:2px solid #5a86a0;border-radius:2px;font-family:'Public Sans',sans-serif;cursor:pointer}
+.room:hover{border-color:var(--lamp)}
+.room.wide{grid-column:1/-1;min-height:112px}
+.panes{display:flex;gap:5px;margin-bottom:6px}
+.panes i{width:22px;height:18px;background:#0a2233;border:1px solid #5a86a0}
+.rt{font:800 1.12rem/1.2 'Bricolage Grotesque',sans-serif}
+.rs{font-size:.85rem;line-height:1.45;color:#cfe0ea}
+.room[aria-pressed=true]{background:var(--lamp);border-color:var(--lamp);color:var(--night)}
+.room[aria-pressed=true] .rs{color:var(--dark)}
+.room[aria-pressed=true] .panes i{background:#fff;border-color:var(--green-d);box-shadow:inset 0 -5px 0 var(--green)}
+.ticket{background:#fff;color:var(--dark);border-radius:4px;border-top:8px solid var(--green);padding:24px;position:sticky;top:96px}
+.ticket h3{color:var(--night)}
+.ticket fieldset{margin-top:18px}
+.ticket .chips span{border-color:var(--blue-d);color:var(--blue-d)}
+.ticket .chips input:checked+span{background:var(--blue-d);border-color:var(--blue-d);color:#fff}
+.ticket .chips input:focus-visible+span{outline-color:#b4530a}
+.ticket label.f{display:block;font-weight:700;margin:18px 0 8px}
+select{width:100%;min-height:48px;padding:8px 12px;font:600 1rem 'Public Sans',sans-serif;border:2px solid var(--blue-d);border-radius:4px;background:#fff;color:var(--dark)}
+#list{margin:18px 0 0;padding:14px 0 0 18px;border-top:2px dashed #b9cfda;font-size:.95rem}
+#none{margin-top:18px;padding-top:14px;border-top:2px dashed #b9cfda;color:var(--gray)}
+#list:empty{display:none}
+.ticket .cta{margin-top:18px}
+.ticket .cta .btn{flex:1 1 100%}
+.ticket .alt-link{display:flex;align-items:center;min-height:44px;margin-top:6px;font-weight:600}
+/* mbe + counties */
+.who{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.cert{border:3px solid var(--blue);outline:3px solid var(--green);outline-offset:6px;padding:clamp(24px,4vw,44px);margin:9px}
+.cert p{margin-top:16px}
+.cert blockquote{margin-top:22px;border-left:5px solid var(--green);padding-left:16px;font-size:1.1rem}
+.counties ul{list-style:none;margin-top:22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.counties li button{width:100%;min-height:52px;text-align:left;padding:8px 14px;background:var(--mist);border:2px solid var(--mist);border-bottom-color:var(--blue);font:700 1rem 'Public Sans',sans-serif;color:var(--night);cursor:pointer}
+.counties li button[aria-pressed=true]{background:var(--blue-d);border-color:var(--blue-d);color:#fff}
+.counties li:last-child{grid-column:1/-1}
+.note{margin-top:12px;min-height:1.6em;color:var(--gray)}
+#cnote a{display:inline-flex;align-items:center;min-height:44px;padding-inline:4px;font-weight:700}
+/* contact */
+.contact{background:var(--mist)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;margin-top:30px}
+.card{background:#fff;padding:28px;border-top:8px solid var(--blue)}
+.status{display:inline-flex;align-items:center;gap:10px;font:800 1.5rem/1.2 'Bricolage Grotesque',sans-serif;color:var(--night)}
+.status i{flex:none;width:18px;height:22px;background:#7b858c}
+.status.open i{background:var(--lamp);border:2px solid var(--green-d)}
+.card dl{margin-top:16px;display:grid;grid-template-columns:auto auto;gap:6px 20px;justify-content:start}
+.card dt{font-weight:700}
+.card .big{display:flex;align-items:center;min-height:48px;font-weight:700;font-size:1.15rem;overflow-wrap:anywhere}
+.offices{display:grid;gap:16px;align-content:start}
+.office{background:#fff;padding:22px 24px;border-left:8px solid var(--green)}
+.office address{font-style:normal;margin-top:8px}
+.office a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.closer{text-align:left}
+.closer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.closer p{color:#cfe0ea;margin-top:8px}
+.closer .cta{margin:0}
+footer{background:#081b29;color:#cfe0ea;font-size:.85rem;padding-block:24px}
+.callbar{display:none}
+@media(max-width:900px){
+ .hero,.planner,.who,.cgrid{grid-template-columns:minmax(0,1fr)}
+ .hero-copy{padding:26px 20px 20px}
+ .hero-art{min-height:0;height:380px}
+ .ticket{position:static}
+ .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ nav{display:none}
+}
+@media(max-width:600px){
+ h1{font-size:clamp(2.2rem,10.4vw,2.8rem)}
+ .hero-copy p{margin-top:12px;font-size:1rem;line-height:1.5}
+ .cta{margin-top:18px;gap:8px}
+ .hero-copy .cta{flex-wrap:nowrap}
+ .hero-copy .btn{padding-inline:12px;font-size:.93rem}
+ .hero-copy .cta .btn:first-child{flex:1}
+ .hero-copy{display:flex;flex-direction:column}
+ .hero-copy .mbe-line{display:none}
+ .hero-art{height:340px}
+ .bar .btn{display:none}
+ .bar{min-height:66px;justify-content:space-between}
+ .room{min-height:150px;padding:12px}
+ .room.wide{min-height:110px}
+ body{padding-bottom:78px}
+ .callbar{display:flex;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:3px solid var(--blue)}
+ .callbar .btn{flex:1;padding-inline:8px;font-size:.95rem}
+}
+@media(max-width:360px){.hero-copy .cta{flex-wrap:wrap}.hero-copy .cta .btn{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.floor .lit{animation:none}.again{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#top"><img src="https://i0.wp.com/encorecleaning.com/wp-content/uploads/2022/06/CX-116277_Encore-Cleaning-Systems-LLC_Final.png?w=600" width="600" height="288" alt="Encore Cleaning Systems LLC"></a>
+<nav aria-label="Main"><a href="https://encorecleaning.com/about/">About</a><a href="https://encorecleaning.com/services/">Services</a><a href="https://encorecleaning.com/gallery/">Gallery</a><a href="https://encorecleaning.com/contact/">Contact</a></nav>
+<a class="btn" href="tel:+14144127991">(414) 412-7991</a>
+</div></header>
+<main id="top">
+<div class="hero">
+<div class="hero-copy">
+<h1>Creating Clean, Cultivating Care.</h1>
+<p>Encore Cleaning Systems is a reliable cleaning company dedicated to transforming workplaces into clean, safe, and healthy environments. One-time or daily service across South Eastern Wisconsin.</p>
+<div class="cta"><a class="btn" href="tel:+14144127991">Call (414) 412-7991</a><a class="btn alt" href="#plan">Plan a quote</a></div>
+<p class="mbe-line">State of Wisconsin certified Minority Business Enterprise (MBE)</p>
+</div>
+<div class="hero-art" id="stage"><svg viewBox="0 0 520 430" role="img" aria-label="Illustration of a building at night with its windows lighting up floor by floor" preserveAspectRatio="xMidYMin slice"><rect width="520" height="430" fill="#0d2739"/><circle cx="30" cy="30" r="1.6" fill="#cfe6f3"/><circle cx="78" cy="74" r="1.1" fill="#cfe6f3"/><circle cx="118" cy="22" r="1.2" fill="#cfe6f3"/><circle cx="420" cy="28" r="1.7" fill="#cfe6f3"/><circle cx="486" cy="66" r="1.2" fill="#cfe6f3"/><circle cx="452" cy="112" r="1" fill="#cfe6f3"/><circle cx="36" cy="132" r="1" fill="#cfe6f3"/><circle cx="344" cy="18" r="1.1" fill="#cfe6f3"/><rect x="24" y="214" width="112" height="180" fill="#1c3f55"/><rect x="384" y="162" width="112" height="232" fill="#1c3f55"/><rect x="136" y="56" width="248" height="338" fill="#24506b"/><rect x="126" y="46" width="268" height="12" fill="#3a6d8b"/><rect x="232" y="22" width="56" height="24" fill="#24506b"/><rect x="258" y="6" width="3" height="16" fill="#3a6d8b"/><g class="floor" style="--f:0"><rect x="150" y="334" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="150" y="334" width="34" height="38" fill="#fff6d6"/><path d="M154 368L174 338" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="166.0" y="334" width="2" height="38" fill="#24506b"/></g><rect x="196" y="334" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="196" y="334" width="34" height="38" fill="#ffe9a3"/><path d="M200 368L220 338" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="212.0" y="334" width="2" height="38" fill="#24506b"/></g><rect x="288" y="334" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="288" y="334" width="34" height="38" fill="#ffe9a3"/><path d="M292 368L312 338" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="304.0" y="334" width="2" height="38" fill="#24506b"/></g><rect x="334" y="334" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="334" y="334" width="34" height="38" fill="#fff6d6"/><path d="M338 368L358 338" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="350.0" y="334" width="2" height="38" fill="#24506b"/></g><rect x="38" y="334" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="38" y="334" width="34" height="38" fill="#ffe9a3"/><path d="M42 368L62 338" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="54.0" y="334" width="2" height="38" fill="#24506b"/></g><rect x="86" y="334" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="86" y="334" width="34" height="38" fill="#ffe9a3"/><path d="M90 368L110 338" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="102.0" y="334" width="2" height="38" fill="#24506b"/></g><rect x="398" y="334" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="398" y="334" width="34" height="38" fill="#ffe9a3"/><path d="M402 368L422 338" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="414.0" y="334" width="2" height="38" fill="#24506b"/></g><rect x="446" y="334" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="446" y="334" width="34" height="38" fill="#ffe9a3"/><path d="M450 368L470 338" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="462.0" y="334" width="2" height="38" fill="#24506b"/></g><rect x="136" y="379" width="248" height="4" fill="#55ba62" class="lit"/></g><g class="floor" style="--f:1"><rect x="150" y="278" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="150" y="278" width="34" height="38" fill="#ffe9a3"/><path d="M154 312L174 282" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="166.0" y="278" width="2" height="38" fill="#24506b"/></g><rect x="196" y="278" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="196" y="278" width="34" height="38" fill="#ffe9a3"/><path d="M200 312L220 282" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="212.0" y="278" width="2" height="38" fill="#24506b"/></g><rect x="242" y="278" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="242" y="278" width="34" height="38" fill="#ffe9a3"/><path d="M246 312L266 282" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="258.0" y="278" width="2" height="38" fill="#24506b"/></g><rect x="288" y="278" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="288" y="278" width="34" height="38" fill="#fff6d6"/><path d="M292 312L312 282" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="304.0" y="278" width="2" height="38" fill="#24506b"/></g><rect x="334" y="278" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="334" y="278" width="34" height="38" fill="#ffe9a3"/><path d="M338 312L358 282" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="350.0" y="278" width="2" height="38" fill="#24506b"/></g><rect x="38" y="278" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="38" y="278" width="34" height="38" fill="#ffe9a3"/><path d="M42 312L62 282" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="54.0" y="278" width="2" height="38" fill="#24506b"/></g><rect x="86" y="278" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="86" y="278" width="34" height="38" fill="#ffe9a3"/><path d="M90 312L110 282" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="102.0" y="278" width="2" height="38" fill="#24506b"/></g><rect x="398" y="278" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="398" y="278" width="34" height="38" fill="#fff6d6"/><path d="M402 312L422 282" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="414.0" y="278" width="2" height="38" fill="#24506b"/></g><rect x="446" y="278" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="446" y="278" width="34" height="38" fill="#fff6d6"/><path d="M450 312L470 282" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="462.0" y="278" width="2" height="38" fill="#24506b"/></g><rect x="136" y="323" width="248" height="4" fill="#55ba62" class="lit"/></g><g class="floor" style="--f:2"><rect x="150" y="222" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="150" y="222" width="34" height="38" fill="#ffe9a3"/><path d="M154 256L174 226" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="166.0" y="222" width="2" height="38" fill="#24506b"/></g><rect x="196" y="222" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="196" y="222" width="34" height="38" fill="#ffe9a3"/><path d="M200 256L220 226" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="212.0" y="222" width="2" height="38" fill="#24506b"/></g><rect x="242" y="222" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="242" y="222" width="34" height="38" fill="#fff6d6"/><path d="M246 256L266 226" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="258.0" y="222" width="2" height="38" fill="#24506b"/></g><rect x="288" y="222" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="288" y="222" width="34" height="38" fill="#ffe9a3"/><path d="M292 256L312 226" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="304.0" y="222" width="2" height="38" fill="#24506b"/></g><rect x="334" y="222" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="334" y="222" width="34" height="38" fill="#ffe9a3"/><path d="M338 256L358 226" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="350.0" y="222" width="2" height="38" fill="#24506b"/></g><rect x="38" y="222" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="38" y="222" width="34" height="38" fill="#ffe9a3"/><path d="M42 256L62 226" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="54.0" y="222" width="2" height="38" fill="#24506b"/></g><rect x="86" y="222" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="86" y="222" width="34" height="38" fill="#ffe9a3"/><path d="M90 256L110 226" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="102.0" y="222" width="2" height="38" fill="#24506b"/></g><rect x="398" y="222" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="398" y="222" width="34" height="38" fill="#ffe9a3"/><path d="M402 256L422 226" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="414.0" y="222" width="2" height="38" fill="#24506b"/></g><rect x="446" y="222" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="446" y="222" width="34" height="38" fill="#ffe9a3"/><path d="M450 256L470 226" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="462.0" y="222" width="2" height="38" fill="#24506b"/></g><rect x="136" y="267" width="248" height="4" fill="#55ba62" class="lit"/></g><g class="floor" style="--f:3"><rect x="150" y="166" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="150" y="166" width="34" height="38" fill="#ffe9a3"/><path d="M154 200L174 170" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="166.0" y="166" width="2" height="38" fill="#24506b"/></g><rect x="196" y="166" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="196" y="166" width="34" height="38" fill="#fff6d6"/><path d="M200 200L220 170" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="212.0" y="166" width="2" height="38" fill="#24506b"/></g><rect x="242" y="166" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="242" y="166" width="34" height="38" fill="#ffe9a3"/><path d="M246 200L266 170" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="258.0" y="166" width="2" height="38" fill="#24506b"/></g><rect x="288" y="166" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="288" y="166" width="34" height="38" fill="#ffe9a3"/><path d="M292 200L312 170" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="304.0" y="166" width="2" height="38" fill="#24506b"/></g><rect x="334" y="166" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="334" y="166" width="34" height="38" fill="#ffe9a3"/><path d="M338 200L358 170" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="350.0" y="166" width="2" height="38" fill="#24506b"/></g><rect x="398" y="166" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="398" y="166" width="34" height="38" fill="#fff6d6"/><path d="M402 200L422 170" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="414.0" y="166" width="2" height="38" fill="#24506b"/></g><rect x="446" y="166" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="446" y="166" width="34" height="38" fill="#fff6d6"/><path d="M450 200L470 170" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="462.0" y="166" width="2" height="38" fill="#24506b"/></g><rect x="136" y="211" width="248" height="4" fill="#55ba62" class="lit"/></g><g class="floor" style="--f:4"><rect x="150" y="110" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="150" y="110" width="34" height="38" fill="#fff6d6"/><path d="M154 144L174 114" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="166.0" y="110" width="2" height="38" fill="#24506b"/></g><rect x="196" y="110" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="196" y="110" width="34" height="38" fill="#ffe9a3"/><path d="M200 144L220 114" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="212.0" y="110" width="2" height="38" fill="#24506b"/></g><rect x="242" y="110" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="242" y="110" width="34" height="38" fill="#ffe9a3"/><path d="M246 144L266 114" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="258.0" y="110" width="2" height="38" fill="#24506b"/></g><rect x="288" y="110" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="288" y="110" width="34" height="38" fill="#ffe9a3"/><path d="M292 144L312 114" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="304.0" y="110" width="2" height="38" fill="#24506b"/></g><rect x="334" y="110" width="34" height="38" fill="#12344a"/><g class="lit"><rect x="334" y="110" width="34" height="38" fill="#fff6d6"/><path d="M338 144L358 114" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="350.0" y="110" width="2" height="38" fill="#24506b"/></g><rect x="136" y="155" width="248" height="4" fill="#55ba62" class="lit"/></g><g class="floor" style="--f:5"><rect x="150" y="70" width="34" height="30" fill="#12344a"/><g class="lit"><rect x="150" y="70" width="34" height="30" fill="#ffe9a3"/><path d="M154 96L174 74" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="166.0" y="70" width="2" height="30" fill="#24506b"/></g><rect x="196" y="70" width="34" height="30" fill="#12344a"/><g class="lit"><rect x="196" y="70" width="34" height="30" fill="#ffe9a3"/><path d="M200 96L220 74" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="212.0" y="70" width="2" height="30" fill="#24506b"/></g><rect x="242" y="70" width="34" height="30" fill="#12344a"/><g class="lit"><rect x="242" y="70" width="34" height="30" fill="#ffe9a3"/><path d="M246 96L266 74" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="258.0" y="70" width="2" height="30" fill="#24506b"/></g><rect x="288" y="70" width="34" height="30" fill="#12344a"/><g class="lit"><rect x="288" y="70" width="34" height="30" fill="#fff6d6"/><path d="M292 96L312 74" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="304.0" y="70" width="2" height="30" fill="#24506b"/></g><rect x="334" y="70" width="34" height="30" fill="#12344a"/><g class="lit"><rect x="334" y="70" width="34" height="30" fill="#ffe9a3"/><path d="M338 96L358 74" stroke="#fff" stroke-width="3" opacity=".75"/><rect x="350.0" y="70" width="2" height="30" fill="#24506b"/></g><rect x="136" y="107" width="248" height="4" fill="#55ba62" class="lit"/></g><g class="floor" style="--f:0"><rect x="236" y="326" width="48" height="68" fill="#12344a"/><g class="lit"><rect x="236" y="326" width="48" height="68" fill="#bfeac4"/><rect x="259" y="326" width="2" height="68" fill="#24506b"/></g></g><rect x="222" y="314" width="76" height="9" fill="#1391c9"/><rect y="394" width="520" height="36" fill="#081b29"/><rect y="394" width="520" height="3" fill="#1391c9"/></svg><button type="button" class="again" id="again">Encore! Light it again</button></div>
+</div>
+<div class="proof"><ul class="wrap">
+<li><strong>Certified MBE</strong><span>Minority Business Enterprise, certified by the state of Wisconsin</span></li>
+<li><strong>One-time or daily</strong><span>Commercial cleaning services</span></li>
+<li><strong>7 counties</strong><span>South Eastern Wisconsin</span></li>
+<li><strong>2 offices</strong><span>Menomonee Falls and Milwaukee</span></li>
+</ul></div>
+
+<section class="block night" id="plan"><div class="wrap">
+<h2>Walk your building. Light up what needs cleaning.</h2>
+<p class="lead">Pick your kind of facility, then tap each area you want cleaned. Your quote request writes itself as you go.</p>
+<fieldset class="types"><legend>Your facility</legend><div class="chips">
+<label><input type="radio" name="type" value="Office building" checked><span>Office building</span></label><label><input type="radio" name="type" value="Clinic"><span>Clinic</span></label><label><input type="radio" name="type" value="University"><span>University</span></label><label><input type="radio" name="type" value="Water plant"><span>Water plant</span></label><label><input type="radio" name="type" value="Dental office"><span>Dental office</span></label></div></fieldset>
+<div class="planner">
+<div><div class="roofline" aria-hidden="true"></div>
+<div class="building" role="group" aria-label="Areas of your building">
+<button type="button" class="room wide" data-k="vents" aria-pressed="false"><span class="panes" aria-hidden="true"><i></i><i></i><i></i></span><span class="rt" >Ceilings, vents and walls</span><span class="rs">Vent and grill cleaning, ceiling cleaning, wall and partition washing</span></button><button type="button" class="room " data-k="work" aria-pressed="false"><span class="panes" aria-hidden="true"><i></i><i></i><i></i></span><span class="rt" ><span id="workname">Offices and desks</span></span><span class="rs">Dusting and upholstery cleaning</span></button><button type="button" class="room " data-k="glass" aria-pressed="false"><span class="panes" aria-hidden="true"><i></i><i></i><i></i></span><span class="rt" >Windows</span><span class="rs">Interior and exterior window washing</span></button><button type="button" class="room " data-k="rest" aria-pressed="false"><span class="panes" aria-hidden="true"><i></i><i></i><i></i></span><span class="rt" >Restrooms and common areas</span><span class="rs">Restroom and common area cleaning, disinfection</span></button><button type="button" class="room " data-k="carpet" aria-pressed="false"><span class="panes" aria-hidden="true"><i></i><i></i><i></i></span><span class="rt" >Carpet</span><span class="rs">Carpet shampooing and extraction</span></button><button type="button" class="room " data-k="hard" aria-pressed="false"><span class="panes" aria-hidden="true"><i></i><i></i><i></i></span><span class="rt" >Hard floors</span><span class="rs">Strip and wax (VCT), auto scrub, Bona flooring restoration</span></button><button type="button" class="room " data-k="porter" aria-pressed="false"><span class="panes" aria-hidden="true"><i></i><i></i><i></i></span><span class="rt" >Lobby and day porter</span><span class="rs">Day porter and janitorial service</span></button><button type="button" class="room " data-k="build" aria-pressed="false"><span class="panes" aria-hidden="true"><i></i><i></i><i></i></span><span class="rt" >Construction or remodel zone</span><span class="rs">Post-construction cleaning</span></button><button type="button" class="room " data-k="out" aria-pressed="false"><span class="panes" aria-hidden="true"><i></i><i></i><i></i></span><span class="rt" >Outside and loading area</span><span class="rs">Pressure washing and trash recycling</span></button></div></div>
+<div class="ticket">
+<h3>Your quote request</h3>
+<fieldset><legend>How often</legend><div class="chips"><label><input type="radio" name="freq" value="One-time" checked><span>One-time</span></label><label><input type="radio" name="freq" value="Daily"><span>Daily</span></label></div></fieldset>
+<label class="f" for="county">County</label>
+<select id="county"><option value="">Choose your county</option><option value="Milwaukee">Milwaukee County</option><option value="Waukesha">Waukesha County</option><option value="Washington">Washington County</option><option value="Racine">Racine County</option><option value="Kenosha">Kenosha County</option><option value="Ozaukee">Ozaukee County</option><option value="Walworth">Walworth County</option></select>
+<fieldset><legend>Also needed</legend><div class="chips"><label><input type="checkbox" name="extra" value="Deep cleaning"><span>Deep cleaning</span></label><label><input type="checkbox" name="extra" value="Terminal cleaning"><span>Terminal cleaning</span></label><label><input type="checkbox" name="extra" value="Emergency cleaning"><span>Emergency cleaning</span></label></div></fieldset>
+<p id="none">No areas lit yet. Tap an area of the building to add its services.</p>
+<ul id="list" aria-label="Services on your request"></ul>
+<p class="note" id="count" role="status"></p>
+<div class="cta"><a class="btn" id="mail" href="mailto:info@encorecleaning.com?subject=Quote%20request">Email this request</a><a class="btn alt" href="tel:+14144127991">Call (414) 412-7991</a></div>
+<a class="alt-link" href="https://encorecleaning.com/get-a-quote/">Or use the online quote page</a>
+</div>
+</div>
+</div></section>
+
+<section class="block"><div class="wrap who">
+<div class="cert">
+<h2>A certified Minority Business Enterprise</h2>
+<p>Encore Cleaning Systems is certified as a Minority Business Enterprise (MBE) by the state of Wisconsin.</p>
+<blockquote>&ldquo;As a smaller company, we provide personalized attention to ensure your building receives the focus and care it deserves.&rdquo;</blockquote>
+<p>Clients include office buildings, clinics, universities, water plants and dental offices.</p>
+</div>
+<div class="counties">
+<h2>Seven counties</h2>
+<p class="lead">Tap yours to add it to your quote request.</p>
+<ul><li><button type="button" data-c="Milwaukee" aria-pressed="false">Milwaukee</button></li><li><button type="button" data-c="Waukesha" aria-pressed="false">Waukesha</button></li><li><button type="button" data-c="Washington" aria-pressed="false">Washington</button></li><li><button type="button" data-c="Racine" aria-pressed="false">Racine</button></li><li><button type="button" data-c="Kenosha" aria-pressed="false">Kenosha</button></li><li><button type="button" data-c="Ozaukee" aria-pressed="false">Ozaukee</button></li><li><button type="button" data-c="Walworth" aria-pressed="false">Walworth</button></li></ul>
+<p class="note" id="cnote" role="status"></p>
+</div>
+</div></section>
+
+<section class="block contact" id="contact"><div class="wrap">
+<h2>Talk with Encore</h2>
+<div class="cgrid">
+<div class="card">
+<p class="status" id="status"><i aria-hidden="true"></i><span>Weekdays 9 to 5</span></p>
+<p class="note" id="when">Contact hours, Central time.</p>
+<dl><dt>Monday to Friday</dt><dd>9:00 AM to 5:00 PM</dd><dt>Saturday</dt><dd>Closed</dd><dt>Sunday</dt><dd>Closed</dd></dl>
+<a class="big" href="tel:+14144127991">(414) 412-7991</a>
+<a class="big" href="mailto:info@encorecleaning.com">info@encorecleaning.com</a>
+</div>
+<div class="offices">
+<div class="office"><h3>Menomonee Falls</h3><address>N88W16751 Appleton Ave., Suite 6<br>Menomonee Falls, WI 53051</address><a href="https://www.google.com/maps/search/?api=1&amp;query=N88W16751+Appleton+Ave+Suite+6+Menomonee+Falls+WI+53051">Get directions</a></div>
+<div class="office"><h3>Milwaukee</h3><address>530 East Vienna Ave.<br>Milwaukee, WI 53212</address><a href="https://www.google.com/maps/search/?api=1&amp;query=530+East+Vienna+Ave+Milwaukee+WI+53212">Get directions</a></div>
+</div>
+</div>
+</div></section>
+
+<section class="block night closer"><div class="wrap">
+<div><h2>A first look at your new site</h2><p>Ready for tomorrow&rsquo;s opening? Start with a quote.</p></div>
+<div class="cta"><a class="btn" href="tel:+14144127991">Call (414) 412-7991</a><a class="btn alt" href="mailto:info@encorecleaning.com?subject=Quote%20request">Email Encore</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Encore Cleaning Systems LLC site. Logo, services, service area, certification, contact details and hours from encorecleaning.com; building illustrations drawn for this concept.</div></footer>
+<div class="callbar"><a class="btn" href="tel:+14144127991">Call (414) 412-7991</a><a class="btn alt" href="#plan">Plan a quote</a></div>
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
+var SV={vents:['Vent and grill cleaning','Ceiling cleaning','Wall and partition washing'],work:['Dusting','Upholstery cleaning'],glass:['Interior and exterior window washing'],rest:['Restroom and common area cleaning','Disinfection'],carpet:['Carpet shampooing and extraction'],hard:['Strip and wax (VCT)','Auto scrub','Bona flooring restoration'],porter:['Day porter','Janitorial service'],build:['Post-construction cleaning'],out:['Pressure washing','Trash recycling']};
+var WORK={'Office building':'Offices and desks','Clinic':'Exam and waiting rooms','University':'Classrooms and offices','Water plant':'Offices and work areas','Dental office':'Operatories and front desk'};
+function val(n){return $('input[name='+n+']:checked').value}
+function update(){
+ var t=val('type'),f=val('freq'),c=$('#county').value,items=[];
+ $('#workname').textContent=WORK[t];
+ $$('.room[aria-pressed=true]').forEach(function(r){items=items.concat(SV[r.dataset.k])});
+ $$('input[name=extra]:checked').forEach(function(x){items.push(x.value)});
+ var list=$('#list');list.textContent='';
+ items.forEach(function(s){var li=document.createElement('li');li.textContent=s;list.appendChild(li)});
+ $('#none').hidden=items.length>0;
+ $('#count').textContent=items.length?items.length+(items.length>1?' services':' service')+' for your '+t.toLowerCase()+', '+f.toLowerCase()+(c?', '+c+' County':'')+'.':'';
+ $$('[data-c]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.c===c)});
+ var body='Hello Encore Cleaning Systems,\n\nI would like a quote.\n\nFacility: '+t+'\nFrequency: '+f+'\nCounty: '+(c||'')+'\n\nServices:\n'+(items.length?items.map(function(s){return '- '+s}).join('\n'):'- ')+'\n\nName:\nBusiness:\nAddress:\nPhone:\n';
+ $('#mail').href='mailto:info@encorecleaning.com?subject='+encodeURIComponent('Quote request: '+f+' cleaning, '+t)+'&body='+encodeURIComponent(body);
+}
+$$('.room').forEach(function(r){r.addEventListener('click',function(){r.setAttribute('aria-pressed',r.getAttribute('aria-pressed')!=='true');update()})});
+$$('input,select').forEach(function(i){i.addEventListener('change',update)});
+$$('[data-c]').forEach(function(b){b.addEventListener('click',function(){$('#county').value=b.dataset.c;update();
+ var n=$('#cnote');n.textContent=b.dataset.c+' County added to your quote request. ';var a=document.createElement('a');a.href='#plan';a.textContent='See the request';n.appendChild(a)})});
+update();
+$('#again').addEventListener('click',function(){var s=$('#stage');s.classList.add('off');void s.offsetWidth;requestAnimationFrame(function(){requestAnimationFrame(function(){s.classList.remove('off')})})});
+function hours(){
+ var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+ var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),m=(+p.hour)*60+(+p.minute),wk=d>0&&d<6,open=wk&&m>=540&&m<1020,msg;
+ if(open)msg='Posted hours run until 5:00 PM Central today.';
+ else{var when=(wk&&m<540)?'today':(d===5||d===6)?'Monday':(d===0?'tomorrow':'tomorrow');msg='Opens '+when+' at 9:00 AM Central. Email any time and include your building details.'}
+ $('#status').classList.toggle('open',open);$('#status span').textContent=open?'Open now':'Closed now';$('#when').textContent=msg;
+}
+hours();setInterval(hours,60000);
+})();
+</script>
+</body>
+</html>
