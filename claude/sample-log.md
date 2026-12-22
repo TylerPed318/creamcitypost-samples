@@ -13,6 +13,10 @@
 - Dec 19 scheduled run (~8 AM CT): CCP-333, 335, 345 and 347 v1 shipped, 0 credits (Sonnet helpers; all photos hotlinked unseen). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-348 (Dec 22 ~2:10 PM CT, scheduled run)
+in progress — CCP-349 (Dec 22 ~2:10 PM CT, scheduled run)
+in progress — CCP-350 (Dec 22 ~2:10 PM CT, scheduled run)
+in progress — CCP-351 (Dec 22 ~2:10 PM CT, scheduled run)
 done — CCP-333 v1 (Dec 19 ~8 AM CT scheduled run; 0 credits; ready1a28ea42bee8f5c5 SENT to Tyler only; tree-ring + rank-chevron motif, job planner with veteran/senior 10% toggle + face-cord diagram to mailto; Jesse B verbatim; Waterford vs Oak Creek noted; GoDaddy photos unseen; family photo skipped)
 done — CCP-335 v1 (Dec 19 ~8 AM CT scheduled run; 0 credits; ready1a28ea42bd227d7f SENT to Tyler only; Trees/Snow season switch + 2011 equipment stepper; 24/7, licensed/insured, guarantee used as own-site claims; Milwaukee estimate address left out; i0.wp.com photos/logo unseen)
 done — CCP-345 v1 (Dec 19 ~8 AM CT scheduled run; 0 credits; ready1a28ea42d1a06487 SENT to Tyler only; soil-layer tank hero, pumping-cost calculator from posted $270/$.11 pricing; Kurt & Nicole K. verbatim; Elkhorn vs Big Bend noted; small photos unseen)
