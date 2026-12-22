@@ -8,15 +8,15 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 18 scheduled run (~2 PM CT): CCP-340, 341, 342 and 343 v1 shipped, 0 credits (Sonnet helpers; 340/343 photo-free, 341/342 photos hotlinked unseen). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 18 scheduled run (~5 PM CT): revision CCP-340 v2 shipped (six builder-note picker lines replaced with the requested copy), 0 credits. Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 19 scheduled run (~8 AM CT): CCP-333, 335, 345 and 347 v1 shipped, 0 credits (Sonnet helpers; all photos hotlinked unseen). Queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 22 scheduled run (~2 PM CT): CCP-348, 349, 350 and 351 v1 shipped, 0 credits (Sonnet helpers; 348/351 photo-free, 349/350 photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-348 (Dec 22 ~2:10 PM CT, scheduled run)
-in progress — CCP-349 (Dec 22 ~2:10 PM CT, scheduled run)
-in progress — CCP-350 (Dec 22 ~2:10 PM CT, scheduled run)
-in progress — CCP-351 (Dec 22 ~2:10 PM CT, scheduled run)
+done — CCP-348 v1 (Dec 22 ~2 PM CT scheduled run; 0 credits; ready1a29f61a6a1019c4 SENT to Tyler only; photo-free, log-lodge hero, 7-property floor-plan picker to mailto; site phone 1709 used vs leads list 1703; weekend hours conflict flagged; logo unseen)
+done — CCP-349 v1 (Dec 22 ~2 PM CT scheduled run; 0 credits; ready1a29f61a87635d84 SENT to Tyler only; continuous yellow gutter line, eave problem picker + Hartford/Appleton switch + open-now badge; BBB, 20-year warranty, Dept of Commerce left out; 4 photos/logo hotlinked full size unseen, page weight unchecked)
+done — CCP-350 v1 (Dec 22 ~2 PM CT scheduled run; 0 credits; ready1a29f61a98239ab3 SENT to Tyler only; one-line-diagram motif, breaker-switch panel directory to mailto; no license/hours claims; 4 photos/logo hotlinked unseen)
+done — CCP-351 v1 (Dec 22 ~2 PM CT scheduled run; 0 credits; ready1a29f61aa093a034 SENT to Tyler only; photo-free, windows light floor by floor, building planner to mailto + open-now; MBE current status and since 2007 to confirm; logo i0.wp.com unseen)
 done — CCP-333 v1 (Dec 19 ~8 AM CT scheduled run; 0 credits; ready1a28ea42bee8f5c5 SENT to Tyler only; tree-ring + rank-chevron motif, job planner with veteran/senior 10% toggle + face-cord diagram to mailto; Jesse B verbatim; Waterford vs Oak Creek noted; GoDaddy photos unseen; family photo skipped)
 done — CCP-335 v1 (Dec 19 ~8 AM CT scheduled run; 0 credits; ready1a28ea42bd227d7f SENT to Tyler only; Trees/Snow season switch + 2011 equipment stepper; 24/7, licensed/insured, guarantee used as own-site claims; Milwaukee estimate address left out; i0.wp.com photos/logo unseen)
 done — CCP-345 v1 (Dec 19 ~8 AM CT scheduled run; 0 credits; ready1a28ea42d1a06487 SENT to Tyler only; soil-layer tank hero, pumping-cost calculator from posted $270/$.11 pricing; Kurt & Nicole K. verbatim; Elkhorn vs Big Bend noted; small photos unseen)
@@ -146,6 +146,10 @@ CCP-333 brief1a28e6fddc93dcc7 handled; v1 ready1a28ea42bee8f5c5 SENT, 0 credits.
 CCP-335 brief1a28e7004cd5ad3e handled; v1 ready1a28ea42bd227d7f SENT, 0 credits.
 CCP-345 brief1a28e702ac415d90 handled; v1 ready1a28ea42d1a06487 SENT, 0 credits.
 CCP-347 brief1a28e704deb96282 handled; v1 ready1a28ea42f7bac336 SENT, 0 credits.
+CCP-348 brief1a29f259d904e908 handled; v1 ready1a29f61a6a1019c4 SENT, 0 credits.
+CCP-349 brief1a29f26f74a47ca7 handled; v1 ready1a29f61a87635d84 SENT, 0 credits.
+CCP-350 brief1a29f27d2f9799ce handled; v1 ready1a29f61a98239ab3 SENT, 0 credits.
+CCP-351 brief1a29f2878f1416c9 handled; v1 ready1a29f61aa093a034 SENT, 0 credits.
 CCP-332 brief1a2894bc903cd422 handled; v1 ready1a2897cdde7e157a SENT, 0 credits.
 CCP-332 revision1a28985944aa7ac1 handled; v2 ready1a289afcd53c3e3d SENT, 0 credits.
 CCP-334 brief1a2894bc30f60f59 handled; v1 ready1a2897cde468e8e6 SENT, 0 credits.
@@ -390,6 +394,10 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-335 | CM Tree Services | Tree & snow, Franklin | brief 1a28e7004cd5ad3e | v1 | cm-tree-services/ | Ready emailed Dec 19; Trees/Snow switch + equipment stepper, 0 credits |
 | CCP-345 | Associates Septic Services | Septic, Elkhorn | brief 1a28e702ac415d90 | v1 | associates-septic-services/ | Ready emailed Dec 19; pumping-cost calculator, 0 credits |
 | CCP-347 | Doc's Sewer & Water Co Inc | Sewer & septic, Eagle | brief 1a28e704deb96282 | v1 | docs-sewer-water/ | Ready emailed Dec 19; Res vs Com/Muni switch, phone/address mismatch noted, 0 credits |
+| CCP-348 | Beaver Pest Defense LLC | Pest control, Milwaukee | brief 1a29f259d904e908 | v1 | beaver-pest-defense/ | Ready emailed Dec 22; 7-property floor-plan picker, phone mismatch noted, 0 credits |
+| CCP-349 | D&W Seamless Gutters | Gutters, Hartford | brief 1a29f26f74a47ca7 | v1 | dw-seamless-gutters/ | Ready emailed Dec 22; eave picker + office switch, photos unseen, 0 credits |
+| CCP-350 | KWK Electric | Electrical, Milwaukee (Riverwest) | brief 1a29f27d2f9799ce | v1 | kwk-electric/ | Ready emailed Dec 22; breaker panel directory, photos unseen, 0 credits |
+| CCP-351 | Encore Cleaning Systems LLC | Commercial cleaning, Menomonee Falls | brief 1a29f2878f1416c9 | v1 | encore-cleaning-systems/ | Ready emailed Dec 22; building planner, MBE to confirm, 0 credits |
 | CCP-325 | Urban's Plumbing | Plumbing, Menomonee Falls | brief 1a2842389edb63c1 | v1 | urbans-plumbing/ | Ready emailed Dec 17; service finder + county check, photo-free, 0 credits |
 | CCP-322 | Zombor Home Repair | Handyman, Pewaukee (Facebook only) | brief 1a284235fd9195c5 | v2 | zombor-home-repair/ | v2 ready emailed Dec 17 (builder note removed); pick-a-door quote, photo-free, 0 credits |
 | CCP-321 | Zapata painting LLC | Painting, Waukesha (Facebook only) | brief 1a2842329b0392a1 | v2 | zapata-painting/ | v2 ready emailed Dec 17 (builder note removed); project planner, photo-free, 0 credits |
