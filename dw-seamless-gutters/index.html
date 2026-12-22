@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>D&amp;W Seamless Gutters — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%2312328d'/%3E%3Cpath d='M4 8h24v4c0 3-4 3-4 6s2 3 0 6l-3 2H4z' fill='%23ffd825'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--yellow:#ffd825;--gold:#d5ae00;--blue:#12328d;--black:#050505;--silver:#d1d2d4;--teal:#11414b;--white:#fff;--paper:#f7f7f7;--copper:#b86b3c;--display:"Barlow Condensed","Arial Narrow",sans-serif;--body:"Source Sans 3",system-ui,sans-serif;--sx:22px;--sw:16px;--gh:26px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:18px/1.55 var(--body);color:var(--teal);background:var(--paper)}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:.98;margin:0 0 .35em;letter-spacing:.005em}
+h2{font-size:clamp(38px,5.2vw,64px);color:var(--blue)}
+p{margin:0 0 1em}
+a{color:var(--blue)}
+img{display:block;max-width:100%}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding-left:64px;padding-right:64px}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;box-shadow:0 0 0 6px var(--black)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--yellow);color:var(--black);padding:12px;z-index:30}
+header{position:sticky;top:0;z-index:20;background:var(--black);color:var(--white)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+.logo{display:block;flex:none}
+.logo img{width:155px;height:68px;object-fit:contain;font:900 18px var(--display);color:var(--yellow)}
+nav{display:flex;gap:6px}
+nav a{color:var(--white);text-decoration:none;min-height:44px;display:flex;align-items:center;padding:0 12px;font-weight:600}
+nav a:hover{color:var(--yellow)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 22px;border:2px solid transparent;border-radius:4px;font-weight:700;text-decoration:none;white-space:nowrap;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.y{background:var(--yellow);color:var(--black)}
+.btn.o{border-color:currentColor;color:var(--white)}
+.btn.b{background:var(--blue);color:var(--white)}
+.btn.line{border-color:var(--blue);color:var(--blue)}
+
+/* hero */
+.hero{background:var(--blue);color:var(--white)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:44px;align-items:center;padding-top:54px;padding-bottom:64px}
+.kicker{font-weight:700;color:var(--yellow);margin:0 0 10px}
+h1{font-size:clamp(44px,5.6vw,74px)}
+h1 span{color:var(--yellow)}
+.hero p.sub{font-size:20px;max-width:32em}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+figure{margin:0}
+.frame{background:var(--white);padding:10px;box-shadow:16px 16px 0 var(--black)}
+.frame .ph{aspect-ratio:4/3;background:var(--teal);overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.frame figcaption{color:var(--teal);font-size:15px;padding:8px 2px 0}
+
+/* the seamless line: gutter run across each section, downspout down one side */
+.flow{position:relative;padding:calc(var(--gh) + 56px) 0 64px}
+.run{position:absolute;top:0;left:var(--sx);right:var(--sx);height:var(--gh);z-index:2;border:1.5px solid var(--black);
+ background:linear-gradient(to bottom,#fff3b0 0 14%,var(--yellow) 14% 34%,var(--gold) 34% 42%,var(--yellow) 42% 58%,#ffe773 58% 66%,var(--yellow) 66% 80%,var(--gold) 80%)}
+.spout{position:absolute;top:var(--gh);bottom:0;width:var(--sw);z-index:1;border-left:1.5px solid var(--black);border-right:1.5px solid var(--black);
+ background:linear-gradient(to right,var(--yellow) 0 24%,var(--gold) 24% 34%,#ffe773 34% 66%,var(--gold) 66% 76%,var(--yellow) 76%)}
+.r .spout{right:var(--sx)}.l .spout{left:var(--sx)}
+.r .run{border-radius:0 18px 0 22px}
+.l .run{border-radius:18px 0 22px 0}
+.first .run{left:0;border-radius:0 18px 0 0;border-left:0}
+.spout::after{content:"";position:absolute;left:-4px;right:-4px;top:46%;height:9px;background:var(--silver);border:1.5px solid var(--black)}
+.last .spout{bottom:30px}
+.last .kick{position:absolute;bottom:14px;width:52px;height:18px;border:1.5px solid var(--black);background:var(--yellow);border-radius:0 0 0 16px}
+.last.r .kick{right:var(--sx);border-radius:0 0 16px 0;transform:none}
+.last.l .kick{left:var(--sx)}
+
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;list-style:none;margin:0;padding:0}
+.facts li{padding:4px 18px;border-left:3px solid var(--silver)}
+.facts b{display:block;font:900 30px/1.05 var(--display);color:var(--blue)}
+.facts span{font-size:16px}
+.proof{padding:calc(var(--gh) + 34px) 0 34px;background:var(--white)}
+
+/* picker */
+.pick{background:var(--paper)}
+.office{display:inline-flex;flex-wrap:wrap;gap:0;border:2px solid var(--blue);border-radius:6px;padding:0;margin:0 0 22px;background:var(--white)}
+.office legend{font-weight:700;padding:0 0 6px;float:none}
+.office label,.opts label{cursor:pointer}
+input[type=radio]{position:absolute;opacity:0;width:1px;height:1px}
+.office span{display:flex;align-items:center;min-height:46px;padding:0 20px;font-weight:700;color:var(--blue)}
+.office input:checked+span{background:var(--blue);color:var(--white)}
+input:focus-visible+span{outline:3px solid var(--black);outline-offset:2px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.lab{font-weight:700;display:block;margin-bottom:6px}
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:20px}
+.opts span{display:flex;align-items:center;height:100%;min-height:56px;padding:10px 16px;background:var(--white);border:2px solid var(--silver);border-radius:4px;font-weight:700;line-height:1.25}
+.opts label:hover span{border-color:var(--blue)}
+.opts input:checked+span{background:var(--black);border-color:var(--black);color:var(--yellow)}
+.bench{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);border:2px solid var(--black);background:var(--white)}
+.draw{background:#dfe8f4;min-width:0}
+.draw svg{display:block;width:100%;height:auto}
+.out{padding:28px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.out h3{font-size:38px;color:var(--blue)}
+.where{font-weight:700;font-size:15px;background:var(--yellow);color:var(--black);padding:3px 10px;margin-bottom:14px}
+.svcs{margin:22px 0 0;font-size:17px}
+svg .st{display:none}
+svg[data-s=leaves] .leaves,svg[data-s=ice] .ice,svg[data-s=sag] .sag,svg[data-s=new] .new,svg[data-s=soffit] .soffit,svg[data-s=copper] .copper{display:inline}
+svg .gut,svg .down{fill:var(--silver);stroke:var(--black);stroke-width:3;stroke-linejoin:round}
+svg[data-s=leaves] .gut,svg[data-s=sag] .gut,svg[data-s=new] .gut{fill:var(--yellow)}
+svg[data-s=new] .down{fill:var(--yellow)}
+svg[data-s=copper] .gut,svg[data-s=copper] .down{fill:var(--copper)}
+svg[data-s=sag] .gutg{transform:rotate(9deg);transform-origin:370px 160px}
+svg .gutg{transition:transform .35s}
+svg[data-s=soffit] .wood{fill:var(--yellow)}
+svg .lbl{font:700 18px var(--body);fill:var(--black)}
+
+/* photos */
+.jobs{background:var(--white)}
+.row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+.row .ph{aspect-ratio:4/3;background:var(--silver);border:2px solid var(--black)}
+.row figure:nth-child(2){margin-top:38px}
+.row figcaption{font-weight:600;padding-top:8px;font-size:16px}
+
+/* promise + contact */
+.talk{background:var(--paper)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+blockquote{margin:0 0 18px;font:700 clamp(28px,3vw,38px)/1.12 var(--display);color:var(--blue)}
+.cite{font-weight:700}
+.card{background:var(--black);color:var(--white);padding:30px;border-top:10px solid var(--yellow)}
+.card h3{font-size:36px;color:var(--yellow)}
+.card a{color:var(--white)}
+.phones{display:grid;gap:10px;margin-bottom:14px}
+.phones a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;padding:8px 14px;border:2px solid var(--silver);text-decoration:none;font-weight:700}
+.phones a b{font:900 30px var(--display);white-space:nowrap}
+.phones a:hover{border-color:var(--yellow);color:var(--yellow)}
+.tl{display:inline-flex;align-items:center;min-height:44px;font-weight:700;overflow-wrap:anywhere}
+#open{display:inline-block;font-weight:700;background:var(--silver);color:var(--black);padding:2px 10px;margin-bottom:6px}
+#open.on{background:var(--yellow)}
+
+.close{background:var(--blue);color:var(--white);text-align:center;padding:52px 0}
+.close h2{color:var(--white)}
+footer{background:var(--black);color:var(--silver);font-size:15px;padding:26px 0}
+footer p{margin:0}
+.bar{display:none}
+
+@media(max-width:860px){
+ :root{--sx:5px;--sw:10px;--gh:18px}
+ .wrap{padding-left:24px;padding-right:24px}
+ nav{display:none}
+ .hero .wrap,.bench,.two{grid-template-columns:minmax(0,1fr)}
+ .hero .wrap{gap:22px;padding-top:24px;padding-bottom:52px}
+ .facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 0}
+ .facts li{padding:2px 12px}
+ .facts b{font-size:25px}
+ .opts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .row{grid-template-columns:minmax(0,1fr)}
+ .row figure:nth-child(2){margin-top:0}
+ .spout::after{left:-3px;right:-3px;height:7px}
+ .run{border-width:1px}
+}
+@media(max-width:600px){
+ header .wrap{min-height:66px}
+ .logo img{width:132px;height:58px}
+ header .btn{min-height:44px;padding:8px 14px}
+ h1{font-size:clamp(40px,11.4vw,56px)}
+ .hero p.sub{font-size:17px;margin-bottom:14px}
+ .actions{display:grid;grid-template-columns:1.35fr 1fr;gap:10px}
+ .hero .btn{padding:8px 8px;font-size:16px}
+ .frame{padding:7px;box-shadow:7px 7px 0 var(--black)}
+ .opts span{font-size:16px;padding:8px 10px}
+ .out{padding:20px}
+ .out .btn{width:100%;margin-bottom:8px;white-space:normal;text-align:center}
+ .card{padding:22px 16px}
+ .phones a b{font-size:25px}
+ body{padding-bottom:76px}
+ .bar{display:grid;grid-template-columns:1.6fr 1fr;gap:8px;position:fixed;bottom:0;left:0;right:0;z-index:25;background:var(--black);padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:3px solid var(--yellow)}
+ .bar .btn{padding:6px 8px;min-height:48px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+ <div class="wrap">
+  <a class="logo" href="#main"><img src="https://cdn.hibuwebsites.com/164da62f8f9d495799056aa9ece43f4d/dms3rep/multi/afda-54ee52c5-49e2dead.jpg" width="1902" height="834" alt="D&amp;W Seamless Gutters"></a>
+  <nav aria-label="Main">
+   <a href="https://www.dwseamlessgutters.com/leaf-guard">Leaf Guard</a>
+   <a href="https://www.dwseamlessgutters.com/ice-damming">Ice Damming</a>
+   <a href="https://www.dwseamlessgutters.com/copper-gutters">Copper</a>
+   <a href="https://www.dwseamlessgutters.com/about">About</a>
+   <a href="https://www.dwseamlessgutters.com/gallery">Gallery</a>
+  </nav>
+  <a class="btn y" href="tel:+12626736409" data-call aria-label="Call D&amp;W Seamless Gutters">Call <span class="sr-num">&nbsp;262-673-6409</span></a>
+ </div>
+</header>
+
+<main id="main">
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <p class="kicker">Family owned · Est. 1996</p>
+   <h1>Seamless gutters, <span>start to downspout.</span></h1>
+   <p class="sub">Installation, repairs and leaf guard for homes and businesses in the Fox Valley &amp; Southeast Wisconsin.</p>
+   <div class="actions">
+    <a class="btn y" href="tel:+12626736409">Call 262-673-6409</a>
+    <a class="btn o" href="#picker">Find the fix</a>
+   </div>
+  </div>
+  <figure class="frame">
+   <div class="ph"><img src="https://cdn.hibuwebsites.com/164da62f8f9d495799056aa9ece43f4d/dms3rep/multi/d-and-w-seamless-gutters-gallery-029.jpg" width="1920" height="1440" alt="Home with gutters along the roofline" fetchpriority="high"></div>
+   <figcaption>A home with gutters, from the D&amp;W gallery.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="proof flow r first" aria-label="At a glance" style="padding-bottom:34px;padding-top:calc(var(--gh) + 34px)">
+ <div class="run" aria-hidden="true"></div><div class="spout" aria-hidden="true"></div>
+ <div class="wrap">
+  <ul class="facts">
+   <li><b>Since 1996</b><span>Family owned</span></li>
+   <li><b>Fully insured</b><span>Homes and businesses</span></li>
+   <li><b>State certified</b><span>Wisconsin lead paint renovator</span></li>
+   <li><b>Free estimates</b><span>Call either number</span></li>
+  </ul>
+ </div>
+</section>
+
+<section class="pick flow l" id="picker" aria-labelledby="ph">
+ <div class="run" aria-hidden="true"></div><div class="spout" aria-hidden="true"></div>
+ <div class="wrap">
+  <h2 id="ph">What's going on up there?</h2>
+  <p>Pick your office and what you're seeing at the eave.</p>
+  <fieldset><legend class="lab">Your nearest office</legend>
+   <div class="office">
+    <label><input type="radio" name="office" value="h" checked><span>Hartford</span></label>
+    <label><input type="radio" name="office" value="a"><span>Appleton</span></label>
+   </div>
+  </fieldset>
+  <fieldset><legend class="lab">What are you seeing?</legend>
+   <div class="opts">
+    <label><input type="radio" name="issue" value="leaves" checked><span>Overflowing with leaves</span></label>
+    <label><input type="radio" name="issue" value="ice"><span>Ice and icicles</span></label>
+    <label><input type="radio" name="issue" value="sag"><span>Sagging or leaking</span></label>
+    <label><input type="radio" name="issue" value="new"><span>New build or old gutters to replace</span></label>
+    <label><input type="radio" name="issue" value="soffit"><span>Soffit or fascia trouble</span></label>
+    <label><input type="radio" name="issue" value="copper"><span>I want the copper look</span></label>
+   </div>
+  </fieldset>
+  <div class="bench">
+   <div class="draw">
+    <svg id="eave" data-s="leaves" viewBox="0 0 600 420" role="img" aria-labelledby="et">
+     <title id="et">Cross-section drawing of a house eave with roof, fascia, soffit, gutter and downspout</title>
+     <rect x="0" y="236" width="190" height="184" fill="#fff" stroke="#050505" stroke-width="3"/>
+     <path d="M0 270H190M0 304H190M0 338H190M0 372H190M0 406H190" stroke="#d1d2d4" stroke-width="3"/>
+     <path d="M0 8 L386 150 L380 166 L0 40Z" fill="#11414b"/>
+     <path d="M0 40 L370 162 L370 182 L0 62Z" fill="#c9a77a" class="deck" stroke="#050505" stroke-width="2"/>
+     <rect class="wood" x="190" y="232" width="164" height="18" fill="#fff" stroke="#050505" stroke-width="3"/>
+     <rect class="wood" x="352" y="160" width="20" height="90" fill="#fff" stroke="#050505" stroke-width="3"/>
+     <path class="down" d="M392 232 h32 v36 L226 318 v102 h-32 V298 L392 246Z"/>
+     <g class="gutg">
+      <path class="gut" d="M372 164 h8 v62 h38 l18-12 c10-16-8-20-4-32 c3-9 18-8 18-18 v-4 h10 v10 c0 14-18 12-18 22 s16 18 2 38 l-24 18 h-48Z"/>
+      <g class="st leaves" fill="#8a5a1d" stroke="#050505" stroke-width="1.5">
+       <path d="M382 178q18-22 34-4q-16 18-34 4M410 166q14-30 36-14q-10 22-36 14M384 204q24-16 42 2q-20 16-42-2M392 156q-4-28 22-30q8 22-22 30M426 188q10-18 22-4q-8 14-22 4"/>
+      </g>
+     </g>
+     <g class="st leaves">
+      <path d="M462 172q26 20 22 78M448 162q56 8 62 100" fill="none" stroke="#1d6fd1" stroke-width="7" stroke-linecap="round" stroke-dasharray="16 14"/>
+      <text class="lbl" x="420" y="340">Water spills over</text>
+     </g>
+     <g class="st ice">
+      <path d="M250 98 q30-24 62 4 q34-12 48 22 q40-6 46 26 q34-8 52 16 l-6 8 H374 v-12Z" fill="#fff" stroke="#1d6fd1" stroke-width="3"/>
+      <path d="M430 182 l10 2 -6 72zM448 172 l12 0 -5 104zM412 236 l14-6 -5 52zM376 250 l12 0 -5 40z" fill="#fff" stroke="#1d6fd1" stroke-width="3"/>
+      <text class="lbl" x="352" y="66">Ice backs up the roof</text>
+     </g>
+     <g class="st sag">
+      <path d="M388 270q-7 11 0 16q7-5 0-16M430 296q-9 14 0 21q9-7 0-21M402 326q-7 11 0 16q7-5 0-16" fill="#1d6fd1"/>
+      <text class="lbl" x="366" y="366">Pulling away, dripping</text>
+     </g>
+     <g class="st new"><text class="lbl" x="412" y="290">Seamless gutter</text><text class="lbl" x="412" y="314">and downspout</text></g>
+     <g class="st soffit"><path d="M300 366 L280 258M360 366 L362 254" stroke="#050505" stroke-width="3"/><text class="lbl" x="258" y="388">Soffit</text><text class="lbl" x="346" y="388">Fascia</text></g>
+     <g class="st copper"><text class="lbl" x="426" y="290">Copper</text></g>
+    </svg>
+   </div>
+   <div class="out" aria-live="polite">
+    <span class="where" id="where"></span>
+    <h3 id="ot"></h3>
+    <p id="od"></p>
+    <a class="btn b" id="ocall" href="tel:+12626736409">Call Hartford 262-673-6409</a>
+    <a class="btn line" id="omail" href="mailto:dwseamless@yahoo.com" style="margin-top:10px">Email this to D&amp;W</a>
+   </div>
+  </div>
+  <p class="svcs">Also ask about maintenance, Rain Drop gutter, Valor, Gutter RX and material delivery.</p>
+ </div>
+</section>
+
+<section class="jobs flow r" aria-labelledby="jh">
+ <div class="run" aria-hidden="true"></div><div class="spout" aria-hidden="true"></div>
+ <div class="wrap">
+  <h2 id="jh">Up the ladder</h2>
+  <p>Over forty different color choices to go with your house.</p>
+  <div class="row">
+   <figure><div class="ph"><img loading="lazy" src="https://cdn.hibuwebsites.com/164da62f8f9d495799056aa9ece43f4d/dms3rep/multi/IMG_1485.jpg" width="1920" height="1440" alt="Installer on a ladder working at a gutter"></div><figcaption>On the ladder at the gutter line.</figcaption></figure>
+   <figure><div class="ph"><img loading="lazy" src="https://cdn.hibuwebsites.com/164da62f8f9d495799056aa9ece43f4d/dms3rep/multi/IMG_1477.jpg" width="1920" height="1440" alt="Close-up of a leaf guard on a gutter"></div><figcaption>Leaf guard, up close.</figcaption></figure>
+   <figure><div class="ph"><img loading="lazy" src="https://cdn.hibuwebsites.com/164da62f8f9d495799056aa9ece43f4d/dms3rep/multi/IMG_5493.jpg" width="1920" height="1440" alt="Collage of gutter jobs"></div><figcaption>A collage of jobs.</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="talk flow l last" aria-label="Guarantee and contact">
+ <div class="run" aria-hidden="true"></div><div class="spout" aria-hidden="true"></div><div class="kick" aria-hidden="true"></div>
+ <div class="wrap two">
+  <div>
+   <h2>The D&amp;W promise</h2>
+   <blockquote>“100% satisfaction on each and every job in addition to a lifetime guarantee of our superior products.”</blockquote>
+   <p class="cite">D&amp;W Seamless Gutters, serving the Fox Valley and greater southeastern Wisconsin community since 1996.</p>
+  </div>
+  <div class="card">
+   <h3>Talk to D&amp;W</h3>
+   <div class="phones">
+    <a href="tel:+12626736409"><span>Hartford</span><b>262-673-6409</b></a>
+    <a href="tel:+19203800940"><span>Appleton</span><b>920-380-0940</b></a>
+   </div>
+   <p>Ask for Cory Differt or Cody Differt.<br><a class="tl" href="mailto:dwseamless@yahoo.com">dwseamless@yahoo.com</a></p>
+   <span id="open">Posted hours</span>
+   <p>Monday–Friday 7:00 am – 4:00 pm<br>Saturday–Sunday closed</p>
+   <a class="tl" href="https://www.facebook.com/DW-Seamless-Gutters-608091025887938">D&amp;W on Facebook</a>
+  </div>
+ </div>
+</section>
+
+<section class="close">
+ <div class="wrap">
+  <h2>A first look at your new site</h2>
+  <p>One clean line from the roof to the phone call.</p>
+  <a class="btn y" href="tel:+12626736409" data-call>Call 262-673-6409</a>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap"><p>Website by Cream City Post · Independent website concept, not the official D&amp;W Seamless Gutters site. Logo, photos, services, hours and contact details from dwseamlessgutters.com.</p></div></footer>
+
+<div class="bar">
+ <a class="btn y" id="bcall" href="tel:+12626736409">Call 262-673-6409</a>
+ <a class="btn o" id="bmail" href="mailto:dwseamless@yahoo.com">Email</a>
+</div>
+
+<script>
+(function(){
+var offices={h:{name:"Hartford",num:"262-673-6409",tel:"+12626736409"},a:{name:"Appleton",num:"920-380-0940",tel:"+19203800940"}};
+var issues={
+ leaves:["The gutter trough","Leaf guard","If leaves and seed pods fill the gutter, water goes over the edge instead of down the spout. Ask about leaf guard: Standard, Raindrop, Valor, The Gutter Shingle, Leaf Free, Gutter RX and Gutter Stuff Pro.","my gutters are overflowing with leaves. I'm interested in leaf guard."],
+ ice:["Roof edge and gutter","Ice damming","Ice along the eave can back water up toward the roof. Get a free estimate on ice damming before the next thaw.","I'm seeing ice and icicles at my eaves. I'd like help with ice damming."],
+ sag:["The gutter and its fastening to the fascia","Maintenance and repairs","A sagging or leaking run sends water where you don't want it. Describe the spot and ask for a repair estimate.","my gutters are sagging or leaking. I'd like a repair estimate."],
+ "new":["The whole run and downspout","New seamless gutters","For new construction or replacing old gutters: seamless installation, with over forty different color choices.","I'd like an estimate for new or replacement seamless gutters."],
+ soffit:["The boards behind and under the gutter","Soffit and fascia","The fascia carries your gutter and the soffit closes in the underside of the eave. Ask about both.","I'd like an estimate for soffit or fascia work."],
+ copper:["Gutter and downspout","Copper gutters","A warm metal look that develops its own green or brown patina over the years.","I'm interested in copper gutters."]
+};
+var svg=document.getElementById("eave"),$=function(i){return document.getElementById(i)};
+function update(){
+ var o=offices[document.querySelector('input[name=office]:checked').value],k=document.querySelector('input[name=issue]:checked').value,i=issues[k];
+ svg.setAttribute("data-s",k);
+ $("where").textContent="Where: "+i[0];$("ot").textContent=i[1];$("od").textContent=i[2];
+ $("ocall").textContent="Call "+o.name+" "+o.num;$("ocall").href="tel:"+o.tel;
+ $("omail").href="mailto:dwseamless@yahoo.com?subject="+encodeURIComponent(i[1]+" estimate ("+o.name+")")+"&body="+encodeURIComponent("Hi D&W, "+i[3]+"\n\nMy name:\nJob address:\nBest number to reach me:\n");
+ $("bmail").href=$("omail").href;
+ $("bcall").textContent="Call "+o.num;$("bcall").href="tel:"+o.tel;
+ [].forEach.call(document.querySelectorAll("[data-call]"),function(a){a.href="tel:"+o.tel;var s=a.querySelector(".sr-num");if(s){s.textContent="\u00a0"+o.num}else{a.textContent="Call "+o.num}});
+}
+[].forEach.call(document.querySelectorAll("input[type=radio]"),function(r){r.addEventListener("change",update)});
+update();
+function hours(){
+ try{var p={};new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",weekday:"short",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+ var m=(+p.hour%24)*60+ +p.minute,on=!/Sat|Sun/.test(p.weekday)&&m>=420&&m<960,e=$("open");
+ e.textContent=on?"Open now by posted hours":"Closed now by posted hours";e.className=on?"on":""}catch(_){}
+}
+hours();setInterval(hours,60000);
+})();
+</script>
+<style>@media(max-width:600px){.sr-num{display:none}}</style>
+</body>
+</html>
