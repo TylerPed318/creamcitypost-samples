@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Beaver Pest Defense — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230a0a0a' stroke='%236dc02f' stroke-width='5'/%3E%3Ccircle cx='34' cy='32' r='18' fill='none' stroke='%2380d636' stroke-width='3'/%3E%3Ccircle cx='36' cy='33' r='7' fill='none' stroke='%23c0c0c0' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#6dc02f;--bright:#80d636;--deep:#4e8b21;--ink-green:#356113;--black:#0a0a0a;--panel:#141414;--silver:#c0c0c0;--white:#fff;--paper:#f3f5f0;--display:'Big Shoulders Display','Arial Narrow',Impact,sans-serif;--body:'Figtree',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:400 17px/1.55 var(--body);background:var(--black);color:var(--white)}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding-left:20px;padding-right:20px}
+h1,h2,h3{font-family:var(--display);font-weight:900;line-height:.98;letter-spacing:.005em;text-transform:uppercase}
+h2{font-size:clamp(38px,5.4vw,68px)}
+:focus-visible{outline:3px solid var(--bright);outline-offset:3px}
+.light :focus-visible{outline-color:var(--ink-green)}
+header{position:sticky;top:0;z-index:20;background:var(--black);border-bottom:1px solid #262626}
+.bar{display:flex;align-items:center;gap:16px;min-height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:900 22px/.95 var(--display);text-transform:uppercase;min-height:52px}
+.brand img{width:52px;height:52px;object-fit:contain;background:var(--black);flex:none}
+.brand span span{display:block;color:var(--bright)}
+nav{margin-left:auto;display:flex;gap:4px}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;color:var(--silver)}
+nav a:hover{color:var(--bright)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:999px;border:2px solid var(--green);background:var(--green);color:var(--black);font-weight:700;text-decoration:none;white-space:nowrap;cursor:pointer;font-family:var(--body);font-size:17px}
+.btn:hover{background:var(--bright);border-color:var(--bright)}
+.btn.ghost{background:transparent;color:var(--white);border-color:var(--silver)}
+.btn.ghost:hover{border-color:var(--bright);color:var(--bright)}
+.light .btn.ghost{color:var(--black);border-color:var(--black)}
+.light .btn.ghost:hover{background:var(--black);color:var(--white)}
+.hcall{min-height:44px;font-size:15px;padding:0 16px}
+.hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;align-items:center;padding-top:48px;padding-bottom:40px}
+.kick{color:var(--bright);font-weight:700;font-size:15px;margin-bottom:10px}
+h1{font-size:clamp(46px,5.6vw,80px)}
+h1 em{font-style:normal;color:var(--green);display:block}
+.sub{color:#dcdcdc;margin:16px 0 22px;max-width:32em}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.lodge{display:block;width:100%;height:auto}
+.pop{animation:pop .45s both cubic-bezier(.2,1.4,.5,1);transform-box:fill-box;transform-origin:center}
+@keyframes pop{from{opacity:0;transform:scale(.4)}}
+.proof{background:var(--green);color:var(--black)}
+.proof ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:18px 16px;border-left:2px solid #0a0a0a33;font-weight:500;font-size:15px;line-height:1.35}
+.proof li:first-child{border-left:0;padding-left:0}
+.proof b{display:block;font:900 25px/1.05 var(--display);text-transform:uppercase}
+.light{background:var(--paper);color:var(--black)}
+.sec{padding-top:68px;padding-bottom:72px}
+.lead{max-width:36em;margin-top:12px}
+.types{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 22px}
+.types button{min-height:46px;padding:0 18px;border:2px solid var(--black);border-radius:999px;background:transparent;color:var(--black);font:700 15px var(--body);cursor:pointer}
+.types button[aria-pressed=true]{background:var(--black);color:var(--bright)}
+.planner{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:24px;align-items:start}
+.blue{background:var(--black);border-radius:18px;padding:14px;box-shadow:12px 12px 0 var(--green)}
+.blue svg{display:block;width:100%;height:auto}
+.blue p{color:var(--silver);font-size:13px;padding:8px 4px 0}
+.info h3{font-size:36px}
+.info>p{margin:10px 0 14px}
+.watch{list-style:none;counter-reset:w}
+.watch li{counter-increment:w;display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid #cfd6c8}
+.watch li::before{content:counter(w);width:30px;height:30px;border-radius:50%;background:var(--green);box-shadow:0 0 0 2px var(--ink-green);display:grid;place-items:center;font-weight:700;font-size:13px;line-height:1}
+.request{grid-column:1/-1;margin-top:20px;background:var(--white);border:2px solid var(--black);border-radius:18px;padding:22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.request h3{font-size:30px;grid-column:1/-1}
+label{font-weight:700;font-size:14px;display:block}
+select{display:block;width:100%;min-height:48px;margin-top:5px;border:2px solid #777;border-radius:10px;background:var(--white);color:var(--black);font:500 16px var(--body);padding:0 10px}
+.preview{grid-column:1/-1;background:var(--paper);border-radius:10px;padding:14px 16px;font-size:15px}
+.request .actions{grid-column:1/-1}
+.paths{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:40px;margin-top:34px}
+.paths h3{font-size:34px;color:var(--bright)}
+.steps{list-style:none;margin-top:16px}
+.steps li{position:relative;background:#1d3310;border:2px solid var(--deep);border-radius:34px 14px 14px 34px;padding:14px 20px 14px 84px;margin-bottom:10px;min-height:68px;display:flex;flex-direction:column;justify-content:center}
+.steps li::before{content:"";position:absolute;left:5px;top:50%;width:54px;height:54px;margin-top:-27px;border-radius:50%;border:3px solid var(--bright);background:repeating-radial-gradient(circle at 54% 50%,#1d3310 0 5px,#4e8b21 5px 7px)}
+.steps b{font:700 22px/1.1 var(--display);text-transform:uppercase}
+.steps span{color:#dde5d6;font-size:15px}
+.home{border:2px solid var(--silver);border-radius:18px;padding:24px;align-self:start}
+.home p{margin:12px 0;color:#dcdcdc}
+.quote{font:700 26px/1.1 var(--display);text-transform:uppercase;color:var(--white)!important}
+.more{display:inline-flex;align-items:center;min-height:44px;color:var(--bright);font-weight:700}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.towns{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.towns li{border:2px solid var(--deep);border-radius:999px;padding:6px 14px;font-weight:700;font-size:15px}
+.card{background:var(--black);color:var(--white);border-radius:18px;padding:26px}
+.card .big{display:flex;align-items:center;min-height:56px;font:900 clamp(36px,4vw,52px) var(--display);color:var(--bright);text-decoration:none}
+.card dt{color:var(--silver);font-size:13px;font-weight:700;margin-top:14px}
+.card dd a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+.card .actions{margin-top:20px}
+.close{text-align:center;padding-top:56px;padding-bottom:30px}
+.logs{height:26px;background:radial-gradient(circle at 13px 13px,#1d3310 0 4px,#6dc02f 4px 6px,#1d3310 6px 10px,#6dc02f 10px 12px,transparent 13px) 0 0/28px 26px repeat-x}
+footer{color:var(--silver);font-size:14px;text-align:center;padding-top:22px;padding-bottom:30px;border-top:1px solid #262626}
+.sticky{display:none}
+@media(max-width:900px){nav{display:none}.hcall{margin-left:auto}
+.hero,.planner,.paths,.contact{grid-template-columns:minmax(0,1fr)}
+.proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+.proof li:nth-child(odd){border-left:0;padding-left:0}}
+@media(max-width:600px){
+body{padding-bottom:76px}
+.brand{font-size:19px}.brand img{width:46px;height:46px}
+.hcall{display:none}
+.hero{padding-top:18px;gap:12px;padding-bottom:20px}
+h1{font-size:44px}.kick{margin-bottom:6px;font-size:14px}
+.sub{font-size:16px;margin:10px 0 14px;line-height:1.45}
+.actions .btn{flex:1 1 100%}
+.hero .actions{gap:8px}
+.lodge{margin:0 -20px;width:calc(100% + 40px);max-width:none}
+.sec{padding-top:50px;padding-bottom:54px}
+.request{grid-template-columns:minmax(0,1fr);padding:18px}
+.blue{box-shadow:7px 7px 0 var(--green);padding:8px}
+.sticky{display:flex;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px;background:var(--black);border-top:2px solid var(--green)}
+.sticky .btn{flex:1;font-size:15px;padding:0 10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pop{animation:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="https://beaverpestdefense.com/logo.png" width="52" height="52" alt=""><span>Beaver <span>Pest Defense</span></span></a>
+<nav aria-label="Pages">
+<a href="https://beaverpestdefense.com/commercial-pest-control/">Commercial</a>
+<a href="https://beaverpestdefense.com/residential-pest-control/">Residential</a>
+<a href="https://beaverpestdefense.com/rodent-control/">Rodent control</a>
+<a href="https://beaverpestdefense.com/integrated-pest-management/">IPM</a>
+</nav>
+<a class="btn hcall" href="tel:+12629331709">Call 262-933-1709</a>
+</div></header>
+<main id="top">
+<section class="wrap hero">
+<div>
+<p class="kick">Licensed &amp; insured · Milwaukee, WI &amp; surrounding area</p>
+<h1>Build a wall <em>pests can't chew through.</em></h1>
+<p class="sub">Commercial &amp; residential pest control you can count on, for businesses, property managers, healthcare facilities and homes.</p>
+<div class="actions">
+<a class="btn" href="tel:+12629331709">Call 262-933-1709</a>
+<a class="btn ghost" href="#plan">Plan a free inspection</a>
+</div>
+</div>
+<div><svg class="lodge" viewBox="0 34 600 358" role="img" aria-label="Illustration: a wall of stacked beaver-lodge logs arched around a house, keeping an ant, a spider and a mouse outside"><g fill="none" stroke="#c0c0c0" stroke-width="3" stroke-linejoin="round"><path d="M212 330V232l88-70 88 70v98" fill="#141414"/><path d="M196 244l104-83 104 83" stroke="#fff" stroke-width="5"/><path d="M284 330v-52h32v52"/><path d="M228 252h36v30h-36zM336 252h36v30h-36zM246 252v30M354 252v30"/><circle cx="300" cy="214" r="13" stroke="#80d636"/></g><g class="pop" style="animation-delay:0.05s"><g><circle cx="38.0" cy="330.0" r="27" fill="#2b4d15" stroke="#6dc02f" stroke-width="3.5"/><circle cx="39.5" cy="330.0" r="16.2" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="41.0" cy="331.0" r="7.0" fill="none" stroke="#80d636" stroke-width="2"/><path d="M41.0 331.0L60.1 330.0" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.09s"><g><circle cx="44.6" cy="271.7" r="27" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="46.1" cy="271.7" r="16.2" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="47.6" cy="272.7" r="7.0" fill="none" stroke="#80d636" stroke-width="2"/><path d="M47.6 272.7L59.7 287.9" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.13s"><g><circle cx="63.9" cy="216.3" r="27" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="65.4" cy="216.3" r="16.2" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="66.9" cy="217.3" r="7.0" fill="none" stroke="#80d636" stroke-width="2"/><path d="M66.9 217.3L62.4 238.4" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.17s"><g><circle cx="95.2" cy="166.6" r="27" fill="#2b4d15" stroke="#6dc02f" stroke-width="3.5"/><circle cx="96.7" cy="166.6" r="16.2" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="98.2" cy="167.6" r="7.0" fill="none" stroke="#80d636" stroke-width="2"/><path d="M98.2 167.6L78.0 180.6" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.21s"><g><circle cx="136.6" cy="125.2" r="27" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="138.1" cy="125.2" r="16.2" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="139.6" cy="126.2" r="7.0" fill="none" stroke="#80d636" stroke-width="2"/><path d="M139.6 126.2L114.7 122.1" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.25s"><g><circle cx="186.3" cy="93.9" r="27" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="187.8" cy="93.9" r="16.2" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="189.3" cy="94.9" r="7.0" fill="none" stroke="#80d636" stroke-width="2"/><path d="M189.3 94.9L173.6 75.8" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.29s"><g><circle cx="241.7" cy="74.6" r="27" fill="#2b4d15" stroke="#6dc02f" stroke-width="3.5"/><circle cx="243.2" cy="74.6" r="16.2" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="244.7" cy="75.6" r="7.0" fill="none" stroke="#80d636" stroke-width="2"/><path d="M244.7 75.6L246.3 52.9" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.33s"><g><circle cx="300.0" cy="68.0" r="27" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="301.5" cy="68.0" r="16.2" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="303.0" cy="69.0" r="7.0" fill="none" stroke="#80d636" stroke-width="2"/><path d="M303.0 69.0L319.0 56.6" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.37s"><g><circle cx="358.3" cy="74.6" r="27" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="359.8" cy="74.6" r="16.2" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="361.3" cy="75.6" r="7.0" fill="none" stroke="#80d636" stroke-width="2"/><path d="M361.3 75.6L379.6 80.7" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.41s"><g><circle cx="413.7" cy="93.9" r="27" fill="#2b4d15" stroke="#6dc02f" stroke-width="3.5"/><circle cx="415.2" cy="93.9" r="16.2" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="416.7" cy="94.9" r="7.0" fill="none" stroke="#80d636" stroke-width="2"/><path d="M416.7 94.9L423.7 113.7" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.45s"><g><circle cx="463.4" cy="125.2" r="27" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="464.9" cy="125.2" r="16.2" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="466.4" cy="126.2" r="7.0" fill="none" stroke="#80d636" stroke-width="2"/><path d="M466.4 126.2L455.8 146.0" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.49s"><g><circle cx="504.8" cy="166.6" r="27" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="506.3" cy="166.6" r="16.2" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="507.8" cy="167.6" r="7.0" fill="none" stroke="#80d636" stroke-width="2"/><path d="M507.8 167.6L484.5 175.3" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.53s"><g><circle cx="536.1" cy="216.3" r="27" fill="#2b4d15" stroke="#6dc02f" stroke-width="3.5"/><circle cx="537.6" cy="216.3" r="16.2" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="539.1" cy="217.3" r="7.0" fill="none" stroke="#80d636" stroke-width="2"/><path d="M539.1 217.3L515.8 207.3" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.57s"><g><circle cx="555.4" cy="271.7" r="27" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="556.9" cy="271.7" r="16.2" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="558.4" cy="272.7" r="7.0" fill="none" stroke="#80d636" stroke-width="2"/><path d="M558.4 272.7L548.2 250.8" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.61s"><g><circle cx="562.0" cy="330.0" r="27" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="563.5" cy="330.0" r="16.2" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="565.0" cy="331.0" r="7.0" fill="none" stroke="#80d636" stroke-width="2"/><path d="M565.0 331.0L572.4 310.5" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.30s"><g><circle cx="87.0" cy="330.0" r="18" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="88.5" cy="330.0" r="10.8" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="90.0" cy="331.0" r="4.7" fill="none" stroke="#80d636" stroke-width="2"/><path d="M90.0 331.0L97.1 340.8" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.34s"><g><circle cx="90.6" cy="290.9" r="18" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="92.1" cy="290.9" r="10.8" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="93.6" cy="291.9" r="4.7" fill="none" stroke="#80d636" stroke-width="2"/><path d="M93.6 291.9L89.6 305.6" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.38s"><g><circle cx="101.4" cy="253.1" r="18" fill="#2b4d15" stroke="#6dc02f" stroke-width="3.5"/><circle cx="102.9" cy="253.1" r="10.8" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="104.4" cy="254.1" r="4.7" fill="none" stroke="#80d636" stroke-width="2"/><path d="M104.4 254.1L89.9 262.3" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.42s"><g><circle cx="118.9" cy="217.9" r="18" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="120.4" cy="217.9" r="10.8" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="121.9" cy="218.9" r="4.7" fill="none" stroke="#80d636" stroke-width="2"/><path d="M121.9 218.9L104.3 215.8" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.46s"><g><circle cx="142.6" cy="186.5" r="18" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="144.1" cy="186.5" r="10.8" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="145.6" cy="187.5" r="4.7" fill="none" stroke="#80d636" stroke-width="2"/><path d="M145.6 187.5L134.1 174.4" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.50s"><g><circle cx="171.6" cy="160.0" r="18" fill="#2b4d15" stroke="#6dc02f" stroke-width="3.5"/><circle cx="173.1" cy="160.0" r="10.8" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="174.6" cy="161.0" r="4.7" fill="none" stroke="#80d636" stroke-width="2"/><path d="M174.6 161.0L174.7 145.6" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.54s"><g><circle cx="205.1" cy="139.3" r="18" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="206.6" cy="139.3" r="10.8" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="208.1" cy="140.3" r="4.7" fill="none" stroke="#80d636" stroke-width="2"/><path d="M208.1 140.3L217.7 131.7" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.58s"><g><circle cx="241.7" cy="125.1" r="18" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="243.2" cy="125.1" r="10.8" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="244.7" cy="126.1" r="4.7" fill="none" stroke="#80d636" stroke-width="2"/><path d="M244.7 126.1L255.9 129.2" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.62s"><g><circle cx="280.3" cy="117.9" r="18" fill="#2b4d15" stroke="#6dc02f" stroke-width="3.5"/><circle cx="281.8" cy="117.9" r="10.8" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="283.3" cy="118.9" r="4.7" fill="none" stroke="#80d636" stroke-width="2"/><path d="M283.3 118.9L287.0 131.1" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.66s"><g><circle cx="319.7" cy="117.9" r="18" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="321.2" cy="117.9" r="10.8" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="322.7" cy="118.9" r="4.7" fill="none" stroke="#80d636" stroke-width="2"/><path d="M322.7 118.9L314.6 131.8" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.70s"><g><circle cx="358.3" cy="125.1" r="18" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="359.8" cy="125.1" r="10.8" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="361.3" cy="126.1" r="4.7" fill="none" stroke="#80d636" stroke-width="2"/><path d="M361.3 126.1L344.7 130.9" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.74s"><g><circle cx="394.9" cy="139.3" r="18" fill="#2b4d15" stroke="#6dc02f" stroke-width="3.5"/><circle cx="396.4" cy="139.3" r="10.8" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="397.9" cy="140.3" r="4.7" fill="none" stroke="#80d636" stroke-width="2"/><path d="M397.9 140.3L381.5 133.3" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.78s"><g><circle cx="428.4" cy="160.0" r="18" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="429.9" cy="160.0" r="10.8" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="431.4" cy="161.0" r="4.7" fill="none" stroke="#80d636" stroke-width="2"/><path d="M431.4 161.0L423.6 146.1" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.82s"><g><circle cx="457.4" cy="186.5" r="18" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="458.9" cy="186.5" r="10.8" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="460.4" cy="187.5" r="4.7" fill="none" stroke="#80d636" stroke-width="2"/><path d="M460.4 187.5L464.3 173.5" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.86s"><g><circle cx="481.1" cy="217.9" r="18" fill="#2b4d15" stroke="#6dc02f" stroke-width="3.5"/><circle cx="482.6" cy="217.9" r="10.8" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="484.1" cy="218.9" r="4.7" fill="none" stroke="#80d636" stroke-width="2"/><path d="M484.1 218.9L495.4 214.0" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.90s"><g><circle cx="498.6" cy="253.1" r="18" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="500.1" cy="253.1" r="10.8" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="501.6" cy="254.1" r="4.7" fill="none" stroke="#80d636" stroke-width="2"/><path d="M501.6 254.1L511.1 260.9" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.94s"><g><circle cx="509.4" cy="290.9" r="18" fill="#1d3310" stroke="#6dc02f" stroke-width="3.5"/><circle cx="510.9" cy="290.9" r="10.8" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="512.4" cy="291.9" r="4.7" fill="none" stroke="#80d636" stroke-width="2"/><path d="M512.4 291.9L512.2 305.4" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><g class="pop" style="animation-delay:0.98s"><g><circle cx="513.0" cy="330.0" r="18" fill="#2b4d15" stroke="#6dc02f" stroke-width="3.5"/><circle cx="514.5" cy="330.0" r="10.8" fill="none" stroke="#4e8b21" stroke-width="2"/><circle cx="516.0" cy="331.0" r="4.7" fill="none" stroke="#80d636" stroke-width="2"/><path d="M516.0 331.0L504.3 341.9" stroke="#80d636" stroke-width="1.6" stroke-linecap="round"/></g></g><rect x="12" y="330" width="200" height="24" rx="12" fill="#2b4d15" stroke="#6dc02f" stroke-width="2.5"/><path d="M34 339h60M122 346h44" stroke="#4e8b21" stroke-width="2" stroke-linecap="round"/><circle cx="200" cy="342" r="12" fill="#1d3310" stroke="#80d636" stroke-width="2.5"/><circle cx="200" cy="342" r="5" fill="none" stroke="#80d636" stroke-width="1.6"/><rect x="216" y="330" width="184" height="24" rx="12" fill="#2b4d15" stroke="#6dc02f" stroke-width="2.5"/><path d="M238 339h55M317 346h40" stroke="#4e8b21" stroke-width="2" stroke-linecap="round"/><circle cx="388" cy="342" r="12" fill="#1d3310" stroke="#80d636" stroke-width="2.5"/><circle cx="388" cy="342" r="5" fill="none" stroke="#80d636" stroke-width="1.6"/><rect x="404" y="330" width="184" height="24" rx="12" fill="#2b4d15" stroke="#6dc02f" stroke-width="2.5"/><path d="M426 339h55M505 346h40" stroke="#4e8b21" stroke-width="2" stroke-linecap="round"/><circle cx="576" cy="342" r="12" fill="#1d3310" stroke="#80d636" stroke-width="2.5"/><circle cx="576" cy="342" r="5" fill="none" stroke="#80d636" stroke-width="1.6"/><rect x="40" y="358" width="150" height="24" rx="12" fill="#2b4d15" stroke="#6dc02f" stroke-width="2.5"/><path d="M62 367h45M122 374h33" stroke="#4e8b21" stroke-width="2" stroke-linecap="round"/><circle cx="178" cy="370" r="12" fill="#1d3310" stroke="#80d636" stroke-width="2.5"/><circle cx="178" cy="370" r="5" fill="none" stroke="#80d636" stroke-width="1.6"/><rect x="194" y="358" width="230" height="24" rx="12" fill="#2b4d15" stroke="#6dc02f" stroke-width="2.5"/><path d="M216 367h69M320 374h51" stroke="#4e8b21" stroke-width="2" stroke-linecap="round"/><circle cx="412" cy="370" r="12" fill="#1d3310" stroke="#80d636" stroke-width="2.5"/><circle cx="412" cy="370" r="5" fill="none" stroke="#80d636" stroke-width="1.6"/><rect x="428" y="358" width="132" height="24" rx="12" fill="#2b4d15" stroke="#6dc02f" stroke-width="2.5"/><path d="M450 367h40M501 374h29" stroke="#4e8b21" stroke-width="2" stroke-linecap="round"/><circle cx="548" cy="370" r="12" fill="#1d3310" stroke="#80d636" stroke-width="2.5"/><circle cx="548" cy="370" r="5" fill="none" stroke="#80d636" stroke-width="1.6"/><g transform="translate(40 68) rotate(35)"><g fill="#c0c0c0" stroke="#c0c0c0" stroke-width="2" stroke-linecap="round"><ellipse cx="-9" cy="0" rx="7" ry="5"/><circle cx="0" cy="0" r="3.5"/><circle cx="7" cy="0" r="4.5"/><path d="M-3 2l-6 9M0 2v10M3 2l6 9M-3-2l-6-9M0-2v-10M3-2l6-9M10-2l6-5M10 2l6 5" fill="none"/></g></g><g transform="translate(558 82)"><path d="M0-48V-8" stroke="#c0c0c0" stroke-width="1.5"/><g fill="#c0c0c0" stroke="#c0c0c0" stroke-width="2" fill-opacity="1"><circle r="7"/><circle cy="9" r="4"/><path d="M-5-3l-9-6-4 9M-6 1l-11 1-2 9M5-3l9-6 4 9M6 1l11 1 2 9M-4 5l-8 6M4 5l8 6" fill="none" stroke-linecap="round"/></g></g><g transform="translate(62 130) rotate(-8)"><g stroke="#c0c0c0" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M-18 8C-18-8 6-10 20 8Z" fill="#c0c0c0"/><circle cx="6" cy="-3" r="5.5" fill="#0a0a0a"/><path d="M-18 7c-16 3-12-12-24-8"/><circle cx="12" cy="3" r="1.4" fill="#0a0a0a" stroke="none"/></g></g></svg></div>
+</section>
+<div class="proof"><ul class="wrap">
+<li><b>Licensed &amp; insured</b>For homes and businesses</li>
+<li><b>Locally owned</b>Serving greater Milwaukee</li>
+<li><b>30-day return</b>If pests return within 30 days, we do too — at no charge</li>
+<li><b>Free inspection</b>Or a free quote, before work starts</li>
+</ul></div>
+
+<section class="light" id="plan"><div class="wrap sec">
+<h2>What are we defending?</h2>
+<p class="lead">Pick your property. The plan shows where we'd look, then builds your free inspection request.</p>
+<div class="types" role="group" aria-label="Property type" id="types"></div>
+<div class="planner">
+<div class="blue"><svg id="plansvg" viewBox="0 0 360 270" role="img" aria-labelledby="plantitle"></svg><p>Illustrative layout. Your plan is built around your own building.</p></div>
+<div class="info" aria-live="polite"><h3 id="ptitle">Home</h3><p id="pintro"></p><ol class="watch" id="watch"></ol><a class="more" id="plink" style="color:var(--ink-green)" href="#">More</a></div>
+<div class="request">
+<h3>Your inspection request</h3>
+<label>What are you seeing?<select id="pest"><option>Not sure yet</option><option>Mice or other rodents</option><option>Ants or spiders</option><option>Other insects</option><option>I want a recurring plan</option></select></label>
+<label>Where is the property?<select id="town"><option>Milwaukee</option><option>Wauwatosa</option><option>West Allis</option><option>Brookfield</option><option>Waukesha</option><option>Greenfield</option><option>Oak Creek</option><option>Franklin</option><option>Shorewood</option><option>Whitefish Bay</option><option>Menomonee Falls</option><option>Another nearby town</option></select></label>
+<p class="preview" id="preview"></p>
+<div class="actions"><a class="btn" id="mail" href="mailto:info@beaverpestdefense.com">Email this request</a><a class="btn ghost" href="tel:+12629331709">Call it in: 262-933-1709</a></div>
+</div>
+</div>
+</div></section>
+
+<section><div class="wrap sec">
+<h2>Two ways we hold the line</h2>
+<div class="paths">
+<div><h3>Commercial</h3>
+<p>Offices, retail, restaurants, warehouses, medical and dental facilities, and multi-tenant buildings.</p>
+<ol class="steps">
+<li><b>Walkthrough</b><span>Entry points, storage areas and customer-facing spaces</span></li>
+<li><b>Custom plan</b><span>Built for your building, not a one-size-fits-all route stop</span></li>
+<li><b>Integrated pest management</b><span>Seal entry points, remove attractants, monitor, treat where activity is found</span></li>
+<li><b>Written report every visit</b><span>Unmarked service vehicles and uniformed technicians available for discreet service</span></li>
+</ol>
+<a class="more" href="https://beaverpestdefense.com/commercial-pest-control/">Commercial pest control →</a></div>
+<div class="home"><h3>Residential</h3>
+<p>Houses and duplexes: ants and spiders in warm months, mice looking for a way in as temperatures drop, the occasional wasp nest near a porch or deck.</p>
+<p>We treat and seal what we can, as a one-time visit or a recurring seasonal plan, with eco-conscious products whenever possible.</p>
+<p class="quote">Relentless Protection. Guaranteed.</p>
+<a class="more" href="https://beaverpestdefense.com/residential-pest-control/">Residential pest control →</a></div>
+</div>
+</div></section>
+
+<section class="light" id="contact"><div class="wrap sec contact">
+<div><h2>Inside our territory</h2>
+<p class="lead">Milwaukee and the surrounding area, including:</p>
+<ul class="towns"><li>Wauwatosa</li><li>West Allis</li><li>Brookfield</li><li>Waukesha</li><li>Greenfield</li><li>Oak Creek</li><li>Franklin</li><li>Shorewood</li><li>Whitefish Bay</li><li>Menomonee Falls</li></ul>
+<p class="lead" style="margin-top:22px">General pest control, rodent control and monitoring, ant, spider and insect control, integrated pest management, documentation and reporting, customized plans and emergency pest response.</p></div>
+<div class="card">
+<h3 style="font-size:28px">Talk to us</h3>
+<a class="big" href="tel:+12629331709">262-933-1709</a>
+<dl>
+<dt>Email</dt><dd><a href="mailto:info@beaverpestdefense.com">info@beaverpestdefense.com</a></dd>
+<dt>Weekday hours</dt><dd>Mon–Fri 7am–7pm · call for weekend hours</dd>
+<dt>Follow along</dt><dd><a href="https://www.facebook.com/profile.php?id=61594736240976">Beaver Pest Defense on Facebook</a></dd>
+</dl>
+<div class="actions"><a class="btn" href="#plan">Plan a free inspection</a></div>
+</div>
+</div></section>
+<div class="logs" aria-hidden="true"></div>
+<div class="wrap close"><h2>A first look at your new site</h2></div>
+</main>
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Beaver Pest Defense site. Logo, services, service area and hours from beaverpestdefense.com.</div></footer>
+<div class="sticky"><a class="btn" href="tel:+12629331709">Call 262-933-1709</a><a class="btn ghost" href="#plan">Free inspection</a></div>
+<script>
+(function(){
+var B='https://beaverpestdefense.com/';
+// rooms: x,y,w,h,label ; pins: x,y (same order as watch list)
+var P=[
+{k:'Home',u:'residential-pest-control/',l:'Residential pest control',i:'For houses and duplexes: a free inspection to find how pests get in, then treatment and sealing.',
+ r:[[20,30,200,130,'Living space'],[220,30,120,130,'Kitchen'],[20,160,320,50,'Basement side'],[100,210,160,40,'Porch / deck']],
+ p:[[30,200],[332,185],[220,36],[245,212]],w:['Foundation gaps','Utility penetrations','Gaps around windows and doors','Wasp nests near a porch or deck']},
+{k:'Office',u:'office-building-pest-control/',l:'Office building pest control',i:'Building-wide programs or a single-suite plan, usually early morning or after hours.',
+ r:[[20,30,120,100,'Break room'],[140,30,90,100,'Mail room'],[230,30,110,100,'Riser'],[20,130,210,115,'Office suites'],[230,130,110,115,'Loading area']],
+ p:[[36,46],[156,46],[318,46],[318,228]],w:['Break rooms','Mail rooms','Shared HVAC risers','Loading areas']},
+{k:'Warehouse',u:'warehouse-pest-control/',l:'Warehouse pest control',i:'Visits scheduled around dock activity, with exterior bait stations and interior monitoring.',
+ r:[[20,30,320,40,'Racking on exterior wall'],[50,95,260,24,'Storage racking'],[50,140,260,24,'Storage racking'],[20,185,100,60,'Break room'],[120,185,220,60,'Dock doors']],
+ p:[[320,237],[235,187],[36,184],[36,46]],w:['Dock doors','Gaps around loading areas','Break rooms','Storage racking near exterior walls']},
+{k:'Healthcare',u:'healthcare-pest-control/',l:'Healthcare pest control',i:'Low-odor, low-disruption methods, scheduled around patient hours whenever possible, with a written report for every visit.',
+ r:[[20,30,107,95,'Exam room'],[127,30,106,95,'Exam room'],[233,30,107,95,'Exam room'],[20,150,190,95,'Waiting area'],[210,150,130,95,'Supply storage']],
+ p:[[36,46],[36,166],[322,166]],w:['Exam rooms, timed directly with your staff','Waiting areas','Supply storage']},
+{k:'Dental office',u:'dental-office-pest-control/',l:'Dental office pest control',i:'Before opening, after closing or between appointment blocks when possible, usually monthly or quarterly.',
+ r:[[20,30,107,100,'Operatory'],[127,30,106,100,'Operatory'],[233,30,107,100,'Sterilization'],[20,150,110,95,'Break room'],[130,150,210,95,'Waiting room']],
+ p:[[36,46],[249,46],[36,166],[322,228]],w:['Operatories, handled as your office manager directs','Sterilization areas','Break rooms','Building entry points, for seasonal ants and rodents']},
+{k:'Hospital',u:'hospital-pest-control/',l:'Hospital pest control',i:'One coordinated plan for the whole campus, scheduled with facilities and infection-control staff.',
+ r:[[20,30,150,90,'Patient units'],[190,30,150,90,'Labs'],[20,140,100,105,'Kitchen'],[130,140,100,105,'Offices'],[240,140,100,105,'Loading dock']],
+ p:[[36,156],[322,156],[36,46],[206,46],[146,156]],w:['Kitchens','Loading docks','Patient units','Labs','Offices']},
+{k:'Property management',u:'property-management-pest-control/',l:'Property management pest control',i:'Recurring programs that follow your unit access and notice rules, with a written report each visit.',
+ r:[[20,30,90,70,'Units'],[115,30,90,70,'Units'],[210,30,60,215,'Hall'],[20,105,185,65,'Common area'],[20,175,90,70,'Laundry'],[115,175,90,70,'Basement'],[280,175,60,70,'Trash']],
+ p:[[190,120],[325,190],[190,190],[95,190],[340,30]],w:['Common areas','Trash enclosures','Basements','Laundry rooms','Building perimeters']}
+];
+var $=function(i){return document.getElementById(i)},cur=0;
+function draw(d){
+ var s='<title id="plantitle">'+d.k+' floor plan marking: '+d.w.join('; ')+'</title><rect x="8" y="16" width="344" height="246" rx="14" fill="none" stroke="#6dc02f" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>';
+ d.r.forEach(function(r){var t=r[4],x=r[0]+r[2]/2,y=r[1]+r[3]/2+4;
+  s+='<rect x="'+r[0]+'" y="'+r[1]+'" width="'+r[2]+'" height="'+r[3]+'" fill="#161d11" stroke="#c0c0c0" stroke-width="2"/><text x="'+x+'" y="'+y+'" text-anchor="middle" fill="#fff" font-family="Figtree,sans-serif" font-size="'+(r[2]<70?11:13)+'">'+t+'</text>';});
+ d.p.forEach(function(p,i){s+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="13" fill="#6dc02f" stroke="#0a0a0a" stroke-width="3"/><text x="'+p[0]+'" y="'+(p[1]+5)+'" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="700" font-size="14" fill="#0a0a0a">'+(i+1)+'</text>';});
+ $('plansvg').innerHTML=s;
+}
+function request(){
+ var d=P[cur],town=$('town').value,pest=$('pest').value;
+ var where=town==='Another nearby town'?'near Milwaukee':'in '+town;
+ var body='Hello Beaver Pest Defense,\n\nI would like a free inspection.\nProperty type: '+d.k+'\nLocation: '+(town==='Another nearby town'?'Another town near Milwaukee':town)+'\nWhat I am seeing: '+pest+'\n\nName:\nAddress:\nBest phone number:\nGood times to visit:\n';
+ $('preview').textContent='“I would like a free inspection for a '+d.k.toLowerCase()+' property '+where+'. What I am seeing: '+pest+'.”';
+ $('mail').href='mailto:info@beaverpestdefense.com?subject='+encodeURIComponent('Free inspection request: '+d.k+', '+town)+'&body='+encodeURIComponent(body);
+}
+function pick(n){cur=n;var d=P[n];
+ [].forEach.call($('types').children,function(b,i){b.setAttribute('aria-pressed',i===n)});
+ $('ptitle').textContent=d.k;$('pintro').textContent=d.i;
+ $('watch').innerHTML=d.w.map(function(w){return'<li>'+w+'</li>'}).join('');
+ $('plink').href=B+d.u;$('plink').textContent=d.l+' →';
+ draw(d);request();
+}
+P.forEach(function(d,i){var b=document.createElement('button');b.type='button';b.textContent=d.k;b.onclick=function(){pick(i)};$('types').appendChild(b)});
+$('pest').onchange=$('town').onchange=request;
+pick(0);
+})();
+</script>
+</body>
+</html>
