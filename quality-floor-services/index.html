@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Quality Floor Services — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23281008'/%3E%3Cpath fill='%23a15e07' d='M3 5h15v6H3zM3 21h20v6H3z'/%3E%3Cpath fill='%23be8e0b' d='M20 5h9v6h-9zM3 13h7v6H3zM25 21h4v6h-4z'/%3E%3Cpath fill='%23a15e07' d='M12 13h17v6H12z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--wood:#a15e07;--dark:#5a3d0b;--gold:#be8e0b;--ink:#281008;--text:#4d5263;--white:#fff;--oak:#f5ead8;--paper:#fdfaf5;--line:#dcc9a8;--light:#e7b948;
+--display:'Marcellus',Georgia,serif;--body:'Mulish',system-ui,sans-serif;
+--planks:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='48'%3E%3Cpath fill='%23a15e07' d='M0 0h360v48H0z'/%3E%3Cpath fill='%238c5006' d='M0 0h130v16H0zM250 0h110v16H250zM70 16h170v16H70zM0 32h40v16H0zM190 32h170v16H190z'/%3E%3Cpath fill='%23b26c12' d='M130 0h120v16H130zM40 32h150v16H40z'/%3E%3Cpath stroke='%23281008' stroke-width='1.5' d='M0 .5h360M0 16h360M0 32h360M0 47.5h360M130 0v16M250 0v16M70 16v16M240 16v16M40 32v16M190 32v16'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:var(--body);color:var(--text);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:var(--display);font-weight:400;color:var(--ink);line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,48px)}
+img{max-width:100%;display:block}
+a{color:var(--wood)}
+.wrap{max-width:1180px;margin:0 auto;padding-left:clamp(16px,4vw,32px);padding-right:clamp(16px,4vw,32px)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 24px;font-weight:800;text-decoration:none;border:2px solid var(--wood);border-radius:3px;white-space:nowrap;transition:background .2s,transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.solid{background:var(--wood);color:var(--white)} .solid:hover{background:var(--dark);border-color:var(--dark)}
+.ghost{color:var(--ink);border-color:var(--ink)} .ghost:hover{background:var(--oak)}
+.eyebrow{font-weight:800;color:var(--wood);letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+.rule{height:48px;background:var(--planks)}
+.rule.thin{height:16px}
+header{position:sticky;top:0;z-index:20;background:var(--white);border-bottom:2px solid var(--ink)}
+.bar{display:flex;align-items:center;gap:16px;min-height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:400 clamp(17px,2vw,23px)/1.15 var(--display);min-height:52px;margin-right:auto}
+.brand img{width:52px;height:52px;object-fit:cover;background:var(--oak);border-radius:4px;flex:none;overflow:hidden;font-size:9px}
+nav{display:flex;gap:4px}
+nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 12px;color:var(--ink);text-decoration:none;font-weight:700}
+nav a:hover{color:var(--wood);text-decoration:underline}
+.bar .btn{min-height:46px;padding:6px 16px}
+.mnav{display:none}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,72px);align-items:center;padding-top:48px;padding-bottom:56px}
+.hero h1{font-size:clamp(33px,5.6vw,72px);margin:12px 0 16px}
+.tag{font:400 clamp(19px,2vw,26px)/1.3 var(--display);color:var(--dark);margin-bottom:24px}
+.actions{display:flex;gap:12px}
+.note{margin-top:20px;max-width:46ch}
+.frame{background:var(--planks);padding:14px;border-radius:4px;box-shadow:14px 14px 0 var(--oak);width:100%;max-width:470px;justify-self:end}
+.frame img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--dark);height:auto}
+.proof{background:var(--ink);padding:6px 0}
+.boards{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px}
+.boards div{background:var(--wood);color:var(--white);padding:18px 22px;font-weight:600;line-height:1.35}
+.boards strong{display:block;font:400 clamp(21px,2.4vw,29px)/1.2 var(--display)}
+.boards div:nth-child(1),.boards div:nth-child(4){grid-column:span 5}
+.boards div:nth-child(2),.boards div:nth-child(3){grid-column:span 7}
+.boards div:nth-child(2),.boards div:nth-child(3){background:var(--dark)}
+.try{padding-top:72px;padding-bottom:80px}
+.try>p{max-width:60ch;margin-top:10px}
+.studio{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px;margin-top:32px;align-items:start}
+.stage{position:sticky;top:96px}
+.stage svg{display:block;width:100%;height:auto;border:6px solid var(--ink);border-radius:4px;background:var(--oak)}
+#refl{transition:opacity .4s}
+.cap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;margin-top:8px}
+.cap b{color:var(--ink)}
+.light{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--ink);margin-top:8px}
+.light input{flex:1;min-width:0;height:44px;accent-color:var(--wood)}
+fieldset{border:0;margin-bottom:26px;min-width:0}
+legend{font:400 24px var(--display);color:var(--ink);margin-bottom:10px}
+.choices{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px}
+.board{position:relative;display:flex;cursor:pointer}
+.board input{position:absolute;opacity:0;width:100%;height:100%;cursor:pointer;margin:0}
+.board span{flex:1;display:flex;flex-direction:column;justify-content:center;min-height:48px;padding:8px 12px;background:var(--oak);border:1px solid var(--line);color:var(--ink);font-weight:700;line-height:1.3;font-size:15px}
+.board small{font-weight:400;font-size:13px}
+.board:hover span{border-color:var(--wood)}
+.board input:checked+span{background:var(--dark);border-color:var(--ink);color:var(--white)}
+.board input:focus-visible+span{outline:3px solid var(--gold);outline-offset:1px}
+.jobs .board:nth-child(1),.jobs .board:nth-child(4){grid-column:span 7}
+.jobs .board:nth-child(2),.jobs .board:nth-child(3){grid-column:span 5}
+.fins .board{grid-column:span 4} .fins span{align-items:center}
+.towns .board{grid-column:span 4}
+.towns .board:nth-child(6n+1),.towns .board:nth-child(6n+5){grid-column:span 5}
+.towns .board:nth-child(6n+2),.towns .board:nth-child(6n+6){grid-column:span 3}
+.towns .board:nth-child(16){grid-column:span 12}
+.ticket{border:2px solid var(--ink);background:var(--white);padding:20px}
+.ticket p{color:var(--ink);font:400 21px/1.35 var(--display);margin-bottom:14px}
+.ticket .btn{width:100%;white-space:normal;text-align:center}
+.ticket small{display:block;margin-top:10px}
+.work{background:var(--oak);padding:72px 0 88px}
+.work .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:32px}
+.more{display:inline-flex;align-items:center;min-height:44px;font-weight:800}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
+figure{background:var(--planks);padding:10px;border-radius:3px}
+figure:nth-child(2){margin-top:48px} figure:nth-child(3){margin-top:16px}
+figure img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:var(--dark)}
+figcaption{background:var(--paper);color:var(--ink);padding:10px 12px;font-weight:700;font-size:14px}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);padding-top:80px;padding-bottom:80px;align-items:start}
+.list{list-style:none;margin-top:20px}
+.list li{border-bottom:1px solid var(--line);padding:12px 0}
+.list b{display:block;font:400 21px var(--display);color:var(--ink)}
+.card{background:var(--ink);color:var(--oak);padding:clamp(22px,3vw,36px);border-radius:4px}
+.card h2{color:var(--white);font-size:32px;margin-bottom:18px}
+dt{font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--light);margin-top:14px}
+dd{min-width:0;overflow-wrap:anywhere}
+dd a{display:inline-flex;align-items:center;min-height:44px;color:var(--white);font-weight:700;font-size:19px}
+.card .btn{margin-top:22px;width:100%;border-color:var(--light);background:var(--light);color:var(--ink)}
+.close{text-align:center;background:var(--white);padding:64px 0}
+.close p{max-width:52ch;margin:12px auto 24px}
+.close .actions{justify-content:center}
+footer{background:var(--ink);color:var(--oak);font-size:14px;padding:32px 0 40px}
+footer nav{flex-wrap:wrap;margin-bottom:12px} footer nav a{color:var(--white);padding:0 14px 0 0}
+.callbar{display:none}
+@media(max-width:920px){.studio{grid-template-columns:minmax(0,1fr)}.stage{position:static}header nav{display:none}.mnav{display:flex;justify-content:space-between;background:var(--oak)}}
+@media(max-width:760px){
+.hero{grid-template-columns:minmax(0,1fr);gap:18px;padding-top:14px;padding-bottom:40px}
+.hero h1{margin:4px 0 8px} .tag{margin-bottom:14px;font-size:18px}
+.hero .note{display:none}
+.actions .btn{flex:1;padding-left:8px;padding-right:8px;font-size:15px}
+.frame{justify-self:stretch;max-width:none;padding:8px;box-shadow:8px 8px 0 var(--oak)}
+.boards div:nth-child(n){grid-column:span 6;padding:14px}
+.boards div:nth-child(1),.boards div:nth-child(4){grid-column:span 5}
+.boards div:nth-child(2),.boards div:nth-child(3){grid-column:span 7}
+.row,.contact{grid-template-columns:minmax(0,1fr)}
+.towns .board:nth-child(n){grid-column:span 6} .towns .board:nth-child(4n+1),.towns .board:nth-child(4n){grid-column:span 7} .towns .board:nth-child(4n+2),.towns .board:nth-child(4n+3){grid-column:span 5}
+.row figure{margin-top:0;width:88%} .row figure:nth-child(2){justify-self:end}
+}
+@media(max-width:600px){
+.bar{gap:8px} .num{display:none} .bar .btn{min-width:72px} .brand img{width:44px;height:44px} .brand{font-size:16px} .bar .btn{padding:6px 12px}
+.callbar{display:flex;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--white);border-top:2px solid var(--ink);padding:8px 10px}
+.callbar .btn{flex:1;min-height:48px;padding:6px;font-size:15px}
+.callbar .solid{flex:1.6}
+body{padding-bottom:68px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="https://qualityfloorservicesmilwaukee.com/wp-content/uploads/2025/02/464423577_1081643723962261_630184359897469428_n.jpg" alt="Quality Floors Services logo" width="52" height="52"><span>Quality Floor Services</span></a>
+<nav aria-label="Main"><a href="https://qualityfloorservicesmilwaukee.com/services/">Services</a><a href="https://qualityfloorservicesmilwaukee.com/gallery/">Gallery</a><a href="https://qualityfloorservicesmilwaukee.com/about/">About</a><a href="https://qualityfloorservicesmilwaukee.com/contact/">Contact</a></nav>
+<a class="btn solid" href="tel:+14143491510" aria-label="Call 414-349-1510">Call<span class="num">&nbsp;414-349-1510</span></a>
+</div></header>
+<nav class="mnav wrap" aria-label="Pages"><a href="https://qualityfloorservicesmilwaukee.com/services/">Services</a><a href="https://qualityfloorservicesmilwaukee.com/gallery/">Gallery</a><a href="https://qualityfloorservicesmilwaukee.com/about/">About</a><a href="https://qualityfloorservicesmilwaukee.com/contact/">Contact</a></nav>
+<main id="top">
+<section class="wrap hero">
+<div>
+<p class="eyebrow">Beautiful Floors. Expertly Installed.</p>
+<h1>Hardwood Floor Refinishing, Milwaukee &amp; Surrounding Areas</h1>
+<p class="tag">Sanding, refinishing, coating and new floors.</p>
+<div class="actions"><a class="btn solid" href="mailto:Qualityfloors12@gmail.com?subject=Free%20quote%20request">Free Quote</a><a class="btn ghost" href="tel:+14143491510">Call 414-349-1510</a></div>
+<p class="note">Restore the floor you have, or put a new one down. Pick your job and finish below and your quote request is written for you.</p>
+</div>
+<div class="frame"><img src="https://qualityfloorservicesmilwaukee.com/wp-content/uploads/2025/02/469996675_18209523802292661_1901228935709891121_n.jpg" alt="Floor photo from Quality Floor Services" width="1440" height="1799" fetchpriority="high"></div>
+</section>
+<section class="proof" aria-label="At a glance"><div class="wrap boards">
+<div><strong>Free quote</strong>and consultation</div>
+<div><strong>Matte, satin or glossy</strong>coating finishes</div>
+<div><strong>16 local areas</strong>Milwaukee and surrounding communities</div>
+<div><strong>Clear pricing</strong>Competitive rates, no hidden fees</div>
+</div></section>
+<section class="wrap try" id="finish">
+<p class="eyebrow">Try the finish</p>
+<h2>How should your floor catch the light?</h2>
+<p>Choose a coating, slide the window light across the boards, then tell us the job and where you are.</p>
+<div class="studio">
+<div class="stage">
+<svg id="floor" viewBox="0 0 640 520" role="img" aria-label="Illustration of a plank floor with a satin finish reflecting a window"></svg>
+<div class="cap"><b id="finName" aria-live="polite"></b><span>Illustration only, not a photo or a color sample.</span></div>
+<label class="light">Move the light<input type="range" id="sun" min="170" max="470" value="320"></label>
+</div>
+<form id="pick" onsubmit="return false">
+<fieldset><legend>1. Coating finish</legend><div class="choices fins"><label class="board"><input type="radio" name="finish" value="matte" ><span><b>Matte</b></span></label><label class="board"><input type="radio" name="finish" value="satin" checked><span><b>Satin</b></span></label><label class="board"><input type="radio" name="finish" value="glossy" ><span><b>Glossy</b></span></label></div></fieldset>
+<fieldset><legend>2. The job</legend><div class="choices jobs"><label class="board"><input type="radio" name="job" value="hardwood floor refinishing" checked><span><b>Refinish</b><small>Sanding, staining and sealing</small></span></label><label class="board"><input type="radio" name="job" value="hardwood floor sanding" ><span><b>Sand</b><small>Smooth out scratches and old finish</small></span></label><label class="board"><input type="radio" name="job" value="hardwood floor installation" ><span><b>New hardwood</b><small>Installation, with help choosing wood</small></span></label><label class="board"><input type="radio" name="job" value="engineered hardwood floor installation" ><span><b>Engineered</b><small>Engineered hardwood installation</small></span></label></div></fieldset>
+<fieldset><legend>3. Your area</legend><div class="choices towns"><label class="board"><input type="radio" name="town" value="Brookfield" ><span>Brookfield</span></label><label class="board"><input type="radio" name="town" value="Cedarburg" ><span>Cedarburg</span></label><label class="board"><input type="radio" name="town" value="Cudahy" ><span>Cudahy</span></label><label class="board"><input type="radio" name="town" value="Franklin" ><span>Franklin</span></label><label class="board"><input type="radio" name="town" value="Glendale" ><span>Glendale</span></label><label class="board"><input type="radio" name="town" value="Greenfield" ><span>Greenfield</span></label><label class="board"><input type="radio" name="town" value="Menomonee Falls" ><span>Menomonee Falls</span></label><label class="board"><input type="radio" name="town" value="Mequon" ><span>Mequon</span></label><label class="board"><input type="radio" name="town" value="Milwaukee" ><span>Milwaukee</span></label><label class="board"><input type="radio" name="town" value="Riverside" ><span>Riverside</span></label><label class="board"><input type="radio" name="town" value="Riverwest" ><span>Riverwest</span></label><label class="board"><input type="radio" name="town" value="Shorewood" ><span>Shorewood</span></label><label class="board"><input type="radio" name="town" value="Waukesha" ><span>Waukesha</span></label><label class="board"><input type="radio" name="town" value="Wauwatosa" ><span>Wauwatosa</span></label><label class="board"><input type="radio" name="town" value="West Allis" ><span>West Allis</span></label><label class="board"><input type="radio" name="town" value="Whitefish Bay" ><span>Whitefish Bay</span></label></div></fieldset>
+<div class="ticket">
+<p id="summary" aria-live="polite"></p>
+<a class="btn solid" id="send" href="mailto:Qualityfloors12@gmail.com?subject=Free%20quote%20request">Email my free quote request</a>
+<small>Opens your email app with the message filled in. Nothing is sent until you send it. Rather talk? <a href="tel:+14143491510" style="display:inline-flex;min-height:44px;align-items:center">Call 414-349-1510</a></small>
+</div>
+</form>
+</div>
+</section>
+<div class="rule thin" aria-hidden="true"></div>
+<section class="work"><div class="wrap">
+<div class="head"><div><p class="eyebrow">From the gallery</p><h2>Real floors, up close</h2></div><a class="more" href="https://qualityfloorservicesmilwaukee.com/gallery/">See the full photo gallery →</a></div>
+<div class="row">
+<figure><img src="https://qualityfloorservicesmilwaukee.com/wp-content/uploads/2025/02/381444748_806788274781142_1925227756564170610_n.jpg" alt="Floor photo 1 from the Quality Floor Services gallery" width="1440" height="1800" loading="lazy"><figcaption>From the Quality Floor Services gallery</figcaption></figure><figure><img src="https://qualityfloorservicesmilwaukee.com/wp-content/uploads/2025/02/381161488_806788278114475_4809229138161843535_n.jpg" alt="Floor photo 2 from the Quality Floor Services gallery" width="1440" height="1800" loading="lazy"><figcaption>From the Quality Floor Services gallery</figcaption></figure><figure><img src="https://qualityfloorservicesmilwaukee.com/wp-content/uploads/2025/02/469883832_18209523805292661_7862544909801319005_n.jpg" alt="Floor photo 3 from the Quality Floor Services gallery" width="1440" height="1800" loading="lazy"><figcaption>From the Quality Floor Services gallery</figcaption></figure>
+</div></div></section>
+<section class="wrap contact">
+<div>
+<p class="eyebrow">Services</p>
+<h2>From worn boards to a new floor</h2>
+<ul class="list">
+<li><b>Refinishing and sanding</b>Sanding, staining and sealing for scratched or aged floors.</li>
+<li><b>Protective coating</b>Matte, satin or glossy.</li>
+<li><b>Hardwood installation</b>New plank floors, with help choosing the wood.</li>
+<li><b>Engineered hardwood</b>Installation of engineered floors.</li>
+</ul>
+</div>
+<div class="card">
+<h2>Get your free quote today</h2>
+<dl>
+<dt>Phone</dt><dd><a href="tel:+14143491510">414-349-1510</a></dd>
+<dt>Email</dt><dd><a href="mailto:Qualityfloors12@gmail.com?subject=Free%20quote%20request">Qualityfloors12@gmail.com</a></dd>
+<dt>Location</dt><dd>Brown Deer, Wisconsin 53223</dd>
+<dt>Service area</dt><dd>Brookfield, Cedarburg, Cudahy, Franklin, Glendale, Greenfield, Menomonee Falls, Mequon, Milwaukee, Riverside, Riverwest, Shorewood, Waukesha, Wauwatosa, West Allis, Whitefish Bay</dd>
+</dl>
+<a class="btn" href="tel:+14143491510">Call 414-349-1510</a>
+</div>
+</section>
+<div class="rule" aria-hidden="true"></div>
+<section class="close"><div class="wrap">
+<h2>A first look at your new site</h2>
+<p>Built around your floors, your finishes and the neighborhoods you serve.</p>
+<div class="actions"><a class="btn solid" href="mailto:Qualityfloors12@gmail.com?subject=Free%20quote%20request">Free Quote</a><a class="btn ghost" href="tel:+14143491510">Call 414-349-1510</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<nav aria-label="Footer"><a href="https://qualityfloorservicesmilwaukee.com/services/">Services</a><a href="https://qualityfloorservicesmilwaukee.com/gallery/">Gallery</a><a href="https://qualityfloorservicesmilwaukee.com/about/">About</a><a href="https://qualityfloorservicesmilwaukee.com/contact/">Contact</a></nav>
+<p>Website by Cream City Post · Independent website concept, not the official Quality Floor Services site. Logo, services, service area, contact details and photos from qualityfloorservicesmilwaukee.com.</p>
+</div></footer>
+<div class="callbar"><a class="btn solid" href="tel:+14143491510">Call 414-349-1510</a><a class="btn ghost" href="mailto:Qualityfloors12@gmail.com?subject=Free%20quote%20request">Free Quote</a></div>
+<script>
+(function(){
+var svg=document.getElementById('floor'),H=190,VX=320,VY=60;
+function P(a){return a.map(function(p){return p[0].toFixed(1)+','+p[1].toFixed(1)}).join(' ')}
+// x at the front edge (y=520), projected to height y
+function at(x,y){return[VX+(x-VX)*(y-VY)/(520-VY),y]}
+var tones=['#a15e07','#8f5308','#ad6b14','#96580b','#b47418','#854c07'],s='';
+for(var i=0,x=-760;x<1400;x+=90,i++){
+ var y=H,k=0,first=H+10+((i*37)%70);
+ while(y<520){
+  var n=k===0?first:Math.min(520,y+(y-VY)*(.34+((i*13+k*7)%5)*.05));
+  if(n>520)n=520;
+  s+='<polygon points="'+P([at(x,y),at(x+90,y),at(x+90,n),at(x,n)])+'" fill="'+tones[(i*5+k*3)%6]+'" stroke="#3a1a0a" stroke-width="1.4"/>';
+  var m=at(x+30,y),q=at(x+38,n);s+='<path d="M'+m+'Q'+((m[0]+q[0])/2+8)+' '+(y+n)/2+' '+q+'" fill="none" stroke="#5a3d0b" stroke-opacity=".45"/>';
+  y=n;k++;
+ }
+}
+svg.innerHTML='<defs><filter id="blur" x="-80%" y="-40%" width="260%" height="180%"><feGaussianBlur id="sd" stdDeviation="12"/></filter><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff8e6"/><stop offset="1" stop-color="#fff8e6" stop-opacity=".35"/></linearGradient><clipPath id="fc"><rect y="'+H+'" width="640" height="'+(520-H)+'"/></clipPath></defs>'
++'<rect width="640" height="'+H+'" fill="#f5ead8"/>'+s+'<rect y="'+(H-10)+'" width="640" height="10" fill="#fff" stroke="#dcc9a8"/>'
++'<g id="win"><rect x="-75" y="28" width="150" height="132" fill="#fff6d8" stroke="#281008" stroke-width="7"/><path d="M0 28V160M-75 94H75" stroke="#281008" stroke-width="5"/></g>'
++'<g clip-path="url(#fc)"><g id="refl" style="mix-blend-mode:screen"><g filter="url(#blur)" id="panes"></g></g></g>';
+var info={matte:{sd:34,op:.34,t:'Matte: a soft, low glow with no sharp reflection.'},satin:{sd:11,op:.6,t:'Satin: a gentle sheen with softened edges.'},glossy:{sd:1.6,op:.82,t:'Glossy: a bright, mirror-like reflection.'}};
+var form=document.getElementById('pick'),sun=document.getElementById('sun');
+function light(){
+ var c=+sun.value;document.getElementById('win').setAttribute('transform','translate('+c+' 0)');
+ var out='',rows=[[200,300],[314,460]];
+ [-72,6].forEach(function(o){rows.forEach(function(r){
+  function sp(dx,y){return[c+dx+(c-VX+dx)*(y-200)/420,y]}
+  out+='<polygon fill="url(#fade)" points="'+P([sp(o,r[0]),sp(o+66,r[0]),sp(o+66,r[1]),sp(o,r[1])])+'"/>';
+ })});
+ document.getElementById('panes').innerHTML=out;
+}
+function update(){
+ var f=new FormData(form),fin=f.get('finish'),job=f.get('job'),town=f.get('town'),d=info[fin];
+ document.getElementById('sd').setAttribute('stdDeviation',d.sd);
+ document.getElementById('refl').style.opacity=d.op;
+ document.getElementById('finName').textContent=d.t;
+ svg.setAttribute('aria-label','Illustration of a plank floor with a '+fin+' finish reflecting a window');
+ document.getElementById('summary').textContent=job.charAt(0).toUpperCase()+job.slice(1)+', '+fin+' finish, '+(town?'in '+town+'.':'area not picked yet.');
+ var body='Hi, I would like a free quote.\n\nJob: '+job+'\nCoating finish: '+fin+'\nArea: '+(town||'')+'\n\nMy name and best phone number:\n';
+ document.getElementById('send').href='mailto:Qualityfloors12@gmail.com?subject='+encodeURIComponent('Free quote: '+job+(town?' in '+town:''))+'&body='+encodeURIComponent(body);
+}
+form.addEventListener('change',update);sun.addEventListener('input',light);
+light();update();
+})();
+</script>
+</body>
+</html>
