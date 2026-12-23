@@ -13,6 +13,10 @@
 - Dec 22 scheduled run (~2 PM CT): CCP-348, 349, 350 and 351 v1 shipped, 0 credits (Sonnet helpers; 348/351 photo-free, 349/350 photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-352 (Dec 23 8:05 AM CT, scheduled run)
+in progress — CCP-353 (Dec 23 8:05 AM CT, scheduled run)
+in progress — CCP-354 (Dec 23 8:05 AM CT, scheduled run)
+in progress — CCP-355 (Dec 23 8:05 AM CT, scheduled run)
 done — CCP-348 v1 (Dec 22 ~2 PM CT scheduled run; 0 credits; ready1a29f61a6a1019c4 SENT to Tyler only; photo-free, log-lodge hero, 7-property floor-plan picker to mailto; site phone 1709 used vs leads list 1703; weekend hours conflict flagged; logo unseen)
 done — CCP-349 v1 (Dec 22 ~2 PM CT scheduled run; 0 credits; ready1a29f61a87635d84 SENT to Tyler only; continuous yellow gutter line, eave problem picker + Hartford/Appleton switch + open-now badge; BBB, 20-year warranty, Dept of Commerce left out; 4 photos/logo hotlinked full size unseen, page weight unchecked)
 done — CCP-350 v1 (Dec 22 ~2 PM CT scheduled run; 0 credits; ready1a29f61a98239ab3 SENT to Tyler only; one-line-diagram motif, breaker-switch panel directory to mailto; no license/hours claims; 4 photos/logo hotlinked unseen)
