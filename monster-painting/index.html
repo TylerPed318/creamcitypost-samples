@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Monster Painting LLC — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0b0b'/%3E%3Cg stroke-width='5' stroke-linecap='round' fill='none'%3E%3Cpath stroke='%23f37518' d='M13 5Q11 15 4 22'/%3E%3Cpath stroke='%23facc1e' d='M21 6Q19 19 11 27'/%3E%3Cpath stroke='%23a9c927' d='M28 10Q27 21 19 28'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--orange:#f37518;--yellow:#facc1e;--green:#a9c927;--olive:#c2bc17;--black:#0b0b0b;--gray:#424444;--white:#fff;--paper:#f7f6f0;
+--disp:'Bowlby One','Arial Black',Impact,sans-serif;--body:'Figtree',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{font:400 1.0625rem/1.55 var(--body);background:var(--paper);color:var(--black);overflow-x:hidden}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.04}
+h2{font-size:clamp(2.1rem,5.4vw,4.2rem)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;box-shadow:0 0 0 6px var(--black)}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding-left:20px;padding-right:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:999px;border:2px solid transparent;font:800 1.05rem var(--body);text-decoration:none;white-space:nowrap;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.or{background:var(--orange);color:var(--black)}
+.ln{border-color:currentColor;background:transparent;color:inherit}
+.bk{background:var(--black);color:var(--white)}
+
+header{position:sticky;top:0;z-index:20;background:var(--black);color:var(--white);border-bottom:1px solid #2a2a2a}
+.hd{display:flex;align-items:center;gap:18px;padding-top:10px;padding-bottom:10px}
+.logo{background:var(--white);border-radius:10px;padding:5px 8px;display:flex;align-items:center;justify-content:center;width:190px;height:58px;flex:none;text-decoration:none;color:var(--black)}
+.logo img{max-width:100%;max-height:46px;font:800 .9rem var(--body)}
+nav{margin-left:auto;display:flex;gap:4px}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:600}
+nav a:hover{color:var(--yellow)}
+.hd .btn{min-height:46px}
+
+.hero{background:var(--black);color:var(--white);position:relative}
+.hg{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:20px;align-items:center;padding-top:34px;padding-bottom:20px}
+.kick{display:inline-block;font-weight:800;color:var(--yellow);font-size:clamp(1rem,1.8vw,1.3rem);margin-bottom:14px}
+h1{font-size:clamp(3.4rem,9.4vw,8.2rem);line-height:.98}
+h1 span{display:block;color:var(--orange)}
+.hero p{font-size:1.2rem;max-width:34ch;margin:20px 0 24px;color:#e8e8e8}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.claws{width:100%;height:auto;max-height:600px;display:block}
+.sw{animation:tear .6s cubic-bezier(.3,.7,.2,1) both}
+@keyframes tear{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 -10% 0)}}
+.drip{display:block;width:100%;height:64px;margin-bottom:-1px;position:relative;z-index:1;pointer-events:none}
+.edge{margin-bottom:-64px}
+
+.proof{padding-top:92px;padding-bottom:8px;list-style:none;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 28px}
+.proof li{font-weight:800;font-size:1.15rem;display:flex;align-items:center;gap:10px}
+.proof li::before{content:"";width:12px;height:30px;border-radius:8px;transform:rotate(32deg);background:var(--orange)}
+.proof li:nth-child(2)::before{background:var(--olive)}
+.proof li:nth-child(3)::before{background:var(--green)}
+.proof li:nth-child(4)::before{background:var(--black)}
+
+.studio{padding-top:64px;padding-bottom:72px}
+.studio h2 em{white-space:nowrap;font-style:normal;background:linear-gradient(transparent 62%,var(--yellow) 62% 92%,transparent 92%)}
+.lead{font-size:1.15rem;margin-top:12px;max-width:54ch}
+.scenes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:28px 0 14px}
+.scenes button,.parts button{min-height:52px;font:800 1rem var(--body);border:2px solid var(--black);background:var(--white);color:var(--black);border-radius:14px;cursor:pointer;padding:6px 10px}
+.scenes button[aria-pressed=true]{background:var(--black);color:var(--white)}
+.lab{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:22px;align-items:start}
+.stage{background:var(--black);border-radius:22px;padding:12px}
+.stage svg{display:block;width:100%;height:auto;aspect-ratio:600/420;border-radius:12px}
+.stage svg [data-s]{cursor:pointer}
+.ctl h3{font-size:1.15rem;margin-bottom:10px}
+.parts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.parts button{display:flex;align-items:center;gap:8px;border-radius:999px;padding:6px 14px}
+.parts i{width:20px;height:20px;border-radius:50%;border:2px solid var(--gray)}
+.parts button[aria-pressed=true]{background:var(--yellow)}
+.sws{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px}
+.sws button{background:none;border:2px solid transparent;border-radius:12px;padding:6px 2px;min-height:82px;cursor:pointer;font:600 .8rem/1.2 var(--body);color:var(--black);display:flex;flex-direction:column;align-items:center;gap:6px}
+.sws i{width:46px;height:46px;border-radius:46% 54% 50% 50%/54% 48% 52% 46%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.35)}
+.sws button[aria-pressed=true]{border-color:var(--black);background:var(--white)}
+.ticket{margin-top:22px;background:var(--white);border:2px solid var(--black);border-radius:18px;padding:22px;box-shadow:8px 8px 0 var(--green)}
+.ticket .sum{font:400 clamp(1.15rem,2.3vw,1.7rem)/1.3 var(--disp)}
+.ticket p+p{margin-top:8px}
+.ticket .cta{margin-top:16px}
+.fine{font-size:.92rem;color:var(--gray)}
+
+.adv{background:var(--orange);padding-top:56px;padding-bottom:48px}
+.ag{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:36px}
+.adv ol{list-style:none}
+.adv li{font:400 clamp(1.3rem,3vw,2.3rem)/1.2 var(--disp);padding:16px 0;border-top:3px solid var(--black)}
+.adv li:last-child{border-bottom:3px solid var(--black)}
+.adv .g{font-weight:800;font-size:1.25rem;margin-top:18px}
+.also{margin-top:26px;background:var(--black);color:var(--white);border-radius:20px;padding:24px}
+.also h3{color:var(--yellow);font-size:1.3rem;margin-bottom:8px}
+.also .btn{margin-top:16px}
+
+.visit{padding-top:100px;padding-bottom:80px}
+.vg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:28px}
+.card{background:var(--white);border-radius:22px;padding:28px;border:2px solid var(--black)}
+.card h3{font-size:1.35rem;margin-bottom:14px}
+.hours{width:100%;border-collapse:collapse}
+.hours th,.hours td{text-align:left;padding:12px 10px;border-bottom:1px solid #ddd;font-weight:600}
+.hours td{text-align:right}
+.hours tr.today{background:var(--yellow)}
+address{font-style:normal}
+.big{display:inline-flex;align-items:center;min-height:52px;font:400 clamp(1.7rem,3.4vw,2.6rem) var(--disp);text-decoration:none;white-space:nowrap}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+
+.close{background:var(--yellow);text-align:center;padding-top:30px;padding-bottom:64px}
+.close .cta{justify-content:center;margin-top:24px}
+footer{background:var(--black);color:#cfcfcf;padding:30px 0;font-size:.92rem}
+.bar{display:none}
+
+@media(max-width:860px){.lab,.ag,.vg{grid-template-columns:minmax(0,1fr)}
+.hg{grid-template-columns:minmax(0,1fr);padding-top:18px}}
+@media(max-width:760px){.hd{flex-wrap:wrap;gap:6px 12px;padding-top:8px;padding-bottom:4px}
+nav{order:3;width:100%;margin:0;justify-content:space-between}nav a{padding:0 4px;font-size:.95rem}
+.hd .btn{margin-left:auto;padding:0 18px}html{scroll-padding-top:130px}}
+@media(max-width:600px){
+.logo{width:160px;height:52px}.logo img{max-height:40px}
+.kick{font-size:.88rem;margin-bottom:8px}
+h1{font-size:clamp(3rem,16vw,4.6rem)}
+.hero p{font-size:1.02rem;margin:10px 0 14px}
+.cta{gap:8px}.hero .btn{padding:0 16px;font-size:1rem}
+.claws{max-height:340px}.hg{gap:10px}
+.scenes{grid-template-columns:repeat(2,minmax(0,1fr))}
+.drip{height:40px}.edge{margin-bottom:-40px}
+.proof{padding-top:64px;flex-direction:column}
+.bar{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--black);padding:8px 10px calc(8px + env(safe-area-inset-bottom));border-top:3px solid var(--orange);color:var(--white)}
+.bar .btn{padding:0 8px;min-height:50px}
+body{padding-bottom:72px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.drip.onblk{background:var(--black)}
+.telw{display:none}@media(min-width:900px){.telw{display:inline}.num{display:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap hd">
+<a class="logo" href="#top"><img src="https://img1.wsimg.com/isteam/ip/1843340e-7ac1-4f1f-8eb2-1ff2a1daf984/Monster.PNG" alt="Monster Painting LLC" width="475" height="120"></a>
+<nav aria-label="Main">
+<a href="https://monsterpaintingwi.com/services">Services</a>
+<a href="https://monsterpaintingwi.com/about-us">About us</a>
+<a href="https://monsterpaintingwi.com/prices%2Fdeals">Prices &amp; deals</a>
+<a href="https://monsterpaintingwi.com/contact-us">Contact</a>
+</nav>
+<a class="btn or" href="tel:+12624081100" aria-label="Call (262) 408-1100">Call<span class="num">&nbsp;now</span><span class="telw">&nbsp;(262) 408-1100</span></a>
+</div>
+</header>
+<main id="top">
+<section class="hero">
+<div class="wrap hg">
+<div>
+<span class="kick">Interior &amp; exterior painting, Waukesha County, WI</span>
+<h1>Walls, <span>beware.</span></h1>
+<p>From cabinets to sheds we can paint that too! Commercial and residential, based right in Waukesha.</p>
+<div class="cta">
+<a class="btn or" href="tel:+12624081100">Call (262) 408-1100</a>
+<a class="btn ln" href="https://monsterpaintingwi.com/m/bookings">Book online</a>
+</div>
+</div>
+<svg class="claws" viewBox="0 0 645 600" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><g class="sw" style="animation-delay:0s" fill="#f37518"><path d="M319 7 L313 16 L307 26 L298 34 L295 44 L286 53 L281 62 L277 72 L268 81 L265 91 L256 100 L252 110 L246 120 L238 128 L230 137 L227 148 L220 158 L211 166 L203 175 L198 186 L192 196 L182 204 L180 217 L169 224 L164 236 L157 246 L149 256 L140 265 L130 273 L124 286 L114 294 L105 304 L97 315 L88 324 L80 336 L70 346 L60 356 L48 364 L39 375 L29 387 L20 400 L20 400 L37 400 L51 395 L65 388 L80 384 L94 378 L107 372 L118 362 L131 355 L142 346 L154 339 L167 332 L176 320 L189 314 L201 305 L211 296 L220 286 L227 274 L240 267 L245 253 L256 245 L264 233 L270 221 L279 212 L288 202 L295 191 L298 178 L306 167 L313 157 L319 145 L322 132 L328 122 L329 109 L335 98 L336 85 L338 73 L342 62 L341 49 L344 38 L343 25 L341 13Z"/><path fill="none" stroke="#f37518" stroke-width="6" stroke-linecap="round" d="M371 22 L367 34 L363 47 L359 59 L355 72 L350 84 L345 97 L339 109 L333 121 L327 134 L321 146 L314 159 L308 171 L300 183 L293 196 L285 208 L277 220 L268 232 L259 244 L250 256 L241 267"/><path fill="none" stroke="#f37518" stroke-width="6" stroke-linecap="round" d="M261 68 L255 80 L249 92 L243 105 L237 117 L230 129 L223 141 L215 153 L207 165 L199 177 L190 189 L181 200 L172 212 L162 223 L152 235 L142 246 L131 257 L120 268 L109 279 L97 289 L85 299"/><path fill="none" stroke="#f37518" stroke-width="6" stroke-linecap="round" d="M180 187 L173 195 L167 203 L160 211 L153 220 L146 228 L138 236 L131 244 L123 252 L115 259 L107 267 L99 275 L90 282 L81 289 L73 297 L63 304 L54 311 L45 318 L35 325 L25 332 L15 338"/><path d="M207 211C231 231 229 251 229 331A14.4 14.4 0 1 0 249 331C249 251 247 231 275 191Z"/><path d="M140 302C156 316 155 330 155 382A10.1 10.1 0 1 0 169 382C169 330 168 316 187 288Z"/><path d="M86 353C100 365 99 377 99 458A8.6 8.6 0 1 0 111 458C111 377 110 365 127 341Z"/></g><g class="sw" style="animation-delay:0.15s" fill="#facc1e"><path d="M453 28 L446 40 L440 51 L435 63 L426 74 L421 85 L418 98 L411 108 L405 120 L397 130 L392 142 L389 154 L379 164 L378 177 L370 188 L362 198 L358 211 L350 221 L346 234 L335 244 L328 255 L322 267 L313 278 L308 291 L298 301 L291 313 L283 325 L275 338 L265 348 L255 359 L248 373 L238 384 L232 399 L219 408 L210 420 L198 431 L189 444 L180 459 L169 471 L158 483 L150 500 L150 500 L168 496 L184 490 L200 483 L213 473 L226 464 L242 456 L255 447 L271 440 L282 428 L295 418 L305 406 L318 396 L331 387 L342 375 L353 364 L363 352 L375 341 L382 327 L393 316 L401 303 L410 291 L421 280 L427 266 L436 254 L439 239 L447 226 L455 214 L455 198 L464 186 L466 171 L469 157 L474 144 L477 130 L481 116 L480 101 L480 87 L483 74 L482 60 L479 46 L477 32Z"/><path fill="none" stroke="#facc1e" stroke-width="7" stroke-linecap="round" d="M511 37 L509 52 L506 67 L502 82 L499 98 L495 113 L490 128 L485 143 L480 158 L474 173 L468 188 L462 202 L455 217 L448 232 L440 246 L432 261 L424 275 L415 289 L406 303 L397 317 L387 331"/><path fill="none" stroke="#facc1e" stroke-width="7" stroke-linecap="round" d="M396 106 L391 121 L386 135 L380 149 L374 164 L367 178 L360 192 L353 206 L345 220 L336 234 L327 248 L318 262 L308 276 L298 289 L288 303 L277 316 L265 330 L253 343 L241 356 L228 369 L215 382"/><path fill="none" stroke="#facc1e" stroke-width="7" stroke-linecap="round" d="M316 247 L309 257 L302 267 L295 276 L288 286 L280 296 L272 305 L264 315 L256 325 L247 334 L239 343 L230 353 L221 362 L211 371 L202 380 L192 389 L182 398 L172 407 L161 416 L151 424 L140 433"/><path d="M337 292C358 310 357 328 357 362A13.0 13.0 0 1 0 375 362C375 328 373 310 398 274Z"/><path d="M272 385C287 398 286 411 286 425A9.4 9.4 0 1 0 299 425C299 411 298 398 316 372Z"/></g><g class="sw" style="animation-delay:0.3s" fill="#a9c927"><path d="M574 94 L572 106 L565 118 L562 129 L558 140 L554 152 L545 162 L545 173 L539 184 L534 194 L527 204 L526 216 L520 226 L514 236 L507 245 L502 256 L497 266 L495 278 L488 288 L483 298 L474 306 L468 316 L466 329 L459 340 L452 350 L445 360 L437 369 L429 379 L424 391 L417 402 L407 411 L400 421 L391 431 L381 439 L373 451 L365 462 L355 472 L346 483 L339 497 L326 504 L320 520 L320 520 L335 515 L352 514 L363 505 L376 498 L389 491 L401 483 L412 474 L425 467 L437 460 L448 451 L461 443 L470 433 L479 422 L490 413 L500 404 L509 393 L519 383 L527 372 L531 358 L539 347 L549 338 L556 326 L563 314 L566 301 L572 289 L577 276 L583 265 L588 252 L594 240 L593 226 L598 214 L601 201 L604 188 L601 174 L606 162 L606 148 L605 135 L602 122 L602 109 L596 96Z"/><path fill="none" stroke="#a9c927" stroke-width="6" stroke-linecap="round" d="M626 98 L625 112 L623 127 L621 141 L619 156 L616 170 L613 185 L609 199 L606 213 L601 227 L596 241 L591 255 L586 268 L580 282 L574 295 L567 309 L560 322 L553 335 L545 348 L537 360 L528 373"/><path fill="none" stroke="#a9c927" stroke-width="6" stroke-linecap="round" d="M529 172 L526 185 L522 199 L517 212 L512 225 L507 238 L501 251 L495 263 L489 276 L482 289 L474 301 L467 313 L458 325 L450 338 L441 349 L431 361 L421 373 L411 384 L401 396 L390 407 L378 418"/><path fill="none" stroke="#a9c927" stroke-width="6" stroke-linecap="round" d="M464 300 L458 309 L453 318 L447 326 L440 335 L434 343 L427 352 L420 360 L413 368 L406 376 L398 384 L391 392 L383 400 L375 408 L366 416 L358 424 L349 431 L340 439 L331 446 L322 454 L312 461"/><path d="M507 286C530 305 528 324 528 436A13.7 13.7 0 1 0 547 436C547 324 545 305 572 267Z"/><path d="M454 389C468 401 467 413 467 464A8.6 8.6 0 1 0 479 464C479 413 478 401 495 377Z"/></g></svg>
+</div>
+</section>
+<div class="edge"><svg class="drip " viewBox="0 0 1440 84" preserveAspectRatio="none" aria-hidden="true"><path fill="#0b0b0b" d="M0 0H1440V14C1428 14 1421.0 12 1413.0 22L1413.0 49A10.5 10.5 0 0 1 1392.0 49L1392.0 22C1384.0 12 1377 14 1365 14C1353 14 1331.5 12 1323.5 22L1323.5 64A11.0 11.0 0 0 1 1301.5 64L1301.5 22C1293.5 12 1272 14 1260 14C1248 14 1254.5 12 1246.5 22L1246.5 40A9.5 9.5 0 0 1 1227.5 40L1227.5 22C1219.5 12 1226 14 1214 14C1202 14 1199.0 12 1191.0 22L1191.0 61A11.5 11.5 0 0 1 1168.0 61L1168.0 22C1160.0 12 1157 14 1145 14C1133 14 1109.5 12 1101.5 22L1101.5 16A9.0 9.0 0 0 1 1083.5 16L1083.5 22C1075.5 12 1052 14 1040 14C1028 14 1022.0 12 1014.0 22L1014.0 59A11.0 11.0 0 0 1 992.0 59L992.0 22C984.0 12 978 14 966 14C954 14 938.5 12 930.5 22L930.5 30A11.5 11.5 0 0 1 907.5 30L907.5 22C899.5 12 884 14 872 14C860 14 859.5 12 851.5 22L851.5 14A12.0 12.0 0 0 1 827.5 14L827.5 22C819.5 12 819 14 807 14C795 14 785.5 12 777.5 22L777.5 43A12.0 12.0 0 0 1 753.5 43L753.5 22C745.5 12 736 14 724 14C712 14 690.0 12 682.0 22L682.0 20A10.5 10.5 0 0 1 661.0 20L661.0 22C653.0 12 631 14 619 14C607 14 586.5 12 578.5 22L578.5 21A9.0 9.0 0 0 1 560.5 21L560.5 22C552.5 12 532 14 520 14C508 14 505.5 12 497.5 22L497.5 34A8.5 8.5 0 0 1 480.5 34L480.5 22C472.5 12 470 14 458 14C446 14 419.5 12 411.5 22L411.5 53A7.5 7.5 0 0 1 396.5 53L396.5 22C388.5 12 362 14 350 14C338 14 325.5 12 317.5 22L317.5 50A9.0 9.0 0 0 1 299.5 50L299.5 22C291.5 12 279 14 267 14C255 14 224.5 12 216.5 22L216.5 52A8.5 8.5 0 0 1 199.5 52L199.5 22C191.5 12 161 14 149 14C137 14 105.0 12 97.0 22L97.0 14A7.5 7.5 0 0 1 82.0 14L82.0 22C74.0 12 42 14 30 14L0 14Z"/></svg></div>
+
+<ul class="wrap proof" aria-label="Why Monster Painting">
+<li>Locally owned and operated</li>
+<li>Fully licensed and insured</li>
+<li>Customer Satisfaction Guaranteed</li>
+<li>Commercial &amp; residential</li>
+</ul>
+
+<section class="wrap studio" aria-labelledby="st">
+<h2 id="st">Paint something <em>monster-size</em></h2>
+<p class="lead">Pick what you want painted, then try colors on each part. Bring your favorite combo to your free color consultation when you book an appointment.</p>
+<div class="scenes" role="group" aria-label="What are we painting?">
+<button type="button" data-scene="room" aria-pressed="true">A room</button>
+<button type="button" data-scene="house" aria-pressed="false">House exterior</button>
+<button type="button" data-scene="cabinets" aria-pressed="false">Cabinets</button>
+<button type="button" data-scene="shed" aria-pressed="false">A shed</button>
+</div>
+<div class="lab">
+<div class="stage"><svg id="art" viewBox="0 0 600 420" role="img" aria-label="Illustration of a room"></svg></div>
+<div class="ctl">
+<h3>1. Choose a part</h3>
+<div class="parts" id="parts" role="group" aria-label="Part to paint"></div>
+<h3>2. Choose a color</h3>
+<div class="sws" id="sws" role="group" aria-label="Paint color"></div>
+<p class="fine" style="margin-top:8px">Screen colors are only a preview.</p>
+</div>
+</div>
+<div class="ticket">
+<div aria-live="polite"><p class="sum" id="sum"></p></div>
+<p>Includes a free color consultation when you book an appointment.</p>
+<div class="cta">
+<button type="button" class="btn bk" id="copy">Copy my colors</button>
+<a class="btn or" href="tel:+12624081100">Call (262) 408-1100</a>
+<a class="btn ln" href="https://monsterpaintingwi.com/m/bookings">Book online</a>
+</div>
+<p class="fine" id="copied" role="status"></p>
+</div>
+</section>
+
+
+<section class="adv">
+<div class="wrap ag">
+<div>
+<h2>The Monster Advantage</h2>
+<p class="g">Customer Satisfaction Guaranteed.</p>
+<div class="also">
+<h3>More than paint</h3>
+<p>Carpentry and drywall work, too. Interior or exterior, home or business.</p>
+<a class="btn or" href="https://monsterpaintingwi.com/services">See all services</a>
+</div>
+</div>
+<ol>
+<li>Industry Experience</li>
+<li>Fast Turnaround times</li>
+<li>Prompt Service</li>
+<li>Clean, Courteous Crews</li>
+<li>Using The Best Products</li>
+</ol>
+</div>
+</section>
+<svg class="drip " viewBox="0 0 1440 84" preserveAspectRatio="none" aria-hidden="true"><path fill="#f37518" d="M0 0H1440V14C1428 14 1421.0 12 1413.0 22L1413.0 67A11.5 11.5 0 0 1 1390.0 67L1390.0 22C1382.0 12 1375 14 1363 14C1351 14 1321.0 12 1313.0 22L1313.0 17A6.0 6.0 0 0 1 1301.0 17L1301.0 22C1293.0 12 1263 14 1251 14C1239 14 1240.5 12 1232.5 22L1232.5 56A7.0 7.0 0 0 1 1218.5 56L1218.5 22C1210.5 12 1212 14 1200 14C1188 14 1179.0 12 1171.0 22L1171.0 62A9.0 9.0 0 0 1 1153.0 62L1153.0 22C1145.0 12 1136 14 1124 14C1112 14 1100.0 12 1092.0 22L1092.0 20A6.0 6.0 0 0 1 1080.0 20L1080.0 22C1072.0 12 1060 14 1048 14C1036 14 1023.0 12 1015.0 22L1015.0 20A7.0 7.0 0 0 1 1001.0 20L1001.0 22C993.0 12 980 14 968 14C956 14 955.5 12 947.5 22L947.5 16A12.0 12.0 0 0 1 923.5 16L923.5 22C915.5 12 915 14 903 14C891 14 867.5 12 859.5 22L859.5 26A7.0 7.0 0 0 1 845.5 26L845.5 22C837.5 12 814 14 802 14C790 14 786.5 12 778.5 22L778.5 36A12.0 12.0 0 0 1 754.5 36L754.5 22C746.5 12 743 14 731 14C719 14 714.0 12 706.0 22L706.0 38A8.0 8.0 0 0 1 690.0 38L690.0 22C682.0 12 677 14 665 14C653 14 627.0 12 619.0 22L619.0 16A11.0 11.0 0 0 1 597.0 16L597.0 22C589.0 12 563 14 551 14C539 14 533.0 12 525.0 22L525.0 49A9.0 9.0 0 0 1 507.0 49L507.0 22C499.0 12 493 14 481 14C469 14 447.0 12 439.0 22L439.0 18A7.0 7.0 0 0 1 425.0 18L425.0 22C417.0 12 395 14 383 14C371 14 373.0 12 365.0 22L365.0 64A8.5 8.5 0 0 1 348.0 64L348.0 22C340.0 12 342 14 330 14C318 14 284.0 12 276.0 22L276.0 47A6.0 6.0 0 0 1 264.0 47L264.0 22C256.0 12 222 14 210 14C198 14 199.5 12 191.5 22L191.5 45A8.0 8.0 0 0 1 175.5 45L175.5 22C167.5 12 169 14 157 14C145 14 123.5 12 115.5 22L115.5 56A11.5 11.5 0 0 1 92.5 56L92.5 22C84.5 12 63 14 51 14L0 14Z"/></svg>
+
+<section class="wrap visit" aria-labelledby="vh">
+<h2 id="vh">Got a wall in mind?</h2>
+<div class="vg">
+<div class="card">
+<h3>Hours</h3>
+<table class="hours">
+<tbody>
+<tr data-d="Mon Tue Wed Thu Fri"><th scope="row">Monday–Friday</th><td>8am–5pm</td></tr>
+<tr data-d="Sat"><th scope="row">Saturday</th><td>Closed</td></tr>
+<tr data-d="Sun"><th scope="row">Sunday</th><td>Closed</td></tr>
+</tbody>
+</table>
+</div>
+<div class="card">
+<h3>Contact</h3>
+<a class="big" href="tel:+12624081100">(262) 408-1100</a>
+<address>420 Frederick St<br>Waukesha, WI 53186</address>
+<p style="margin-top:10px">Serving Waukesha County. Locally owned and operated, as well as fully licensed and insured for your complete peace of mind.</p>
+<div class="links">
+<a class="btn or" href="https://monsterpaintingwi.com/m/bookings">Book online</a>
+<a class="btn ln" href="https://www.facebook.com/374827542557892">Facebook</a>
+</div>
+</div>
+</div>
+</section>
+
+
+<section class="close">
+<div class="wrap">
+<h2>A first look at your new site</h2>
+<div class="cta"><a class="btn bk" href="tel:+12624081100">Call (262) 408-1100</a></div>
+</div>
+</section>
+<svg class="drip onblk" viewBox="0 0 1440 84" preserveAspectRatio="none" aria-hidden="true"><path fill="#facc1e" d="M0 0H1440V14C1428 14 1407.0 12 1399.0 22L1399.0 21A10.0 10.0 0 0 1 1379.0 21L1379.0 22C1371.0 12 1350 14 1338 14C1326 14 1305.0 12 1297.0 22L1297.0 17A10.0 10.0 0 0 1 1277.0 17L1277.0 22C1269.0 12 1248 14 1236 14C1224 14 1222.0 12 1214.0 22L1214.0 66A12.0 12.0 0 0 1 1190.0 66L1190.0 22C1182.0 12 1180 14 1168 14C1156 14 1148.5 12 1140.5 22L1140.5 35A6.5 6.5 0 0 1 1127.5 35L1127.5 22C1119.5 12 1112 14 1100 14C1088 14 1090.0 12 1082.0 22L1082.0 14A10.0 10.0 0 0 1 1062.0 14L1062.0 22C1054.0 12 1056 14 1044 14C1032 14 1014.0 12 1006.0 22L1006.0 16A9.5 9.5 0 0 1 987.0 16L987.0 22C979.0 12 961 14 949 14C937 14 944.0 12 936.0 22L936.0 28A10.0 10.0 0 0 1 916.0 28L916.0 22C908.0 12 915 14 903 14C891 14 884.0 12 876.0 22L876.0 55A7.5 7.5 0 0 1 861.0 55L861.0 22C853.0 12 846 14 834 14C822 14 808.5 12 800.5 22L800.5 38A9.5 9.5 0 0 1 781.5 38L781.5 22C773.5 12 760 14 748 14C736 14 708.0 12 700.0 22L700.0 21A7.5 7.5 0 0 1 685.0 21L685.0 22C677.0 12 649 14 637 14C625 14 633.5 12 625.5 22L625.5 67A11.0 11.0 0 0 1 603.5 67L603.5 22C595.5 12 604 14 592 14C580 14 569.0 12 561.0 22L561.0 15A9.0 9.0 0 0 1 543.0 15L543.0 22C535.0 12 524 14 512 14C500 14 490.0 12 482.0 22L482.0 22A8.5 8.5 0 0 1 465.0 22L465.0 22C457.0 12 447 14 435 14C423 14 408.5 12 400.5 22L400.5 32A6.0 6.0 0 0 1 388.5 32L388.5 22C380.5 12 366 14 354 14C342 14 320.5 12 312.5 22L312.5 20A6.5 6.5 0 0 1 299.5 20L299.5 22C291.5 12 270 14 258 14C246 14 245.5 12 237.5 22L237.5 14A6.0 6.0 0 0 1 225.5 14L225.5 22C217.5 12 217 14 205 14C193 14 184.5 12 176.5 22L176.5 14A7.5 7.5 0 0 1 161.5 14L161.5 22C153.5 12 145 14 133 14C121 14 97.5 12 89.5 22L89.5 20A9.0 9.0 0 0 1 71.5 20L71.5 22C63.5 12 40 14 28 14L0 14Z"/></svg>
+</main>
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Monster Painting LLC site. Logo, services, hours and contact details from monsterpaintingwi.com.</div></footer>
+<div class="bar"><a class="btn or" href="tel:+12624081100">Call (262) 408-1100</a><a class="btn ln" href="https://monsterpaintingwi.com/m/bookings">Book online</a></div>
+<script>
+(function(){
+var C={white:['White','#fbfbf7'],cream:['Cream','#f1e4bd'],tan:['Tan','#c9a877'],gray:['Soft gray','#b9bcbc'],char:['Charcoal','#424444'],black:['Black','#17181a'],navy:['Navy','#22375c'],sky:['Sky blue','#8fbfd9'],sage:['Sage green','#9db08c'],green:['Forest green','#2f5b41'],red:['Barn red','#97352b'],orange:['Orange','#f37518'],yellow:['Butter yellow','#f6d55c']};
+var k=' stroke="#0b0b0b" stroke-width="3" stroke-linejoin="round"';
+function r(x,y,w,h,f,s,e){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'"'+(s?' data-s="'+s+'"':' fill="'+f+'"')+(e===0?'':k)+'/>'}
+function p(d,f,s){return '<path d="'+d+'"'+(s?' data-s="'+s+'"':' fill="'+f+'"')+k+'/>'}
+function cab(x,y,w,h,s,ky){return r(x,y,w,h,0,s)+'<rect x="'+(x+10)+'" y="'+(y+10)+'" width="'+(w-20)+'" height="'+(h-20)+'" fill="none" stroke="#000" stroke-opacity=".35" stroke-width="3"/><circle cx="'+(x+w-18)+'" cy="'+ky+'" r="5" fill="#d8d8d8"'+k+'/>'}
+var S={
+room:{name:'Room',label:'a room',parts:[['wall','Walls','walls','sage'],['trim','Trim','trim','white'],['door','Door','door','navy']],draw:function(){
+return r(0,0,600,420,0,'wall',0)+r(0,334,600,86,'#a8774a')+r(0,0,600,22,0,'trim')+r(0,314,600,24,0,'trim')+
+r(390,86,140,248,0,'trim')+r(402,98,116,236,0,'door')+'<circle cx="418" cy="222" r="7" fill="#e0c060"'+k+'/>'+
+r(72,82,190,132,0,'trim')+r(86,96,162,104,'#bfe3f2')+'<path d="M167 96V200M86 148H248"'+k+'/>'+
+p('M60 268q0-22 22-22h196q22 0 22 22v66H60z','#6b6e70')+r(84,286,192,48,'#83878a')+'<path d="M180 286v48M80 334v16M280 334v16"'+k+'/>'}},
+house:{name:'House exterior',label:'a house exterior',parts:[['body','Siding','siding','gray'],['trim','Trim','trim','white'],['door','Front door','front door','red'],['shut','Shutters','shutters','char']],draw:function(){
+var w=function(x){return r(x-22,224,22,84,0,'shut')+r(x+76,224,22,84,0,'shut')+r(x,224,76,84,0,'trim')+r(x+9,233,58,66,'#bfe3f2')+'<path d="M'+(x+38)+' 233v66M'+(x+9)+' 266h58"'+k+'/>'};
+return r(0,0,600,420,'#cfeaf5',0,0)+r(0,354,600,66,'#6f9a3c')+r(430,70,36,90,'#8a4b3a')+r(80,180,440,180,0,'body')+p('M80 182L300 66L520 182z',0,'body')+p('M52 190L300 52L548 190L534 208L300 80L66 208z',0,'trim')+
+'<circle cx="300" cy="140" r="24" fill="#bfe3f2"'+k+'/>'+w(132)+w(392)+r(256,232,88,128,0,'trim')+r(266,242,68,118,0,'door')+'<circle cx="322" cy="304" r="5" fill="#e0c060"'+k+'/>'+r(244,358,112,14,'#bbb')}},
+cabinets:{name:'Cabinets',label:'kitchen cabinets',parts:[['upper','Upper cabinets','uppers','white'],['lower','Lower cabinets','lowers','navy'],['wall','Wall','wall','cream']],draw:function(){
+var h=r(0,0,600,420,0,'wall',0)+r(0,376,600,44,'#a8774a'),i;
+for(i=0;i<4;i++)h+=cab(60+i*120,40,120,130,'upper',140);
+h+=r(44,232,512,20,'#4a4c4e');
+for(i=0;i<4;i++)h+=cab(60+i*120,252,120,124,'lower',274);
+return h+'<path d="M262 232v-34q0-20 24-20t24 20v6" fill="none" stroke="#0b0b0b" stroke-width="7" stroke-linecap="round"/>'+r(456,196,48,36,'#f37518')}},
+shed:{name:'Shed',label:'a shed',parts:[['body','Body','body','green'],['trim','Trim','trim','white'],['door','Doors','doors','red']],draw:function(){
+return r(0,0,600,420,'#cfeaf5',0,0)+r(0,350,600,70,'#6f9a3c')+p('M130 360V180L190 100L300 66L410 100L470 180V360z',0,'body')+
+p('M106 190L176 88L300 46L424 88L494 190L470 190L410 106L300 70L190 106L130 190z',0,'trim')+
+r(130,346,340,14,0,'trim')+r(130,180,14,166,0,'trim')+r(456,180,14,166,0,'trim')+
+r(210,182,180,178,0,'trim')+r(222,194,75,166,0,'door')+r(303,194,75,166,0,'door')+
+'<path d="M222 194L297 360M378 194L303 360" stroke="#fff" stroke-opacity=".45" stroke-width="7"/><circle cx="286" cy="280" r="5" fill="#222"/><circle cx="314" cy="280" r="5" fill="#222"/>'+r(272,116,56,44,0,'trim')+r(281,125,38,26,'#bfe3f2')}}};
+var pick={},cur='room',part='wall';
+Object.keys(S).forEach(function(n){pick[n]={};S[n].parts.forEach(function(q){pick[n][q[0]]=q[3]})});
+var art=document.getElementById('art'),parts=document.getElementById('parts'),sws=document.getElementById('sws'),sum=document.getElementById('sum'),note=document.getElementById('copied');
+var NS='http://www.w3.org/2000/svg',calm=matchMedia('(prefers-reduced-motion: reduce)'),n=0;
+Object.keys(C).forEach(function(c){var b=document.createElement('button');b.type='button';b.dataset.c=c;b.innerHTML='<i style="background:'+C[c][1]+'"></i>'+C[c][0];b.onclick=function(){paint(c)};sws.appendChild(b)});
+function draw(){
+art.innerHTML=S[cur].draw();art.setAttribute('aria-label','Illustration of '+S[cur].label);
+art.querySelectorAll('[data-s]').forEach(function(e){e.setAttribute('fill',C[pick[cur][e.dataset.s]][1]);e.onclick=function(){part=e.dataset.s;sync()}});
+parts.innerHTML='';S[cur].parts.forEach(function(q){var b=document.createElement('button');b.type='button';b.dataset.p=q[0];b.innerHTML='<i></i>'+q[1];b.onclick=function(){part=q[0];sync()};parts.appendChild(b)});
+sync()}
+function sync(){
+parts.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.p===part);b.firstChild.style.background=C[pick[cur][b.dataset.p]][1]});
+sws.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.c===pick[cur][part])});
+sum.textContent=S[cur].name+': '+S[cur].parts.map(function(q){return C[pick[cur][q[0]]][0].toLowerCase()+' '+q[2]}).join(', ')+'.';note.textContent=''}
+function paint(c){
+if(pick[cur][part]===c)return;pick[cur][part]=c;
+var els=art.querySelectorAll('[data-s="'+part+'"]:not([data-tmp])'),hex=C[c][1];
+if(calm.matches){els.forEach(function(e){e.setAttribute('fill',hex)});sync();return}
+/* wet paint runs down the chosen part */
+var id='run'+(++n),d='M0 -90H600V420',x=600,i=0,L=[34,70,18,52,26,84,40];
+while(x>0){var l=420+L[i++%7];d+='C'+(x-14)+' 420 '+(x-10)+' '+l+' '+(x-22)+' '+l+'S'+(x-30)+' 420 '+(x-46)+' 420';x-=46}
+var cp=document.createElementNS(NS,'clipPath');cp.id=id;cp.innerHTML='<path d="'+d+'Z"/>';art.appendChild(cp);
+var tmp=[];els.forEach(function(e){var t=e.cloneNode();t.setAttribute('data-tmp','1');t.setAttribute('fill',hex);t.setAttribute('clip-path','url(#'+id+')');t.style.pointerEvents='none';e.parentNode.insertBefore(t,e.nextSibling);tmp.push(t)});
+var path=cp.firstChild,t0=null;path.setAttribute('transform','translate(0 -510)');
+function step(ts){if(t0===null)t0=ts;var q=Math.min(1,(ts-t0)/650);path.setAttribute('transform','translate(0 '+(-510*Math.pow(1-q,2))+')');
+if(q<1)requestAnimationFrame(step);else{els.forEach(function(e){e.setAttribute('fill',hex)});tmp.forEach(function(t){t.remove()});cp.remove()}}
+requestAnimationFrame(step);sync()}
+document.querySelectorAll('[data-scene]').forEach(function(b){b.onclick=function(){cur=b.dataset.scene;part=S[cur].parts[0][0];document.querySelectorAll('[data-scene]').forEach(function(o){o.setAttribute('aria-pressed',o===b)});draw()}});
+document.getElementById('copy').onclick=function(){
+var text=sum.textContent+' Monster Painting LLC, (262) 408-1100.';
+function ok(){note.textContent='Copied. Paste it into a note or text.'}
+function old(){var a=document.createElement('textarea');a.value=text;document.body.appendChild(a);a.select();var done=false;try{done=document.execCommand('copy')}catch(e){}a.remove();if(done)ok();else note.textContent='Copy did not work here. Select the line above to copy it.'}
+if(navigator.clipboard)navigator.clipboard.writeText(text).then(ok,old);else old()};
+draw();
+try{var day=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short'}).format(new Date());document.querySelectorAll('.hours tr').forEach(function(t){if(t.dataset.d.indexOf(day)>-1)t.className='today'})}catch(e){}
+})();
+</script>
+</body>
+</html>
