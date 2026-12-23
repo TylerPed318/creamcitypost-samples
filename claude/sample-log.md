@@ -8,14 +8,14 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 19 scheduled run (~8 AM CT): CCP-333, 335, 345 and 347 v1 shipped, 0 credits (Sonnet helpers; all photos hotlinked unseen). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 22 scheduled run (~2 PM CT): CCP-348, 349, 350 and 351 v1 shipped, 0 credits (Sonnet helpers; 348/351 photo-free, 349/350 photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 23 scheduled run (~8 AM CT): CCP-352, 353, 354 and 355 v1 shipped, 0 credits (Sonnet helpers; all photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 23 scheduled run (~2 PM CT): CCP-356, 357 and 358 v1 shipped, 0 credits (Sonnet helpers; 357 photo-free, 356/358 photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-356 (Dec 23 ~2:05 PM CT, scheduled run)
-in progress — CCP-357 (Dec 23 ~2:05 PM CT, scheduled run)
-in progress — CCP-358 (Dec 23 ~2:05 PM CT, scheduled run)
+done — CCP-356 v1 (Dec 23 ~2 PM CT scheduled run; 0 credits; ready1a2a487be57223d8 SENT to Tyler only; 50 ft boom-truck height scale + 'Light up your job' dusk property picker to mailto + open-now; Established 2003 used over '20 years'; only 2 real photos; photos/logo hotlinked unseen)
+done — CCP-357 v1 (Dec 23 ~2 PM CT scheduled run; 0 credits; ready1a2a487c1ddce8f0 SENT to Tyler only; photo-free, claw-swipe paint strokes + drip edges, 4-scene paint picker with copyable summary; no email on site so call/book only; $65 drywall price left out; logo unseen)
+done — CCP-358 v1 (Dec 23 ~2 PM CT scheduled run; 0 credits; ready1a2a487c20bd30c5 SENT to Tyler only; gnawed-edge bark motif, mulch yard calculator from posted per-yard prices to sms/mailto; Debbi Miller + Ethan verbatim; 8 vs 9 mulch types and coupon left out; half-yard rounding to confirm; i0.wp.com photos/logo unseen)
 done — CCP-352 v1 (Dec 23 ~8 AM CT scheduled run; 0 credits; ready1a2a33ec8181d27a SENT to Tyler only; growing-branch motif, 7-spot "Walk around your tree" picker to mailto + open-now; Germantown used vs leads list Okauchee; Google link is a Maps search; small photos/icon hotlinked unseen)
 done — CCP-353 v1 (Dec 23 ~8 AM CT scheduled run; 0 credits; ready1a2a33ec9e41471a SENT to Tyler only; brick-course motif, 7-part cutaway chimney + town picker to mailto; 35 years credited to Ross; master mason/guarantee are own-site claims; photos/logo hotlinked unseen)
 done — CCP-354 v1 (Dec 23 ~8 AM CT scheduled run; 0 credits; ready1a2a33ecb62711c6 SENT to Tyler only; plank-board motif, matte/satin/glossy floor + job + 16-area quote mailto; Floor vs Floors name and Brown Deer vs Milwaukee flagged; photos/logo hotlinked full size unseen, page weight unchecked)
@@ -149,6 +149,9 @@ done — CCP-193 v1 (Dec 3 scheduled run; 0 credits; ready1a23d175d118f379 confi
 - CCP-186 v2 revision 1a239077acc48363 requests generated hero, conflicting with current scheduled real-company-photo-only rule; status 1a23c7117265f8e4 SENT to Tyler. v1 unchanged.
 
 ## Handled emails (don't reprocess)
+CCP-356 brief1a2a453414de401a handled; v1 ready1a2a487be57223d8 SENT, 0 credits.
+CCP-357 brief1a2a453717cdaed4 handled; v1 ready1a2a487c1ddce8f0 SENT, 0 credits.
+CCP-358 brief1a2a45391d91c819 handled; v1 ready1a2a487c20bd30c5 SENT, 0 credits.
 CCP-333 brief1a28e6fddc93dcc7 handled; v1 ready1a28ea42bee8f5c5 SENT, 0 credits.
 CCP-335 brief1a28e7004cd5ad3e handled; v1 ready1a28ea42bd227d7f SENT, 0 credits.
 CCP-345 brief1a28e702ac415d90 handled; v1 ready1a28ea42d1a06487 SENT, 0 credits.
@@ -413,6 +416,9 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-353 | RAMP Chimney Restoration LLC | Chimney, Bayside | brief 1a2a31002574f218 | v1 | ramp-chimney-restoration/ | Ready emailed Dec 23; cutaway chimney picker, photos unseen, 0 credits |
 | CCP-354 | Quality Floor Services LLC | Hardwood floors, Brown Deer | brief 1a2a3100c436a0ca | v1 | quality-floor-services/ | Ready emailed Dec 23; finish simulator, name mismatch noted, photos unseen, 0 credits |
 | CCP-355 | Stomper Concrete | Concrete, West Milwaukee | brief 1a2a310145150c6d | v1 | stomper-concrete/ | Ready emailed Dec 23; slab size planner, photos unseen, 0 credits |
+| CCP-356 | JM Electrical Contractors | Electrical, Waukesha | brief 1a2a453414de401a | v1 | jm-electrical-contractors/ | Ready emailed Dec 23; property light-up picker, photos unseen, 0 credits |
+| CCP-357 | Monster Painting LLC | Painting, Waukesha | brief 1a2a453717cdaed4 | v1 | monster-painting/ | Ready emailed Dec 23; photo-free, 4-scene paint picker, 0 credits |
+| CCP-358 | WoodChucker's Landscaping Mulch & More | Mulch/landscaping, Waukesha | brief 1a2a45391d91c819 | v1 | woodchuckers-mulch/ | Ready emailed Dec 23; mulch yard calculator, photos unseen, 0 credits |
 | CCP-325 | Urban's Plumbing | Plumbing, Menomonee Falls | brief 1a2842389edb63c1 | v1 | urbans-plumbing/ | Ready emailed Dec 17; service finder + county check, photo-free, 0 credits |
 | CCP-322 | Zombor Home Repair | Handyman, Pewaukee (Facebook only) | brief 1a284235fd9195c5 | v2 | zombor-home-repair/ | v2 ready emailed Dec 17 (builder note removed); pick-a-door quote, photo-free, 0 credits |
 | CCP-321 | Zapata painting LLC | Painting, Waukesha (Facebook only) | brief 1a2842329b0392a1 | v2 | zapata-painting/ | v2 ready emailed Dec 17 (builder note removed); project planner, photo-free, 0 credits |
