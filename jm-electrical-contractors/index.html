@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>JM Electrical Contractors — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232d2d2f'/%3E%3Ctext x='32' y='44' font-family='Arial Narrow,Arial' font-size='32' font-weight='700' text-anchor='middle' fill='%234fc0f5'%3EJM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Saira+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#0485c7;--deep:#00679c;--sky:#4fc0f5;--char:#2d2d2f;--black:#111;--white:#fff;--mist:#eef4f8;--disp:"Saira Condensed","Arial Narrow",sans-serif;--body:"Public Sans",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:400 17px/1.55 var(--body);color:var(--char);background:var(--white)}
+img{display:block;max-width:100%}
+a{color:var(--deep)}
+:focus-visible{outline:3px solid #ffb000;outline-offset:3px}
+h1,h2,h3{font-family:var(--disp);line-height:.95;color:var(--black);text-wrap:balance}
+h2{font-size:clamp(2.4rem,5vw,4.2rem);font-weight:800}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 22px;font:700 1.25rem var(--disp);letter-spacing:.02em;text-decoration:none;white-space:nowrap;background:var(--deep);color:var(--white);border:2px solid var(--deep);border-radius:4px;transition:background .2s,color .2s}
+.btn:hover{background:var(--black);border-color:var(--black);color:var(--white)}
+.btn.alt{background:transparent;color:var(--black);border-color:var(--black)}
+.btn.alt:hover{background:var(--black);color:var(--white)}
+header{position:sticky;top:0;z-index:20;background:var(--white);border-bottom:4px solid var(--blue)}
+.bar{display:flex;align-items:center;gap:12px;min-height:68px}
+.logo{display:flex;align-items:center;min-height:44px;margin-right:auto;min-width:0}
+.logo img{height:44px;width:auto;aspect-ratio:4.6/1;object-fit:contain;max-width:100%}
+nav.top{display:none}
+nav a{display:flex;align-items:center;min-height:44px;color:var(--char);font-weight:600;font-size:.88rem;text-decoration:none;white-space:nowrap}
+nav a:hover{color:var(--deep);text-decoration:underline}
+.bar .btn{min-height:46px;display:none}
+details{position:relative}
+summary{list-style:none;cursor:pointer;min-height:44px;min-width:64px;display:flex;align-items:center;justify-content:center;border:2px solid var(--black);border-radius:4px;font:700 1.1rem var(--disp)}
+summary::-webkit-details-marker{display:none}
+details nav{position:absolute;right:0;top:54px;background:var(--white);border:2px solid var(--black);padding:6px 18px;min-width:240px}
+@media(min-width:601px){.bar .btn{display:inline-flex}}
+@media(min-width:1240px){details{display:none}nav.top{display:flex;flex-basis:100%;justify-content:flex-end;gap:26px}.bar{flex-wrap:wrap;column-gap:20px;row-gap:6px;padding-top:8px}.bar .logo{order:0}.bar .btn{order:1}nav.top{order:2;border-top:1px solid #dde3e8}}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;padding-block:18px 40px}
+.place{font:700 1.15rem var(--disp);color:var(--deep);letter-spacing:.03em}
+h1{font-size:clamp(2.75rem,6.4vw,6rem);font-weight:800;margin:4px 0 12px}
+h1 em{font-style:normal;color:var(--blue)}
+.sub{max-width:34em;margin-bottom:14px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.shot{position:relative;padding-left:22px}
+.shot::before{content:"";position:absolute;left:0;top:0;bottom:0;width:16px;background:repeating-linear-gradient(to bottom,var(--black) 0 2px,transparent 2px 12px)}
+.shot::after{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--black)}
+.ph{aspect-ratio:4/3;width:100%;height:auto;object-fit:cover;background:linear-gradient(160deg,#0b1630,#0485c7)}
+figcaption{font-size:.85rem;margin-top:6px;color:#55555a}
+@media(max-width:600px){.hero .sub{font-size:.98rem;line-height:1.45}.hero .btn{padding:0 16px;font-size:1.15rem}}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:44px;align-items:center;padding-block:52px 64px}.sub{font-size:1.15rem;margin-bottom:24px}}
+.proof{background:var(--deep);color:var(--white)}
+.proof ul{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;padding-block:22px}
+.proof li{font-size:.9rem;line-height:1.3}
+.proof b{display:block;font:700 1.55rem/1.05 var(--disp)}
+@media(min-width:900px){.proof ul{grid-template-columns:repeat(4,auto);justify-content:space-between}.proof b{font-size:2rem}}
+.boom{background:var(--char);color:var(--white);overflow:hidden}
+.boom h2,.boom h3{color:var(--white)}
+.boom .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;padding-block:56px 0}
+.boom h2 span{display:block;font-size:clamp(6rem,17vw,13rem);line-height:.82;color:var(--sky)}
+.boom ul{list-style:none;margin-top:24px}
+.boom li{font:600 1.5rem/1.15 var(--disp);padding:12px 0;border-top:1px solid #55555b}
+.boom .lnk{display:inline-flex;align-items:center;min-height:44px;color:var(--sky);font-weight:700;margin-top:8px}
+.boomsvg{width:100%;max-width:560px;height:auto;justify-self:center;align-self:end;display:block}
+.boomsvg text{font:700 26px var(--disp);fill:#fff}.boomsvg .ft{fill:#4fc0f5;font-size:22px}
+.arm{transform-origin:222px 548px}
+.js .arm{transform:rotate(38deg);transition:transform 1.6s cubic-bezier(.3,.7,.2,1)}
+.js .up .arm{transform:none}
+@media(min-width:900px){.boom .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding-block:80px 0}.boom .copy{padding-bottom:80px;align-self:center}}
+.lights{background:var(--mist);padding-block:60px}
+.lights .intro{max-width:36em;margin:12px 0 24px}
+.stage{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+@media(min-width:980px){.stage{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:start}}
+#scene{display:block;width:100%;height:auto;border-radius:8px}
+.spot{cursor:pointer}
+.hit{fill:transparent;stroke:transparent;stroke-width:3;stroke-dasharray:8 8}
+.spot:hover .hit{stroke:#4fc0f5}
+.spot.on .hit{stroke:#ffd66b;stroke-dasharray:none}
+.wall{fill:#4a5668}.roof,.trim{fill:#2b3547}.awn{fill:#0485c7}.door{fill:#1c2432}.box{fill:#b9c2cf}.car{fill:#8b97a9}
+.lit{fill:#1b2534;transition:fill .3s}.led{fill:#3b4656}.water{fill:#17486b;transition:fill .3s}.glow{fill:#2a5a7a}.cone{fill:#ffd66b;opacity:0;transition:opacity .3s}
+.on .lit{fill:#ffd66b}.on .led{fill:#62f08a}.on .water{fill:#22b5e8}.on .glow{fill:#fff}.on .cone{opacity:.3}.on .wall{fill:#6b7a92}.on .glowline{stroke:#ffd66b;stroke-width:12}
+.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+@media(min-width:700px){.chips{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.chip{display:flex;align-items:center;gap:9px;min-height:48px;padding:6px 12px;font:600 1.15rem/1.1 var(--disp);text-align:left;background:var(--white);color:var(--black);border:2px solid #b8c4cd;border-radius:4px;cursor:pointer}
+.chip i{flex:none;width:12px;height:12px;border-radius:50%;border:2px solid var(--char)}
+.chip[aria-pressed="true"]{background:var(--black);border-color:var(--black);color:var(--white)}
+.chip[aria-pressed="true"] i{background:#ffd66b;border-color:#ffd66b}
+.panel{background:var(--white);border-top:8px solid var(--black);padding:22px;min-width:0}
+.panel h3{font-size:1.9rem}
+.panel dl{margin:12px 0}
+.panel dt{font:700 1.3rem var(--disp);color:var(--deep);margin-top:12px}
+.panel dd{font-size:.95rem}
+.panel .btns{margin-top:16px}
+.panel .btn{flex:1 1 200px}
+.reset{min-height:44px;background:none;border:0;color:var(--deep);font:700 .95rem var(--body);text-decoration:underline;cursor:pointer;margin-top:6px}
+.power{padding-block:64px;display:grid;grid-template-columns:minmax(0,1fr);gap:36px}
+.power figure{max-width:460px;width:100%;margin-inline:auto}
+.power .ph{aspect-ratio:3/4}
+.badge{display:inline-block;font-weight:700;font-size:.9rem;padding:6px 12px;border-radius:30px;background:var(--mist);margin-top:18px}
+.badge.open{background:#d9f3df;color:#11552a}
+.hours{border-collapse:collapse;width:100%;max-width:420px;margin:10px 0 22px}
+.hours th,.hours td{text-align:left;padding:10px 0;border-bottom:1px solid #cfd6dc}
+.hours td{text-align:right;font-weight:600}
+.em{font:800 clamp(2rem,3.6vw,2.9rem)/1 var(--disp);color:var(--black);border-left:8px solid var(--blue);padding-left:16px;margin-top:22px}
+.gen{margin-top:18px;max-width:34em}
+@media(min-width:900px){.power{grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:64px;align-items:center}}
+.close{background:var(--black);color:var(--white);padding-block:64px}
+.close .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+.close h2{color:var(--white)}
+.close p{margin-top:14px;max-width:32em}
+.close .btn.alt{color:var(--white);border-color:var(--white)}
+.close .btn.alt:hover{background:var(--white);color:var(--black)}
+.close .btns{margin-top:22px}
+.card{background:var(--white);color:var(--char);padding:24px;border-top:8px solid var(--blue);min-width:0}
+.card address{font-style:normal}
+.card a{display:flex;align-items:center;min-height:44px;font-weight:700;min-width:0;overflow-wrap:anywhere}
+@media(min-width:900px){.close .wrap{grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-items:center}}
+footer{font-size:.85rem;padding-block:24px;color:#4b4b50}
+.dock{display:none}
+@media(max-width:600px){.dock{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--white);border-top:2px solid var(--black);padding:8px 10px}.dock .btn{padding:0 8px;min-height:50px;font-size:1.15rem}body{padding-bottom:70px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.js .arm{transform:none}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+<header><div class="wrap bar">
+<a class="logo" href="#main"><img src="https://le-cdn.hibuwebsites.com/760f42a1d4624a478f8f55aac128206d/dms3rep/multi/opt/jm-electrical-contractors-logo-540w.png" width="540" height="117" alt="JM Electrical Contractors"></a>
+<a class="btn" href="tel:+12625749473">Call (262) 574-9473</a>
+<details><summary>Menu</summary><nav aria-label="Pages"><a href="https://www.jmelec.com/residential-electrical-services">Residential</a><a href="https://www.jmelec.com/commercial-electrical-services">Commercial</a><a href="https://www.jmelec.com/industrial-electrical-services">Industrial</a><a href="https://www.jmelec.com/emergency-back-up-generators">Generators</a><a href="https://www.jmelec.com/electrical-vehicle-chargers">EV Chargers</a><a href="https://www.jmelec.com/about">About</a><a href="https://www.jmelec.com/contact">Contact</a><a href="https://www.jmelec.com/request-an-estimate">Request an Estimate</a></nav></details>
+<nav class="top" aria-label="Site pages"><a href="https://www.jmelec.com/residential-electrical-services">Residential</a><a href="https://www.jmelec.com/commercial-electrical-services">Commercial</a><a href="https://www.jmelec.com/industrial-electrical-services">Industrial</a><a href="https://www.jmelec.com/emergency-back-up-generators">Generators</a><a href="https://www.jmelec.com/electrical-vehicle-chargers">EV Chargers</a><a href="https://www.jmelec.com/about">About</a><a href="https://www.jmelec.com/contact">Contact</a><a href="https://www.jmelec.com/request-an-estimate">Request an Estimate</a></nav>
+</div></header>
+<main id="main">
+<section class="wrap hero">
+<div>
+<p class="place">Waukesha, WI and surrounding areas</p>
+<h1>Residential, commercial <em>&amp;</em> industrial electricians</h1>
+<p class="sub">A family-owned electrical contractor, established 2003. Licensed and insured technicians, with free estimates.</p>
+<div class="btns"><a class="btn" href="tel:+12625749473">Call (262) 574-9473</a><a class="btn alt" href="#lights">Plan your job</a></div>
+</div>
+<figure class="shot"><img class="ph" src="https://le-cdn.hibuwebsites.com/760f42a1d4624a478f8f55aac128206d/dms3rep/multi/opt/JM+Electrical+Pool-1920w.jpg" width="1920" height="1440" alt="Pool and patio with lighting" fetchpriority="high"></figure>
+</section>
+<section class="proof" aria-label="At a glance"><ul class="wrap">
+<li><b>Established 2003</b>Family-owned in Waukesha</li>
+<li><b>FREE Estimates</b>Licensed and insured technicians</li>
+<li><b>1-Year Labor Warranty</b>OSHA-Certified</li>
+<li><b>Generac-approved</b>Back-up generator dealer</li>
+</ul></section>
+<section class="boom" aria-labelledby="boomh"><div class="wrap">
+<div class="copy">
+<h2 id="boomh"><span>50 ft.</span>DOT-Certified Boom-Truck</h2>
+<ul><li>Commercial maintenance contracts</li><li>Fire alarm wiring</li><li>Commercial design/build</li></ul>
+<a class="lnk" href="https://www.jmelec.com/commercial-electrical-services">Commercial electrical services &rarr;</a>
+</div>
+<svg class="boomsvg" viewBox="0 0 560 700" role="img" aria-label="Drawing of a boom truck with its boom raised beside a height scale marked 0 to 50 feet">
+<g class="num"><path d="M70 650H100" stroke="#fff" stroke-width="3"/><text x="60" y="658" text-anchor="end">0</text><path d="M82 626H100" stroke="#8d8d93" stroke-width="2"/><path d="M82 602H100" stroke="#8d8d93" stroke-width="2"/><path d="M82 578H100" stroke="#8d8d93" stroke-width="2"/><path d="M82 554H100" stroke="#8d8d93" stroke-width="2"/><path d="M70 530H100" stroke="#fff" stroke-width="3"/><text x="60" y="538" text-anchor="end">10</text><path d="M82 506H100" stroke="#8d8d93" stroke-width="2"/><path d="M82 482H100" stroke="#8d8d93" stroke-width="2"/><path d="M82 458H100" stroke="#8d8d93" stroke-width="2"/><path d="M82 434H100" stroke="#8d8d93" stroke-width="2"/><path d="M70 410H100" stroke="#fff" stroke-width="3"/><text x="60" y="418" text-anchor="end">20</text><path d="M82 386H100" stroke="#8d8d93" stroke-width="2"/><path d="M82 362H100" stroke="#8d8d93" stroke-width="2"/><path d="M82 338H100" stroke="#8d8d93" stroke-width="2"/><path d="M82 314H100" stroke="#8d8d93" stroke-width="2"/><path d="M70 290H100" stroke="#fff" stroke-width="3"/><text x="60" y="298" text-anchor="end">30</text><path d="M82 266H100" stroke="#8d8d93" stroke-width="2"/><path d="M82 242H100" stroke="#8d8d93" stroke-width="2"/><path d="M82 218H100" stroke="#8d8d93" stroke-width="2"/><path d="M82 194H100" stroke="#8d8d93" stroke-width="2"/><path d="M70 170H100" stroke="#fff" stroke-width="3"/><text x="60" y="178" text-anchor="end">40</text><path d="M82 146H100" stroke="#8d8d93" stroke-width="2"/><path d="M82 122H100" stroke="#8d8d93" stroke-width="2"/><path d="M82 98H100" stroke="#8d8d93" stroke-width="2"/><path d="M82 74H100" stroke="#8d8d93" stroke-width="2"/><path d="M70 50H100" stroke="#fff" stroke-width="3"/><text x="60" y="58" text-anchor="end">50</text><text x="60" y="24" text-anchor="end" class="ft">FT</text></g>
+<path d="M100 50V650" stroke="#8d8d93" stroke-width="2"/>
+<path class="lvl" d="M100 50H540" stroke="#4fc0f5" stroke-width="2" stroke-dasharray="3 9"/>
+<path d="M20 668H550" stroke="#6b6b72" stroke-width="3"/>
+<g class="arm">
+<path d="M222 548L352 250" stroke="#0485c7" stroke-width="30" stroke-linecap="round"/>
+<path d="M330 300L452 68" stroke="#4fc0f5" stroke-width="18" stroke-linecap="round"/>
+<path d="M244 580L298 424" stroke="#c9c9ce" stroke-width="9"/>
+<circle cx="352" cy="250" r="9" fill="#fff"/>
+<path d="M428 50h54v40h-54z" fill="#fff"/><path d="M428 64h54" stroke="#0485c7" stroke-width="6"/>
+</g>
+<g>
+<path d="M140 588H430V626H140z" fill="#e9e9ec"/>
+<path d="M352 530h54l34 40v56h-88z" fill="#fff"/><path d="M364 542h38l23 28h-61z" fill="#2d2d2f"/>
+<path d="M188 544h68v44h-68z" fill="#0485c7"/>
+<path d="M140 600H352" stroke="#0485c7" stroke-width="8"/>
+<path d="M136 626l-26 40m320-40l34 40" stroke="#c9c9ce" stroke-width="8"/>
+<g fill="#111" stroke="#c9c9ce" stroke-width="7"><circle cx="190" cy="638" r="27"/><circle cx="252" cy="638" r="27"/><circle cx="396" cy="638" r="27"/></g>
+</g></svg>
+</div></section>
+<section class="lights" id="lights" aria-labelledby="lh"><div class="wrap">
+<h2 id="lh">Light up your job</h2>
+<p class="intro">Tap anything on the property, or use the buttons under it. Light as many as you need, then send them to us as one estimate request.</p>
+<div class="stage">
+<div><svg id="scene" viewBox="0 0 1000 560" role="img" aria-label="Dusk drawing of a house with a pool, a storefront, a plant, a generator, an EV charger, a light pole and a boom truck"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1630"/><stop offset=".7" stop-color="#28416b"/><stop offset="1" stop-color="#7a6a86"/></linearGradient></defs><rect width="1000" height="560" fill="url(#sky)"/><g fill="#fff" opacity=".7"><circle cx="80" cy="50" r="2"/><circle cx="240" cy="90" r="1.5"/><circle cx="420" cy="40" r="2"/><circle cx="610" cy="100" r="1.5"/><circle cx="760" cy="45" r="2"/><circle cx="930" cy="80" r="1.5"/></g><path d="M0 360H1000V560H0z" fill="#17202b"/><path d="M0 454H1000" stroke="#2c3846" stroke-width="3"/><g class="spot" data-id="plant" aria-hidden="true"><rect class="hit" x="690" y="90" width="295" height="272" rx="12"/><path class="wall" d="M700 360V220l70 40v-40l70 40v-40l70 40V250h65V360z"/><path class="wall" d="M925 250V110h32v140z"/><path class="glowline" d="M925 125h32"/><rect class="lit" x="718" y="290" width="38" height="34"/><rect class="lit" x="773" y="290" width="38" height="34"/><rect class="lit" x="828" y="290" width="38" height="34"/><rect class="lit" x="883" y="290" width="38" height="34"/><rect class="lit" x="938" y="290" width="38" height="34"/></g><g class="spot" data-id="store" aria-hidden="true"><rect class="hit" x="455" y="168" width="228" height="194" rx="12"/><path class="wall" d="M465 360V200h208v160z"/><path class="trim" d="M465 200h208v34H465z"/><path class="awn" d="M475 248h188l10 28H465z"/><rect class="lit" x="483" y="290" width="68" height="56"/><rect class="lit" x="587" y="290" width="68" height="56"/><rect class="door" x="557" y="290" width="24" height="70"/></g><g class="spot" data-id="house" aria-hidden="true"><rect class="hit" x="40" y="150" width="250" height="212" rx="12"/><path class="wall" d="M60 360V245h200v115z"/><path class="roof" d="M45 252L160 165l115 87z"/><rect class="lit" x="82" y="272" width="44" height="40"/><rect class="lit" x="194" y="272" width="44" height="40"/><rect class="lit" x="142" y="222" width="36" height="26"/><rect class="door" x="142" y="295" width="36" height="65"/></g><g class="spot" data-id="lamp" aria-hidden="true"><rect class="hit" x="380" y="185" width="75" height="210" rx="12"/><path class="cone" d="M402 215L372 392h90L432 215z"/><path d="M417 392V205" stroke="#9aa5b5" stroke-width="7"/><path class="lit" d="M392 200h50l-8 18h-34z"/></g><g class="spot" data-id="gen" aria-hidden="true"><rect class="hit" x="290" y="296" width="92" height="82" rx="12"/><rect class="box" x="300" y="312" width="72" height="52" rx="6"/><path d="M310 326h30M310 336h30M310 346h30" stroke="#0b1630" stroke-width="4"/><circle class="led" cx="356" cy="326" r="7"/></g><g class="spot" data-id="pool" aria-hidden="true"><rect class="hit" x="35" y="400" width="300" height="135" rx="12"/><ellipse cx="185" cy="470" rx="140" ry="52" fill="#c9c9ce"/><ellipse class="water" cx="185" cy="470" rx="124" ry="40"/><g class="glow"><circle cx="135" cy="476" r="9"/><circle cx="185" cy="488" r="9"/><circle cx="235" cy="476" r="9"/></g></g><g class="spot" data-id="ev" aria-hidden="true"><rect class="hit" x="350" y="400" width="220" height="135" rx="12"/><rect class="box" x="368" y="422" width="34" height="84" rx="8"/><circle class="led" cx="385" cy="444" r="8"/><path d="M400 470q30 40 62 8" fill="none" stroke="#9aa5b5" stroke-width="6"/><path class="car" d="M440 500v-30l24-6 22-28h44l24 30 10 8v26z"/><path class="lit" d="M490 444h16v20h-32zM514 444h13l16 20h-29z"/><g fill="#0b0f16"><circle cx="472" cy="501" r="17"/><circle cx="537" cy="501" r="17"/></g></g><g class="spot" data-id="truck" aria-hidden="true"><rect class="hit" x="625" y="370" width="355" height="165" rx="12"/><path d="M712 470L800 420 892 388" fill="none" stroke="#4fc0f5" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path class="lit" d="M884 372h30v24h-30z"/><path d="M660 478h220v26H660z" fill="#e9e9ec"/><path d="M880 446h40l28 28v30h-68z" fill="#fff"/><path class="lit" d="M888 454h28l19 20h-47z"/><path d="M690 454h46v24h-46z" fill="#0485c7"/><g fill="#0b0f16" stroke="#9aa5b5" stroke-width="5"><circle cx="694" cy="508" r="19"/><circle cx="740" cy="508" r="19"/><circle cx="912" cy="508" r="19"/></g></g></svg><div class="chips" role="group" aria-label="Choose what you need"><button type="button" class="chip" data-id="house" aria-pressed="false"><i aria-hidden="true"></i>House</button><button type="button" class="chip" data-id="pool" aria-pressed="false"><i aria-hidden="true"></i>Pool</button><button type="button" class="chip" data-id="store" aria-pressed="false"><i aria-hidden="true"></i>Storefront</button><button type="button" class="chip" data-id="plant" aria-pressed="false"><i aria-hidden="true"></i>Plant</button><button type="button" class="chip" data-id="gen" aria-pressed="false"><i aria-hidden="true"></i>Generator</button><button type="button" class="chip" data-id="ev" aria-pressed="false"><i aria-hidden="true"></i>EV charger</button><button type="button" class="chip" data-id="lamp" aria-pressed="false"><i aria-hidden="true"></i>Exterior lighting</button><button type="button" class="chip" data-id="truck" aria-pressed="false"><i aria-hidden="true"></i>Boom truck</button></div></div>
+<div class="panel">
+<div aria-live="polite"><h3 id="count">The lights are off</h3><dl id="list"><dd>Pick a building, the pool, the generator or anything else you need work on.</dd></dl></div>
+<div class="btns"><a class="btn" id="mail" href="mailto:info@jmelec.com?subject=Estimate%20request">Email an estimate request</a><a class="btn alt" href="tel:+12625749473">Call (262) 574-9473</a></div>
+<button type="button" class="reset" id="reset">Lights off</button>
+</div>
+</div>
+</div></section>
+<section class="wrap power" aria-labelledby="eh">
+<figure><img class="ph" src="https://le-cdn.hibuwebsites.com/760f42a1d4624a478f8f55aac128206d/dms3rep/multi/opt/JM+Electrical+Pool+Panel+Pt.+2-2880w.jpg" width="1920" height="2560" loading="lazy" alt="Pentair pool equipment panel"><figcaption>Pentair pool equipment panel</figcaption></figure>
+<div>
+<h2 id="eh">When the power can&rsquo;t wait</h2>
+<p class="em">24-hour emergency service available</p>
+<p class="gen">We are a Generac-approved dealer for emergency back-up generators.</p>
+<p class="badge" id="badge" hidden></p>
+<table class="hours"><caption class="place" style="text-align:left">Office hours</caption>
+<tr><th scope="row">Monday to Friday</th><td>8:00 am–4:00 pm</td></tr>
+<tr><th scope="row">Saturday and Sunday</th><td>Closed</td></tr></table>
+<div class="btns"><a class="btn" href="tel:+12625749473">Call (262) 574-9473</a><a class="btn alt" href="https://www.jmelec.com/emergency-back-up-generators">Generators</a></div>
+</div>
+</section>
+<section class="close" aria-labelledby="ch"><div class="wrap">
+<div><h2 id="ch">A first look at your new site</h2>
+<p>Homes, businesses and plants in Waukesha, WI and surrounding areas: tell us what needs wiring.</p>
+<div class="btns"><a class="btn" href="tel:+12625749473">Call (262) 574-9473</a><a class="btn alt" href="mailto:info@jmelec.com?subject=Estimate%20request">Email us</a></div></div>
+<div class="card">
+<h3 style="font-size:1.7rem;margin-bottom:10px">JM Electrical Contractors, LLC</h3>
+<address>S40 W24160 Rockwood Way<br>Waukesha, WI 53189</address>
+<a href="tel:+12625749473">(262) 574-9473</a>
+<a href="mailto:info@jmelec.com">info@jmelec.com</a>
+<p style="margin:0">Mon–Fri 8:00 am–4:00 pm<br>Sat–Sun closed<br>24-Hours Emergency Service Available</p>
+</div></div></section>
+</main>
+<footer class="wrap">Website by Cream City Post · Independent website concept, not the official JM Electrical Contractors site. Logo, photos, services, hours and contact details from jmelec.com.</footer>
+<div class="dock"><a class="btn" href="tel:+12625749473">Call (262) 574-9473</a><a class="btn alt" href="#lights">Estimate</a></div>
+<script>
+(function(){
+var D={house:["House","Service upgrades, rewiring including knob-and-tube, low voltage, remodeling, fire/water restoration"],
+pool:["Pool","Residential pool electrical work"],
+store:["Storefront","Commercial maintenance contracts, fire alarm wiring, design/build"],
+plant:["Plant","Industrial machine wiring"],
+gen:["Generator","Emergency back-up generators from a Generac-approved dealer"],
+ev:["EV charger","Electric vehicle chargers"],
+lamp:["Exterior lighting","Lighting outside your home or business"],
+truck:["Boom truck","50 ft. DOT-Certified Boom-Truck for commercial work"]};
+var on=[],list=document.getElementById('list'),count=document.getElementById('count'),mail=document.getElementById('mail'),empty=list.innerHTML;
+function draw(){
+document.querySelectorAll('.spot').forEach(function(g){g.classList.toggle('on',on.indexOf(g.dataset.id)>-1)});
+document.querySelectorAll('.chip').forEach(function(b){b.setAttribute('aria-pressed',on.indexOf(b.dataset.id)>-1)});
+count.textContent=on.length?on.length+(on.length>1?' lights on':' light on'):'The lights are off';
+list.innerHTML=on.length?on.map(function(i){return '<dt>'+D[i][0]+'</dt><dd>'+D[i][1]+'</dd>'}).join(''):empty;
+var body='Hello JM Electrical,\n\nI would like an estimate for:\n'+on.map(function(i){return '- '+D[i][0]+': '+D[i][1]}).join('\n')+'\n\nName:\nAddress:\nPhone:\n';
+mail.href='mailto:info@jmelec.com?subject=Estimate%20request'+(on.length?'&body='+encodeURIComponent(body):'');
+}
+function tog(e){var i=e.currentTarget.dataset.id,k=on.indexOf(i);k>-1?on.splice(k,1):on.push(i);draw()}
+document.querySelectorAll('.spot,.chip').forEach(function(el){el.addEventListener('click',tog)});
+document.getElementById('reset').addEventListener('click',function(){on=[];draw()});
+var det=document.querySelector('details');
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&det.open){det.open=false;det.querySelector('summary').focus()}});
+var svg=document.querySelector('.boomsvg');
+if('IntersectionObserver' in window){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){svg.parentNode.classList.add('up');o.disconnect()}},{threshold:.35}).observe(svg)}else svg.parentNode.classList.add('up');
+try{var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+var m=(+p.hour%24)*60+ +p.minute,open=['Sat','Sun'].indexOf(p.weekday)<0&&m>=480&&m<960,b=document.getElementById('badge');
+b.textContent=open?'Office open now':'Office closed now';b.classList.toggle('open',open);b.hidden=false}catch(e){}
+})();
+</script>
+</body>
+</html>
