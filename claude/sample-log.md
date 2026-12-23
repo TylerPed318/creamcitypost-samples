@@ -13,6 +13,9 @@
 - Dec 23 scheduled run (~8 AM CT): CCP-352, 353, 354 and 355 v1 shipped, 0 credits (Sonnet helpers; all photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-356 (Dec 23 ~2:05 PM CT, scheduled run)
+in progress — CCP-357 (Dec 23 ~2:05 PM CT, scheduled run)
+in progress — CCP-358 (Dec 23 ~2:05 PM CT, scheduled run)
 done — CCP-352 v1 (Dec 23 ~8 AM CT scheduled run; 0 credits; ready1a2a33ec8181d27a SENT to Tyler only; growing-branch motif, 7-spot "Walk around your tree" picker to mailto + open-now; Germantown used vs leads list Okauchee; Google link is a Maps search; small photos/icon hotlinked unseen)
 done — CCP-353 v1 (Dec 23 ~8 AM CT scheduled run; 0 credits; ready1a2a33ec9e41471a SENT to Tyler only; brick-course motif, 7-part cutaway chimney + town picker to mailto; 35 years credited to Ross; master mason/guarantee are own-site claims; photos/logo hotlinked unseen)
 done — CCP-354 v1 (Dec 23 ~8 AM CT scheduled run; 0 credits; ready1a2a33ecb62711c6 SENT to Tyler only; plank-board motif, matte/satin/glossy floor + job + 16-area quote mailto; Floor vs Floors name and Brown Deer vs Milwaukee flagged; photos/logo hotlinked full size unseen, page weight unchecked)
