@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>JPRO Cleaning Service LLC — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23b8c2ff'/%3E%3Cpath d='M22 0h20v64H22z' fill='%23fff'/%3E%3Crect x='12' y='34' width='40' height='13' rx='4' fill='%232f6b4f'/%3E%3Cpath d='M32 34V8' stroke='%23333' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;700&family=Gabarito:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--green:#52a57b;--deep:#2f6b4f;--lav:#e1e3fa;--peri:#b8c2ff;--ink:#333;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:400 17px/1.55 "Albert Sans",system-ui,sans-serif;color:var(--ink);background:var(--white)}
+h1,h2,h3,.disp{font-family:Gabarito,system-ui,sans-serif;line-height:1.02;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,4.4vw,3.4rem);font-weight:900}
+a{color:var(--deep)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 6px #fff}
+.wrap{width:min(1180px,100% - 36px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 22px;border-radius:8px;border:2px solid var(--deep);background:var(--deep);color:#fff;font:700 1.02rem "Albert Sans",sans-serif;text-decoration:none;cursor:pointer;text-align:center}
+.btn:hover{background:var(--ink);border-color:var(--ink)}
+.btn.alt{background:#fff;color:var(--deep)}
+.btn.alt:hover{background:var(--lav)}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:4px solid var(--peri)}
+.bar{display:flex;align-items:center;gap:14px;min-height:68px;justify-content:space-between}
+.brand{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);min-height:44px;justify-content:center}
+.brand b{font:900 1.7rem/1 Gabarito,sans-serif;color:var(--deep);letter-spacing:.01em}
+.brand span{font-size:.74rem;font-weight:700;line-height:1.2}
+nav{display:flex;gap:2px;margin-left:auto}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;color:var(--ink);font-weight:500;font-size:.95rem;text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+header .btn{min-height:46px;padding:6px 14px;white-space:nowrap}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:var(--lav)}
+.intro{padding:56px 40px 48px max(18px,calc((100vw - 1180px)/2));align-self:center}
+.intro h1{font-size:clamp(2.4rem,4.4vw,4rem);font-weight:900}
+.intro h1 em{font-style:normal;color:var(--deep);display:block}
+.intro p{margin:18px 0 24px;max-width:30em}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.status{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.92rem;background:#fff;border-radius:30px;padding:6px 14px;margin-bottom:18px}
+.status i{width:10px;height:10px;border-radius:50%;background:#777;flex:none}
+.status.open i{background:var(--green)}
+.rug{position:relative;min-height:600px;overflow:hidden;background:#b9b6d2;border-left:10px solid #fff;touch-action:pan-y;cursor:crosshair;user-select:none;-webkit-user-select:none}
+.rug canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.wand{position:absolute;left:0;top:0;width:150px;height:48px;margin:-24px 0 0 -75px;touch-action:pan-y;cursor:grab;border:0;background:none}
+.wand:active{cursor:grabbing}
+.wand svg{position:absolute;left:0;top:0;width:150px;height:330px;overflow:visible;pointer-events:none;filter:drop-shadow(6px 10px 6px rgba(40,30,70,.35))}
+.hint{position:absolute;left:12px;right:12px;top:12px;display:flex;justify-content:space-between;align-items:center;gap:8px;pointer-events:none}
+.hint p,.hint button{pointer-events:auto;background:#fff;border-radius:8px;font-weight:700;font-size:.9rem}
+.hint p{padding:8px 12px;line-height:1.3}
+.hint button{min-height:44px;padding:6px 14px;border:2px solid var(--deep);color:var(--deep);font-family:inherit;cursor:pointer;flex:none}
+.proof{background:var(--ink);color:#fff}
+.proof ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:22px 14px;border-left:6px solid var(--green);font-size:.92rem;line-height:1.35}
+.proof b{display:block;font:800 1.45rem/1.1 Gabarito,sans-serif;color:var(--peri);margin-bottom:4px}
+section.plan{padding-block:80px}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:34px}
+.planner{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:32px;align-items:start}
+.house{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:"living living kitchen" "living living bath" "stairs hall bed";gap:8px;background:var(--ink);border:8px solid var(--ink);border-radius:6px}
+.room{background:#fff;padding:16px 14px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;border:0;min-width:0}
+.room h3{font-size:1.2rem;font-weight:800}
+.living{grid-area:living;background:repeating-linear-gradient(90deg,var(--lav) 0 46px,#eef0fd 46px 92px)}
+.kitchen,.bath{background:linear-gradient(#d9dcf3 2px,transparent 2px) 0 0/34px 34px,linear-gradient(90deg,#d9dcf3 2px,transparent 2px) 0 0/34px 34px,#fff}
+.kitchen{grid-area:kitchen}.bath{grid-area:bath}
+.stairs{grid-area:stairs;background:repeating-linear-gradient(180deg,#fff 0 20px,#dfe1f5 20px 23px)}
+.hall{grid-area:hall}.bed{grid-area:bed;background:#f1f2fd}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:8px 13px;border-radius:30px;border:2px solid var(--deep);background:#fff;color:var(--deep);font:700 .92rem "Albert Sans",sans-serif;cursor:pointer}
+.chip::before{content:"+ "}
+.chip[aria-pressed=true]{background:var(--deep);color:#fff}
+.chip[aria-pressed=true]::before{content:"✓ "}
+.extras{margin-top:22px}
+.extras h3{font-size:1.15rem;margin-bottom:10px}
+.ticket{background:var(--lav);border-radius:14px;padding:24px;position:sticky;top:92px;min-width:0}
+.ticket h3{font-size:1.6rem;font-weight:900;margin-bottom:14px}
+.ticket label{display:block;font-weight:700;margin-bottom:6px}
+.ticket select{width:100%;min-height:48px;border:2px solid var(--deep);border-radius:8px;background:#fff;font:500 1rem "Albert Sans",sans-serif;color:var(--ink);padding:0 10px}
+#list{list-style:none;margin:16px 0;background:#fff;border-radius:8px;padding:8px 14px;overflow-wrap:anywhere}
+#list li{padding:7px 0;border-bottom:1px solid var(--lav)}
+#list li:last-child{border:0}
+.ticket .cta .btn{flex:1 1 100%}
+.ticket small{display:block;margin-top:12px;font-size:.88rem}
+.work{background:var(--deep);color:#fff;padding-block:76px}
+.shots{display:flex;flex-wrap:wrap;gap:28px;justify-content:center;margin-top:34px}
+figure{width:min(280px,100%);background:#fff;color:var(--ink);padding:10px 10px 6px;border-radius:4px}
+figure:nth-child(2){transform:translateY(22px)}
+.ph{aspect-ratio:4/5;background:repeating-linear-gradient(90deg,var(--peri) 0 34px,var(--lav) 34px 68px);position:relative;overflow:hidden}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+figcaption{font-size:.9rem;font-weight:700;padding:8px 2px 2px}
+.quotes{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;margin-top:84px}
+blockquote{border-top:6px solid var(--peri);padding-top:18px}
+blockquote p{font:600 clamp(1.25rem,2.2vw,1.75rem)/1.3 Gabarito,sans-serif}
+blockquote footer{margin-top:12px;font-weight:700}
+.contact{padding-block:80px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px}
+.contact .big{display:flex;align-items:center;min-height:60px;font:900 clamp(2.1rem,5vw,3.8rem)/1 Gabarito,sans-serif;text-decoration:none;margin-top:14px}
+.contact .mail{display:flex;align-items:center;min-height:44px;font-weight:700;overflow-wrap:anywhere;min-width:0}
+.towns{margin-top:18px}
+.hours{background:var(--lav);border-radius:14px;padding:28px;align-self:start}
+.hours h3{font-size:1.5rem;margin-bottom:12px}
+.hours dl div{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 8px;border-bottom:2px solid #fff}
+.hours dt{font-weight:700}.hours dd{min-width:0}
+.hours dl div.today{background:var(--deep);color:#fff;border-radius:6px}
+.hours .cta{margin-top:20px}
+.closer{text-align:center;background:repeating-linear-gradient(90deg,var(--peri) 0 70px,var(--lav) 70px 140px);padding-block:56px}
+.closer h2{font-size:clamp(1.8rem,4vw,3rem)}
+.foot{background:var(--ink);color:#fff;font-size:.9rem;padding-block:28px}
+.foot nav{display:flex;flex-wrap:wrap;margin:0 0 10px -10px}
+.foot nav a{color:#fff}
+.mbar{display:none}
+@media(max-width:1080px){header nav{display:none}}
+@media(max-width:900px){
+ .hero,.head,.planner,.quotes,.contact{grid-template-columns:minmax(0,1fr)}
+ .intro{padding:22px 18px}
+ .rug{min-height:420px;border-left:0;border-top:8px solid #fff}
+ .ticket{position:static}
+ .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ figure:nth-child(2){transform:none}
+}
+@media(max-width:600px){
+ body{padding-bottom:76px}
+ .brand b{font-size:1.45rem}.brand span{font-size:.68rem}
+ header .btn{font-size:.9rem;padding:6px 10px}
+ .intro h1{font-size:2.45rem}
+ .intro p{margin:10px 0 14px;font-size:1rem}
+ .status{margin-bottom:10px}
+ .intro .cta{flex-wrap:nowrap}.intro .btn{flex:1;padding:8px}
+ section.plan,.contact{padding-block:52px}
+ .work{padding-block:52px}
+ .house{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"living living" "kitchen bath" "stairs hall" "bed bed";gap:6px;border-width:6px}
+ .room{padding:12px 10px;min-height:128px}
+ .chip{padding:8px 10px;font-size:.86rem}
+ .quotes{margin-top:44px}
+ .mbar{display:grid;grid-template-columns:1.5fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px;background:#fff;border-top:3px solid var(--peri)}
+ .mbar .btn{padding:6px;font-size:.98rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+ <a class="brand" href="#top"><b>JPRO</b><span>Cleaning Service LLC</span></a>
+ <nav aria-label="JPRO pages">
+  <a href="https://jprocleanmke.com/services/">Services</a><a href="https://jprocleanmke.com/gallery/">Gallery</a><a href="https://jprocleanmke.com/about-us/">About</a><a href="https://jprocleanmke.com/service-areas/">Service areas</a><a href="https://jprocleanmke.com/contact-us/">Book Now</a>
+ </nav>
+ <a class="btn" href="tel:+14144189408">Call (414) 418-9408</a>
+</div></header>
+
+<main id="top">
+<div class="hero">
+ <div class="intro">
+  <div class="status" data-status><i></i><span>By appointment</span></div>
+  <h1>One Call <em>to Clean All.</em></h1>
+  <p>Carpet, rugs, sofas, tile and ducts, plus house and commercial cleaning in Milwaukee and the suburbs around it.</p>
+  <div class="cta"><a class="btn" href="tel:+14144189408">Call now</a><a class="btn alt" href="#plan">Pick your rooms</a></div>
+ </div>
+ <div class="rug" id="rug">
+  <canvas id="nap" aria-hidden="true"></canvas>
+  <button class="wand" id="wand" type="button" aria-label="Carpet wand. Use the arrow keys to clean the carpet.">
+   <svg viewBox="0 0 150 330" aria-hidden="true">
+    <path d="M75 26 C75 90 92 130 118 190 S150 290 158 620" fill="none" stroke="#333" stroke-width="15" stroke-linecap="round"/>
+    <path d="M75 26 C75 90 92 130 118 190" fill="none" stroke="#e9ecf2" stroke-width="7" stroke-linecap="round"/>
+    <path d="M94 128 q30 -8 30 24" fill="none" stroke="#333" stroke-width="8" stroke-linecap="round"/>
+    <path d="M10 12 H140 L148 36 H2 Z" fill="#2f6b4f" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M12 31 H138" stroke="#b8c2ff" stroke-width="4"/>
+   </svg>
+  </button>
+  <div class="hint"><p><span id="pct">Drag the wand</span></p><button type="button" id="reset">Reset carpet</button></div>
+ </div>
+</div>
+
+<div class="proof"><ul class="wrap">
+ <li><b>16+ years</b>More than 16 years of cleaning</li>
+ <li><b>Family-owned</b>A minority-owned business</li>
+ <li><b>Free consultation</b>Service by appointment</li>
+ <li><b>Eco-friendly</b>All-natural, biodegradable products</li>
+</ul></div>
+
+<section class="plan wrap" id="plan">
+ <div class="head">
+  <h2>Walk us through your place.</h2>
+  <p>Tap everything that needs attention. Your list builds as you go, ready to email or read to us over the phone. Carpets can be dry or steam cleaned.</p>
+ </div>
+ <div class="planner">
+  <div>
+   <div class="house">
+    <div class="room living" role="group" aria-label="Living room"><h3>Living room</h3><div class="chips" data-room="Living room"><button class="chip" aria-pressed="false">Carpet</button><button class="chip" aria-pressed="false">Area rug</button><button class="chip" aria-pressed="false">Sofa / upholstery</button><button class="chip" aria-pressed="false">Leather furniture</button></div></div>
+    <div class="room kitchen" role="group" aria-label="Kitchen"><h3>Kitchen</h3><div class="chips" data-room="Kitchen"><button class="chip" aria-pressed="false">Tile &amp; grout</button></div></div>
+    <div class="room bath" role="group" aria-label="Bathroom"><h3>Bathroom</h3><div class="chips" data-room="Bathroom"><button class="chip" aria-pressed="false">Tile &amp; grout</button></div></div>
+    <div class="room stairs" role="group" aria-label="Stairs"><h3>Stairs</h3><div class="chips" data-room="Stairs"><button class="chip" aria-pressed="false">Stair carpet</button></div></div>
+    <div class="room hall" role="group" aria-label="Whole home"><h3>Whole home</h3><div class="chips" data-room="Whole home"><button class="chip" aria-pressed="false">Air ducts</button></div></div>
+    <div class="room bed" role="group" aria-label="Bedrooms"><h3>Bedrooms</h3><div class="chips" data-room="Bedrooms"><button class="chip" aria-pressed="false">Carpet</button><button class="chip" aria-pressed="false">Area rug</button></div></div>
+   </div>
+   <div class="extras"><h3>Anything else?</h3><div class="chips" data-room="Also">
+    <button class="chip" aria-pressed="false">Stain removal</button><button class="chip" aria-pressed="false">Carpet restoration</button><button class="chip" aria-pressed="false">Sanitizing &amp; deodorizing</button><button class="chip" aria-pressed="false">House or apartment cleaning</button><button class="chip" aria-pressed="false">Move-in / move-out</button><button class="chip" aria-pressed="false">Commercial cleaning</button>
+   </div></div>
+  </div>
+  <div class="ticket">
+   <h3>Your cleaning list</h3>
+   <label for="town">Your town</label>
+   <select id="town"><option value="">Choose a town</option></select>
+   <ul id="list" aria-live="polite"></ul>
+   <div class="cta"><a class="btn" id="send" href="mailto:info@jprocleanmke.com">Email this list</a><a class="btn alt" href="tel:+14144189408">Call (414) 418-9408</a></div>
+   <small>Ask about current specials when you call.</small>
+  </div>
+ </div>
+</section>
+
+<section class="work">
+ <div class="wrap">
+  <h2>Real jobs, up close.</h2>
+  <div class="shots">
+   <figure><div class="ph"><img src="https://i0.wp.com/jprocleanmke.com/wp-content/uploads/sites/1257/2021/06/20210324-091947.jpg" alt="Job photo from the JPRO gallery" width="399" height="500" loading="lazy" onerror="this.remove()"></div><figcaption>From our gallery</figcaption></figure>
+   <figure><div class="ph"><img src="https://i0.wp.com/jprocleanmke.com/wp-content/uploads/sites/1257/2021/06/529266b68d4f09ce85a4240d760ac8b7croppedimage.jpg" alt="Job photo from the JPRO gallery" width="561" height="500" loading="lazy" onerror="this.remove()"></div><figcaption>From our gallery</figcaption></figure>
+   <figure><div class="ph"><img src="https://i0.wp.com/jprocleanmke.com/wp-content/uploads/sites/1257/2021/06/smartselect-20201210-221133-facebook.jpg" alt="Job photo from the JPRO gallery" width="461" height="500" loading="lazy" onerror="this.remove()"></div><figcaption>From our gallery</figcaption></figure>
+  </div>
+  <div class="quotes">
+   <blockquote><p>“Jose did wonderful job on my living Room flood and couch everything looks great very professional would definitely use again”</p><footer>Mikey Meier</footer></blockquote>
+   <blockquote><p>“Had our apartment carpets cleaned and he was extremely professional and quick!”</p><footer>Nancy Perez</footer></blockquote>
+  </div>
+ </div>
+</section>
+
+<section class="contact wrap" id="contact">
+ <div>
+  <h2>Book a free consultation.</h2>
+  <a class="big" href="tel:+14144189408">(414) 418-9408</a>
+  <a class="mail" href="mailto:info@jprocleanmke.com">info@jprocleanmke.com</a>
+  <p class="towns"><strong>Based in Milwaukee, WI 53215.</strong> Serving Milwaukee, Oak Creek, Brookfield, Bayside, Glendale, Fox Point, Greendale, Brown Deer, Germantown, Mequon, Greenfield, Shorewood, Wauwatosa, Whitefish Bay and surrounding areas.</p>
+ </div>
+ <div class="hours">
+  <h3>Hours</h3>
+  <div class="status" data-status><i></i><span>By appointment</span></div>
+  <dl>
+   <div data-d="1 2 3 4 5"><dt>Monday – Friday</dt><dd>9:00AM–5:00PM</dd></div>
+   <div data-d="6"><dt>Saturday</dt><dd>9:00AM–4:00PM</dd></div>
+   <div data-d="0"><dt>Sunday</dt><dd>Closed</dd></div>
+  </dl>
+  <div class="cta"><a class="btn" href="https://jprocleanmke.com/contact-us/">Book Now online</a></div>
+ </div>
+</section>
+
+<div class="closer"><div class="wrap"><h2>A first look at your new site</h2></div></div>
+</main>
+
+<footer class="foot"><div class="wrap">
+ <nav aria-label="More JPRO pages"><a href="https://jprocleanmke.com/services/">Services</a><a href="https://jprocleanmke.com/gallery/">Gallery</a><a href="https://jprocleanmke.com/about-us/">About</a><a href="https://jprocleanmke.com/service-areas/">Service areas</a><a href="https://jprocleanmke.com/contact-us/">Contact</a></nav>
+ <p>Website by Cream City Post · Independent website concept, not the official JPRO Cleaning Service LLC site. Services, hours, service area, testimonials and photos from jprocleanmke.com.</p>
+</div></footer>
+
+<div class="mbar"><a class="btn" href="tel:+14144189408">Call (414) 418-9408</a><a class="btn alt" href="https://jprocleanmke.com/contact-us/">Book Now</a></div>
+
+<script>
+(function(){
+// open-now, America/Chicago
+function status(){
+ var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+ var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),m=(+p.hour)*60+(+p.minute);
+ var close=d===0?0:d===6?960:1020,open=d!==0&&m>=540&&m<close,t;
+ if(open)t='Open now · until '+(d===6?'4':'5')+'PM';
+ else if(d!==0&&m<540)t='Closed now · opens 9AM today';
+ else t='Closed now · opens 9AM '+(d===6||d===0?'Monday':d===5?'Saturday':'tomorrow');
+ document.querySelectorAll('[data-status]').forEach(function(e){e.classList.toggle('open',open);e.querySelector('span').textContent=t});
+ document.querySelectorAll('[data-d]').forEach(function(e){e.classList.toggle('today',e.dataset.d.split(' ').indexOf(String(d))>-1)});
+}
+status();setInterval(status,60000);
+
+// planner
+var town=document.getElementById('town'),list=document.getElementById('list'),send=document.getElementById('send');
+'Milwaukee,Oak Creek,Brookfield,Bayside,Glendale,Fox Point,Greendale,Brown Deer,Germantown,Mequon,Greenfield,Shorewood,Wauwatosa,Whitefish Bay,Another nearby town'.split(',').forEach(function(n){town.add(new Option(n,n))});
+function build(){
+ var lines=[];
+ document.querySelectorAll('[data-room]').forEach(function(g){
+  var on=[].filter.call(g.children,function(b){return b.getAttribute('aria-pressed')==='true'}).map(function(b){return b.textContent});
+  if(on.length)lines.push(g.dataset.room+': '+on.join(', '));
+ });
+ list.textContent='';
+ (lines.length?lines:['Nothing picked yet. Tap a surface in the floor plan.']).forEach(function(l){var li=document.createElement('li');li.textContent=l;list.appendChild(li)});
+ var body='Hello JPRO, I would like a free consultation.\n\nTown: '+(town.value||'')+'\n'+(lines.join('\n')||'What needs cleaning: ')+'\n\nMy name:\nMy phone:\nBest day and time:';
+ send.href='mailto:info@jprocleanmke.com?subject='+encodeURIComponent('Cleaning request'+(town.value?' - '+town.value:''))+'&body='+encodeURIComponent(body);
+}
+document.querySelectorAll('.chip').forEach(function(b){b.type='button';b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');build()})});
+town.addEventListener('change',build);build();
+
+// carpet
+var rug=document.getElementById('rug'),cv=document.getElementById('nap'),c=cv.getContext('2d'),wand=document.getElementById('wand'),pct=document.getElementById('pct');
+var W=0,H=0,dpr=1,clean,passes=[],seen={},pos={x:.5,y:.56},HW=130,HH=40,drag=false,last=null;
+function rnd(s){return function(){s=(s*16807)%2147483647;return s/2147483647}}
+function texture(isClean){
+ var o=document.createElement('canvas');o.width=cv.width;o.height=cv.height;var x=o.getContext('2d'),r=rnd(isClean?11:7);
+ x.scale(dpr,dpr);x.fillStyle=isClean?'#dfe2fc':'#aaa6c2';x.fillRect(0,0,W,H);
+ var cols=isClean?['#ffffff','#e1e3fa','#b8c2ff','#eef0ff']:['#8f89a8','#bdb9d3','#9c96b4','#c6c3da','#8d8598'];
+ x.lineCap='round';x.lineWidth=2;
+ for(var j=0;j<H+8;j+=5)for(var i=0;i<W+8;i+=5){
+  var px=i+r()*5,py=j+r()*5,a=isClean?-1.95+r()*.3:r()*6.28,l=5+r()*5;
+  x.strokeStyle=cols[r()*cols.length|0];x.beginPath();x.moveTo(px,py);x.lineTo(px+Math.cos(a)*l,py+Math.sin(a)*l);x.stroke();
+ }
+ if(!isClean)for(var k=0;k<W*H/1300;k++){x.fillStyle=['#6d5f5c','#7a6a52','#5f5870'][k%3];x.globalAlpha=.5;x.beginPath();x.arc(r()*W,r()*H,.8+r()*2.2,0,7);x.fill()}
+ return o;
+}
+function stamp(a,b){
+ var n=Math.max(1,Math.ceil(Math.hypot((b.x-a.x)*W,(b.y-a.y)*H)/8));
+ c.save();c.beginPath();
+ for(var i=0;i<=n;i++){var x=(a.x+(b.x-a.x)*i/n)*W,y=(a.y+(b.y-a.y)*i/n)*H;c.rect((x-HW/2)*dpr,(y-HH/2)*dpr,HW*dpr,HH*dpr);
+  for(var gx=Math.max(0,Math.floor((x-HW/2)/W*24));gx<Math.min(24,Math.ceil((x+HW/2)/W*24));gx++)for(var gy=Math.max(0,Math.floor((y-HH/2)/H*24));gy<Math.min(24,Math.ceil((y+HH/2)/H*24));gy++)seen[gx+'_'+gy]=1;}
+ c.clip();c.drawImage(clean,0,0);c.restore();
+}
+function place(){wand.style.left=pos.x*W+'px';wand.style.top=pos.y*H+'px'}
+function draw(){
+ W=rug.clientWidth;H=rug.clientHeight;dpr=Math.min(2,window.devicePixelRatio||1);
+ cv.width=W*dpr;cv.height=H*dpr;HW=W<600?104:140;
+ clean=texture(true);c.drawImage(texture(false),0,0);seen={};
+ stamp({x:.5,y:1.05},{x:.5,y:.56});
+ passes.forEach(function(p){stamp(p[0],p[1])});place();
+}
+function move(x,y){
+ var n={x:Math.min(1,Math.max(0,x)),y:Math.min(1,Math.max(0,y))};
+ var seg=[last||pos,n];passes.push(seg);if(passes.length>1500)passes.shift();
+ stamp(seg[0],seg[1]);pos=n;last=n;place();
+ var v=Math.round(Object.keys(seen).length/576*100);pct.textContent=v>=95?'Fresh carpet!':v+'% cleaned';
+}
+function at(e){var r=cv.getBoundingClientRect();return{x:(e.clientX-r.left)/W,y:(e.clientY-r.top)/H}}
+rug.addEventListener('pointerdown',function(e){if(e.target.closest('.hint'))return;drag=true;last=null;rug.setPointerCapture(e.pointerId);var p=at(e);pos=p;move(p.x,p.y)});
+rug.addEventListener('pointermove',function(e){if(drag){var p=at(e);move(p.x,p.y)}});
+['pointerup','pointercancel'].forEach(function(t){rug.addEventListener(t,function(){drag=false;last=null})});
+wand.addEventListener('keydown',function(e){
+ var k={ArrowLeft:[-24,0],ArrowRight:[24,0],ArrowUp:[0,-24],ArrowDown:[0,24]}[e.key];if(!k)return;
+ e.preventDefault();last=null;move(pos.x+k[0]/W,pos.y+k[1]/H);
+});
+document.getElementById('reset').addEventListener('click',function(){passes=[];pos={x:.5,y:.56};last=null;draw();pct.textContent='Drag the wand'});
+var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(function(){if(rug.clientWidth!==W||rug.clientHeight!==H)draw()},150)});
+draw();
+})();
+</script>
+</body>
+</html>
