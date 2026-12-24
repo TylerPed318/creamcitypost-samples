@@ -13,6 +13,10 @@
 - Dec 23 scheduled run (~2 PM CT): CCP-356, 357 and 358 v1 shipped, 0 credits (Sonnet helpers; 357 photo-free, 356/358 photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-362 (Dec 24 8:07 AM CT, scheduled run)
+in progress — CCP-363 (Dec 24 8:07 AM CT, scheduled run)
+in progress — CCP-364 (Dec 24 8:07 AM CT, scheduled run)
+in progress — CCP-365 (Dec 24 8:07 AM CT, scheduled run)
 done — CCP-356 v1 (Dec 23 ~2 PM CT scheduled run; 0 credits; ready1a2a487be57223d8 SENT to Tyler only; 50 ft boom-truck height scale + 'Light up your job' dusk property picker to mailto + open-now; Established 2003 used over '20 years'; only 2 real photos; photos/logo hotlinked unseen)
 done — CCP-357 v1 (Dec 23 ~2 PM CT scheduled run; 0 credits; ready1a2a487c1ddce8f0 SENT to Tyler only; photo-free, claw-swipe paint strokes + drip edges, 4-scene paint picker with copyable summary; no email on site so call/book only; $65 drywall price left out; logo unseen)
 done — CCP-358 v1 (Dec 23 ~2 PM CT scheduled run; 0 credits; ready1a2a487c20bd30c5 SENT to Tyler only; gnawed-edge bark motif, mulch yard calculator from posted per-yard prices to sms/mailto; Debbi Miller + Ethan verbatim; 8 vs 9 mulch types and coupon left out; half-yard rounding to confirm; i0.wp.com photos/logo unseen)
