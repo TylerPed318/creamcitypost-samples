@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Smith Brothers Junk Removal — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231d3515'/%3E%3Cpath d='M32 10 56 22v22L32 56 8 44V22z M8 22l24 12 24-12 M32 34v22' fill='none' stroke='%23fff' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;900&family=Sofia+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1d3515;--navy:#2b3a67;--char:#4c4c4c;--light:#f2f2f2;--white:#fff;--ink:#16210f;--line:#c9cdc6;--pale:#cfdcc8;
+--disp:'Sofia Sans Extra Condensed','Arial Narrow',sans-serif;--body:'Sofia Sans',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:400 1.08rem/1.55 var(--body);color:var(--ink);background:var(--light);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:var(--navy)}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.dark :focus-visible,.hero :focus-visible{outline-color:#fff}
+.wrap{width:min(1240px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:var(--disp);font-weight:900;text-transform:uppercase;line-height:.92;letter-spacing:.005em}
+h2{font-size:clamp(2.7rem,6vw,4.8rem)}
+h3{font-size:1.9rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 22px;font:800 1.08rem/1.2 var(--body);text-decoration:none;border:2px solid var(--forest);background:var(--forest);color:#fff;cursor:pointer;text-align:center;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--navy)}
+.btn.alt{background:transparent;color:var(--forest)}
+.btn.inv{background:#fff;border-color:#fff;color:var(--forest)}
+.btn.ghost{background:transparent;border-color:#fff;color:#fff}
+
+header{position:sticky;top:0;z-index:30;background:#fff;border-bottom:4px solid var(--forest)}
+.bar{display:flex;align-items:center;gap:14px;min-height:70px}
+.brand{display:flex;align-items:center;min-height:56px;text-decoration:none;color:var(--forest);margin-right:auto;min-width:0}
+.brand img{width:92px;height:54px;object-fit:contain}
+.brand span{font:900 1.55rem/.92 var(--disp);text-transform:uppercase}
+.brand.noimg img{display:none}
+.brand:not(.noimg) span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+nav{display:flex;gap:2px}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;color:var(--ink);text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+header .btn{min-height:46px;padding:8px 14px;white-space:nowrap}
+@media(max-width:999px){nav{display:none}}
+
+/* measured-drawing dimension line */
+.dim{display:flex;align-items:center;gap:10px;font:700 1.05rem/1 var(--disp);letter-spacing:.14em;text-transform:uppercase}
+.dim::before,.dim::after{content:"";flex:1;height:12px;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat}
+.dim::before{border-left:2px solid currentColor}
+.dim::after{border-right:2px solid currentColor}
+
+.hero{background:var(--forest);color:#fff;padding-block:clamp(18px,4vw,46px) clamp(28px,5vw,64px)}
+.hero h1{font-size:clamp(3.9rem,12.4vw,11.2rem);line-height:.86}
+.hero h1 em{font-style:normal;color:transparent;-webkit-text-stroke:2px #fff}
+.hgrid{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:clamp(20px,3vw,44px);margin-top:clamp(18px,2.6vw,34px);align-items:end}
+.hcopy p{font-size:1.2rem}
+.hcopy .fee{font:900 2rem/1 var(--disp);text-transform:uppercase;border-top:2px solid var(--pale);padding-top:14px;margin-top:18px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.ph{position:relative;background:var(--navy);overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph .fb{display:none;position:absolute;inset:0;place-items:center;padding:16px;text-align:center;font:900 2rem/1 var(--disp);text-transform:uppercase;color:#fff;background:repeating-linear-gradient(90deg,var(--navy) 0 46px,#33457a 46px 48px)}
+.ph.noimg img{display:none}.ph.noimg .fb{display:grid}
+.hero .ph{aspect-ratio:1800/1040}
+.hfig .dim{margin-top:10px;color:var(--pale)}
+@media(max-width:800px){
+ .hgrid{grid-template-columns:minmax(0,1fr);gap:16px;margin-top:14px}
+ .hcopy p{font-size:1.05rem;line-height:1.4}
+ .hcopy .fee{display:none}
+ .acts{margin-top:12px;gap:8px}
+ .acts .btn{flex:1 1 150px;min-height:48px;padding:8px 10px;font-size:1rem}
+ .hero .ph{aspect-ratio:4/3}
+ .hfig .dim{display:none}
+}
+
+.proof{background:#fff;border-bottom:1px solid var(--line)}
+.proof ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:20px 18px;border-left:2px solid var(--forest);color:var(--char);line-height:1.3;margin-block:14px}
+.proof b{display:block;font:900 1.7rem/1 var(--disp);text-transform:uppercase;color:var(--forest);margin-bottom:5px}
+@media(max-width:800px){.proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}.proof li{padding:4px 12px}}
+
+.load{padding-block:clamp(48px,7vw,92px)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:26px}
+.head p{color:var(--char);max-width:34em}
+@media(max-width:800px){.head{grid-template-columns:minmax(0,1fr);gap:12px}}
+.rig{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);background:#fff;border:2px solid var(--forest)}
+@media(max-width:900px){.rig{grid-template-columns:minmax(0,1fr)}}
+.stage{padding:14px;border-right:2px solid var(--forest);background:linear-gradient(#e5e8e2 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#e5e8e2 1px,transparent 1px) 0 0/24px 24px,#fff;min-width:0}
+@media(max-width:900px){.stage{border-right:0;border-bottom:2px solid var(--forest)}}
+.stage svg{display:block;width:100%;height:auto}
+.gauge{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-top:8px}
+.gauge output{font:900 clamp(3.4rem,8vw,5.6rem)/1 var(--disp);color:var(--forest)}
+.gauge span{font-weight:600;color:var(--char)}
+.meter{height:16px;border:2px solid var(--forest);background:#fff;margin-top:6px;position:relative}
+.meter i{display:block;height:100%;width:0;background:var(--forest);transition:width .25s}
+.meter::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 2px),#8d9a86 calc(25% - 2px) 25%)}
+.ticks{display:flex;justify-content:space-between;font-size:.9rem;color:var(--char)}
+.note{margin-top:12px;font-weight:600;color:var(--navy)}
+.ctrl{padding:18px;min-width:0}
+.modes{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--forest);margin-bottom:14px}
+.modes button{min-height:48px;border:0;background:#fff;font:800 1rem var(--body);color:var(--forest);cursor:pointer}
+.modes button[aria-pressed=true]{background:var(--forest);color:#fff}
+.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.it{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;border:1px solid var(--line);min-width:0}
+.it span{font-weight:600;font-size:.98rem;line-height:1.15;text-align:center;padding:4px 2px}
+.it b{display:block;font:900 1.3rem/1 var(--disp);color:var(--navy)}
+.it button{width:44px;height:100%;min-height:56px;border:0;background:var(--light);font:800 1.5rem var(--body);color:var(--forest);cursor:pointer}
+.it button:hover{background:var(--pale)}
+.it button:disabled{color:#9aa096;cursor:default;background:var(--light)}
+.it.on{border:2px solid var(--forest)}
+@media(max-width:520px){.items{grid-template-columns:minmax(0,1fr)}}
+.clear{margin-top:10px;min-height:44px;background:none;border:0;text-decoration:underline;font:600 1rem var(--body);color:var(--navy);cursor:pointer}
+.level label{display:block;font-weight:800;margin-bottom:6px}
+.level input{width:100%;height:48px;accent-color:var(--forest)}
+.presets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:8px}
+.presets button{min-height:48px;background:var(--light);border:1px solid var(--line);font:800 1rem var(--body);color:var(--forest);cursor:pointer}
+[hidden]{display:none!important}
+.send{border-top:2px dashed var(--forest);margin-top:14px;padding-top:14px}
+.msg{background:var(--light);border-left:5px solid var(--navy);padding:12px 14px;font-size:1rem;overflow-wrap:anywhere;white-space:pre-line}
+.send .acts{margin-top:12px}
+.send .acts .btn{flex:1 1 170px}
+.send small{display:block;margin-top:10px;color:var(--char);font-size:.95rem}
+
+.demo{background:var(--navy);color:#fff}
+.dgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.demo .ph{min-height:380px}
+.demo .ph img{position:absolute;inset:0}
+.dtext{padding:clamp(40px,6vw,84px) clamp(16px,5vw,72px)}
+.dtext h2{font-size:clamp(3.4rem,8vw,7rem)}
+.dtext ul{list-style:none;margin-block:24px}
+.dtext li{font:900 clamp(2rem,3.6vw,2.9rem)/1 var(--disp);text-transform:uppercase;border-bottom:2px solid #6d7ba8;padding-block:10px}
+@media(max-width:800px){.dgrid{grid-template-columns:minmax(0,1fr)}.demo .ph{min-height:0;aspect-ratio:4/3}}
+
+.clean{padding-block:clamp(48px,7vw,92px)}
+.cgrid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,3fr) minmax(0,5fr);gap:clamp(16px,2.6vw,36px);align-items:start}
+.clean figure .ph{aspect-ratio:4/5}
+.clean figure+figure{margin-top:56px}
+.clean figcaption{margin-top:8px;font-weight:600;color:var(--char)}
+.clean h2{font-size:clamp(2.7rem,4.6vw,4rem);margin-bottom:14px}
+.clean dl{margin-top:16px}
+.clean dt{font:900 1.6rem/1 var(--disp);text-transform:uppercase;color:var(--forest);border-top:2px solid var(--forest);padding-top:10px;margin-top:14px}
+.clean dd{color:var(--char);min-width:0;overflow-wrap:anywhere}
+@media(max-width:900px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.ctext{grid-column:1/-1;order:-1}.clean figure+figure{margin-top:28px}}
+
+.talk{background:#fff;padding-block:clamp(48px,7vw,88px)}
+.tgrid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,72px)}
+blockquote{margin-top:28px;padding-left:22px;border-left:8px solid var(--forest)}
+blockquote p{font:700 clamp(1.7rem,3vw,2.5rem)/1.08 var(--disp)}
+cite{display:block;margin-top:8px;font-style:normal;color:var(--char);font-weight:600}
+.card{background:var(--forest);color:#fff;padding:28px;align-self:start}
+.card .num{display:flex;align-items:center;min-height:56px;color:#fff;font:900 clamp(2.8rem,4.4vw,3.8rem)/1 var(--disp);text-decoration:none;white-space:nowrap}
+.card a.row{display:flex;align-items:center;min-height:44px;color:#fff;min-width:0;overflow-wrap:anywhere}
+.card p{margin-top:12px;color:var(--pale)}
+@media(max-width:800px){.tgrid{grid-template-columns:minmax(0,1fr)}.card{padding:22px}}
+
+.closer{text-align:left;padding-block:52px}
+.closer h2{margin-block:14px 18px}
+footer{background:var(--ink);color:#e4e8e0;padding-block:28px;font-size:.95rem}
+footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px;margin-right:18px}
+.callbar{display:none}
+@media(max-width:600px){
+ body{padding-bottom:70px}
+ .brand img{width:76px;height:45px}
+ header .btn{font-size:.98rem;padding:8px 10px}
+ .callbar{display:grid;grid-template-columns:3fr 2fr;gap:8px;position:fixed;inset:auto 0 0 0;z-index:40;background:#fff;border-top:3px solid var(--forest);padding:8px}
+ .callbar .btn{min-height:48px;padding:6px;font-size:1rem}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top">
+   <img src="https://static.wixstatic.com/media/d36aed_129cf6c6031a4aa297612e35127c3f48~mv2.png/v1/crop/x_0,y_0,w_1005,h_590/fill/w_356,h_210,al_c,q_85/logo.png" width="356" height="210" alt="" onerror="this.parentNode.classList.add('noimg')">
+   <span>Smith Brothers<br>Junk Removal</span>
+  </a>
+  <nav aria-label="Smith Brothers pages">
+   <a href="https://www.smithbrosjunk.com/services">Services</a>
+   <a href="https://www.smithbrosjunk.com/service-areas">Service areas</a>
+   <a href="https://www.smithbrosjunk.com/junk-removal-prices">Pricing</a>
+   <a href="https://www.smithbrosjunk.com/contact">Contact</a>
+  </nav>
+  <a class="btn" href="tel:+12626137596">(262) 613-7596</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <h1>Pay for the <em>space</em> it takes.</h1>
+  <div class="hgrid">
+   <figure class="hfig">
+    <div class="ph"><img src="https://static.wixstatic.com/media/d36aed_156790c9ca0b473fa7df892e9c8e012e~mv2.jpg/v1/fill/w_1800,h_1040,al_c,q_85/d36aed_156790c9ca0b473fa7df892e9c8e012e~mv2.jpg" width="1800" height="1040" alt="Smith Brothers branded truck" fetchpriority="high" onerror="this.parentNode.classList.add('noimg')"><div class="fb">Smith Brothers Junk Removal</div></div>
+    <div class="dim" aria-hidden="true">Truck bed: 14 ft long</div>
+   </figure>
+   <div class="hcopy">
+    <p>Junk removal, cleanouts and demolition in Milwaukee, Ozaukee &amp; Waukesha counties and surrounding southeast Wisconsin.</p>
+    <p class="fee">No Hidden Fees.<br>No Hourly Rates.</p>
+    <div class="acts">
+     <a class="btn inv" href="tel:+12626137596">Call (262) 613-7596</a>
+     <a class="btn ghost" href="#load">Fill the truck</a>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="proof" aria-label="Recognition and service area">
+ <ul class="wrap">
+  <li><b>BizTimes</b>Proudly featured in BizTimes</li>
+  <li><b>BBB Spark Award</b>Better Business Bureau recognition</li>
+  <li><b>Quality Business Awards</b>“Best Demolition Service in Milwaukee”</li>
+  <li><b>3 counties +</b>Milwaukee, Ozaukee, Waukesha and nearby SE Wisconsin</li>
+ </ul>
+</section>
+
+<section class="load" id="load">
+ <div class="wrap">
+  <div class="head">
+   <h2>How much of the truck is yours?</h2>
+   <p>Pricing goes by the space your junk takes in a 14 ft × 7 ft × 4.5 ft truck bed. That is 441 cubic feet. Add your items or set a fill level, then text us the list with a few photos.</p>
+  </div>
+  <div class="rig">
+   <div class="stage">
+    <svg id="bed" viewBox="0 0 640 440" role="img" aria-label="Truck bed drawn to scale, empty"></svg>
+    <div class="gauge"><output id="pct" aria-live="polite">0%</output><span id="cuft">of the bed · about 0 of 441 cu ft</span></div>
+    <div class="meter" aria-hidden="true"><i id="fill"></i></div>
+    <div class="ticks" aria-hidden="true"><span>Empty</span><span>¼</span><span>½</span><span>¾</span><span>Full</span></div>
+    <p class="note">A rough picture, your free estimate sets the price.</p>
+   </div>
+   <div class="ctrl">
+    <div class="modes" role="group" aria-label="How to fill the truck">
+     <button type="button" id="mItems" aria-pressed="true">Add items</button>
+     <button type="button" id="mLevel" aria-pressed="false">Set a fill level</button>
+    </div>
+    <div id="paneItems">
+     <div class="items" id="items"></div>
+     <button type="button" class="clear" id="clear">Empty the truck</button>
+    </div>
+    <div class="level" id="paneLevel" hidden>
+     <label for="lvl">How full do you think it gets?</label>
+     <input type="range" id="lvl" min="0" max="100" step="5" value="25">
+     <div class="presets">
+      <button type="button" data-l="25">¼</button><button type="button" data-l="50">½</button><button type="button" data-l="75">¾</button><button type="button" data-l="100">Full</button>
+     </div>
+    </div>
+    <div class="send">
+     <p class="msg" id="msg"></p>
+     <div class="acts">
+      <a class="btn" id="sms" href="sms:+12626137596">Text this list</a>
+      <a class="btn alt" id="mail" href="mailto:Info@smithbrothersjunk.com">Email it</a>
+      <a class="btn alt" href="tel:+12626137596">Call instead</a>
+     </div>
+     <small>Before you hit send, attach a few photos of the pile. Text or email pictures for an instant estimate.</small>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="demo dark">
+ <div class="dgrid">
+  <div class="ph"><img src="https://static.wixstatic.com/media/d36aed_df03745ac43b4457a1ec843596b1aa23~mv2.jpg/v1/fill/w_1200,h_1078,al_c,q_85/d36aed_df03745ac43b4457a1ec843596b1aa23~mv2.jpg" width="1200" height="1078" loading="lazy" alt="Demolition work by Smith Brothers" onerror="this.parentNode.classList.add('noimg')"><div class="fb">Demolition</div></div>
+  <div class="dtext">
+   <h2>Tear it down. Haul it off.</h2>
+   <ul><li>Interior demolition</li><li>Garages</li><li>Sheds</li><li>Barns</li><li>Houses</li></ul>
+   <p>Tell us what is coming down and send pictures. Estimates are free and upfront.</p>
+   <div class="acts"><a class="btn inv" href="sms:+12626137596?&amp;body=Hi%20Smith%20Brothers%2C%20I%27d%20like%20a%20free%20demolition%20estimate.%20What%20needs%20to%20come%20down%3A%20">Text a demo estimate request</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="clean">
+ <div class="wrap cgrid">
+  <figure>
+   <div class="ph"><img src="https://static.wixstatic.com/media/d36aed_c82ddd65ea2343f9a8acd42f2d7a178e~mv2.jpg/v1/fill/w_900,h_800,al_c,q_85/d36aed_c82ddd65ea2343f9a8acd42f2d7a178e~mv2.jpg" width="900" height="800" loading="lazy" alt="Smith Brothers crew" onerror="this.parentNode.classList.add('noimg')"><div class="fb">The crew</div></div>
+   <figcaption>The Smith Brothers crew</figcaption>
+  </figure>
+  <figure>
+   <div class="ph"><img src="https://static.wixstatic.com/media/d36aed_018aeb18baff4033a7463ef16e42f93f~mv2.png/v1/fill/w_1100,h_635,al_c,q_85/d36aed_018aeb18baff4033a7463ef16e42f93f~mv2.png" width="1100" height="635" loading="lazy" alt="Crew loading the truck" onerror="this.parentNode.classList.add('noimg')"><div class="fb">Loading up</div></div>
+   <figcaption>Loading the truck</figcaption>
+  </figure>
+  <div class="ctext">
+   <h2>One couch or a whole estate</h2>
+   <p>Same-day service when the schedule allows.</p>
+   <dl>
+    <dt>Junk removal</dt><dd>Furniture, appliances, electronics, construction debris, yard items, hot tubs, trash and carpet.</dd>
+    <dt>Cleanouts</dt><dd>Property, estate and office cleanouts.</dd>
+    <dt>Hoarder clean-outs</dt><dd>Call or text to talk it through and set up a free estimate.</dd>
+   </dl>
+  </div>
+ </div>
+</section>
+
+<section class="talk">
+ <div class="wrap tgrid">
+  <div>
+   <h2>From our customers</h2>
+   <blockquote><p>“Excellent service - from the follow up after getting an estimate to the cleanup after the job was done.”</p><cite>— AJ</cite></blockquote>
+   <blockquote><p>“Wonderful experience. From booking , rebooking and then changing what was needed, Tevin was accommodating and helpful.”</p><cite>— amy mcmurtrie</cite></blockquote>
+  </div>
+  <div class="card dark">
+   <h3>Free upfront estimates</h3>
+   <a class="num" href="tel:+12626137596">(262) 613-7596</a>
+   <a class="row" href="sms:+12626137596">Text the same number</a>
+   <a class="row" href="mailto:Info@smithbrothersjunk.com">Info@smithbrothersjunk.com</a>
+   <a class="row" href="https://www.smithbrosjunk.com/contact">Book online</a>
+   <p>Available 24/7 for questions.</p>
+  </div>
+ </div>
+</section>
+
+<section class="closer">
+ <div class="wrap">
+  <div class="dim" aria-hidden="true">Smith Brothers</div>
+  <h2>A first look at your new site</h2>
+  <a class="btn" href="tel:+12626137596">Call (262) 613-7596</a>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p>Website by Cream City Post · Independent website concept, not the official Smith Brothers Junk Removal site. Logo, services, pricing method, recognition, reviews and photos from Smith Brothers Junk Removal’s website, smithbrosjunk.com. Truck drawing and item sizes are illustrations.</p>
+  <a href="https://www.smithbrosjunk.com">smithbrosjunk.com</a>
+ </div>
+</footer>
+
+<div class="callbar"><a class="btn" href="tel:+12626137596">Call (262) 613-7596</a><a class="btn alt" href="sms:+12626137596">Text photos</a></div>
+
+<script>
+(function(){
+// id, label, length, width, height in feet (illustrative)
+var T=[['sofa','Sofa',7,3,3],['fridge','Fridge',5.5,3,2.5],['mattress','Queen mattress',6.5,5,1],['washer','Washer or dryer',2.5,2.5,3.5],['tub','Hot tub',7,7,3],['tv','TV / electronics',3,1.5,2],['carpet','Carpet roll',7,1.5,1.5],['debris','Debris pile',4,4,2.5],['yard','Yard waste',4,3.5,2],['boxes','Boxes & bags',2,2,2]];
+var COL={sofa:'#2b3a67',fridge:'#8c96a0',mattress:'#c3cbdd',washer:'#aab4bd',tub:'#3f6b57',tv:'#4c4c4c',carpet:'#8a7a5c',debris:'#77736a',yard:'#4f7a32',boxes:'#b09a70'};
+var order=[],level=25,mode='items';
+var $=function(i){return document.getElementById(i)};
+var S=30,C=.866,OX=190,OY=165;
+function P(x,y,z){return [(OX+(x-y)*C*S),(OY+(x+y)*.5*S-z*S)]}
+function pts(a){return a.map(function(p){var q=P(p[0],p[1],p[2]);return q[0].toFixed(1)+','+q[1].toFixed(1)}).join(' ')}
+function poly(a,f,st,w,extra){return '<polygon points="'+pts(a)+'" fill="'+f+'" stroke="'+(st||'none')+'" stroke-width="'+(w||1)+'" stroke-linejoin="round" '+(extra||'')+'/>'}
+function line(a,b,st,w,d){var p=P(a[0],a[1],a[2]),q=P(b[0],b[1],b[2]);return '<line x1="'+p[0]+'" y1="'+p[1]+'" x2="'+q[0]+'" y2="'+q[1]+'" stroke="'+st+'" stroke-width="'+w+'"'+(d?' stroke-dasharray="'+d+'"':'')+'/>'}
+function shade(h,f){var n=parseInt(h.slice(1),16);return 'rgb('+[n>>16,n>>8&255,n&255].map(function(c){return Math.round(c*f)}).join(',')+')'}
+function box(b,c,op){var x=b.x,y=b.y,z=b.z,X=x+b.l,Y=y+b.w,Z=z+b.h,o=op?'fill-opacity="'+op+'"':'';
+ return poly([[x,Y,z],[X,Y,z],[X,Y,Z],[x,Y,Z]],shade(c,.82),'#fff',1.2,o)+poly([[X,y,z],[X,Y,z],[X,Y,Z],[X,y,Z]],shade(c,.66),'#fff',1.2,o)+poly([[x,y,Z],[X,y,Z],[X,Y,Z],[x,Y,Z]],c,'#fff',1.2,o)}
+// drop each item into the lowest open spot on a half-foot grid, cab end first
+function pack(){var H=[],i,j,out=[],left=0;for(i=0;i<28;i++){H[i]=[];for(j=0;j<14;j++)H[i][j]=0}
+ order.forEach(function(id){var t=T.filter(function(t){return t[0]===id})[0],best=null;
+  [[t[2],t[3]],[t[3],t[2]]].forEach(function(d){var a=d[0]*2,b=d[1]*2;
+   for(var i=0;i+a<=28;i++)for(var j=0;j+b<=14;j++){var z=0;for(var u=i;u<i+a;u++)for(var v=j;v<j+b;v++)z=Math.max(z,H[u][v]);
+    if(z+t[4]<=4.5&&(!best||z<best.z||(z===best.z&&i<best.i)))best={i:i,j:j,z:z,a:a,b:b}}});
+  if(!best){left++;return}
+  for(var u=best.i;u<best.i+best.a;u++)for(var v=best.j;v<best.j+best.b;v++)H[u][v]=best.z+t[4];
+  out.push({x:best.i/2,y:best.j/2,z:best.z,l:best.a/2,w:best.b/2,h:t[4],c:COL[id]})});
+ return {boxes:out,left:left}}
+function sortBoxes(a){var seen=[],res=[];
+ function over(p,q,r,s){return p<s&&r<q}
+ function behind(A,B){ // must A be drawn before B
+  if(over(A.x,A.x+A.l,B.x,B.x+B.l)&&over(A.y,A.y+A.w,B.y,B.y+B.w))return A.z<B.z;
+  if(A.x+A.l<=B.x&&!(B.y+B.w<=A.y))return true;
+  if(A.y+A.w<=B.y&&!(B.x+B.l<=A.x))return true;
+  return false}
+ function visit(B){if(seen.indexOf(B)>-1)return;seen.push(B);a.forEach(function(A){if(A!==B&&behind(A,B))visit(A)});res.push(B)}
+ a.forEach(visit);return res}
+function label(x,y,t,rot){return '<text x="'+x+'" y="'+y+'" text-anchor="middle" font-family="Sofia Sans Extra Condensed,Arial Narrow,sans-serif" font-weight="900" font-size="24" fill="#1d3515"'+(rot?' transform="rotate('+rot+' '+x+' '+y+')"':'')+'>'+t+'</text>'}
+function draw(boxes,lv){
+ var L=14,W=7,H=4.5,s='';
+ s+=poly([[0,0,0],[L,0,0],[L,W,0],[0,W,0]],'#dfe3da','#1d3515',2);
+ s+=poly([[0,0,0],[L,0,0],[L,0,H],[0,0,H]],'#eef0eb','#1d3515',2);
+ s+=poly([[0,0,0],[0,W,0],[0,W,H],[0,0,H]],'#e4e7df','#1d3515',2);
+ for(var i=1;i<14;i++)s+=line([i,0,0],[i,W,0],'#b9c1b2',1);
+ if(lv!==null){if(lv>0)s+=box({x:0,y:0,z:0,l:L,w:W,h:H*lv/100},'#4f7a32',.92)}
+ else sortBoxes(boxes).forEach(function(b){s+=box(b,b.c)});
+ s+=line([L,0,0],[L,0,H],'#1d3515',2,'7 5')+line([L,W,0],[L,W,H],'#1d3515',2,'7 5')+line([0,W,H],[L,W,H],'#1d3515',2,'7 5')+line([L,0,H],[L,W,H],'#1d3515',2,'7 5')+line([0,0,H],[L,0,H],'#1d3515',2)+line([0,0,H],[0,W,H],'#1d3515',2)+line([0,W,0],[L,W,0],'#1d3515',3)+line([L,0,0],[L,W,0],'#1d3515',3);
+ // dimension lines
+ s+=line([0,W+.8,0],[L,W+.8,0],'#1d3515',1.5)+line([0,W+.4,0],[0,W+1.2,0],'#1d3515',1.5)+line([L,W+.4,0],[L,W+1.2,0],'#1d3515',1.5);
+ s+=line([L+.8,0,0],[L+.8,W,0],'#1d3515',1.5)+line([L+.4,0,0],[L+1.2,0,0],'#1d3515',1.5)+line([L+.4,W,0],[L+1.2,W,0],'#1d3515',1.5);
+ var a=P(7,W+1.7,0),b=P(L+1.6,3.5,0),h=P(0,W,H/2);
+ s+=label(a[0],a[1]+6,'14 FT',30)+label(b[0],b[1]+8,'7 FT',-30);
+ s+=line([-.1,W+.6,0],[-.1,W+.6,H],'#1d3515',1.5)+label(h[0]-32,h[1]-4,'4.5 FT',-90);
+ $('bed').setAttribute('viewBox','-44 0 640 '+Math.ceil(P(L+1.2,W+1.2,0)[1]+14));
+ $('bed').innerHTML=s}
+function count(id){return order.filter(function(x){return x===id}).length}
+function update(){
+ var cu=0,list=[];
+ T.forEach(function(t){var n=count(t[0]);if(n){cu+=n*t[2]*t[3]*t[4];list.push(n+' × '+t[1].toLowerCase())}
+  var el=$('it-'+t[0]);el.classList.toggle('on',n>0);el.querySelector('b').textContent=n;el.querySelector('[data-a=rm]').disabled=!n});
+ var p,pk=pack(),over=false;
+ if(mode==='level'){p=level;cu=441*level/100;draw([],level)}
+ else{p=Math.round(cu/441*100);over=pk.left>0;draw(pk.boxes,null)}
+ var shown=over||p>100;
+ $('pct').textContent=p>100||(over&&p>=100)?'Over 1 load':p+'%';
+ $('cuft').textContent=shown&&over?'about '+Math.round(cu)+' cu ft listed · not all of it fits this drawing':'of the bed · about '+Math.round(cu)+' of 441 cu ft';
+ $('fill').style.width=Math.min(p,100)+'%';
+ $('bed').setAttribute('aria-label','Truck bed drawn to scale, 14 by 7 by 4.5 feet, about '+p+' percent filled');
+ var body='Hi Smith Brothers, I\'d like a free estimate.\n';
+ if(mode==='level')body+='I think it would fill about '+level+'% of the 14 ft truck bed.';
+ else body+=list.length?'Items: '+list.join(', ')+'. (Rough picture: '+(over||p>100?'may be more than one load':'about '+p+'% of the truck bed')+'.)':'What I need hauled: ';
+ body+='\nMy town: \nPhotos attached.';
+ $('msg').textContent=body;
+ $('sms').href='sms:+12626137596?&body='+encodeURIComponent(body);
+ $('mail').href='mailto:Info@smithbrothersjunk.com?subject='+encodeURIComponent('Free estimate request')+'&body='+encodeURIComponent(body)}
+T.forEach(function(t){var d=document.createElement('div');d.className='it';d.id='it-'+t[0];
+ d.innerHTML='<button type="button" data-a="rm" aria-label="Remove one: '+t[1]+'">−</button><span><b>0</b>'+t[1]+'</span><button type="button" data-a="add" aria-label="Add one: '+t[1]+'">+</button>';
+ d.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+  if(b.dataset.a==='add'){if(count(t[0])<12)order.push(t[0])}else{var i=order.lastIndexOf(t[0]);if(i>-1)order.splice(i,1)}update()});
+ $('items').appendChild(d)});
+function setMode(m){mode=m;$('mItems').setAttribute('aria-pressed',m==='items');$('mLevel').setAttribute('aria-pressed',m==='level');$('paneItems').hidden=m!=='items';$('paneLevel').hidden=m!=='level';update()}
+$('mItems').onclick=function(){setMode('items')};$('mLevel').onclick=function(){setMode('level')};
+$('lvl').oninput=function(){level=+this.value;update()};
+document.querySelectorAll('[data-l]').forEach(function(b){b.onclick=function(){level=+b.dataset.l;$('lvl').value=level;update()}});
+$('clear').onclick=function(){order=[];update()};
+order=['sofa','mattress','boxes','boxes'];update();
+})();
+</script>
+</body>
+</html>
