@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Wisconsin Hoarding — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2324272e'/%3E%3Cpath d='M14 56C14 40 46 40 42 26C40 18 32 18 32 8' fill='none' stroke='%235cb85c' stroke-width='9' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='9' r='6' fill='%23dd6b6a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+:root{--char:#24272e;--rose:#dd6b6a;--red:#d8232a;--redink:#a92f33;--blue:#1f4fa3;--green:#5cb85c;--greenink:#2b6a2b;--white:#fff;--cream:#fbf5ee;--sand:#f1e6da;--mute:#565a63;--mint:#e9f4e6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:'Atkinson Hyperlegible',system-ui,sans-serif;background:var(--cream);color:var(--char);font-size:1.075rem;line-height:1.6}
+h1,h2,h3{font-family:'Young Serif',Georgia,serif;font-weight:400;line-height:1.12}
+h2{font-size:clamp(1.85rem,4vw,3rem)}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+header{position:sticky;top:0;z-index:20;background:var(--white);border-bottom:1px solid var(--sand)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.brand{display:flex;align-items:center;min-height:48px;min-width:0;text-decoration:none;color:var(--char)}
+.brand img{display:block;height:44px;width:auto;max-width:190px;object-fit:contain}
+.brand .ph{display:none;font:400 1.15rem/1.1 'Young Serif',serif}
+.brand.noimg .ph{display:block}
+nav{display:flex;gap:6px}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 12px;color:var(--char);text-decoration:none}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--rose);text-underline-offset:6px;text-decoration-thickness:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:10px 22px;border-radius:999px;border:2px solid transparent;font:700 1.05rem/1.2 'Atkinson Hyperlegible',sans-serif;text-decoration:none;cursor:pointer;text-align:center}
+.primary{background:var(--red);color:var(--white)}.primary:hover{background:var(--redink)}
+.ghost{border-color:var(--char);color:var(--char);background:transparent}.ghost:hover{background:var(--char);color:var(--white)}
+.top{white-space:nowrap;min-height:46px;padding:8px 16px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;padding-top:56px;padding-bottom:40px}
+.kicker{color:var(--redink);font-weight:700;margin-bottom:14px}
+h1{font-size:clamp(2.2rem,4.4vw,3.6rem);letter-spacing:-.01em}
+h1 em{font-style:normal;background:linear-gradient(transparent 68%,#bfe3b6 68%,#bfe3b6 92%,transparent 92%)}
+.sub{margin-top:18px;max-width:33em;color:var(--mute)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+figure{margin:0}
+.shot{position:relative;background:var(--sand);overflow:hidden;aspect-ratio:4/3}
+.shot img{display:block;width:100%;height:100%;object-fit:cover}
+.shot .ph{display:none;position:absolute;inset:0;place-items:center;padding:12px;text-align:center;font-family:'Young Serif',serif;background:repeating-linear-gradient(45deg,var(--sand),var(--sand) 14px,#eadccd 14px,#eadccd 28px)}
+.shot.noimg .ph{display:grid}
+.heroshot{position:relative;max-width:900px}
+.heroshot .shot{border-radius:220px 220px 22px 22px / 90px 90px 22px 22px;border:8px solid var(--white);box-shadow:0 24px 50px -30px rgba(36,39,46,.55)}
+.heroshot figcaption{font-size:.95rem;color:var(--mute);margin-top:10px;display:flex;gap:10px;align-items:center}
+.heroshot figcaption::before{content:"";width:44px;border-top:5px dotted var(--green);flex:none}
+.strip{background:var(--char);color:var(--white)}
+.strip ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative}
+.strip li{padding:40px 16px 24px 0;position:relative}
+.strip li::before{content:"";position:absolute;top:17px;left:0;width:14px;height:14px;border-radius:50%;background:var(--green)}
+.strip li::after{content:"";position:absolute;top:23px;left:22px;right:8px;border-top:3px dashed #6d727e}
+.strip strong{display:block;font-family:'Young Serif',serif;font-weight:400;font-size:1.25rem;line-height:1.25}
+.strip span{color:#d5d7dc;font-size:.98rem}
+section.pad{padding-top:80px;padding-bottom:80px}
+.lead{max-width:36em;color:var(--mute);margin-top:12px}
+.path{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:40px;margin-top:36px;align-items:start}
+.steps{list-style:none;position:relative}
+.steps::before{content:"";position:absolute;left:21px;top:30px;bottom:30px;border-left:4px dotted var(--green)}
+.steps li+li{margin-top:10px}
+.steps button{position:relative;display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;width:100%;text-align:left;background:none;border:2px solid transparent;border-radius:18px;padding:10px 12px 10px 0;font:inherit;color:inherit;cursor:pointer;min-height:64px}
+.steps .n{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--white);border:3px solid var(--green);font-weight:700}
+.steps b{display:block;font-family:'Young Serif',serif;font-weight:400;font-size:1.25rem;line-height:1.3;padding-top:8px}
+.steps .d{display:none;color:var(--mute);margin-top:6px}
+.steps button[aria-pressed=true]{background:var(--white);box-shadow:0 12px 30px -22px rgba(36,39,46,.6)}
+.steps button[aria-pressed=true] .n{background:var(--char);border-color:var(--char);color:var(--white)}
+.steps button[aria-pressed=true] .d{display:block}
+.stage{background:var(--white);border-radius:24px;padding:14px;position:sticky;top:90px}
+.stage svg{display:block;width:100%;height:auto}
+.mv{transition:transform .9s cubic-bezier(.6,0,.2,1),opacity .6s}
+.fade{transition:opacity .7s,stroke-width .9s}
+.stagefoot{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:12px 6px 2px}
+.stagefoot p{font-weight:700;flex:1 1 200px}
+.results{background:var(--sand)}
+.rg{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:56px;align-items:center}
+.ba{position:relative;max-width:430px;width:100%;--x:50%;border-radius:18px;overflow:hidden;border:6px solid var(--white);background:var(--white)}
+.ba .shot.b{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.ba .b .ph{justify-items:start}.ba .a .ph{justify-items:end}
+.tag{position:absolute;top:10px;padding:2px 12px;border-radius:99px;background:var(--char);color:var(--white);font-weight:700;font-size:.9rem;pointer-events:none}
+.line{position:absolute;top:0;bottom:0;left:var(--x);width:4px;margin-left:-2px;background:var(--white);pointer-events:none}
+.line::after{content:"\2194";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:var(--white);color:var(--char);display:grid;place-items:center;font-weight:700;box-shadow:0 2px 12px rgba(0,0,0,.35)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y;margin:0}
+.ba:focus-within{outline:3px solid var(--blue);outline-offset:4px}
+.note{font-size:.95rem;color:var(--mute);margin-top:10px;max-width:430px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:28px;max-width:560px}
+.pair .shot{border-radius:12px}
+.pair figcaption{font-size:.95rem;margin-top:6px}
+.more{display:inline-flex;align-items:center;min-height:44px;font-weight:700;margin-top:10px}
+.services{columns:2;column-gap:28px;list-style:none;margin-top:22px}
+.services li{break-inside:avoid;padding:9px 0 9px 22px;position:relative;border-bottom:1px solid #dccbb9;line-height:1.35}
+.services li::before{content:"";position:absolute;left:0;top:15px;width:10px;height:10px;border-radius:50%;background:var(--greenink)}
+.start{background:var(--mint)}
+.sg{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;margin-top:32px;align-items:start}
+fieldset{border:0;min-width:0;margin-bottom:28px}
+legend{font-family:'Young Serif',serif;font-size:1.25rem;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{position:relative;display:flex;max-width:100%}
+.chip input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chip span{display:flex;align-items:center;gap:8px;min-height:46px;padding:9px 18px;border-radius:999px;background:var(--white);border:2px solid #9aa89a;line-height:1.3}
+.chip input:checked+span{background:var(--char);border-color:var(--char);color:var(--white)}
+.chip input:checked+span::before{content:"\2713"}
+.chip input:focus-visible+span{outline:3px solid var(--blue);outline-offset:3px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+.fields label{display:block;font-weight:700;font-size:.98rem}
+.fields input{display:block;width:100%;min-height:48px;margin-top:4px;border:2px solid #9aa89a;border-radius:12px;padding:8px 12px;font:inherit;background:var(--white)}
+.letter{background:var(--white);border-radius:22px;padding:28px;position:sticky;top:92px;box-shadow:0 20px 40px -32px rgba(36,39,46,.6)}
+.letter h3{font-size:1.4rem}
+.letter pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--cream);border-radius:12px;padding:16px;margin-top:14px;font-size:1rem}
+.letter .actions{margin-top:16px}.letter .btn{flex:1 1 200px}
+.letter small{display:block;margin-top:12px;color:var(--mute);font-size:.93rem}
+.words{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:start}
+blockquote{font-family:'Young Serif',serif;font-size:clamp(1.3rem,2.6vw,1.85rem);line-height:1.4;margin-top:28px;border-left:6px solid var(--rose);padding-left:22px}
+blockquote footer{font:700 1rem 'Atkinson Hyperlegible',sans-serif;margin-top:8px;color:var(--mute)}
+.card{background:var(--char);color:var(--white);border-radius:24px;padding:32px}
+.card a{color:var(--white)}
+.card dt{color:#f0a3a2;font-weight:700;margin-top:18px}
+.card dd{min-width:0;overflow-wrap:anywhere}
+.card dd a{display:inline-flex;align-items:center;min-height:44px}
+.card .btn{width:100%;margin-top:24px}
+.closer{background:var(--white);text-align:left}
+.closer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.sitefoot{background:var(--sand);font-size:.95rem;padding-top:28px;padding-bottom:28px}
+.sitefoot nav{display:none;flex-wrap:wrap;margin-bottom:10px}
+.callbar{display:none}
+@media(max-width:980px){
+header nav{display:none}.sitefoot nav{display:flex}
+.hero,.path,.rg,.sg,.words{grid-template-columns:minmax(0,1fr)}
+.stage{position:static;order:-1}.letter{position:static}
+.strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+body{padding-bottom:80px}
+.wrap{width:calc(100% - 32px)}
+.brand img{max-width:140px;height:38px}
+.hero{gap:20px;padding-top:18px;padding-bottom:28px}
+.kicker{display:none}
+h1{font-size:2.15rem}
+.sub{margin-top:10px;font-size:1rem;line-height:1.45}
+.actions{margin-top:14px;gap:8px}
+.hero .btn{min-height:48px;padding:8px 14px;font-size:.98rem}
+.hero .primary{display:none}
+.heroshot .shot{border-width:5px;border-radius:120px 120px 16px 16px / 50px 50px 16px 16px}
+section.pad{padding-top:52px;padding-bottom:52px}
+.services{columns:1}
+.fields{grid-template-columns:minmax(0,1fr)}
+.letter,.card{padding:22px}
+.callbar{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--white);padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--sand)}
+.callbar .btn{padding:8px 6px;font-size:1rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="https://i0.wp.com/www.wisconsinhoarding.com/wp-content/uploads/2019/01/wisconsin-hoarding-logo.png" width="190" height="44" alt="Wisconsin Hoarding" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Wisconsin Hoarding</span></a>
+<nav aria-label="Main"><a href="https://www.wisconsinhoarding.com/about/">About</a><a href="https://www.wisconsinhoarding.com/results/">Results</a><a href="https://www.wisconsinhoarding.com/testimonials/">Testimonials</a><a href="https://www.wisconsinhoarding.com/contact/">Contact</a></nav>
+<a class="btn primary top" href="tel:+12625925651" aria-label="Call 262-592-5651">262-592-5651</a>
+</div></header>
+<main id="top">
+<div class="wrap hero">
+<div>
+<p class="kicker">Wisconsin Hoarding · Brookfield</p>
+<h1>A clear path home, <em>one room at a time.</em></h1>
+<p class="sub">Hoarding and clutter cleanup in Milwaukee, Madison, Green Bay and throughout Wisconsin. Wherever you are with it, we won't judge.</p>
+<div class="actions"><a class="btn primary" href="tel:+12625925651">Call 262-592-5651</a><a class="btn ghost" href="#start">Start where you are</a></div>
+</div>
+<figure class="heroshot"><div class="shot"><img src="https://i0.wp.com/www.wisconsinhoarding.com/wp-content/uploads/2017/02/664d22bb1ecb08a8c6aa26c775983033-1.jpg?w=1440" width="1440" height="1080" alt="A cleared room" fetchpriority="high" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph" aria-hidden="true">A cleared, open room</span></div><figcaption>A cleared room.</figcaption></figure>
+</div>
+<div class="strip"><ul class="wrap">
+<li><strong>Locally owned, woman-owned</strong><span>Based in Brookfield</span></li>
+<li><strong>Free estimate</strong><span>Financing available</span></li>
+<li><strong>Discreet visits</strong><span>No large logos or conspicuous equipment</span></li>
+<li><strong>Your home stays private</strong><span>We won't post pictures of it on social media</span></li>
+</ul></div>
+
+<section class="pad wrap" aria-labelledby="h-path">
+<h2 id="h-path">Three steps. Watch the room open up.</h2>
+<p class="lead">Tap each step to see what happens to a room. The drawing is an illustration, not a client's home.</p>
+<div class="path">
+<ol class="steps">
+<li><button type="button" data-s="0" aria-pressed="true"><span class="n">•</span><span><b>Where you are today</b><span class="d">Mail, boxes, bags, furniture you can't get to. It's okay to start exactly here.</span></span></button></li>
+<li><button type="button" data-s="1" aria-pressed="false"><span class="n">1</span><span><b>Clutter Removal</b><span class="d">Items are sorted: kept, donated or disposed of. For donations, you get a receipt.</span></span></button></li>
+<li><button type="button" data-s="2" aria-pressed="false"><span class="n">2</span><span><b>Basic Organization</b><span class="d">What you keep goes back into closets, cabinets and furniture. A professional organizer may be brought in.</span></span></button></li>
+<li><button type="button" data-s="3" aria-pressed="false"><span class="n">3</span><span><b>Disinfecting and deodorizing</b><span class="d">Floors, appliances and surfaces are cleaned, disinfected and deodorized.</span></span></button></li>
+</ol>
+<div class="stage">
+<svg id="room" viewBox="0 0 600 450" role="img" aria-labelledby="roomdesc"><title id="roomdesc">Illustrated floor plan of a room</title></svg>
+<div class="stagefoot"><p id="status" aria-live="polite">The path through is narrow.</p><button type="button" class="btn ghost" id="next">Next step</button></div>
+</div>
+</div>
+</section>
+
+<section class="results pad" aria-labelledby="h-res"><div class="wrap rg">
+<div>
+<div class="ba" id="ba">
+<div class="shot a"><img src="https://i0.wp.com/www.wisconsinhoarding.com/wp-content/uploads/2017/02/After-kitchen.jpg?w=640" width="640" height="480" alt="Kitchen after cleanup" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph" aria-hidden="true">After</span></div>
+<div class="shot b"><img src="https://i0.wp.com/www.wisconsinhoarding.com/wp-content/uploads/2017/02/Before-kitchen.jpg?w=640" width="640" height="480" alt="Kitchen before cleanup" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph" aria-hidden="true">Before</span></div>
+<span class="tag" style="left:10px">Before</span><span class="tag" style="right:10px">After</span><span class="line"></span>
+<input type="range" min="0" max="100" value="50" aria-label="Compare kitchen before and after. Higher shows more of the before photo.">
+</div>
+<p class="note">Drag, or use the arrow keys. Taken from slightly different angles.</p>
+<div class="pair">
+<figure><div class="shot"><img src="https://i0.wp.com/www.wisconsinhoarding.com/wp-content/uploads/2017/02/bedroom-before.jpg?w=640" width="640" height="480" alt="Bedroom before cleanup" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph" aria-hidden="true">Bedroom, before</span></div><figcaption>Bedroom, before</figcaption></figure>
+<figure><div class="shot"><img src="https://i0.wp.com/www.wisconsinhoarding.com/wp-content/uploads/2017/02/Bedroom-after.jpg?w=640" width="640" height="480" alt="Bedroom after cleanup" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph" aria-hidden="true">Bedroom, after</span></div><figcaption>Bedroom, after</figcaption></figure>
+</div>
+</div>
+<div>
+<h2>Help for the room, and what comes with it.</h2>
+<ul class="services"><li>Clutter cleanup</li><li>Hoarding cleanup</li><li>Animal hoarding / animal filth cleanup</li><li>Gross filth cleanup</li><li>Biohazardous waste removal</li><li>Recovery of valuables</li><li>Disinfection &amp; deep cleaning</li><li>Animal odor cleaning</li><li>Estate cleanout &amp; distressed or abandoned property cleanup</li><li>Medicaid (Family Care / IRIS) chore services</li></ul>
+<a class="more" href="https://www.wisconsinhoarding.com/results/">See more results</a>
+</div>
+</div></section>
+
+<section class="start pad" id="start" aria-labelledby="h-start"><div class="wrap">
+<h2 id="h-start">Start where you are</h2>
+<p class="lead">Tap what fits, skip what doesn't. Nothing is sent until you press send in your own email.</p>
+<div class="sg">
+<div id="chooser">
+<fieldset><legend>Who is this for?</legend><div class="chips"><label class="chip"><input type="radio" name="who" value="me" checked><span>Me</span></label><label class="chip"><input type="radio" name="who" value="a family member"><span>A family member</span></label><label class="chip"><input type="radio" name="who" value="a client or tenant"><span>A client or tenant</span></label></div></fieldset>
+<fieldset><legend>Which rooms?</legend><div class="chips"><label class="chip"><input type="checkbox" name="room" value="Kitchen"><span>Kitchen</span></label><label class="chip"><input type="checkbox" name="room" value="Bedroom"><span>Bedroom</span></label><label class="chip"><input type="checkbox" name="room" value="Living room"><span>Living room</span></label><label class="chip"><input type="checkbox" name="room" value="Bathroom"><span>Bathroom</span></label><label class="chip"><input type="checkbox" name="room" value="Basement or garage"><span>Basement or garage</span></label><label class="chip"><input type="checkbox" name="room" value="Whole home"><span>Whole home</span></label><label class="chip"><input type="checkbox" name="room" value="Not sure yet"><span>Not sure yet</span></label></div></fieldset>
+<fieldset><legend>What would help?</legend><div class="chips"><label class="chip"><input type="checkbox" name="need" value="Clutter cleanup"><span>Clutter cleanup</span></label><label class="chip"><input type="checkbox" name="need" value="Hoarding cleanup"><span>Hoarding cleanup</span></label><label class="chip"><input type="checkbox" name="need" value="Animal hoarding / animal filth cleanup"><span>Animal hoarding / animal filth cleanup</span></label><label class="chip"><input type="checkbox" name="need" value="Gross filth cleanup"><span>Gross filth cleanup</span></label><label class="chip"><input type="checkbox" name="need" value="Biohazardous waste removal"><span>Biohazardous waste removal</span></label><label class="chip"><input type="checkbox" name="need" value="Recovery of valuables"><span>Recovery of valuables</span></label><label class="chip"><input type="checkbox" name="need" value="Disinfection &amp; deep cleaning"><span>Disinfection &amp; deep cleaning</span></label><label class="chip"><input type="checkbox" name="need" value="Animal odor cleaning"><span>Animal odor cleaning</span></label><label class="chip"><input type="checkbox" name="need" value="Estate cleanout &amp; distressed or abandoned property cleanup"><span>Estate cleanout &amp; distressed or abandoned property cleanup</span></label><label class="chip"><input type="checkbox" name="need" value="Medicaid (Family Care / IRIS) chore services"><span>Medicaid (Family Care / IRIS) chore services</span></label></div></fieldset>
+<fieldset><legend>How should we reach you?</legend><div class="chips"><label class="chip"><input type="radio" name="how" value="email" checked><span>Reply by email</span></label><label class="chip"><input type="radio" name="how" value="call"><span>Call me back</span></label></div>
+<div class="fields"><label>First name (optional)<input id="fname" autocomplete="given-name"></label><label>Phone (optional)<input id="fphone" type="tel" autocomplete="tel"></label></div></fieldset>
+</div>
+<div class="letter">
+<h3>Your note</h3>
+<pre id="preview"></pre>
+<div class="actions"><a class="btn primary" id="mail" href="mailto:Info@WIHoarding.com?subject=A%20question">Open in my email</a><a class="btn ghost" href="tel:+12625925651">I'd rather call</a></div>
+<small>The subject line just says “A question.” It goes to Info@WIHoarding.com.</small>
+</div>
+</div>
+</div></section>
+
+<section class="pad wrap words" aria-labelledby="h-words">
+<div>
+<h2 id="h-words">In clients' words</h2>
+<blockquote><p>“They were so respectful, patient, and kind. They unearthed furniture that was under loads of mail, magazines and newspaper.”</p><footer>— M.O.</footer></blockquote>
+<blockquote><p>“I also can't say enough good things about Kristin, the owner.”</p><footer>— A. B.</footer></blockquote>
+<a class="more" href="https://www.wisconsinhoarding.com/testimonials/">Read more testimonials</a>
+</div>
+<div class="card">
+<h3>Talk with us</h3>
+<dl>
+<dt>Phone</dt><dd><a href="tel:+12625925651">262-592-5651</a><br>We're on call 24/7.</dd>
+<dt>Email</dt><dd><a href="mailto:Info@WIHoarding.com?subject=A%20question">Info@WIHoarding.com</a></dd>
+<dt>Address</dt><dd>12605 W North Ave Suite 246<br>Brookfield, WI 53005</dd>
+<dt>Service area</dt><dd>Milwaukee, Madison, Green Bay and throughout Wisconsin</dd>
+</dl>
+<a class="btn primary" href="tel:+12625925651">Call for a free estimate</a>
+</div>
+</section>
+
+<section class="closer pad"><div class="wrap"><div><h2>A first look at your new site</h2><p class="lead">Calm, private and easy to reach.</p></div><a class="btn ghost" href="tel:+12625925651">Call 262-592-5651</a></div></section>
+</main>
+<footer class="sitefoot"><div class="wrap">
+<nav aria-label="Footer"><a href="https://www.wisconsinhoarding.com/about/">About</a><a href="https://www.wisconsinhoarding.com/results/">Results</a><a href="https://www.wisconsinhoarding.com/testimonials/">Testimonials</a><a href="https://www.wisconsinhoarding.com/contact/">Contact</a></nav>
+<p>Website by Cream City Post · Independent website concept, not the official Wisconsin Hoarding site. Logo, services, contact details, testimonials and photos from wisconsinhoarding.com; room drawing is an illustration.</p>
+</div></footer>
+<div class="callbar"><a class="btn primary" href="tel:+12625925651">Call 262-592-5651</a><a class="btn ghost" href="#start">Start here</a></div>
+<script>
+(function(){
+var NS="http://www.w3.org/2000/svg",svg=document.getElementById('room');
+function el(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e}
+function text(x,y,s,p,o){var t=el('text',Object.assign({x:x,y:y,'text-anchor':'middle','font-size':17,'font-weight':700,fill:'#24272e','font-family':'Atkinson Hyperlegible, sans-serif'},o||{}),p);t.textContent=s;return t}
+// floor, walls, doorway
+var floor=el('rect',{x:10,y:10,width:580,height:430,rx:6,fill:'#f3e7d8'});
+var boards=el('g',{stroke:'#e6d4bd','stroke-width':2});for(var y=53;y<440;y+=43)el('line',{x1:10,y1:y,x2:590,y2:y},boards);
+el('path',{d:'M250 440H10V10H590V440H350',fill:'none',stroke:'#24272e','stroke-width':12});
+el('path',{d:'M350 440A100 100 0 0 0 250 340V440',fill:'none',stroke:'#8b8f98','stroke-width':2,'stroke-dasharray':'5 6'});
+el('line',{x1:200,y1:10,x2:390,y2:10,stroke:'#a9c4ee','stroke-width':12});
+var path=el('path',{d:'M300 436C300 370 210 340 260 270S380 190 300 100',fill:'none',stroke:'#5cb85c','stroke-linecap':'round','stroke-width':12,opacity:.75,'class':'fade'});
+// furniture
+function furn(x,y,w,h,f,l){el('rect',{x:x,y:y,width:w,height:h,rx:14,fill:f});if(l)text(x+w/2,h==70?y+24:y+h/2+6,l)}
+furn(28,28,150,70,'#b9c9e6','Cabinet');furn(422,28,150,70,'#b9c9e6','Closet');
+furn(28,170,92,190,'#ebb5b4','Sofa');furn(440,230,110,110,'#d9bd98','Table');
+// bins
+var bins=el('g',{'class':'fade',opacity:0});
+[['Keep',150,'#2b6a2b'],['Donate',300,'#1f4fa3'],['Dispose',450,'#a92f33']].forEach(function(b){el('rect',{x:b[1]-62,y:362,width:124,height:66,rx:12,fill:'#fff',stroke:b[2],'stroke-width':4,opacity:.97},bins);text(b[1],420,b[0],bins,{fill:b[2]})});
+// belongings: start position, then 0 keep / 1 donate / 2 dispose
+var P=[[210,70],[270,120],[345,75],[385,140],[200,150],[160,220],[215,235],[345,215],[390,260],[455,150],[520,185],[380,335],[180,310],[215,385],[400,400],[470,390],[540,400],[90,400],[140,130],[330,150],[70,230],[75,300],[490,280],[235,190],[355,375],[545,130],[150,370],[410,195]];
+var col=['#dd6b6a','#8fa7d4','#c9a574','#7fbf7f','#f4f1ea','#b8a0c8'],items=[],n=[0,0,0];
+var home=[[52,66],[94,66],[136,66],[446,66],[488,66],[530,66],[52,86],[446,86],[488,86]];
+P.forEach(function(p,i){var g=el('g',{'class':'mv'}),c=col[i%6],s=i%3;
+if(s==0)el('rect',{x:-22,y:-17,width:44,height:34,rx:4,fill:c,stroke:'#24272e','stroke-width':2},g);
+else if(s==1){el('rect',{x:-20,y:-14,width:36,height:27,fill:'#fff',stroke:'#24272e','stroke-width':2,transform:'rotate(-14)'},g);el('rect',{x:-12,y:-10,width:34,height:25,fill:c,stroke:'#24272e','stroke-width':2,transform:'rotate(11)'},g)}
+else el('path',{d:'M-19 14Q-24 -10 -6 -13L-9 -21L9 -21L6 -13Q24 -10 19 14Q0 22 -19 14Z',fill:c,stroke:'#24272e','stroke-width':2},g);
+var k=i%3;items.push({g:g,p:p,k:k,j:n[k]++,r:(i*47)%50-25})});
+var shine=el('g',{'class':'fade',opacity:0,fill:'#fff',stroke:'#2b6a2b','stroke-width':2});
+[[215,120],[405,165],[165,300],[400,330],[500,380],[210,400]].forEach(function(p){el('path',{d:'M'+p[0]+' '+(p[1]-18)+'q3 15 18 18q-15 3 -18 18q-3 -15 -18 -18q15 -3 18 -18z'},shine)});
+var said=['The path through is narrow.','Sorted: keep, donate, dispose. The floor is coming back.','Kept things are put away. The path is wide open.','Floors and surfaces cleaned and deodorized.'];
+var btns=[].slice.call(document.querySelectorAll('.steps button')),next=document.getElementById('next'),cur=0;
+function set(s){cur=s;
+items.forEach(function(it){var x=it.p[0],y=it.p[1],r=it.r,o=1,sc=1;
+if(s>0){var bx=[150,300,450][it.k];x=bx-36+(it.j%4)*24;y=378+Math.floor(it.j/4)%2*14;r=0;sc=.55}
+if(s>1){if(it.k==0){var h=home[it.j%home.length];x=h[0]+4;y=h[1];sc=.45}else{o=0;y+=40}}
+it.g.style.transform='translate('+x+'px,'+y+'px) rotate('+r+'deg) scale('+sc+')';it.g.style.opacity=o});
+bins.style.opacity=s==1?1:0;shine.style.opacity=s==3?1:0;
+path.style.strokeWidth=[12,44,86,86][s]+'px';path.style.opacity=[.75,.6,.4,.4][s];
+floor.setAttribute('fill',s==3?'#fbf3e8':'#f3e7d8');
+btns.forEach(function(b,i){b.setAttribute('aria-pressed',i==s)});
+document.getElementById('status').textContent=said[s];next.textContent=s==3?'Start over':'Next step';
+document.getElementById('roomdesc').textContent='Illustrated floor plan of a room. '+said[s]}
+btns.forEach(function(b){b.addEventListener('click',function(){set(+b.dataset.s)})});
+next.addEventListener('click',function(){set((cur+1)%4)});set(0);
+
+var ba=document.getElementById('ba'),r=ba.querySelector('input');
+r.addEventListener('input',function(){ba.style.setProperty('--x',r.value+'%')});
+
+var box=document.getElementById('chooser'),pre=document.getElementById('preview'),mail=document.getElementById('mail');
+function vals(n){return [].slice.call(box.querySelectorAll('input[name='+n+']:checked')).map(function(i){return i.value})}
+function build(){var who=vals('who')[0],rooms=vals('room'),need=vals('need'),how=vals('how')[0],
+name=document.getElementById('fname').value.trim(),ph=document.getElementById('fphone').value.trim();
+var t='Hello,\n\nI have a question about help for '+who+'.\n';
+if(rooms.length)t+='\nRooms: '+rooms.join(', ')+'\n';
+if(need.length)t+='\nWhat would help:\n- '+need.join('\n- ')+'\n';
+t+='\nPlease '+(how=='call'?'call me back':'reply by email')+'.';
+if(ph)t+='\nPhone: '+ph;
+t+='\n\nThank you'+(name?',\n'+name:'.');
+pre.textContent=t;mail.href='mailto:Info@WIHoarding.com?subject='+encodeURIComponent('A question')+'&body='+encodeURIComponent(t.replace(/\n/g,'\r\n'))}
+box.addEventListener('change',build);box.addEventListener('input',build);build();
+})();
+</script>
+</body>
+</html>
