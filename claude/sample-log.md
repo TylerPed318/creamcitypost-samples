@@ -8,15 +8,15 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 23 scheduled run (~8 AM CT): CCP-352, 353, 354 and 355 v1 shipped, 0 credits (Sonnet helpers; all photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 23 scheduled run (~2 PM CT): CCP-356, 357 and 358 v1 shipped, 0 credits (Sonnet helpers; 357 photo-free, 356/358 photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 24 scheduled run (~8 AM CT): CCP-362, 363, 364 and 365 v1 shipped, 0 credits (Sonnet helpers; 362/363/364 photo-free, 365 photos and 364 logo hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 24 scheduled run (~2 PM CT): CCP-366, 367, 368 and 369 v1 shipped, 0 credits (Sonnet helpers; all photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-366 (Dec 24, 2:06 PM CT, scheduled run)
-in progress — CCP-367 (Dec 24, 2:06 PM CT, scheduled run)
-in progress — CCP-368 (Dec 24, 2:06 PM CT, scheduled run)
-in progress — CCP-369 (Dec 24, 2:06 PM CT, scheduled run)
+done — CCP-366 v1 (Dec 24 ~2 PM CT scheduled run; 0 credits; ready1a2a9af0552b0ce8 SENT to Tyler only; to-scale 14x7x4.5 truck-bed filler to sms/mailto, demolition band, AJ + amy mcmurtrie verbatim; email vs site domain spelling and BBB Spark Award win/nominee to confirm; 4 Wix photos/logo hotlinked unseen)
+done — CCP-367 v1 (Dec 24 ~2 PM CT scheduled run; 0 credits; ready1a2a9af04f2651b3 SENT to Tyler only; clear-path room in 3 steps, discreet chooser to mailto, kitchen before/after slider; photo-privacy promise vs gallery flagged; i0.wp.com photos/logo unseen)
+done — CCP-368 v1 (Dec 24 ~2 PM CT scheduled run; 0 credits; ready1a2a9af06d48e16f SENT to Tyler only; draggable wand on carpet hero, floor-plan picker + town to mailto, open-now; $ offers and certified/licensed left out; typeset name; 3 small photos i0.wp.com unseen)
+done — CCP-369 v1 (Dec 24 ~2 PM CT scheduled run; 0 credits; ready1a2a9af090028b63 SENT to Tyler only; shield/quilt motif, move builder with real minimums and 15-minute steps to mailto + open-now; $110 rate, insured, highly rated left out; Wix photos/logo unseen)
 done — CCP-362 v1 (Dec 24 ~8 AM CT scheduled run; 0 credits; ready1a2a8648ed2bcf87 SENT to Tyler only; photo-free, riser-diagram drawing sheet, 6-floor building picker to mailto; site unreachable so facts from brief only; project-to-floor grouping by name to confirm; portfolio links untested)
 done — CCP-363 v1 (Dec 24 ~8 AM CT scheduled run; 0 credits; ready1a2a86491e81d86c SENT to Tyler only; photo-free, night cutaway house with 7 tappable fixtures + county to mailto, loyalty punch card, office-open badge; same-day and loyalty terms to confirm)
 done — CCP-364 v1 (Dec 24 ~8 AM CT scheduled run; 0 credits; ready1a2a86493cf000dd SENT to Tyler only; photo-free, thermostat dial hero + home/business sq ft quote mailto + open-now; quotes page unread; GoDaddy logo hotlinked unseen)
@@ -164,6 +164,10 @@ CCP-362 brief1a2a82dde80b9eb2 handled; v1 ready1a2a8648ed2bcf87 SENT, 0 credits.
 CCP-363 brief1a2a82e27941f760 handled; v1 ready1a2a86491e81d86c SENT, 0 credits.
 CCP-364 brief1a2a82e3f60c5d89 handled; v1 ready1a2a86493cf000dd SENT, 0 credits.
 CCP-365 brief1a2a82e577af8843 handled; v1 ready1a2a86493b98cb19 SENT, 0 credits.
+CCP-366 brief1a2a976ad556f5bf handled; v1 ready1a2a9af0552b0ce8 SENT, 0 credits.
+CCP-367 brief1a2a976e95c9d427 handled; v1 ready1a2a9af04f2651b3 SENT, 0 credits.
+CCP-368 brief1a2a9771fb155ddc handled; v1 ready1a2a9af06d48e16f SENT, 0 credits.
+CCP-369 brief1a2a97751a9f7df6 handled; v1 ready1a2a9af090028b63 SENT, 0 credits.
 CCP-333 brief1a28e6fddc93dcc7 handled; v1 ready1a28ea42bee8f5c5 SENT, 0 credits.
 CCP-335 brief1a28e7004cd5ad3e handled; v1 ready1a28ea42bd227d7f SENT, 0 credits.
 CCP-345 brief1a28e702ac415d90 handled; v1 ready1a28ea42d1a06487 SENT, 0 credits.
@@ -435,6 +439,10 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-363 | Quick Fix Plumbing | Plumbing, SE Wisconsin | brief 1a2a82e27941f760 | v1 | quick-fix-plumbing/ | Ready emailed Dec 24; cutaway house picker + punch card, photo-free, 0 credits |
 | CCP-364 | Anyx Heating & Cooling | HVAC, Milwaukee | brief 1a2a82e3f60c5d89 | v1 | anyx-heating-cooling/ | Ready emailed Dec 24; thermostat dial + quote builder, photo-free, logo unseen, 0 credits |
 | CCP-365 | Wilder's Demo Hauling and Removal LLC | Junk removal/demolition, Milwaukee | brief 1a2a82e577af8843 | v1 | wilders-demo-hauling/ | Ready emailed Dec 24; load-the-trailer picker, photos unseen, 0 credits |
+| CCP-366 | Smith Brothers Junk Removal | Junk removal/demolition, Milwaukee | brief 1a2a976ad556f5bf | v1 | smith-brothers-junk-removal/ | Ready emailed Dec 24; To-scale truck-bed filler, photos unseen, 0 credits |
+| CCP-367 | Wisconsin Hoarding | Hoarding cleanup, Brookfield | brief 1a2a976e95c9d427 | v1 | wisconsin-hoarding/ | Ready emailed Dec 24; Clear-path room + discreet chooser, photos unseen, 0 credits |
+| CCP-368 | JPRO Cleaning Service LLC | Carpet cleaning, Milwaukee | brief 1a2a9771fb155ddc | v1 | jpro-cleaning-service/ | Ready emailed Dec 24; Carpet wand hero + floor-plan picker, photos unseen, 0 credits |
+| CCP-369 | Shield Moving | Moving, Milwaukee | brief 1a2a97751a9f7df6 | v1 | shield-moving/ | Ready emailed Dec 24; Move builder with 15-minute stepper, photos unseen, 0 credits |
 | CCP-325 | Urban's Plumbing | Plumbing, Menomonee Falls | brief 1a2842389edb63c1 | v1 | urbans-plumbing/ | Ready emailed Dec 17; service finder + county check, photo-free, 0 credits |
 | CCP-322 | Zombor Home Repair | Handyman, Pewaukee (Facebook only) | brief 1a284235fd9195c5 | v2 | zombor-home-repair/ | v2 ready emailed Dec 17 (builder note removed); pick-a-door quote, photo-free, 0 credits |
 | CCP-321 | Zapata painting LLC | Painting, Waukesha (Facebook only) | brief 1a2842329b0392a1 | v2 | zapata-painting/ | v2 ready emailed Dec 17 (builder note removed); project planner, photo-free, 0 credits |
