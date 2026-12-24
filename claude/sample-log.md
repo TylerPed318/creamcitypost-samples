@@ -13,6 +13,10 @@
 - Dec 24 scheduled run (~8 AM CT): CCP-362, 363, 364 and 365 v1 shipped, 0 credits (Sonnet helpers; 362/363/364 photo-free, 365 photos and 364 logo hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-366 (Dec 24, 2:06 PM CT, scheduled run)
+in progress — CCP-367 (Dec 24, 2:06 PM CT, scheduled run)
+in progress — CCP-368 (Dec 24, 2:06 PM CT, scheduled run)
+in progress — CCP-369 (Dec 24, 2:06 PM CT, scheduled run)
 done — CCP-362 v1 (Dec 24 ~8 AM CT scheduled run; 0 credits; ready1a2a8648ed2bcf87 SENT to Tyler only; photo-free, riser-diagram drawing sheet, 6-floor building picker to mailto; site unreachable so facts from brief only; project-to-floor grouping by name to confirm; portfolio links untested)
 done — CCP-363 v1 (Dec 24 ~8 AM CT scheduled run; 0 credits; ready1a2a86491e81d86c SENT to Tyler only; photo-free, night cutaway house with 7 tappable fixtures + county to mailto, loyalty punch card, office-open badge; same-day and loyalty terms to confirm)
 done — CCP-364 v1 (Dec 24 ~8 AM CT scheduled run; 0 credits; ready1a2a86493cf000dd SENT to Tyler only; photo-free, thermostat dial hero + home/business sq ft quote mailto + open-now; quotes page unread; GoDaddy logo hotlinked unseen)
