@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Wilder's Demo Hauling and Removal LLC — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231e3a8a'/%3E%3Cpath d='M8 18h40l-4 24H12z' fill='%23fff'/%3E%3Cpath d='M46 36h14v6H46z' fill='%23fff'/%3E%3Ccircle cx='24' cy='46' r='9' fill='%23c8322c' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--royal:#1e3a8a;--blue:#2c54c9;--red:#c8322c;--ink:#1f2937;--gray:#f2f2f2;--white:#fff;--mute:#4b5563;--pale:#dbe4ff;--line:#d5d8de;--green:#157347;
+--disp:"Anton","Arial Narrow",Impact,sans-serif;--body:"Work Sans",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;font:400 17px/1.55 var(--body);color:var(--ink);background:var(--white)}
+img,svg{max-width:100%}
+a{color:var(--royal)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;box-shadow:0 0 0 6px #fff}
+.wrap{width:100%;max-width:1180px;margin-inline:auto;padding-inline:20px}
+h1,h2,.disp{font-family:var(--disp);font-weight:400;text-transform:uppercase;line-height:1.04;letter-spacing:.005em;margin:0}
+h2{font-size:clamp(38px,6vw,68px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 22px;font:700 17px/1 var(--body);white-space:nowrap;text-decoration:none;border:3px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}
+.red{background:var(--red);color:#fff}
+.ghost{border-color:#fff;color:#fff}
+.line{border-color:var(--ink);color:var(--ink);background:#fff}
+
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:4px solid var(--ink)}
+header .wrap{display:flex;align-items:center;gap:18px;min-height:68px}
+.brand{display:flex;flex-direction:column;justify-content:center;min-height:44px;text-decoration:none;color:var(--ink);margin-right:auto;min-width:0}
+.brand b{font:400 27px/1.1 var(--disp);text-transform:uppercase;color:var(--royal)}
+.brand span{font:700 10.5px/1.3 var(--body);text-transform:uppercase;letter-spacing:.08em}
+nav{display:flex;gap:4px}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 10px;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none}
+nav a:hover{color:var(--red);text-decoration:underline}
+header .btn{min-height:46px;font-size:16px;padding:0 16px}
+@media(max-width:1000px){nav{display:none}}
+
+/* torn demolition edges */
+.torn{clip-path:polygon(0 0,100% 0,100% calc(100% - 20px),94% calc(100% - 4px),89% calc(100% - 17px),81% 100%,77% calc(100% - 12px),68% calc(100% - 7px),63% calc(100% - 22px),55% calc(100% - 3px),47% calc(100% - 16px),41% calc(100% - 5px),33% 100%,29% calc(100% - 19px),20% calc(100% - 9px),14% calc(100% - 23px),7% calc(100% - 4px),0 calc(100% - 15px))}
+
+.hero{background:var(--royal);color:#fff;position:relative;padding-bottom:22px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:44px;align-items:center;padding-top:44px;padding-bottom:40px}
+.badge{display:inline-flex;align-items:center;gap:9px;background:#fff;color:var(--ink);font-weight:700;font-size:14px;padding:6px 12px;margin-bottom:18px}
+.badge i{width:11px;height:11px;border-radius:50%;background:var(--mute);flex:none}
+.badge.open i{background:var(--green)}.badge.shut i{background:var(--red)}
+h1{font-size:clamp(46px,6.6vw,90px)}
+h1 span{display:block}
+h1 .where{display:inline-block;background:var(--red);font-size:.5em;line-height:1.15;padding:10px 18px 10px 14px;margin-top:14px;clip-path:polygon(0 6%,97% 0,100% 30%,96% 52%,100% 78%,97% 100%,3% 94%,0 70%,2% 45%)}
+.hero p{font-size:19px;max-width:33em;margin:20px 0 24px;color:#fff}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+
+.rig{position:relative;margin:0}
+.frame{position:relative;aspect-ratio:4/3;background:var(--blue);border:7px solid #fff;overflow:hidden}
+.frame>svg{position:absolute;inset:0;width:100%;height:100%}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rig figcaption{position:absolute;left:0;bottom:-6px;background:var(--ink);color:#fff;font-weight:600;font-size:14px;padding:7px 14px}
+
+.strip{background:var(--ink);color:#fff;margin-top:-24px;padding-top:24px}
+.strip ul{list-style:none;margin:0 auto;padding-top:22px;padding-bottom:22px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.strip li{border-left:6px solid var(--red);padding-left:12px;font:400 21px/1.2 var(--disp);text-transform:uppercase}
+.strip li small{display:block;font:500 13.5px/1.4 var(--body);text-transform:none;color:#d1d5db;margin-top:3px}
+
+.load{background:var(--gray);padding:64px 0 72px}
+.lead{max-width:36em;margin:12px 0 30px;font-size:18px}
+.yard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px;align-items:start}
+.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.item{display:flex;align-items:center;gap:10px;min-height:76px;padding:10px 12px;background:#fff;border:3px solid var(--ink);text-align:left;font:700 15px/1.25 var(--body);color:var(--ink);cursor:pointer;box-shadow:4px 4px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.item svg{width:44px;height:36px;flex:none}
+.item:hover{background:var(--pale)}
+.item[aria-pressed="true"]{background:var(--royal);color:#fff;transform:translate(4px,4px);box-shadow:0 0 0 var(--ink)}
+.item[aria-pressed="true"] svg{background:#fff}
+.bed{background:#fff;border:3px solid var(--ink)}
+.bed>svg{display:block;width:100%;height:auto;background:linear-gradient(#fff 80%,var(--line) 80%)}
+.drop{animation:drop .55s cubic-bezier(.3,.9,.4,1.25) both}
+@keyframes drop{from{transform:translateY(-190px);opacity:0}30%{opacity:1}to{transform:translateY(0)}}
+.ticket{border-top:3px dashed var(--ink);padding:18px}
+.ticket h3{margin:0 0 6px;font:400 24px/1.2 var(--disp);text-transform:uppercase}
+.ticket ul{list-style:none;margin:0 0 12px;padding:0}
+.ticket li{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid var(--line);font-weight:600}
+.ticket li button{min-width:44px;min-height:44px;background:none;border:0;color:var(--red);font:700 14px var(--body);text-decoration:underline;cursor:pointer}
+.empty{color:var(--mute);margin:0 0 12px}
+label{display:block;font-weight:600;font-size:15px;margin-bottom:5px}
+input{width:100%;min-height:48px;padding:8px 12px;border:2px solid var(--ink);font:400 17px var(--body);margin-bottom:14px}
+.ticket .btn{flex:1 0 210px}
+.fine{font-size:14px;color:var(--mute);margin:12px 0 0;overflow-wrap:anywhere}
+
+.quiet{padding:92px 0;background:#f7f8fa;border-bottom:1px solid var(--line)}
+.quiet .wrap{max-width:860px;text-align:left}
+.quiet h2{font:500 clamp(28px,3.6vw,40px)/1.25 var(--body);text-transform:none;color:var(--royal)}
+.quiet p{font-size:18px;color:var(--mute);max-width:36em}
+.kinds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin:34px 0}
+.kinds div{border-top:1px solid #aab1bd;padding-top:16px}
+.kinds h3{margin:0;font-size:19px;font-weight:600}
+.kinds p{margin:6px 0 0;font-size:16px}
+.soft{border:2px solid var(--royal);color:var(--royal);border-radius:6px;font-weight:600}
+.soft:hover{box-shadow:none;transform:none;background:var(--pale)}
+
+.jobs{padding:64px 0}
+.row{display:grid;grid-template-columns:1.25fr 1.25fr 1fr;gap:16px;margin-top:28px}
+.row figure{margin:0;min-width:0}
+.shot{position:relative;height:340px;background:var(--royal);overflow:hidden}
+.shot svg{position:absolute;inset:25% 20%;width:60%;height:50%}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.row figcaption{font-size:14px;font-weight:600;padding-top:8px}
+
+.end{background:var(--royal);color:#fff;padding:64px 0}
+.end .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:start}
+blockquote{margin:0}
+blockquote p{font:500 clamp(21px,2.4vw,28px)/1.45 var(--body);margin:16px 0}
+blockquote footer{font-weight:700;color:var(--pale)}
+.card{background:#fff;color:var(--ink);padding:26px;border-bottom:10px solid var(--red);min-width:0}
+.card h2{font-size:38px;margin-bottom:14px}
+.card dl{margin:0 0 18px}
+.card dt{font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.07em;color:var(--mute);margin-top:12px}
+.card dd{margin:0;font-weight:600}
+.card dd a{display:inline-flex;align-items:center;min-height:44px;min-width:0;overflow-wrap:anywhere}
+.card .btn{width:100%;margin-top:10px}
+
+.closer{background:var(--ink);color:#d1d5db;text-align:center;padding:40px 0 34px;font-size:14px}
+.closer .disp{color:#fff;font-size:clamp(28px,4vw,42px);margin-bottom:14px}
+.closer p{margin:0 auto;max-width:56em}
+.bar{display:none}
+
+@media(max-width:860px){
+.hero .wrap,.yard,.end .wrap{grid-template-columns:minmax(0,1fr)}
+.strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+.row{grid-template-columns:minmax(0,1fr)}
+.shot{height:auto;aspect-ratio:4/3}
+}
+@media(max-width:600px){
+body{padding-bottom:74px}
+header .btn{display:none}
+header .wrap{min-height:62px}
+.hero .wrap{gap:14px;padding-top:12px;padding-bottom:30px}
+.badge{margin-bottom:8px;font-size:13px}
+h1{font-size:clamp(40px,12vw,54px)}
+h1 .where{font-size:.52em;margin-top:8px;padding:7px 14px 7px 10px}
+.hero p{font-size:15.5px;line-height:1.45;margin:10px 0 12px}
+.cta{flex-direction:column;gap:8px}
+.ticket .btn{flex:none}
+.cta .btn{min-height:48px}
+.kinds{grid-template-columns:minmax(0,1fr);gap:20px}
+.quiet{padding:64px 0}
+.yard{gap:14px}
+.bed{display:contents}
+.bed>svg{order:-1;border:3px solid var(--ink)}
+.ticket{border:3px solid var(--ink);background:#fff}
+.item{min-height:62px}
+.item{font-size:14px;gap:8px;padding:8px}
+.item svg{width:34px;height:30px}
+.bar{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--ink);padding:10px}
+.bar .btn{padding:0 8px;font-size:16px}
+.bar .ghost{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.drop{animation:none}*{transition:none!important}}
+.hcall i{font-style:normal}
+@media(max-width:600px){header .btn.hcall{display:inline-flex!important;align-items:center;min-height:44px;padding:0 18px}.hcall i{display:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+  <a class="brand" href="#top"><b>Wilder's</b><span>Demo Hauling and Removal LLC</span></a>
+  <nav aria-label="Business pages">
+    <a href="https://www.wdhar.com/our-services">Services</a>
+    <a href="https://www.wdhar.com/specialized-cleanouts">Cleanouts</a>
+    <a href="https://www.wdhar.com/about-us">About</a>
+    <a href="https://www.wdhar.com/contact-us">Contact</a>
+  </nav>
+  <a class="btn red hcall" href="tel:+14143945269" aria-label="Call (414) 394-5269">Call<i>&nbsp;(414) 394-5269</i></a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero torn">
+<div class="wrap">
+  <div>
+    <div class="badge" id="badge"><i aria-hidden="true"></i><span id="badgeText">Mon–Sat 8–7 · Sun 8–4</span></div>
+    <h1><span>Junk Removal, Demolition &amp; Hauling</span><span class="where">Milwaukee &amp; all of Wisconsin</span></h1>
+    <p>Residential and commercial junk removal, barn and interior demolition, hauling and specialized cleanouts.</p>
+    <div class="cta">
+      <a class="btn red" href="tel:+14143945269">Call (414) 394-5269</a>
+      <a class="btn ghost" href="mailto:wdharllc@gmail.com?subject=Free%20estimate%20request">Free estimate</a>
+    </div>
+  </div>
+  <figure class="rig">
+    <div class="frame">
+      <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="400" height="300" fill="#2c54c9"/>
+        <path d="M0 250h400v50H0z" fill="#1f2937"/>
+        <path d="M70 130l34-38 30 20 26-44 44 30 34-20 40 52z" fill="#dbe4ff"/>
+        <path d="M45 128h260l-18 92H63z" fill="#fff"/>
+        <path d="M45 128h260v14H45z" fill="#c8322c"/>
+        <path d="M100 150v60M160 150v60M220 150v60" stroke="#1e3a8a" stroke-width="8"/>
+        <path d="M288 206h80v13h-84z" fill="#fff"/>
+        <g fill="#1f2937" stroke="#fff" stroke-width="7"><circle cx="135" cy="235" r="28"/><circle cx="203" cy="235" r="28"/></g>
+      </svg>
+      <img src="https://primary.jwwb.nl/public/p/p/n/temp-onsrtmcckwxiwlzjuyne/9ffc5c10-11be-4d44-8f98-02fcd635ddeb-high.jpg?enable-io=true&amp;fit=bounds&amp;width=1600" width="1600" height="1200" alt="Job photo from Wilder's junk removal work" fetchpriority="high" onerror="this.style.display='none';document.getElementById('heroCap').hidden=true">
+    </div>
+    <figcaption id="heroCap">Job photo from Wilder's</figcaption>
+  </figure>
+</div>
+</section>
+
+<div class="strip">
+<ul class="wrap">
+  <li>Free estimates<small>Call or email to ask</small></li>
+  <li>Minority-owned<small>Wisconsin business</small></li>
+  <li>Homes &amp; businesses<small>Residential and commercial</small></li>
+  <li>All of Wisconsin<small>Based around Milwaukee</small></li>
+</ul>
+</div>
+
+<section class="load" id="load">
+<div class="wrap">
+  <h2>Load the trailer</h2>
+  <p class="lead">Tap what needs to go. Your list builds itself, ready to email for a free estimate.</p>
+  <div class="yard">
+    <div class="items" id="items" role="group" aria-label="Things to add to your load"></div>
+    <div class="bed">
+      <svg id="trailer" viewBox="0 0 520 290" role="img" aria-label="Empty dump trailer">
+        <g id="cargo"></g>
+        <path d="M30 150h380l-20 80H48z" fill="#1e3a8a" stroke="#1f2937" stroke-width="5"/>
+        <path d="M24 140h392v18H24z" fill="#c8322c" stroke="#1f2937" stroke-width="5"/>
+        <path d="M95 168v50M160 168v50M225 168v50M290 168v50M350 168v50" stroke="#2c54c9" stroke-width="10"/>
+        <path d="M398 214h104v14H396zM486 228h9v30h-9zM478 256h25v7h-25z" fill="#1f2937"/>
+        <g fill="#1f2937" stroke="#f2f2f2" stroke-width="7"><circle cx="175" cy="240" r="30"/><circle cx="247" cy="240" r="30"/></g>
+        <g fill="#fff"><circle cx="175" cy="240" r="9"/><circle cx="247" cy="240" r="9"/></g>
+      </svg>
+      <div class="ticket">
+        <h3 id="count" aria-live="polite">Your load is empty</h3>
+        <p class="empty" id="empty">Pick anything on the list to start.</p>
+        <ul id="list"></ul>
+        <label for="town">Town or neighborhood (optional)</label>
+        <input id="town" type="text" autocomplete="off">
+        <div class="cta">
+          <a class="btn red" id="send" href="mailto:wdharllc@gmail.com?subject=Free%20estimate%20request">Email this load</a>
+          <a class="btn line" href="tel:+14143945269">Call (414) 394-5269</a>
+        </div>
+        <p class="fine">Opens your email app with the list filled in, addressed to wdharllc@gmail.com. The drawing is a picture of your list, not a size estimate.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="quiet" id="cleanouts">
+<div class="wrap">
+  <h2>Cleanouts for difficult times</h2>
+  <p>Clearing a home after losing someone, or facing rooms that have filled up over years, can be a lot to carry. Wilder's offers compassionate, discreet help, at a time when you may have plenty else on your mind.</p>
+  <div class="kinds">
+    <div><h3>Estate cleanouts</h3><p>Help clearing a home after the death of a loved one.</p></div>
+    <div><h3>Hoarder cleanouts</h3><p>Help with a home that has become overwhelming, handled with care and respect.</p></div>
+  </div>
+  <p>You can simply call and describe the situation in your own words.</p>
+  <a class="btn soft" href="tel:+14143945269">Call (414) 394-5269</a>
+</div>
+</section>
+
+<section class="jobs">
+<div class="wrap">
+  <h2>From the job</h2>
+  <p class="lead" style="margin-bottom:0">Furniture, appliances, yard waste, construction debris, overfull commercial trash bins: if it has to go, ask about it.</p>
+  <div class="row">
+    <figure><div class="shot"><svg viewBox="0 0 64 48" aria-hidden="true"><use href="#mark"/></svg><img loading="lazy" src="https://primary.jwwb.nl/public/p/p/n/temp-onsrtmcckwxiwlzjuyne/87359058-662f-4e41-888b-0c5986905a3c-high.jpg?enable-io=true&amp;fit=bounds&amp;width=1200" width="1200" height="900" alt="Job photo from Wilder's hauling services" onerror="this.style.display='none'"></div><figcaption>Job photo from Wilder's</figcaption></figure>
+    <figure><div class="shot"><svg viewBox="0 0 64 48" aria-hidden="true"><use href="#mark"/></svg><img loading="lazy" src="https://primary.jwwb.nl/public/p/p/n/temp-onsrtmcckwxiwlzjuyne/c09e1867-3814-45de-9eaf-b1c5702b9057-high.jpg?enable-io=true&amp;fit=bounds&amp;width=1200" width="1200" height="900" alt="Job photo from Wilder's cleanout work" onerror="this.style.display='none'"></div><figcaption>Job photo from Wilder's</figcaption></figure>
+    <figure><div class="shot"><svg viewBox="0 0 64 48" aria-hidden="true"><use href="#mark"/></svg><img loading="lazy" src="https://primary.jwwb.nl/public/p/p/n/temp-onsrtmcckwxiwlzjuyne/4bff8cec-c08b-4650-a9c4-59ddcdc77c75-high.jpg?enable-io=true&amp;fit=bounds&amp;width=900" width="900" height="1200" alt="Job photo from Wilder's" onerror="this.style.display='none'"></div><figcaption>Job photo from Wilder's</figcaption></figure>
+  </div>
+</div>
+</section>
+
+<section class="end" id="contact">
+<div class="wrap">
+  <div>
+    <h2>A neighbor's word</h2>
+    <blockquote>
+      <p>"Daniel and team did an excellent job hauling my “treasures” away (again)! Very responsive, courteous, reliable, and affordable! I will call him again, and I highly recommend his company! 5++ stars!"</p>
+      <footer>— Angela A., Milwaukee, WI</footer>
+    </blockquote>
+  </div>
+  <div class="card">
+    <h2>Free estimate</h2>
+    <dl>
+      <dt>Phone</dt><dd><a href="tel:+14143945269">(414) 394-5269</a></dd>
+      <dt>Email</dt><dd><a href="mailto:wdharllc@gmail.com">wdharllc@gmail.com</a></dd>
+      <dt>Hours</dt><dd>Monday–Saturday: 8 am–7 pm<br>Sunday: 8 am–4 pm</dd>
+      <dt>Area</dt><dd>Milwaukee, WI · Serving all of Wisconsin</dd>
+    </dl>
+    <p style="margin:0">Veteran or senior? Ask about special discounts.</p>
+    <a class="btn red" href="tel:+14143945269">Call (414) 394-5269</a>
+  </div>
+</div>
+</section>
+</main>
+
+<footer class="closer">
+<div class="wrap">
+  <div class="disp">A first look at your new site</div>
+  <p>Website by Cream City Post · Independent website concept, not the official Wilder's Demo Hauling and Removal LLC site. Business details, review and photos from wdhar.com; trailer drawings by Cream City Post.</p>
+</div>
+</footer>
+
+<div class="bar">
+  <a class="btn red" href="tel:+14143945269">Call (414) 394-5269</a>
+  <a class="btn ghost" href="mailto:wdharllc@gmail.com?subject=Free%20estimate%20request">Free estimate</a>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 64 48"><path d="M4 8h44l-5 26H9z" fill="#fff"/><path d="M44 28h18v5H44z" fill="#fff"/><circle cx="24" cy="38" r="8" fill="#c8322c" stroke="#fff" stroke-width="3"/></symbol>
+</svg>
+
+<script>
+(function(){
+// key, label, drawing (80x70 box)
+var S='stroke="#1f2937" stroke-width="3" stroke-linejoin="round"';
+var ITEMS=[
+ ['couch','Couch or furniture','<path '+S+' fill="#c8322c" d="M8 26h64v20H8z"/><path '+S+' fill="#c8322c" d="M2 38h14v24H2zM64 38h14v24H64z"/><path '+S+' fill="#e8716c" d="M16 46h48v16H16z"/>'],
+ ['appl','Appliances','<path '+S+' fill="#fff" d="M18 4h44v62H18z"/><path '+S+' fill="none" d="M18 26h44M26 12v8M26 34v14"/>'],
+ ['yard','Yard waste','<path '+S+' fill="#157347" d="M10 64c-14-22 8-32 14-30-6-24 26-40 32-14 22-6 30 26 14 44z"/><path stroke="#1f2937" stroke-width="3" fill="none" d="M38 64V30M38 46l-14-10M38 50l16-12"/>'],
+ ['debris','Construction debris','<path '+S+' fill="#d9a05b" d="M4 54L66 14l8 12L12 66z"/><path '+S+' fill="#9ca3af" d="M20 30l18-12 14 20-18 10z"/><path '+S+' fill="#d9a05b" d="M10 18l60 36-6 11L4 30z"/>'],
+ ['estate','Whole room or estate','<path '+S+' fill="#d9a05b" d="M6 36h36v30H6zM44 42h30v24H44zM22 8h34v28H22z"/><path '+S+' fill="none" d="M39 8v10M24 36v10M59 42v8"/>'],
+ ['barn','Barn demolition','<path '+S+' fill="#c8322c" d="M8 66V28l14-18 18-7 18 7 14 18v38z"/><path '+S+' fill="#fff" d="M26 40h28v26H26z"/><path '+S+' fill="none" d="M26 40l28 26M54 40L26 66"/>'],
+ ['walls','Interior walls','<path '+S+' fill="#dbe4ff" d="M8 8h62l-8 16 10 12-9 10 7 20H8z"/><path '+S+' fill="none" d="M24 8v58M42 8v58M8 38h38"/>'],
+ ['bin','Overfull commercial bin','<path '+S+' fill="#6b7280" d="M16 30l8-20 14 12 12-18 14 26z"/><path '+S+' fill="#2c54c9" d="M6 30h68l-8 36H14z"/><path '+S+' fill="none" d="M28 40v16M40 40v16M52 40v16"/>']
+];
+var picked=[],items=document.getElementById('items'),list=document.getElementById('list'),cargo=document.getElementById('cargo'),
+town=document.getElementById('town'),send=document.getElementById('send');
+function find(k){return ITEMS.filter(function(i){return i[0]===k})[0]}
+ITEMS.forEach(function(i){
+  var b=document.createElement('button');b.type='button';b.className='item';b.dataset.k=i[0];b.setAttribute('aria-pressed','false');
+  b.innerHTML='<svg viewBox="0 0 80 70" aria-hidden="true">'+i[2]+'</svg><span>'+i[1]+'</span>';
+  b.onclick=function(){toggle(i[0])};items.appendChild(b);
+});
+function toggle(k){
+  var n=picked.indexOf(k);
+  if(n<0){picked.push(k);render(k)}else{picked.splice(n,1);render()}
+}
+function render(fresh){
+  // bottom row of four, then a second row nestled on top
+  cargo.innerHTML=picked.map(function(k,n){
+    var x=45+(n%4)*88+(n>3?14:0), y=n>3?22:84;
+    return '<g transform="translate('+x+' '+y+')"><g class="'+(k===fresh?'drop':'')+'">'+find(k)[2]+'</g></g>';
+  }).join('');
+  list.innerHTML='';
+  picked.forEach(function(k){
+    var li=document.createElement('li'),r=document.createElement('button');
+    li.textContent=find(k)[1];r.type='button';r.textContent='Remove';r.setAttribute('aria-label','Remove '+find(k)[1]);
+    r.onclick=function(){toggle(k);(items.querySelector('[data-k="'+k+'"]')).focus()};li.appendChild(r);list.appendChild(li);
+  });
+  [].forEach.call(items.children,function(b){b.setAttribute('aria-pressed',String(picked.indexOf(b.dataset.k)>-1))});
+  var c=picked.length;
+  document.getElementById('count').textContent=c?'Your load: '+c+(c===1?' item':' items'):'Your load is empty';
+  document.getElementById('empty').hidden=!!c;
+  document.getElementById('trailer').setAttribute('aria-label',c?'Dump trailer holding: '+picked.map(function(k){return find(k)[1]}).join(', '):'Empty dump trailer');
+  link();
+}
+function link(){
+  var body="Hi, I'd like a free estimate.\n\n";
+  if(picked.length)body+="What needs to go:\n"+picked.map(function(k){return '- '+find(k)[1]}).join('\n')+"\n\n";
+  if(town.value.trim())body+="Town: "+town.value.trim()+"\n\n";
+  body+="My name and phone number:\n";
+  send.href='mailto:wdharllc@gmail.com?subject='+encodeURIComponent('Free estimate request')+'&body='+encodeURIComponent(body);
+}
+town.addEventListener('input',link);link();
+
+// open-now badge from posted hours, in Wisconsin time
+function hours(){
+  try{
+    var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+    var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),m=(+p.hour%24)*60+(+p.minute);
+    var close=d===0?16:19,open=m>=480&&m<close*60,t;
+    if(open)t='Open now · until '+(close-12)+' pm';
+    else if(m<480)t='Closed now · opens 8 am today';
+    else t='Closed now · opens 8 am tomorrow';
+    document.getElementById('badge').className='badge '+(open?'open':'shut');
+    document.getElementById('badgeText').textContent=t;
+  }catch(e){}
+}
+hours();setInterval(hours,60000);
+})();
+</script>
+</body>
+</html>

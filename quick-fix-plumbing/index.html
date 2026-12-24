@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Quick Fix Plumbing — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b4359'/%3E%3Cpath d='M4 16 16 6l12 10v11H4z' fill='%23f6f3ec'/%3E%3Cpath d='M10 27v-7h12v-5' fill='none' stroke='%232f7774' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#2b4359;--slate:#152432;--teal:#429b97;--teal-d:#2a6f6c;--teal-l:#8fd8d3;--sand:#f6f3ec;--white:#fff;--lit:#ffd27a;--ink:#152432;--mute:#4a5b6a;--line:#d8d1c1;
+--disp:"Bricolage Grotesque","Trebuchet MS",sans-serif;--body:Figtree,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:400 17px/1.55 var(--body);color:var(--ink);background:var(--sand)}
+h1,h2,h3{font-family:var(--disp);font-weight:800;line-height:1.05;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,46px)}
+a{color:var(--teal-d)}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--lit);outline-offset:3px}
+.light :focus-visible{outline-color:var(--navy)}
+header{position:sticky;top:0;z-index:20;background:var(--slate);color:var(--white);border-bottom:1px solid #2b4359}
+.bar{display:flex;align-items:center;gap:16px;min-height:66px}
+.brand{font:800 21px/1 var(--disp);color:var(--white);text-decoration:none;display:flex;flex-direction:column;justify-content:center;min-height:44px;margin-right:auto}
+.brand span{color:var(--teal-l);font-size:12px;letter-spacing:.34em;text-transform:uppercase;margin-top:4px}
+nav{display:flex;gap:4px}
+nav a{color:var(--sand);text-decoration:none;font-weight:600;min-height:44px;display:flex;align-items:center;padding:0 10px}
+nav a:hover{color:var(--lit)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 20px;border-radius:8px;font:700 17px/1.2 var(--body);text-decoration:none;white-space:nowrap;border:2px solid transparent;text-align:center}
+.call{background:var(--lit);color:var(--slate)}.call:hover{background:#ffe0a0}
+.ghost{color:var(--white);border-color:var(--teal-l)}.ghost:hover{background:var(--navy)}
+.teal{background:var(--teal-d);color:var(--white)}.teal:hover{background:var(--navy)}
+header .btn{min-height:44px;font-size:16px}
+.hero{background:var(--slate);color:var(--white);overflow:hidden}
+.hgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"copy house" "panel house";column-gap:36px;row-gap:22px;padding-block:34px 40px;align-items:start}
+.copy{grid-area:copy}.stage{grid-area:house}.panel{grid-area:panel}
+.badge{display:inline-flex;gap:9px;align-items:center;font-size:14px;font-weight:600;background:var(--navy);border-radius:99px;padding:6px 14px 6px 11px;margin-bottom:14px}
+.badge i{width:10px;height:10px;border-radius:50%;background:var(--teal-l);flex:none}
+.badge.closed i{background:var(--lit)}
+h1{font-size:clamp(33px,4.1vw,58px)}
+h1 em{font-style:normal;color:var(--teal-l)}
+.lede{margin:12px 0 18px;color:#d9e2ea;max-width:44ch}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.house{position:relative;width:100%;aspect-ratio:600/520;border-radius:18px;overflow:hidden;border:2px solid #35506a;background:#1c3045}
+.house svg{display:block;width:100%;height:100%}
+.run .glow{fill:none;stroke:#fff;stroke-width:19;stroke-linecap:round;stroke-linejoin:round;opacity:0}
+.run.on .glow{opacity:.95}
+.spot{position:absolute;width:46px;height:46px;transform:translate(-50%,-50%);border:0;background:none;cursor:pointer;display:grid;place-items:center;border-radius:50%}
+.spot i{width:22px;height:22px;border-radius:50%;background:var(--white);border:6px solid var(--teal-d);box-shadow:0 0 0 2px var(--slate);transition:transform .2s}
+.spot:hover i{transform:scale(1.25)}
+.spot[aria-pressed=true] i{width:30px;height:30px;background:var(--lit);border-color:var(--slate);box-shadow:0 0 0 4px var(--lit)}
+.hint{font-size:14px;color:#c7d2dc;margin:10px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 15px;border-radius:99px;border:1.5px solid #58738d;background:none;color:var(--white);font:600 15px var(--body);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--lit);border-color:var(--lit);color:var(--slate)}
+.panel{background:var(--sand);color:var(--ink);border-radius:14px;padding:22px}
+.panel h2{font-size:28px;margin-bottom:8px}
+.panel ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.panel li{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:3px 10px;font-size:15px;font-weight:600}
+fieldset{border:0;margin:14px 0}
+legend{font-weight:700;margin-bottom:6px}
+.opt{display:flex;gap:10px;align-items:center;min-height:44px;line-height:1.3;cursor:pointer}
+.opt input{width:20px;height:20px;accent-color:var(--teal-d);flex:none}
+.note{font-size:14.5px;color:var(--mute);border-left:4px solid var(--teal);padding-left:10px;margin-bottom:14px}
+.note:empty{display:none}
+.proof{background:var(--teal-d);color:var(--white)}
+.proof ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding-block:20px}
+.proof b{font:800 24px/1.1 var(--disp);display:block}
+.proof li{font-size:15px}
+section.pad{padding-block:clamp(48px,7vw,88px)}
+.motto{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px}
+.shout{font-size:clamp(40px,6vw,76px);text-transform:uppercase;color:var(--navy)}
+.shout span{color:var(--teal-d);display:block}
+.motto p.sub{margin-top:18px;max-width:52ch}
+.guar{background:var(--white);border:2px solid var(--navy);border-radius:14px;padding:24px;box-shadow:10px 10px 0 var(--navy)}
+.guar h3{font-size:24px;margin-bottom:8px}
+.guar ul{list-style:none}
+.guar li{padding:10px 0;border-top:1px solid var(--line);font-weight:600}
+.loyal{background:var(--navy);color:var(--white)}
+.lgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px;align-items:center}
+.lgrid>div:first-child>p{margin-top:14px;color:#dbe4ec}
+.lgrid a{color:var(--teal-l);display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.card{background:var(--sand);color:var(--ink);border-radius:18px;padding:clamp(18px,3vw,30px);border:2px dashed var(--teal)}
+.card h3{font-size:24px}
+.stops{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:18px 0 14px;position:relative}
+.stops:before{content:"";position:absolute;left:8%;right:8%;top:50%;height:8px;margin-top:-4px;background:var(--teal)}
+.stop{position:relative;aspect-ratio:1;width:100%;max-width:82px;justify-self:center;border-radius:50%;border:3px solid var(--navy);background:var(--white);font:800 22px var(--disp);color:var(--navy);cursor:pointer;min-height:44px}
+.stop.done{background:var(--navy);color:var(--lit)}
+.extra{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;font-size:15px}
+.step{display:flex;align-items:center;gap:8px;font-weight:600}
+.step button{width:44px;height:44px;border-radius:8px;border:2px solid var(--navy);background:var(--white);color:var(--navy);font:700 22px var(--body);cursor:pointer}
+.step output{min-width:1.4em;text-align:center;font-weight:700}
+.result{margin-top:14px;padding:14px 16px;border-radius:10px;background:var(--white);font-weight:700;border:2px solid var(--line)}
+.result.win{background:var(--lit);border-color:var(--navy)}
+.fine{font-size:13.5px;color:var(--mute);margin-top:10px}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px}
+.area h3{font-size:21px;margin:22px 0 6px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.tags li{padding:8px 14px;border-radius:8px;font-weight:700;background:var(--navy);color:var(--white)}
+.tags.ext li{background:var(--white);color:var(--navy);border:2px solid var(--navy)}
+.contact{background:var(--white);border-radius:16px;padding:clamp(20px,3vw,32px);border-top:8px solid var(--teal)}
+.contact dl>div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:8px;border-bottom:1px solid var(--line);padding:6px 0;align-items:center;min-height:56px}
+.contact dt{font-weight:700;color:var(--mute);font-size:15px}
+.contact dd{min-width:0;overflow-wrap:anywhere}
+.contact dd a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.contact .ctas{margin-top:18px}
+.close{background:var(--slate);color:var(--white);text-align:center}
+.close .ctas{justify-content:center;margin-top:20px}
+.close p{margin-top:12px;color:#d9e2ea}
+footer{background:var(--slate);color:#c7d2dc;font-size:14px;border-top:1px solid #35506a}
+footer p{padding-block:22px}
+.dock{display:none}
+@media (max-width:980px){
+ nav{display:none}
+ .hgrid{grid-template-columns:minmax(0,1fr);grid-template-areas:"copy" "house" "panel";padding-block:16px 34px;row-gap:16px}
+ .stage,.panel{max-width:680px;width:100%;justify-self:center}
+ .motto,.lgrid,.cgrid{grid-template-columns:minmax(0,1fr);gap:32px}
+ .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:600px){
+ body{padding-bottom:74px}
+ header .btn{display:none}
+ .badge{font-size:12.5px;margin-bottom:10px}
+ h1{font-size:clamp(31px,9vw,40px)}
+ .lede{margin:8px 0 12px;font-size:16px}
+ .ctas .btn{flex:1 1 100%}
+ .hero .stage{margin-inline:-6px;width:calc(100% + 12px)}
+ .contact dl>div{grid-template-columns:76px minmax(0,1fr)}
+ .dock{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:8px;position:fixed;bottom:0;left:0;right:0;padding:10px;background:var(--slate);border-top:2px solid var(--teal);z-index:30}
+ .dock .btn{padding-inline:8px;font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.guar{align-self:start}.hcall i{font-style:normal}
+@media(max-width:600px){header .btn.hcall{display:inline-flex!important;align-items:center;min-height:44px;padding:0 18px}.hcall i{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#top">Quick Fix<span>Plumbing</span></a>
+<nav aria-label="Business pages"><a href="https://www.quickfixplumber.com/about.html">About</a><a href="https://www.quickfixplumber.com/services.html">Services</a><a href="https://www.quickfixplumber.com/loyalty-program.html">Loyalty Program</a><a href="https://www.quickfixplumber.com/contact-us.html">Contact</a></nav>
+<a class="btn call hcall" href="tel:+12625211660" aria-label="Call (262) 521-1660">Call<i>&nbsp;(262) 521-1660</i></a>
+</div></header>
+<main id="top">
+<div class="hero"><div class="wrap hgrid">
+ <div class="copy">
+  <p class="badge" id="badge"><i aria-hidden="true"></i><span id="badgeText">Phones answered 24/7</span></p>
+  <h1>24/7 Plumbing &amp; Drain Service&nbsp;— <em>Waukesha &amp; Milwaukee</em></h1>
+  <p class="lede">Residential and commercial plumbing across Milwaukee Metro and Lake Country. Licensed &amp; insured, with free estimates.</p>
+  <div class="ctas"><a class="btn call" href="tel:+12625211660">Call (262) 521-1660</a><a class="btn ghost" href="mailto:contactus@quickfixplumber.com?subject=Free%20estimate%20request">Free estimate by email</a></div>
+ </div>
+ <div class="stage">
+  <div class="house"><svg viewBox="0 0 600 520" role="img" aria-label="Cutaway of a house at night with pipes running from the basement to the kitchen and bathroom and out to the sewer"><rect x="0" y="0" width="600" height="370" fill="#1c3045" /><circle cx="30" cy="40" r="2.5" fill="#f6f3ec"/><circle cx="75" cy="110" r="1.8" fill="#f6f3ec"/><circle cx="130" cy="35" r="2" fill="#f6f3ec"/><circle cx="215" cy="18" r="1.6" fill="#f6f3ec"/><circle cx="395" cy="30" r="2.2" fill="#f6f3ec"/><circle cx="455" cy="75" r="1.7" fill="#f6f3ec"/><circle cx="575" cy="160" r="2" fill="#f6f3ec"/><circle cx="40" cy="230" r="1.6" fill="#f6f3ec"/><circle cx="570" cy="235" r="1.5" fill="#f6f3ec"/><circle cx="340" cy="12" r="1.4" fill="#f6f3ec"/><circle cx="535" cy="62" r="30" fill="#f6e7bd"/><circle cx="548" cy="52" r="27" fill="#1c3045"/><rect x="0" y="370" width="600" height="150" fill="#0d1822" /><path d="M0 372H600" stroke="#f6f3ec" stroke-width="7"/><rect x="400" y="62" width="34" height="70" fill="#0d1822" /><path d="M62 152 L300 34 L538 152 Z" fill="#429b97"/><path d="M62 152 L300 34 L538 152" fill="none" stroke="#f6f3ec" stroke-width="8" stroke-linejoin="round"/><circle cx="300" cy="104" r="20" fill="#ffd27a"/><path d="M300 84V124M280 104H320" stroke="#2b4359" stroke-width="4"/><rect x="80" y="150" width="440" height="342" fill="#f6f3ec" /><rect x="88" y="156" width="240" height="100" fill="#ffd27a" /><rect x="336" y="156" width="176" height="100" fill="#ffe2a3" /><rect x="88" y="264" width="304" height="102" fill="#ffdc93" /><rect x="400" y="264" width="112" height="102" fill="#35506a" /><rect x="88" y="376" width="424" height="108" fill="#2b4359" /><rect x="232" y="172" width="48" height="40" rx="3" fill="#1c3045" stroke="#f6f3ec" stroke-width="5"/><path d="M256 172v40" stroke="#f6f3ec" stroke-width="3"/><rect x="360" y="170" width="48" height="40" rx="3" fill="#1c3045" stroke="#f6f3ec" stroke-width="5"/><path d="M384 170v40" stroke="#f6f3ec" stroke-width="3"/><rect x="108" y="280" width="48" height="40" rx="3" fill="#1c3045" stroke="#f6f3ec" stroke-width="5"/><path d="M132 280v40" stroke="#f6f3ec" stroke-width="3"/><rect x="428" y="280" width="48" height="40" rx="3" fill="#ffd27a" stroke="#f6f3ec" stroke-width="5"/><path d="M452 280v40" stroke="#f6f3ec" stroke-width="3"/><path d="M440 366v-32h28v32z" fill="#429b97"/><circle cx="462" cy="351" r="2.5" fill="#f6f3ec"/><g class="run" data-k="sewer"><path class="glow" d="M128 248V410H62V462H6"/><path d="M128 248V410H62V462H6" fill="none" stroke="#8fa6bb" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/></g><g class="run" data-k="toilet"><path class="glow" d="M162 246H128V300"/><path d="M162 246H128V300" fill="none" stroke="#8fa6bb" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/></g><g class="run" data-k="kitchen"><path class="glow" d="M250 342V394H128"/><path d="M250 342V394H128" fill="none" stroke="#8fa6bb" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/></g><g class="run" data-k="heater"><path class="glow" d="M378 398V382H292V322H270M378 382V248H200V232"/><path d="M378 398V382H292V322H270M378 382V248H200V232" fill="none" stroke="#e2574c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g><g class="run" data-k="frozen"><path class="glow" d="M402 398V388H500V168H470"/><path d="M402 398V388H500V168H470" fill="none" stroke="#429b97" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></g><g class="run" data-k="sump"><path class="glow" d="M180 440V420H94V352H66V368"/><path d="M180 440V420H94V352H66V368" fill="none" stroke="#7fd0cb" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g><g class="run" data-k="gas"><path class="glow" d="M552 340H526V472H420V458H408"/><path d="M552 340H526V472H420V458H408" fill="none" stroke="#f2b63c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g><g stroke="#2b4359" stroke-width="3" stroke-linecap="round"><path d="M470 184h16M478 176v16M473 179l10 10M483 179l-10 10"/><path d="M446 232h16M454 224v16M449 227l10 10M459 227l-10 10"/></g><rect x="493" y="184" width="14" height="36" fill="#cdeeff" rx="5" stroke="#2b4359" stroke-width="2"/><g fill="#fff" stroke="#2b4359" stroke-width="3"><rect x="140" y="204" width="20" height="32" rx="3"/><path d="M155 228h34q0 16-18 18v8h-16z"/></g><path d="M230 232h86v8q0 14-14 14h-58q-14 0-14-14z" fill="#fff" stroke="#2b4359" stroke-width="3"/><rect x="196" y="330" width="130" height="8" fill="#2b4359" /><rect x="202" y="338" width="118" height="28" fill="#429b97" /><path d="M232 330v10h36v-10" fill="#fff" stroke="#2b4359" stroke-width="3"/><path d="M262 330v-18q0-8-12-8v8" fill="none" stroke="#2b4359" stroke-width="4"/><rect x="240" y="341" width="20" height="20" fill="#152432" rx="4"/><g stroke="#152432" stroke-width="3"><rect x="366" y="398" width="48" height="80" rx="12" fill="#f6f3ec"/><path d="M366 420h48" /></g><rect x="379" y="456" width="22" height="13" rx="3" fill="#f2b63c"/><path d="M154 462h54v24h-54z" fill="#152432"/><path d="M156 472q7-6 13 0t13 0t13 0t12 0v12h-51z" fill="#429b97"/><rect x="166" y="440" width="28" height="30" rx="6" fill="#f6f3ec" stroke="#152432" stroke-width="3"/><rect x="536" y="322" width="32" height="38" rx="6" fill="#c7d2dc" stroke="#152432" stroke-width="3"/><circle cx="552" cy="338" r="7" fill="#152432"/><path d="M552 360v12" stroke="#f2b63c" stroke-width="6"/><circle cx="22" cy="462" r="20" fill="#35506a" stroke="#8fa6bb" stroke-width="5"/><text x="20" y="508" fill="#c7d2dc" font-size="17" font-family="Figtree,sans-serif">To the sewer</text></svg><button type="button" class="spot" data-k="toilet" aria-pressed="false" aria-controls="panel" aria-label="Toilet and bathroom" style="left:28.50%;top:43.08%"><i></i></button><button type="button" class="spot" data-k="kitchen" aria-pressed="false" aria-controls="panel" aria-label="Kitchen sink and disposal" style="left:41.67%;top:62.88%"><i></i></button><button type="button" class="spot" data-k="frozen" aria-pressed="false" aria-controls="panel" aria-label="Frozen pipe" style="left:80.67%;top:39.42%"><i></i></button><button type="button" class="spot" data-k="heater" aria-pressed="false" aria-controls="panel" aria-label="Water heater" style="left:65.00%;top:83.08%"><i></i></button><button type="button" class="spot" data-k="sump" aria-pressed="false" aria-controls="panel" aria-label="Sump pump" style="left:30.00%;top:85.96%"><i></i></button><button type="button" class="spot" data-k="sewer" aria-pressed="false" aria-controls="panel" aria-label="Sewer line" style="left:10.33%;top:82.31%"><i></i></button><button type="button" class="spot" data-k="gas" aria-pressed="false" aria-controls="panel" aria-label="Gas line" style="left:92.00%;top:63.85%"><i></i></button></div>
+  <p class="hint">Tap a dot on the house, or pick from the list.</p>
+  <div class="chips" role="group" aria-label="Choose a part of the house"><button type="button" class="chip" data-k="toilet" aria-pressed="false">Toilet</button><button type="button" class="chip" data-k="kitchen" aria-pressed="false">Kitchen sink</button><button type="button" class="chip" data-k="heater" aria-pressed="false">Water heater</button><button type="button" class="chip" data-k="sump" aria-pressed="false">Sump pump</button><button type="button" class="chip" data-k="frozen" aria-pressed="false">Frozen pipe</button><button type="button" class="chip" data-k="sewer" aria-pressed="false">Sewer line</button><button type="button" class="chip" data-k="gas" aria-pressed="false">Gas line</button></div>
+ </div>
+ <div class="panel light" id="panel">
+  <div aria-live="polite"><h2 id="pTitle">Water heater</h2><p id="pText">Electric, gas, tankless and hybrid water heaters, plus water heater maintenance.</p></div>
+  <ul id="pList"><li>Electric</li><li>Gas</li><li>Tankless</li><li>Hybrid</li></ul>
+  <fieldset><legend>Where is the job?</legend>
+   <label class="opt"><input type="radio" name="county" value="std" checked>Milwaukee or Waukesha County</label>
+   <label class="opt"><input type="radio" name="county" value="ext">Washington, Ozaukee or Racine County</label>
+  </fieldset>
+  <p class="note" id="pNote">Standard service area.</p>
+  <div class="ctas"><a class="btn teal" href="tel:+12625211660">Call (262) 521-1660</a><a class="btn teal" id="pMail" href="mailto:contactus@quickfixplumber.com?subject=Free%20estimate%3A%20Water%20heater">Email for a free estimate</a></div>
+ </div>
+</div></div>
+
+<div class="proof"><ul class="wrap">
+ <li><b>20+ years</b>Over 20 years of experience</li>
+ <li><b>Licensed</b>Licensed &amp; insured</li>
+ <li><b>Free</b>Free estimates</li>
+ <li><b>24/7</b>Emergency service, 365 days a year</li>
+</ul></div>
+
+<section class="pad light"><div class="wrap motto">
+ <div>
+  <h2 class="shout">We install the best <span>repair the rest!</span></h2>
+  <p class="sub">Faucets, showers, sinks and tubs, toilets, disposals, sump pumps, gas lines and pipe thawing. Whole-house re-pipes, water heaters, reverse osmosis and water treatment, backflow testing, drain cleaning*, sewer snaking, video inspection and smoke testing.</p>
+  <p class="sub"><strong>Remodeling?</strong> Kitchens, bathrooms, rec rooms, and laundry or mud rooms.</p>
+  <p class="fine">*Some areas may not include drain cleaning.</p>
+ </div>
+ <div class="guar"><h3>Our Guarantee to You</h3><ul>
+  <li>Licensed, quality plumbers</li>
+  <li>Explain the work, answer any questions about the service</li>
+  <li>Get your job done the same day</li>
+  <li>Protect and treat your home with respect</li>
+  <li>Provide the highest level of quality in every project</li>
+ </ul></div>
+</div></section>
+
+<section class="pad loyal" id="loyalty"><div class="wrap lgrid">
+ <div>
+  <h2>Five calls, then 20% off</h2>
+  <p>The Loyalty Program is free to join. After your 5th service call, take 20% off on your 6th plumbing visit, a savings of up to $200.</p>
+  <p>Members also get Priority Scheduling: service before any non-members.</p>
+  <a href="https://www.quickfixplumber.com/loyalty-program.html">Full program details and sign-up →</a>
+ </div>
+ <div class="card light">
+  <h3>Your punch card</h3>
+  <p class="fine">Tap the number of service calls you have had with us.</p>
+  <div class="stops" role="group" aria-label="Service calls so far">
+   <button type="button" class="stop" data-n="1" aria-pressed="false" aria-label="1 service call">1</button><button type="button" class="stop" data-n="2" aria-pressed="false" aria-label="2 service calls">2</button><button type="button" class="stop" data-n="3" aria-pressed="false" aria-label="3 service calls">3</button><button type="button" class="stop" data-n="4" aria-pressed="false" aria-label="4 service calls">4</button><button type="button" class="stop" data-n="5" aria-pressed="false" aria-label="5 service calls">5</button>
+  </div>
+  <div class="extra">
+   <div class="step">Referrals <button type="button" id="rMinus" aria-label="One fewer referral">−</button><output id="rOut">0</output><button type="button" id="rPlus" aria-label="One more referral">+</button></div>
+   <label class="opt"><input type="checkbox" id="review">I left a Google or Facebook review</label>
+  </div>
+  <p class="result" id="result" role="status">5 more punches until your discount visit.</p>
+  <p class="fine">Each referral lowers the visits needed by one. Online reviews earn one credit per household. Ask us to confirm your count and the current terms.</p>
+ </div>
+</div></section>
+
+<section class="pad light" id="contact"><div class="wrap cgrid">
+ <div class="area">
+  <h2>Southeastern Wisconsin, Milwaukee Metro &amp; Lake Country</h2>
+  <h3>Standard service</h3><ul class="tags"><li>Milwaukee County</li><li>Waukesha County</li></ul>
+  <h3>Extended service area</h3><ul class="tags ext"><li>Washington County</li><li>Ozaukee County</li><li>Racine County</li></ul>
+  <p class="fine">Some areas may not include drain cleaning. Call to check your address.</p>
+ </div>
+ <div class="contact">
+  <dl>
+   <div><dt>Phone</dt><dd><a href="tel:+12625211660">(262) 521-1660</a></dd></div>
+   <div><dt>Email</dt><dd><a href="mailto:contactus@quickfixplumber.com">contactus@quickfixplumber.com</a></dd></div>
+   <div><dt>Fax</dt><dd>262-521-2595</dd></div>
+   <div><dt>Office</dt><dd>Monday–Friday, 8:30 am–4:30 pm</dd></div>
+   <div><dt>Emergencies</dt><dd>We answer our phones 24 hours a day 365 days a year</dd></div>
+  </dl>
+  <div class="ctas"><a class="btn teal" href="tel:+12625211660">Call (262) 521-1660</a></div>
+ </div>
+</div></section>
+
+<section class="pad close"><div class="wrap">
+ <h2>A first look at your new site</h2>
+ <p>Quick Fix Plumbing, ready for the next call, day or night.</p>
+ <div class="ctas"><a class="btn call" href="tel:+12625211660">Call (262) 521-1660</a><a class="btn ghost" href="mailto:contactus@quickfixplumber.com?subject=Free%20estimate%20request">Free estimate by email</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><p>Website by Cream City Post · Independent website concept, not the official Quick Fix Plumbing site. Services, hours, service area and program details from quickfixplumber.com; house illustration drawn for this preview.</p></div></footer>
+<div class="dock"><a class="btn call" href="tel:+12625211660">Call (262) 521-1660</a><a class="btn ghost" href="mailto:contactus@quickfixplumber.com?subject=Free%20estimate%20request">Free estimate</a></div>
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
+var D={
+ toilet:['Toilet & bathroom','Toilets, showers, sinks, tubs and faucets, up to a full bathroom remodel.',['Toilet installation','Showers, sinks & tubs','Faucets','Bathroom remodels'],0],
+ kitchen:['Kitchen sink & disposal','Faucets, sinks and garbage disposals, plus reverse osmosis and water treatment.',['Garbage disposals','Faucet replacement','Drain cleaning','RO & treatment','Kitchen remodels'],1],
+ heater:['Water heater','Electric, gas, tankless and hybrid water heaters, plus water heater maintenance.',['Electric','Gas','Tankless','Hybrid'],0],
+ sump:['Sump pump','Trouble in the sump pit? Sump pumps are part of our plumbing service, and our phones are answered 24/7.',['Sump pumps','Emergency service'],0],
+ frozen:['Frozen pipe','We thaw frozen pipes, repair leaks and broken pipes, and re-pipe whole houses.',['Pipe thawing','Leak repair','Broken pipes','Whole-house re-pipe'],0],
+ sewer:['Sewer line','Clear the line, then see what is going on inside it.',['Drain cleaning','Sewer snaking','Video inspection','Smoke testing'],1],
+ gas:['Gas line','Gas line work for your home or business. If you smell gas, leave the building first, then call your gas utility or 911 from outside.',['Gas lines'],0]};
+var cur='heater';
+function render(){
+ var d=D[cur],ext=$('input[name=county]:checked').value==='ext';
+ $('#pTitle').textContent=d[0];$('#pText').textContent=d[1];
+ $('#pList').innerHTML=d[2].map(function(x){return '<li>'+x+'</li>'}).join('');
+ var area=ext?'Washington, Ozaukee or Racine County':'Milwaukee or Waukesha County';
+ $('#pNote').textContent=(ext?'Extended service area.':'Standard service area.')+(d[3]?' Some areas may not include drain cleaning, so ask when you call.':'');
+ $('#pMail').href='mailto:contactus@quickfixplumber.com?subject='+encodeURIComponent('Free estimate: '+d[0])+'&body='+encodeURIComponent('Hi Quick Fix Plumbing,\n\nI would like a free estimate.\nWhat it is about: '+d[0]+'\nCounty: '+area+'\n\nWhat is happening:\n\nMy name:\nBest phone number:\n');
+ $$('.spot,.chip').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.k===cur)});
+ $$('.run').forEach(function(g){g.classList.toggle('on',g.dataset.k===cur)});
+}
+$$('.spot,.chip').forEach(function(b){b.addEventListener('click',function(){cur=b.dataset.k;render();
+ var p=$('#panel');if(matchMedia('(max-width:980px)').matches&&p.getBoundingClientRect().top>innerHeight-190)scrollBy(0,p.getBoundingClientRect().top-innerHeight+260)})});
+$$('input[name=county]').forEach(function(r){r.addEventListener('change',render)});
+render();
+
+var calls=0,refs=0;
+function punch(){
+ var rev=$('#review').checked?1:0,got=Math.min(5,calls+refs+rev),left=5-got;
+ $$('.stop').forEach(function(s){var n=+s.dataset.n,on=n<=got;s.classList.toggle('done',on);s.textContent=on?'✓':n;s.setAttribute('aria-pressed',n===calls)});
+ $('#rOut').textContent=refs;
+ var r=$('#result');r.classList.toggle('win',!left);
+ r.textContent=left?left+' more '+(left===1?'punch':'punches')+' until your discount visit.':'Card full: your next plumbing visit is 20% off, up to $200.';
+}
+$$('.stop').forEach(function(s){s.addEventListener('click',function(){var n=+s.dataset.n;calls=calls===n?n-1:n;punch()})});
+$('#rPlus').addEventListener('click',function(){refs=Math.min(5,refs+1);punch()});
+$('#rMinus').addEventListener('click',function(){refs=Math.max(0,refs-1);punch()});
+$('#review').addEventListener('change',punch);
+punch();
+
+function badge(){
+ var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+ var m=(+p.hour%24)*60+ +p.minute,open=p.weekday!=='Sat'&&p.weekday!=='Sun'&&m>=510&&m<990;
+ $('#badge').classList.toggle('closed',!open);
+ $('#badgeText').textContent=(open?'Office open':'Office closed')+' · Phones answered 24/7';
+}
+badge();setInterval(badge,60000);
+})();
+</script>
+</body>
+</html>

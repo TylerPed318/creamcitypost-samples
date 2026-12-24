@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Anyx Heating &amp; Cooling — Website concept by Cream City Post</title>
+<meta name="description" content="Heating and cooling for homes and businesses in Greater Milwaukee and Southeast Wisconsin. 24/7 emergency service.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4a28 28 0 0 0 0 56z' fill='%230c294a'/%3E%3Cpath d='M32 4a28 28 0 0 1 0 56z' fill='%23e07a24'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23fff'/%3E%3Crect x='30' y='7' width='4' height='14' rx='2' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0c294a;--slate:#737373;--slate-d:#555b63;--mist:#eeeeee;--white:#fff;--amber:#e07a24;--amber-h:#ee8d3b;--cold:#2f6db5;--accent:#737373;
+--display:Outfit,system-ui,sans-serif;--body:"Instrument Sans",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;font:400 17px/1.55 var(--body);color:var(--navy);background:var(--white)}
+h1,h2,h3{font-family:var(--display);line-height:1.04;margin:0;letter-spacing:-.015em}
+h2{font-size:clamp(30px,4.2vw,50px);font-weight:800}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cold);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding-left:24px;padding-right:24px}
+header{position:sticky;top:0;z-index:20;background:var(--white);border-bottom:5px solid var(--accent);transition:border-color .4s}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:76px}
+.logo{display:flex;align-items:center;min-height:60px;text-decoration:none}
+.logo img{display:block;height:60px;width:auto;aspect-ratio:2210/1679}
+.logo .name{display:none;font:800 21px/1.05 var(--display)}
+.logo .name small{display:block;font:600 13px/1.3 var(--body);color:var(--slate-d)}
+nav{display:flex;gap:6px;margin-left:auto;margin-right:12px}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px;text-decoration-color:var(--amber)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:0 22px;border-radius:999px;font:700 17px/1 var(--display);text-decoration:none;white-space:nowrap;border:2px solid transparent}
+.btn svg{width:19px;height:19px;flex:none}
+.amber{background:var(--amber);color:var(--navy)}
+.amber:hover{background:var(--amber-h)}
+.ghost{border-color:var(--navy)}
+.ghost:hover{background:var(--navy);color:var(--white)}
+.solid{background:var(--navy);color:var(--white)}
+.solid:hover{background:#163e6b}
+.hero{background:var(--mist);background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 17%,#fff),#fff 96%);overflow:hidden}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);grid-template-areas:"intro dial" "mode dial";grid-template-rows:auto 1fr;column-gap:44px;row-gap:26px;padding-top:44px;padding-bottom:56px}
+.intro{grid-area:intro}
+h1{font-size:clamp(36px,5.2vw,70px);font-weight:800}
+h1 .l{display:block}
+h1 .t{display:block;font-size:.58em;font-weight:500;margin-top:.3em;letter-spacing:0}
+.lede{margin-top:16px;font-size:19px;max-width:31em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.stage{grid-area:dial;align-self:center;min-width:0}
+.dialbox{position:relative;width:100%;max-width:590px;margin:0 auto;aspect-ratio:1}
+.dialbox svg.dial{width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab;user-select:none}
+.dialbox svg.dial:active{cursor:grabbing}
+#needle{transition:transform .35s cubic-bezier(.3,1.4,.5,1);transform-origin:250px 250px}
+.scene{transition:opacity .45s}
+.face{position:absolute;left:50%;top:50%;width:45%;aspect-ratio:1;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;pointer-events:none}
+.face svg{width:21%;height:auto;margin-bottom:4%;color:var(--accent)}
+.face strong{font:800 clamp(21px,3vw,36px)/1.02 var(--display);max-width:90%}
+.face span{font-size:clamp(12px,1.2vw,15px);font-weight:600;color:var(--slate-d);margin-top:4px}
+.control{max-width:520px;margin:6px auto 0}
+.control label{display:block;text-align:center;font-weight:700;font-size:15px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:48px;background:transparent;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:12px;border-radius:9px;background:linear-gradient(90deg,var(--navy),var(--cold) 30%,#c9ccd1 50%,var(--amber) 75%,#c35f0d)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:-11px;border-radius:50%;background:var(--white);border:7px solid var(--navy)}
+input[type=range]::-moz-range-track{height:12px;border-radius:9px;background:linear-gradient(90deg,var(--navy),var(--cold) 30%,#c9ccd1 50%,var(--amber) 75%,#c35f0d)}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--white);border:7px solid var(--navy)}
+.ends{display:flex;justify-content:space-between;gap:6px}
+.ends button{font:700 14px/1.1 var(--body);color:var(--navy);background:none;border:0;min-height:44px;padding:0 2px;cursor:pointer;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--accent)}
+.mode{grid-area:mode;align-self:start;background:var(--white);border-radius:22px;padding:22px 24px;border:1px solid #dde0e4;border-left:10px solid var(--accent);box-shadow:0 18px 40px -28px rgba(12,41,74,.5);transition:border-color .4s;min-height:192px}
+.mode h2{font-size:27px}
+.mode p{margin-top:8px}
+.mode .acts{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:8px}
+.mode .acts a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:5px;text-decoration-thickness:2px;text-decoration-color:var(--amber)}
+.proof{background:var(--navy);color:var(--white)}
+.proof ul{list-style:none;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding-top:24px;padding-bottom:24px}
+.proof li{font:700 19px/1.2 var(--display);border-top:4px solid var(--accent);padding-top:12px;transition:border-color .4s}
+.sec{padding-top:80px;padding-bottom:80px}
+.svc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:48px}
+.svc .intro2 p{margin-top:16px;max-width:28em}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:58px minmax(0,1fr);gap:18px;padding:22px 0;border-top:2px solid var(--mist)}
+.rows li:last-child{border-bottom:2px solid var(--mist)}
+.rows i{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--white)}
+.rows li.warm i{background:var(--amber);color:var(--navy)}
+.rows li.both i{background:linear-gradient(90deg,var(--navy) 50%,var(--amber) 50%);color:var(--white)}
+.rows i svg{width:28px;height:28px}
+.rows li.both i svg{background:var(--white);color:var(--navy);width:38px;height:38px;border-radius:50%;padding:7px}
+.rows h3{font-size:23px;margin-bottom:4px}
+.quote{background:var(--navy);color:var(--white)}
+.qgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;align-items:start}
+.quote .sub{margin-top:16px;color:#d5deea;max-width:27em}
+.panel{background:var(--white);color:var(--navy);border-radius:24px;padding:28px;border-top:10px solid var(--accent);transition:border-color .4s;min-width:0}
+fieldset{border:0;padding:0;margin:0 0 20px}
+legend,.lab{font-weight:700;margin-bottom:8px;display:block;padding:0}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--mist);border-radius:999px;padding:5px}
+.seg label{position:relative;cursor:pointer}
+.seg input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.seg span{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:999px;font:700 17px var(--display)}
+.seg input:checked+span{background:var(--navy);color:var(--white)}
+.seg input:focus-visible+span{outline:3px solid var(--cold);outline-offset:2px}
+select,input[type=text]{width:100%;min-height:52px;border:2px solid #c3c8cf;border-radius:12px;padding:0 14px;font:500 17px var(--body);color:var(--navy);background:var(--white)}
+.field{margin-bottom:20px}
+.hint{font-size:14px;color:var(--slate-d);margin-top:6px}
+.preview{background:var(--mist);border-radius:14px;padding:14px 16px;font-size:15px;white-space:pre-line;overflow-wrap:anywhere;margin-bottom:18px}
+.panel .btn{width:100%}
+.visit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.card{border-radius:24px;padding:30px;min-width:0}
+.hours{background:var(--mist)}
+.status{display:flex;align-items:center;gap:12px;margin:18px 0 8px;font:700 21px/1.2 var(--display)}
+.dot{width:16px;height:16px;border-radius:50%;background:var(--slate);flex:none}
+.status.on .dot{background:#1d8a4e;box-shadow:0 0 0 6px rgba(29,138,78,.18)}
+.hours table{width:100%;border-collapse:collapse;margin-top:12px}
+.hours td{padding:12px 0;border-top:1px solid #cfd2d6;vertical-align:top}
+.hours td+td{text-align:right;font-weight:700;padding-left:12px}
+.hours tr.today td{font-weight:700;box-shadow:inset 0 -3px 0 var(--amber)}
+.emerg{margin-top:18px;background:var(--navy);color:var(--white);border-radius:14px;padding:14px 16px;font-weight:600}
+.contact{border:3px solid var(--navy)}
+.big{display:flex;align-items:center;min-height:60px;font:800 clamp(30px,3.6vw,44px)/1 var(--display);text-decoration:none;white-space:nowrap;margin-top:14px}
+.mail{display:flex;align-items:center;min-height:44px;font-weight:600;overflow-wrap:anywhere;min-width:0}
+.contact p{margin-top:12px}
+.contact .cta{margin-top:24px}
+.close{background:var(--mist);text-align:center}
+.close .wrap{padding-top:64px;padding-bottom:64px}
+.close p{margin:14px auto 0;max-width:34em}
+.close .cta{justify-content:center}
+footer{font-size:14px;color:#d5deea;background:var(--navy)}
+footer .wrap{padding-top:26px;padding-bottom:26px}
+.callbar{display:none}
+@media(max-width:940px){
+ nav{display:none}
+ .hgrid{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "dial" "mode";grid-template-rows:auto;padding-top:22px;row-gap:14px}
+ .svc,.qgrid,.visit{grid-template-columns:minmax(0,1fr);gap:30px}
+ .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+ body{padding-bottom:76px;font-size:16px}
+ .wrap{padding-left:18px;padding-right:18px}
+ header .btn{min-height:46px;padding:0 16px;font-size:16px}
+ h1{font-size:clamp(34px,10.4vw,46px)}
+ .lede{font-size:17px;margin-top:10px}
+ .hero .cta{margin-top:14px;gap:8px;flex-direction:column}
+ .hero .cta .btn{min-height:48px}
+ .dialbox{width:calc(100% + 12px);margin-left:-6px}
+ .face strong{font-size:clamp(19px,5.8vw,26px)}
+ .sec{padding-top:56px;padding-bottom:56px}
+ .proof li{font-size:16px}
+ .panel,.card{padding:22px 18px}
+ .callbar{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--white);padding:10px;border-top:1px solid #d5d8dc}
+ .callbar .btn{padding:0 8px;font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 2.5 10 3l1.2 4.8-2.3 1.7a13 13 0 0 0 5.6 5.6l1.7-2.3L21 14l.5 3.4c0 2-1.6 3.9-3.7 3.9C9.400 21.3 2.7 14.6 2.7 6.2c0-2.100 1.9-3.700 3.9-3.700z"/></symbol>
+ <symbol id="i-flame" viewBox="0 0 24 24"><path fill="currentColor" d="M13 2c1 4-2 5-2 8 0 1.3.8 2 1.6 2 1.4 0 1.9-1.6 1.4-3.3C17.5 10.6 19 13 19 15.5A7 7 0 0 1 5 15.5C5 9.5 11 8 13 2z"/></symbol>
+ <symbol id="i-snow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 2v20M3.300 7l17.4 10M3.300 17 20.700 7M9 3.500l3 2.500 3-2.500M9 20.500l3-2.500 3 2.500M3.200 10.500l3.600-1.400-.6-3.800M17.800 18.700l-.6-3.800 3.600-1.400M3.200 13.500l3.600 1.400-.6 3.8M17.800 5.300l-.6 3.8 3.600 1.400"/></symbol>
+ <symbol id="i-wrench" viewBox="0 0 24 24"><path fill="currentColor" d="M21.500 6.5a5.500 5.500 0 0 1-7.300 6.2L6.7 20.600a2.300 2.300 0 0 1-3.300-3.300l7.900-7.500A5.500 5.500 0 0 1 17.500 2.500L14.500 5.6l.7 3.2 3.2.7z"/></symbol>
+ <symbol id="i-fan" viewBox="0 0 24 24"><path fill="currentColor" d="M12 10.500C10 7 10.500 2.500 14 2.500s3 5.5-.5 8.500zM13.500 12c3.500-2 8-1.5 8 2s-5.500 3-8.500-.5zM12 13.500c2 3.5 1.500 8-2 8s-3-5.500.5-8.500zM10.500 12c-3.500 2-8 1.500-8-2s5.500-3 8.5.5z"/><circle cx="12" cy="12" r="2" fill="currentColor"/></symbol>
+</svg>
+
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="#top" aria-label="Anyx Heating &amp; Cooling, home">
+   <img src="https://img1.wsimg.com/isteam/ip/64bd9ecf-3399-4a15-9def-848de4fd3ffa/Picture12.png" alt="Anyx Heating &amp; Cooling" width="79" height="60" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+   <span class="name">Anyx<small>Heating &amp; Cooling</small></span>
+  </a>
+  <nav aria-label="Pages">
+   <a href="https://anyxhnc.com/about">About</a>
+   <a href="https://anyxhnc.com/quotes-%26-proposals">Quotes &amp; Proposals</a>
+   <a href="https://anyxhnc.com/contact-us">Contact</a>
+  </nav>
+  <a class="btn amber" href="tel:+14147592899" aria-label="Call (414) 759-2899"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap hgrid">
+  <div class="intro">
+   <h1><span class="l">24/7 Heating &amp;&nbsp;Cooling</span><span class="t">Greater Milwaukee</span></h1>
+   <p class="lede">Repairs and maintenance for homes and businesses, with 24&#8209;hour emergency service.</p>
+   <div class="cta">
+    <a class="btn amber" href="tel:+14147592899"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call (414) 759-2899</a>
+    <a class="btn ghost" id="heroQuote" href="mailto:Andre@anyxhnc.com?subject=Free%20quote%20request">Request free quote</a>
+   </div>
+  </div>
+
+  <div class="stage">
+   <div class="dialbox">
+    <svg class="dial" id="dial" viewBox="0 0 500 500" aria-hidden="true">
+     <g id="ticks" stroke-width="5" stroke-linecap="round"></g>
+     <circle cx="250" cy="262" r="196" fill="#0c294a" opacity=".12"/>
+     <path d="M250 52a198 198 0 0 0 0 396z" fill="#0c294a"/>
+     <path d="M250 52a198 198 0 0 1 0 396z" fill="#e07a24"/>
+     <g class="scene" id="frost" color="#bcd6f5">
+      <use href="#i-snow" x="92" y="170" width="44" height="44"/><use href="#i-snow" x="66" y="262" width="28" height="28"/><use href="#i-snow" x="102" y="316" width="36" height="36"/><use href="#i-snow" x="162" y="96" width="30" height="30"/><use href="#i-snow" x="182" y="386" width="22" height="22"/>
+     </g>
+     <g class="scene" id="heat" fill="none" stroke="#0c294a" stroke-width="6" stroke-linecap="round">
+      <path d="M396 176q-14 17 0 34t0 34M422 228q-14 17 0 34t0 34M390 296q-14 17 0 34t0 34M325 92q-11 13 0 26t0 26M302 378q-9 11 0 22t0 22"/>
+     </g>
+     <circle cx="250" cy="250" r="134" fill="#eeeeee"/>
+     <circle cx="250" cy="250" r="122" fill="#fff"/>
+     <g id="needle"><circle cx="250" cy="84" r="27" fill="#fff" stroke="#0c294a" stroke-width="5"/><path d="M250 68v32" stroke="#0c294a" stroke-width="7" stroke-linecap="round"/></g>
+    </svg>
+    <div class="face"><svg aria-hidden="true" viewBox="0 0 24 24"><use id="faceIcon" href="#i-wrench"/></svg><strong id="faceName">Routine maintenance</strong><span id="faceSub">Heating &amp; cooling</span></div>
+   </div>
+   <div class="control">
+    <label for="temp">Turn the dial: what’s going on?</label>
+    <input type="range" id="temp" min="0" max="4" step="1" value="2" aria-valuetext="Routine maintenance">
+    <div class="ends"><button type="button" data-v="0">No heat</button><button type="button" data-v="2">Maintenance</button><button type="button" data-v="4">No cooling</button></div>
+   </div>
+  </div>
+
+  <div class="mode" aria-live="polite">
+   <h2 id="mTitle">Keep it running</h2>
+   <p id="mText">Routine maintenance for heating and cooling units, at home or at your business.</p>
+   <div class="acts"><a id="mCall" href="tel:+14147592899">Call about maintenance</a><a href="#quote">Build a quote request</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="proof" aria-label="At a glance">
+ <ul class="wrap">
+  <li>Licensed, Bonded &amp; Insured</li>
+  <li>Free quotes</li>
+  <li>Residential &amp; commercial</li>
+  <li>24/7 emergency services</li>
+ </ul>
+</section>
+
+<section class="wrap sec svc" id="services">
+ <div class="intro2">
+  <h2>Both sides of the thermostat</h2>
+  <p>Anyx Heating &amp; Cooling serves Greater Milwaukee and Southeast Wisconsin, with quality parts, experienced technicians and an eye on cost-saving options.</p>
+ </div>
+ <ul class="rows">
+  <li class="both"><i><svg aria-hidden="true"><use href="#i-phone"/></svg></i><div><h3>Emergency repair</h3><p>24-hour emergency service for heating and cooling, residential and commercial.</p></div></li>
+  <li class="warm"><i><svg aria-hidden="true"><use href="#i-flame"/></svg></i><div><h3>Heating repairs</h3><p>Maintenance and repair of heating systems by experienced technicians.</p></div></li>
+  <li><i><svg aria-hidden="true"><use href="#i-snow"/></svg></i><div><h3>AC repairs</h3><p>Air conditioning repair for your home or business.</p></div></li>
+  <li><i><svg aria-hidden="true"><use href="#i-fan"/></svg></i><div><h3>Cooling consultations</h3><p>A full-service consultation that explains your cooling options, so you can choose the system that fits.</p></div></li>
+  <li class="both"><i><svg aria-hidden="true"><use href="#i-wrench"/></svg></i><div><h3>Routine maintenance</h3><p>Regular care for heating and cooling units.</p></div></li>
+ </ul>
+</section>
+
+<section class="quote" id="quote">
+ <div class="wrap sec qgrid">
+  <div>
+   <h2>Your free quote request, already written</h2>
+   <p class="sub">Pick home or business, add your square footage and open the email. Look it over, add anything else, and send it from your own mail app.</p>
+   <p class="sub">No heat or no cooling right now? Call <a href="tel:+14147592899" style="display:inline-block;min-height:44px;line-height:44px;font-weight:700;white-space:nowrap">(414) 759-2899</a></p>
+  </div>
+  <div class="panel">
+   <fieldset>
+    <legend>Property</legend>
+    <div class="seg">
+     <label><input type="radio" name="prop" value="Home" checked><span>Home</span></label>
+     <label><input type="radio" name="prop" value="Business"><span>Business</span></label>
+    </div>
+   </fieldset>
+   <div class="field">
+    <label class="lab" for="need">What you need</label>
+    <select id="need"><option value="0">No heat</option><option value="1">Heating repair</option><option value="2" selected>Routine maintenance</option><option value="3">AC repair</option><option value="4">No cooling</option><option value="5">Cooling consultation</option></select>
+   </div>
+   <div class="field">
+    <label class="lab" for="sqft">Building square footage</label>
+    <input type="text" id="sqft" inputmode="numeric" maxlength="9" autocomplete="off">
+    <p class="hint">Your best estimate is fine. You can leave it blank.</p>
+   </div>
+   <div class="preview" id="preview"></div>
+   <a class="btn amber" id="send" href="mailto:Andre@anyxhnc.com">Open my quote email</a>
+  </div>
+ </div>
+</section>
+
+<section class="wrap sec visit" id="hours">
+ <div class="card hours">
+  <h2>Hours</h2>
+  <p class="status" id="status"><span class="dot"></span><span id="statusText">Mon–Sat 7 am – 5 pm</span></p>
+  <table>
+   <tr id="rowWeek"><td>Monday – Saturday</td><td>7 am – 5 pm</td></tr>
+   <tr id="rowSun"><td>Sunday</td><td>By appointment only</td></tr>
+  </table>
+  <p class="emerg">24 Hour Emergency Service Available</p>
+ </div>
+ <div class="card contact">
+  <h2>Talk to Anyx</h2>
+  <a class="big" href="tel:+14147592899">(414) 759-2899</a>
+  <a class="mail" href="mailto:Andre@anyxhnc.com">Andre@anyxhnc.com</a>
+  <p>Serving Greater Milwaukee and Southeast Wisconsin. Licensed, Bonded &amp; Insured, so you can rest assured.</p>
+  <div class="cta"><a class="btn solid" href="tel:+14147592899"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call now</a><a class="btn ghost" href="#quote">Free quote</a></div>
+ </div>
+</section>
+
+<section class="close">
+ <div class="wrap">
+  <h2>A first look at your new site</h2>
+  <p>No heat or no cooling? 24/7 emergency service is a phone call away.</p>
+  <div class="cta"><a class="btn amber" href="tel:+14147592899">Call (414) 759-2899</a></div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Anyx Heating &amp; Cooling site. Logo, services, service area, hours and contact details from anyxhnc.com.</div></footer>
+
+<div class="callbar">
+ <a class="btn amber" href="tel:+14147592899">Call (414) 759-2899</a>
+ <a class="btn ghost" id="barQuote" href="mailto:Andre@anyxhnc.com?subject=Free%20quote%20request">Free quote</a>
+</div>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var M=[
+ {n:'No heat',s:'Emergency repair',i:'flame',c:'#2f6db5',t:'No heat? Call now',x:'24-hour emergency service is available for homes and businesses. A phone call is the fastest way to reach Anyx.',a:'Call about no heat'},
+ {n:'Heating repair',s:'Furnace & heat',i:'flame',c:'#5b86b4',t:'Heating repairs',x:'Experienced technicians maintain and repair heating systems using quality parts.',a:'Call about heating'},
+ {n:'Routine maintenance',s:'Heating & cooling',i:'wrench',c:'#737373',t:'Keep it running',x:'Routine maintenance for heating and cooling units, at home or at your business.',a:'Call about maintenance'},
+ {n:'AC repair',s:'Cooling',i:'snow',c:'#c98a52',t:'AC repairs',x:'Air conditioning repair for homes and businesses. Thinking about a different system? Ask for a full-service cooling consultation.',a:'Call about AC'},
+ {n:'No cooling',s:'Emergency repair',i:'snow',c:'#e07a24',t:'No cooling? Call now',x:'24-hour emergency service is available for homes and businesses. A phone call is the fastest way to reach Anyx.',a:'Call about no cooling'}
+];
+var cur=2,dial=$('dial'),range=$('temp');
+/* tick ring */
+var NS='http://www.w3.org/2000/svg';
+for(var d=-135;d<=135;d+=7.5){var l=document.createElementNS(NS,'line');l.setAttribute('x1',250);l.setAttribute('y1',13);l.setAttribute('x2',250);l.setAttribute('y2',d%60===0?41:32);l.setAttribute('transform','rotate('+d+' 250 250)');l.setAttribute('stroke',d<0?'#0c294a':d>0?'#e07a24':'#737373');$('ticks').appendChild(l)}
+
+function set(v){
+ cur=v;var m=M[v];
+ range.value=v;range.setAttribute('aria-valuetext',m.n);
+ $('needle').style.transform='rotate('+(v-2)*60+'deg)';
+ document.documentElement.style.setProperty('--accent',m.c);
+ $('frost').style.opacity=[1,.8,.4,.18,.08][v];
+ $('heat').style.opacity=[.08,.18,.4,.8,1][v];
+ $('faceName').textContent=m.n;$('faceSub').textContent=m.s;$('faceIcon').setAttribute('href','#i-'+m.i);
+ $('mTitle').textContent=m.t;$('mText').textContent=m.x;$('mCall').textContent=m.a;
+ $('need').value=String(v);quote();
+}
+function quote(){
+ var p=document.querySelector('input[name=prop]:checked').value,
+     need=$('need').options[$('need').selectedIndex].text,
+     sq=$('sqft').value.replace(/[^\d]/g,''),
+     body='Hi Anyx,\n\nI would like a free quote.\n\nProperty: '+p+'\nNeed: '+need+'\nBuilding square footage: '+(sq?Number(sq).toLocaleString('en-US'):'not sure')+'\n\nName:\nPhone:\nAddress or town:',
+     href='mailto:Andre@anyxhnc.com?subject='+encodeURIComponent('Free quote request: '+need+' ('+p+')')+'&body='+encodeURIComponent(body.replace(/\n/g,'\r\n'));
+ $('preview').textContent=body;
+ $('send').href=$('heroQuote').href=$('barQuote').href=href;
+}
+range.addEventListener('input',function(){set(+range.value)});
+[].forEach.call(document.querySelectorAll('.ends button'),function(b){b.addEventListener('click',function(){set(+b.dataset.v)})});
+/* drag or tap the dial */
+var down=false;
+function turn(e){
+ var r=dial.getBoundingClientRect(),dx=e.clientX-r.left-r.width/2,dy=e.clientY-r.top-r.height/2;
+ if(Math.hypot(dx,dy)<r.width*.1)return;
+ var a=Math.atan2(dx,-dy)*180/Math.PI;a=Math.max(-120,Math.min(120,a));
+ var v=Math.round(a/60)+2;if(v!==cur)set(v);
+}
+dial.addEventListener('pointerdown',function(e){down=true;try{dial.setPointerCapture(e.pointerId)}catch(_){}if(e.pointerType!=='touch')turn(e)});
+dial.addEventListener('pointermove',function(e){if(down)turn(e)});
+dial.addEventListener('pointerup',function(e){if(down)turn(e);down=false});
+dial.addEventListener('pointercancel',function(){down=false});
+$('need').addEventListener('change',function(){var v=+this.value;if(v<5)set(v);else quote()});
+$('sqft').addEventListener('input',quote);
+[].forEach.call(document.querySelectorAll('input[name=prop]'),function(r){r.addEventListener('change',quote)});
+set(2);
+
+/* open now, America/Chicago */
+function hours(){
+ var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+ var day=p.weekday,min=(+p.hour%24)*60+ +p.minute,sun=day==='Sun',open=!sun&&min>=420&&min<1020,t;
+ if(sun)t='Sunday: by appointment only';
+ else if(open)t='Open now until 5 pm';
+ else if(min<420)t='Closed now · opens at 7 am';
+ else t='Closed now · opens '+(day==='Sat'?'Monday':'tomorrow')+' at 7 am';
+ $('status').classList.toggle('on',open);$('statusText').textContent=t;
+ $('rowWeek').className=sun?'':'today';$('rowSun').className=sun?'today':'';
+}
+hours();setInterval(hours,60000);
+})();
+</script>
+</body>
+</html>

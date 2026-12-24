@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Premier Plumbing LLC — Website concept by Cream City Post</title>
+<meta name="description" content="Waukesha commercial, industrial and residential plumbing. Call Premier Plumbing LLC at (262) 547-4582.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23711a34'/%3E%3Cpath d='M16 50V16h20a11 11 0 0 1 0 22H16' fill='none' stroke='%2388c3b8' stroke-width='8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Saira+Condensed:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--burg:#711a34;--teal:#88c3b8;--char:#1e242b;--gray:#f4f5f6;--white:#fff;--ink2:#48525c;--rule:#c9cfd5;--mist:#c7ced5;--d:'Saira Condensed','Arial Narrow',sans-serif;--b:'Public Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--b);color:var(--char);background:var(--white);line-height:1.6;font-size:16px}
+h1,h2,h3{font-family:var(--d);line-height:1.02;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(2.2rem,5vw,3.6rem)}
+h3{font-size:clamp(1.8rem,3.4vw,2.4rem)}
+h4{font-family:var(--d);font-size:1.2rem;letter-spacing:.04em;margin:20px 0 8px}
+a{color:inherit}
+.wrap{width:100%;max-width:1240px;margin:0 auto;padding-left:20px;padding-right:20px}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.light :focus-visible,.light:focus-visible{outline-color:var(--burg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 22px;font:700 1.25rem/1 var(--d);letter-spacing:.03em;text-decoration:none;white-space:nowrap;border:2px solid transparent;transition:background-color .2s,color .2s}
+.teal{background:var(--teal);color:var(--char)}.teal:hover{background:var(--white)}
+.burg{background:var(--burg);color:var(--white)}.burg:hover{background:var(--char)}
+.ghost{border-color:var(--white);color:var(--white)}.ghost:hover{background:var(--white);color:var(--char)}
+.line{border-color:var(--burg);color:var(--burg)}.line:hover{background:var(--burg);color:var(--white)}
+header{position:sticky;top:0;z-index:20;background:var(--white);border-bottom:4px solid var(--burg)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px}
+.name{font:800 1.55rem/.95 var(--d);text-decoration:none;color:var(--burg);display:flex;flex-direction:column;justify-content:center;min-height:48px;white-space:nowrap}
+.name small{font:600 .68rem/1.4 var(--b);color:var(--ink2)}
+nav{display:flex;gap:6px;margin-left:auto}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:600;font-size:.95rem}
+nav a:hover{color:var(--burg);text-decoration:underline}
+header .btn{min-height:46px;padding:0 16px;font-size:1.15rem}
+.hero{background:var(--char);color:var(--white);background-image:linear-gradient(rgba(136,195,184,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(136,195,184,.07) 1px,transparent 1px);background-size:32px 32px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:center;padding-top:28px;padding-bottom:32px}
+.kicker{color:var(--teal);font:700 1.15rem var(--d);letter-spacing:.04em;margin-bottom:10px}
+h1{font-size:clamp(2.55rem,4.6vw,4.3rem)}
+h1 span{color:var(--teal)}
+.sub{margin:18px 0 24px;color:var(--mist);max-width:44ch;font-size:1.05rem}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.sheet{border:2px solid var(--mist);padding:8px;background:var(--char);min-width:0}
+.frame{border:1px solid rgba(199,206,213,.5)}
+.zones{display:flex;font:500 .75rem var(--d);color:var(--mist);border-bottom:1px solid rgba(199,206,213,.3)}
+.zones span{flex:1;text-align:center;border-right:1px solid rgba(199,206,213,.3)}
+.zones span:last-child{border:0}
+.iso{display:block;width:100%;height:auto;max-height:500px;padding:8px}
+.iso path,.iso ellipse,.iso circle,.iso rect{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.iso .slab{fill:rgba(136,195,184,.05);stroke:#66727d;stroke-width:1.5}
+.iso .grid{stroke:#3a444e;stroke-width:1}
+.iso .col{stroke:#4d5862;stroke-width:1.5;stroke-dasharray:3 7}
+.iso .cw{stroke:var(--teal);stroke-width:6}
+.iso .hw{stroke:#e0728f;stroke-width:4.5}
+.iso .vent{stroke:var(--mist);stroke-width:3;stroke-dasharray:10 8}
+.iso .gas{stroke:var(--white);stroke-width:3;stroke-dasharray:16 6 2 6}
+.iso .valve{fill:var(--char);stroke:var(--white);stroke-width:2.2}
+.iso .stem{stroke:var(--white);stroke-width:2.2}
+.iso .eq{fill:var(--char);stroke:var(--teal);stroke-width:2.5}
+.iso .eqi{stroke:var(--teal);stroke-width:2}
+.iso .w{stroke:var(--mist);stroke-width:2.5}
+.iso text{font-family:var(--d);font-weight:700;fill:var(--white);paint-order:stroke;stroke:var(--char);stroke-width:5px;letter-spacing:.04em}
+.iso .lb{font-size:20px}.iso .lv{font-size:22px;fill:var(--teal)}
+@media (prefers-reduced-motion:no-preference){.iso .cw{stroke-dasharray:1600;animation:fill 2.4s ease-out}@keyframes fill{from{stroke-dashoffset:1600}to{stroke-dashoffset:0}}}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;padding:8px 12px;font:600 .95rem var(--d);color:var(--mist);border-top:1px solid rgba(199,206,213,.3)}
+.key i{display:inline-block;width:22px;border-top:4px solid var(--teal);vertical-align:middle;margin-right:6px}
+.key .h i{border-color:#e0728f}.key .v i{border-top:3px dashed var(--mist)}.key .g i{border-top:3px dotted var(--white)}
+.tb{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);border-top:2px solid var(--mist);background:var(--burg)}
+.tb div{padding:8px 12px;border-right:1px solid rgba(255,255,255,.35);border-bottom:1px solid rgba(255,255,255,.35);font-size:.8rem;line-height:1.4;min-width:0}
+.tb div:nth-child(even){border-right:0}
+.tb b{display:block;font:800 1.35rem/1.15 var(--d);letter-spacing:.02em}
+.tb em{display:block;font-style:normal;color:#e9d5da;font-size:.72rem}
+.strip{background:var(--burg);color:var(--white)}
+.strip ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none}
+.strip li{padding:20px 16px;border-left:1px solid rgba(255,255,255,.3)}
+.strip li:first-child{border:0;padding-left:0}
+.strip b{display:block;font:800 1.7rem/1.05 var(--d);color:var(--teal)}
+.strip span{font-size:.9rem}
+section.pad{padding-top:64px;padding-bottom:68px}
+.gray{background:var(--gray)}
+.lead{color:var(--ink2);max-width:60ch;margin-top:12px}
+.build{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px;margin-top:32px;align-items:start}
+.riser{position:relative;padding:34px 0 0 34px}
+.riser::before{content:"";position:absolute;left:8px;top:6px;bottom:0;width:7px;background:var(--burg)}
+.riser::after{content:"";position:absolute;left:21px;top:6px;bottom:0;width:4px;background:var(--teal)}
+.roof{position:absolute;left:34px;right:0;top:0;height:34px;background:linear-gradient(to bottom right,transparent 49%,var(--char) 50%) left/50% 100% no-repeat,linear-gradient(to bottom left,transparent 49%,var(--char) 50%) right/50% 100% no-repeat}
+.floor{position:relative;display:flex;align-items:center;gap:14px;width:100%;min-height:68px;padding:8px 14px;background:var(--white);border:2px solid var(--char);border-bottom:0;cursor:pointer;text-align:left;color:var(--char);font:700 1.35rem/1.1 var(--d)}
+.floor:last-of-type{border-bottom:8px solid var(--char)}
+.floor::before{content:"";position:absolute;right:100%;top:50%;width:25px;height:4px;margin-top:-2px;background:var(--burg)}
+.floor::after{content:"";position:absolute;right:calc(100% + 14px);top:50%;width:14px;height:14px;margin-top:-7px;background:var(--white);border:3px solid var(--burg);transform:rotate(45deg);z-index:1}
+.floor:hover{background:#e6f2f0}
+.floor[aria-pressed=true]{background:var(--char);color:var(--white)}
+.floor[aria-pressed=true] svg{stroke:var(--teal)}
+.floor[aria-pressed=true] .lvl{color:var(--teal)}
+.floor svg{width:32px;height:32px;fill:none;stroke:var(--burg);stroke-width:2.2;stroke-linejoin:round;flex:none}
+.lvl{font-size:1rem;color:var(--ink2);width:1.8em;flex:none}
+.fn{flex:1;min-width:0}
+.tap::after{content:"+";font-size:1.6rem}
+.floor[aria-pressed=true] .tap::after{content:"\2192";color:var(--teal)}
+.panels{min-width:0}
+.panel{background:var(--white);border:2px solid var(--char);outline-offset:-10px;padding:28px;margin-bottom:20px}
+.js .panel{display:none;margin:0}.js .panel.on{display:block}
+.ref{font:700 1rem var(--d);color:var(--burg);letter-spacing:.04em}
+.panel h3{margin:4px 0 12px}
+fieldset{border:0;margin-top:20px;display:flex;flex-wrap:wrap;gap:8px}
+legend{font:700 1.2rem var(--d);margin-bottom:8px}
+.chip{position:relative;cursor:pointer}
+.chip input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.chip span{display:flex;align-items:center;min-height:44px;padding:4px 14px;border:2px solid var(--rule);font-weight:600;font-size:.92rem}
+.chip input:checked+span{background:var(--teal);border-color:var(--char)}
+.chip input:focus-visible+span{outline:3px solid var(--burg);outline-offset:2px}
+.proj{list-style:none;display:flex;flex-wrap:wrap;gap:0 24px;border-top:1px solid var(--rule)}
+.proj li{font:700 1.45rem/1.2 var(--d);color:var(--burg);padding:10px 0 0}
+.small{font-size:.92rem;color:var(--ink2)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.sched{list-style:none;columns:3;column-gap:32px;margin-top:28px;border-top:4px solid var(--char)}
+.sched li{break-inside:avoid;display:flex;align-items:center;gap:14px;min-height:58px;border-bottom:1px solid var(--rule);font:700 1.5rem/1.15 var(--d)}
+.tag{display:grid;place-items:center;width:34px;height:34px;flex:none;border:2px solid var(--burg);border-radius:50%;font-size:.95rem;color:var(--burg)}
+.more{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.dark{background:var(--char);color:var(--white)}
+.contact{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:44px;align-items:start}
+.dark .lead{color:var(--mist)}
+.who{margin-top:28px;border-left:5px solid var(--teal);padding-left:18px}
+.who b{display:block;font:800 2rem/1.1 var(--d)}
+.card{background:var(--white);color:var(--char);border-top:8px solid var(--burg);padding:8px 24px 24px;min-width:0}
+.card dl div{padding:14px 0;border-bottom:1px solid var(--rule)}
+.card dt{font:700 1rem var(--d);color:var(--burg);letter-spacing:.04em}
+.card dd{min-width:0;overflow-wrap:anywhere;font-weight:600}
+.card dd a{display:inline-flex;align-items:center;min-height:44px}
+.card .big{font:800 2.3rem var(--d);text-decoration:none}
+.card .btn{width:100%;margin-top:18px}
+.close{padding-top:36px;padding-bottom:36px}
+.close p{font:800 clamp(1.8rem,4vw,2.6rem)/1.1 var(--d);color:var(--burg)}
+footer{border-top:1px solid var(--rule);background:var(--gray);font-size:.82rem;color:var(--ink2)}
+footer .wrap{padding-top:24px;padding-bottom:28px}
+.bar{display:none}
+@media(max-width:1020px){nav{display:none}.hero .wrap,.build,.contact{grid-template-columns:minmax(0,1fr)}.hero .wrap{gap:24px}.sched{columns:2}.strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}.strip li:nth-child(3){border:0;padding-left:0}}
+@media(max-width:600px){
+.hero .wrap{padding-top:20px;padding-bottom:28px}
+.kicker{font-size:1rem;margin-bottom:6px}
+.sub{margin:12px 0 16px;font-size:.95rem}
+.cta{gap:8px}.cta .btn{width:100%}
+.sheet{padding:5px}
+.name{font-size:1.25rem}.name small{font-size:.62rem}
+header .btn{padding:0 14px}header .num{display:none}
+.zones{display:none}
+.iso{padding:4px;max-height:none}
+.tb{grid-template-columns:minmax(0,1fr)}.tb div{border-right:0}
+section.pad{padding-top:44px;padding-bottom:48px}
+.strip li{padding:16px 10px}.strip li:nth-child(odd){padding-left:0}.strip b{font-size:1.4rem}
+.panel{padding:20px 16px}
+.acts .btn{width:100%}
+.sched{columns:1}
+.card{padding:6px 16px 20px}
+body{padding-bottom:74px}
+.bar{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px;background:var(--white);border-top:3px solid var(--burg)}
+.bar .btn{padding:0 8px;font-size:1.15rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="light"><div class="wrap">
+<a class="name" href="#top">PREMIER PLUMBING LLC<small>Waukesha, Wisconsin</small></a>
+<nav aria-label="Page"><a href="#building">Your building</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<a class="btn burg" href="tel:+12625474582" aria-label="Call (262) 547-4582">Call<span class="num">&nbsp;(262) 547-4582</span></a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+<div>
+<p class="kicker">Master Plumber owned &middot; 35+ years of experience</p>
+<h1>Waukesha Commercial, Industrial <span>&amp; Residential Plumbing</span></h1>
+<p class="sub">New construction and remodeling, certified for medical gases and cross-connection control device testing.</p>
+<div class="cta"><a class="btn teal" href="tel:+12625474582">Call (262) 547-4582</a><a class="btn ghost" href="mailto:premierplbg@gmail.com?subject=Quote%20request&amp;body=Hello%20Premier%20Plumbing%2C%0A%0AI%27d%20like%20a%20quote.%0A%0AProject%20address%3A%0AWork%20needed%3A%0ATiming%3A%0AMy%20name%20and%20phone%3A%0A">Request a quote</a></div>
+</div>
+<div class="sheet"><div class="frame">
+<div class="zones" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span></div>
+<svg class="iso" viewBox="-300 -524 568 781" role="img" aria-label="Illustrative isometric riser diagram: cold water, hot water, vent and medical gas runs with valves, a backflow device and a water heater across four floor levels"><path class="slab" d="M0.0 -55.0 L259.8 95.0 L0.0 245.0 L-259.8 95.0 Z"/><path class="grid" d="M86.6 -5.0 L-173.2 145.0"/><path class="grid" d="M-86.6 -5.0 L173.2 145.0"/><path class="grid" d="M173.2 45.0 L-86.6 195.0"/><path class="grid" d="M-173.2 45.0 L86.6 195.0"/><text class="lv" x="-269.8" y="101.0" text-anchor="end">L1</text><path class="slab" d="M0.0 -190.0 L259.8 -40.0 L0.0 110.0 L-259.8 -40.0 Z"/><path class="grid" d="M86.6 -140.0 L-173.2 10.0"/><path class="grid" d="M-86.6 -140.0 L173.2 10.0"/><path class="grid" d="M173.2 -90.0 L-86.6 60.0"/><path class="grid" d="M-173.2 -90.0 L86.6 60.0"/><text class="lv" x="-269.8" y="-34.0" text-anchor="end">L2</text><path class="slab" d="M0.0 -325.0 L259.8 -175.0 L0.0 -25.0 L-259.8 -175.0 Z"/><path class="grid" d="M86.6 -275.0 L-173.2 -125.0"/><path class="grid" d="M-86.6 -275.0 L173.2 -125.0"/><path class="grid" d="M173.2 -225.0 L-86.6 -75.0"/><path class="grid" d="M-173.2 -225.0 L86.6 -75.0"/><text class="lv" x="-269.8" y="-169.0" text-anchor="end">L3</text><path class="slab" d="M0.0 -460.0 L259.8 -310.0 L0.0 -160.0 L-259.8 -310.0 Z"/><path class="grid" d="M86.6 -410.0 L-173.2 -260.0"/><path class="grid" d="M-86.6 -410.0 L173.2 -260.0"/><path class="grid" d="M173.2 -360.0 L-86.6 -210.0"/><path class="grid" d="M-173.2 -360.0 L86.6 -210.0"/><text class="lv" x="-269.8" y="-304.0" text-anchor="end">L4</text><path class="col" d="M259.8 95.0 L259.8 -310.0"/><path class="col" d="M0.0 245.0 L0.0 -160.0"/><path class="col" d="M-259.8 95.0 L-259.8 -310.0"/><path class="cw" d="M0.0 -26.0 L0.0 -440.0"/><path class="hw" d="M41.6 -26.0 L41.6 -440.0"/><path class="vent" d="M-41.6 0.0 L-41.6 -500.0"/><ellipse class="eq" cx="-41.6" cy="-500.0" rx="11" ry="6"/><text class="lb" x="-59.6" y="-494.0" text-anchor="end">VENT</text><path class="cw" d="M-220.8 101.5 L0.0 -26.0"/><path class="valve" d="M-178.9 68.1 L-193.4 94.9 L-201.4 81.1 L-170.9 81.9 Z"/><path class="stem" d="M-186.2 81.5 v-16 m-7 0 h14"/><path class="valve" d="M-96.7 20.6 L-111.2 47.4 L-119.2 33.6 L-88.7 34.4 Z"/><path class="stem" d="M-103.9 34.0 v-16 m-7 0 h14"/><rect class="eq" x="-162.5" y="46.0" width="34" height="24" transform="rotate(-30 -145.5 58.0)"/><text class="lb" x="-149.5" y="104.0" text-anchor="middle">BACKFLOW</text><path class="cw" d="M0.0 -75.0 L129.9 0.0"/><path class="cw" d="M129.9 0.0 L129.9 19.0"/><path class="eq" d="M110.7 13.5 v62.0 a27.0 14.9 0 0 0 54.0 0 v-62.0"/><ellipse class="eq" cx="137.7" cy="13.5" rx="27.0" ry="14.9"/><path class="hw" d="M137.7 9.5 L155.0 -24.5 L41.6 -90.0"/><text class="lb" x="177.7" y="75.5" text-anchor="start">WH</text><path class="valve" d="M58.4 -32.1 L88.9 -32.9 L80.9 -19.1 L66.4 -45.9 Z"/><path class="stem" d="M73.6 -32.5 v-16 m-7 0 h14"/><path class="cw" d="M0.0 -183.0 L164.5 -88.0 L164.5 -72.0"/><path class="hw" d="M41.6 -197.0 L168.0 -124.0 L168.0 -110.0"/><path class="cw" d="M0.0 -163.0 L-160.2 -70.5"/><path class="valve" d="M38.4 -151.6 L69.0 -152.4 L61.0 -138.6 L46.4 -165.4 Z"/><path class="stem" d="M53.7 -152.0 v-16 m-7 0 h14"/><path class="valve" d="M-53.4 -141.4 L-67.9 -114.6 L-75.9 -128.4 L-45.4 -127.6 Z"/><path class="stem" d="M-60.6 -128.0 v-16 m-7 0 h14"/><ellipse class="eq" cx="-160.2" cy="-64.5" rx="19" ry="11"/><ellipse class="eqi" cx="-160.2" cy="-64.5" rx="9" ry="5"/><path class="w" d="M-160.2 -53.5 v14 h10"/><ellipse class="eq" cx="164.5" cy="-62.0" rx="19" ry="11"/><ellipse class="eqi" cx="164.5" cy="-62.0" rx="9" ry="5"/><path class="w" d="M164.5 -51.0 v14 h10"/><text class="lb" x="-166.2" y="-84.5" text-anchor="middle">KITCHEN</text><path class="cw" d="M0.0 -318.0 L164.5 -223.0 L164.5 -207.0"/><path class="hw" d="M41.6 -332.0 L168.0 -259.0 L168.0 -245.0"/><path class="cw" d="M0.0 -298.0 L-160.2 -205.5"/><path class="valve" d="M38.4 -286.6 L69.0 -287.4 L61.0 -273.6 L46.4 -300.4 Z"/><path class="stem" d="M53.7 -287.0 v-16 m-7 0 h14"/><path class="valve" d="M-53.4 -276.4 L-67.9 -249.6 L-75.9 -263.4 L-45.4 -262.6 Z"/><path class="stem" d="M-60.6 -263.0 v-16 m-7 0 h14"/><ellipse class="eq" cx="-160.2" cy="-199.5" rx="19" ry="11"/><ellipse class="eqi" cx="-160.2" cy="-199.5" rx="9" ry="5"/><path class="w" d="M-160.2 -188.5 v14 h10"/><path class="cw" d="M164.5 -207.0 L164.5 -197.0"/><path class="gas" d="M-41.6 -362.0 L-194.0 -274.0 L-194.0 -248.0"/><circle class="eq" cx="-194.0" cy="-238.0" r="12"/><circle class="eqi" cx="-194.0" cy="-238.0" r="4"/><text class="lb" x="-200.0" y="-286.0" text-anchor="middle">MED GAS</text><path class="cw" d="M0.0 -453.0 L164.5 -358.0 L164.5 -342.0"/><path class="hw" d="M41.6 -467.0 L168.0 -394.0 L168.0 -380.0"/><path class="cw" d="M0.0 -433.0 L-160.2 -340.5"/><path class="valve" d="M38.4 -421.6 L69.0 -422.4 L61.0 -408.6 L46.4 -435.4 Z"/><path class="stem" d="M53.7 -422.0 v-16 m-7 0 h14"/><path class="valve" d="M-53.4 -411.4 L-67.9 -384.6 L-75.9 -398.4 L-45.4 -397.6 Z"/><path class="stem" d="M-60.6 -398.0 v-16 m-7 0 h14"/><ellipse class="eq" cx="-160.2" cy="-334.5" rx="19" ry="11"/><ellipse class="eqi" cx="-160.2" cy="-334.5" rx="9" ry="5"/><path class="w" d="M-160.2 -323.5 v14 h10"/><ellipse class="eq" cx="164.5" cy="-332.0" rx="19" ry="11"/><ellipse class="eqi" cx="164.5" cy="-332.0" rx="9" ry="5"/><path class="w" d="M164.5 -321.0 v14 h10"/><text class="lb" x="-166.2" y="-354.5" text-anchor="middle">BATH</text><path class="valve" d="M8.0 -202.0 L-8.0 -228.0 L8.0 -228.0 L-8.0 -202.0 Z"/><text class="lb" x="-10.0" y="-448.0" text-anchor="end">CW</text><text class="lb" x="49.6" y="-448.0" text-anchor="start">HW</text></svg>
+<div class="key" aria-hidden="true"><span><i></i>Cold water</span><span class="h"><i></i>Hot water</span><span class="v"><i></i>Vent</span><span class="g"><i></i>Medical gas</span></div>
+<div class="tb">
+<div><em>Company</em><b>PREMIER PLUMBING LLC</b>1624 S. West Ave., Unit B, Waukesha, WI</div>
+<div><em>Owned and operated by</em><b>Keith F. Wein</b>Master Plumber &middot; Plumbing Designer &middot; Business Manager</div>
+<div><em>Drawing</em>Isometric riser diagram, illustrative only. Not for construction.</div>
+<div><em>Sheet</em><b>P-1</b></div>
+</div>
+</div></div>
+</div></section>
+<div class="strip"><div class="wrap"><ul>
+<li><b>35+ years</b><span>of plumbing experience</span></li>
+<li><b>Master Plumber</b><span>and Plumbing Designer at the helm</span></li>
+<li><b>Certified</b><span>medical gases and cross-connection device testing</span></li>
+<li><b>3 sectors</b><span>commercial, industrial and residential</span></li>
+</ul></div></div>
+<section class="pad gray light" id="building"><div class="wrap">
+<h2>Which floor is yours?</h2>
+<p class="lead">Pick a floor to see the work that fits it, then send a quote request with the details already started.</p>
+<div class="build">
+<div class="riser" role="group" aria-label="Building type, floor by floor"><div class="roof" aria-hidden="true"></div><button type="button" class="floor" id="t-home" data-f="home" aria-controls="p-home" aria-pressed="false"><span class="lvl">L6</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 14 16 4l12 10M8 12v15h16V12"/></svg><span class="fn">Home</span><span class="tap" aria-hidden="true"></span></button><button type="button" class="floor" id="t-health" data-f="health" aria-controls="p-health" aria-pressed="true"><span class="lvl">L5</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12 4h8v8h8v8h-8v8h-8v-8H4v-8h8z"/></svg><span class="fn">Hospital & clinic</span><span class="tap" aria-hidden="true"></span></button><button type="button" class="floor" id="t-campus" data-f="campus" aria-controls="p-campus" aria-pressed="false"><span class="lvl">L4</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 12 16 6l14 6-14 6zM8 15v8c4 4 12 4 16 0v-8M30 12v10"/></svg><span class="fn">College & campus</span><span class="tap" aria-hidden="true"></span></button><button type="button" class="floor" id="t-food" data-f="food" aria-controls="p-food" aria-pressed="false"><span class="lvl">L3</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3v9a4 4 0 0 0 8 0V3M12 3v26M25 3c-6 4-6 14 0 15v11"/></svg><span class="fn">Restaurant & bakery</span><span class="tap" aria-hidden="true"></span></button><button type="button" class="floor" id="t-retail" data-f="retail" aria-controls="p-retail" aria-pressed="false"><span class="lvl">L2</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 10h20l2 19H4zM11 13V8a5 5 0 0 1 10 0v5"/></svg><span class="fn">Retail store</span><span class="tap" aria-hidden="true"></span></button><button type="button" class="floor" id="t-industrial" data-f="industrial" aria-controls="p-industrial" aria-pressed="false"><span class="lvl">L1</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 29V13l9 6v-6l9 6V4h6l2 25z"/></svg><span class="fn">Industrial plant</span><span class="tap" aria-hidden="true"></span></button></div>
+<div class="panels"><article class="panel" id="p-home" data-b="Home" aria-labelledby="h-home"><p class="ref">Detail 6 &middot; Level 6</p><h3 id="h-home">Residential plumbing</h3><p>Remodeling and repair for your house, including pipe replacement and water heater replacement.</p><fieldset><legend>What do you need?</legend><label class="chip"><input type="radio" name="s-home" value="Remodel" checked><span>Remodel</span></label><label class="chip"><input type="radio" name="s-home" value="Repair"><span>Repair</span></label><label class="chip"><input type="radio" name="s-home" value="Pipe replacement"><span>Pipe replacement</span></label><label class="chip"><input type="radio" name="s-home" value="Water heater replacement"><span>Water heater replacement</span></label><label class="chip"><input type="radio" name="s-home" value="New construction"><span>New construction</span></label></fieldset><h4>Common calls at home</h4><ul class="proj"><li>Remodel and repair</li><li>Pipe replacement</li><li>Water heater replacement</li></ul><div class="acts"><a class="btn burg quote" href="mailto:premierplbg@gmail.com?subject=Quote%20request%3A%20Home&amp;body=Hello%20Premier%20Plumbing%2C%0A%0AI%27d%20like%20a%20quote.%0A%0ABuilding%3A%20Home%0AWork%20needed%3A%20Remodel%0AProject%20address%3A%0ATiming%3A%0AMy%20name%20and%20phone%3A%0A%0ADetails%3A%0A">Email this quote request</a><a class="btn line" href="tel:+12625474582">Call (262) 547-4582</a></div></article><article class="panel" id="p-health" data-b="Hospital and clinic" aria-labelledby="h-health"><p class="ref">Detail 5 &middot; Level 5</p><h3 id="h-health">Healthcare and medical gas</h3><p>Premier Plumbing is certified for medical gases, alongside new construction and remodeling and cross-connection control device testing.</p><fieldset><legend>What do you need?</legend><label class="chip"><input type="radio" name="s-health" value="Medical gas work" checked><span>Medical gas work</span></label><label class="chip"><input type="radio" name="s-health" value="Remodeling"><span>Remodeling</span></label><label class="chip"><input type="radio" name="s-health" value="New construction"><span>New construction</span></label><label class="chip"><input type="radio" name="s-health" value="Cross-connection device testing"><span>Cross-connection device testing</span></label></fieldset><h4>Portfolio names</h4><ul class="proj"><li>Rogers Memorial Hospital</li><li>Lakeshore Medical Center</li></ul><div class="acts"><a class="btn burg quote" href="mailto:premierplbg@gmail.com?subject=Quote%20request%3A%20Hospital%20and%20clinic&amp;body=Hello%20Premier%20Plumbing%2C%0A%0AI%27d%20like%20a%20quote.%0A%0ABuilding%3A%20Hospital%20and%20clinic%0AWork%20needed%3A%20Medical%20gas%20work%0AProject%20address%3A%0ATiming%3A%0AMy%20name%20and%20phone%3A%0A%0ADetails%3A%0A">Email this quote request</a><a class="btn line" href="tel:+12625474582">Call (262) 547-4582</a></div></article><article class="panel" id="p-campus" data-b="College and campus" aria-labelledby="h-campus"><p class="ref">Detail 4 &middot; Level 4</p><h3 id="h-campus">College and campus buildings</h3><p>New construction and remodeling plumbing for commercial buildings, with certified testing of cross-connection control devices.</p><fieldset><legend>What do you need?</legend><label class="chip"><input type="radio" name="s-campus" value="Remodeling" checked><span>Remodeling</span></label><label class="chip"><input type="radio" name="s-campus" value="New construction"><span>New construction</span></label><label class="chip"><input type="radio" name="s-campus" value="Cross-connection device testing"><span>Cross-connection device testing</span></label></fieldset><h4>Portfolio names</h4><ul class="proj"><li>MATC</li><li>Wisconsin Lutheran College</li></ul><div class="acts"><a class="btn burg quote" href="mailto:premierplbg@gmail.com?subject=Quote%20request%3A%20College%20and%20campus&amp;body=Hello%20Premier%20Plumbing%2C%0A%0AI%27d%20like%20a%20quote.%0A%0ABuilding%3A%20College%20and%20campus%0AWork%20needed%3A%20Remodeling%0AProject%20address%3A%0ATiming%3A%0AMy%20name%20and%20phone%3A%0A%0ADetails%3A%0A">Email this quote request</a><a class="btn line" href="tel:+12625474582">Call (262) 547-4582</a></div></article><article class="panel" id="p-food" data-b="Restaurant and bakery" aria-labelledby="h-food"><p class="ref">Detail 3 &middot; Level 3</p><h3 id="h-food">Restaurant and bakery kitchens</h3><p>New construction and remodeling for kitchens and dining spaces, plus certified cross-connection control device testing.</p><fieldset><legend>What do you need?</legend><label class="chip"><input type="radio" name="s-food" value="Remodeling" checked><span>Remodeling</span></label><label class="chip"><input type="radio" name="s-food" value="New construction"><span>New construction</span></label><label class="chip"><input type="radio" name="s-food" value="Cross-connection device testing"><span>Cross-connection device testing</span></label></fieldset><h4>Portfolio names</h4><ul class="proj"><li>Longhorn Steakhouse</li><li>Maggiano&#8217;s</li><li>O&amp;H Danish Bakery</li></ul><div class="acts"><a class="btn burg quote" href="mailto:premierplbg@gmail.com?subject=Quote%20request%3A%20Restaurant%20and%20bakery&amp;body=Hello%20Premier%20Plumbing%2C%0A%0AI%27d%20like%20a%20quote.%0A%0ABuilding%3A%20Restaurant%20and%20bakery%0AWork%20needed%3A%20Remodeling%0AProject%20address%3A%0ATiming%3A%0AMy%20name%20and%20phone%3A%0A%0ADetails%3A%0A">Email this quote request</a><a class="btn line" href="tel:+12625474582">Call (262) 547-4582</a></div></article><article class="panel" id="p-retail" data-b="Retail store" aria-labelledby="h-retail"><p class="ref">Detail 2 &middot; Level 2</p><h3 id="h-retail">Retail stores</h3><p>Commercial new construction and remodeling plumbing for stores and tenant spaces.</p><fieldset><legend>What do you need?</legend><label class="chip"><input type="radio" name="s-retail" value="Remodeling" checked><span>Remodeling</span></label><label class="chip"><input type="radio" name="s-retail" value="New construction"><span>New construction</span></label><label class="chip"><input type="radio" name="s-retail" value="Cross-connection device testing"><span>Cross-connection device testing</span></label></fieldset><h4>Portfolio names</h4><ul class="proj"><li>Walmart</li><li>Lululemon</li></ul><div class="acts"><a class="btn burg quote" href="mailto:premierplbg@gmail.com?subject=Quote%20request%3A%20Retail%20store&amp;body=Hello%20Premier%20Plumbing%2C%0A%0AI%27d%20like%20a%20quote.%0A%0ABuilding%3A%20Retail%20store%0AWork%20needed%3A%20Remodeling%0AProject%20address%3A%0ATiming%3A%0AMy%20name%20and%20phone%3A%0A%0ADetails%3A%0A">Email this quote request</a><a class="btn line" href="tel:+12625474582">Call (262) 547-4582</a></div></article><article class="panel" id="p-industrial" data-b="Industrial plant" aria-labelledby="h-industrial"><p class="ref">Detail 1 &middot; Level 1</p><h3 id="h-industrial">Industrial facilities</h3><p>Industrial plumbing for new construction and remodeling, with certified cross-connection control device testing.</p><fieldset><legend>What do you need?</legend><label class="chip"><input type="radio" name="s-industrial" value="New construction" checked><span>New construction</span></label><label class="chip"><input type="radio" name="s-industrial" value="Remodeling"><span>Remodeling</span></label><label class="chip"><input type="radio" name="s-industrial" value="Cross-connection device testing"><span>Cross-connection device testing</span></label></fieldset><h4>Have a plant project?</h4><p class="small">Call with your drawings or a description of the work, and ask which past projects are closest to yours.</p><div class="acts"><a class="btn burg quote" href="mailto:premierplbg@gmail.com?subject=Quote%20request%3A%20Industrial%20plant&amp;body=Hello%20Premier%20Plumbing%2C%0A%0AI%27d%20like%20a%20quote.%0A%0ABuilding%3A%20Industrial%20plant%0AWork%20needed%3A%20New%20construction%0AProject%20address%3A%0ATiming%3A%0AMy%20name%20and%20phone%3A%0A%0ADetails%3A%0A">Email this quote request</a><a class="btn line" href="tel:+12625474582">Call (262) 547-4582</a></div></article></div>
+</div>
+</div></section>
+<section class="pad light" id="projects"><div class="wrap">
+<h2>Project schedule</h2>
+<p class="lead">Hospitals, campuses, kitchens, stores and plants from our commercial and industrial portfolio.</p>
+<ul class="sched"><li><span class="tag">01</span>Rogers Memorial Hospital</li><li><span class="tag">02</span>Lakeshore Medical Center</li><li><span class="tag">03</span>MATC</li><li><span class="tag">04</span>Wisconsin Lutheran College</li><li><span class="tag">05</span>O&amp;H Danish Bakery</li><li><span class="tag">06</span>Ruekert-Mielke</li><li><span class="tag">07</span>Longhorn Steakhouse</li><li><span class="tag">08</span>Maggiano&#8217;s</li><li><span class="tag">09</span>Walmart</li><li><span class="tag">10</span>Lululemon</li><li><span class="tag">11</span>Miller Compressing</li><li><span class="tag">12</span>Great Lakes Packaging</li><li><span class="tag">13</span>Weyco</li></ul>
+<div class="more"><a class="btn line" href="http://www.premierplumbingllc.com/commercial/Default.aspx">Commercial portfolio</a><a class="btn line" href="http://www.premierplumbingllc.com/industrial/Default.aspx">Industrial portfolio</a></div>
+</div></section>
+<section class="pad dark" id="contact"><div class="wrap contact">
+<div>
+<h2>Bring us the drawings, or just the problem.</h2>
+<p class="lead">From a new commercial build to a water heater at home, start with a call or an email.</p>
+<div class="who"><b>Keith F. Wein</b>Owner and operator<br>Master Plumber, Plumbing Designer &amp; Business Manager</div>
+</div>
+<div class="card light">
+<dl>
+<div><dt>Phone</dt><dd><a class="big" href="tel:+12625474582">(262) 547-4582</a></dd></div>
+<div><dt>Email</dt><dd><a href="mailto:premierplbg@gmail.com">premierplbg@gmail.com</a></dd></div>
+<div><dt>Fax</dt><dd>262-547-1373</dd></div>
+<div><dt>Address</dt><dd>1624 S. West Avenue, Unit B<br>Waukesha, WI 53189-7478</dd></div>
+</dl>
+<a class="btn burg" href="mailto:premierplbg@gmail.com?subject=Quote%20request&amp;body=Hello%20Premier%20Plumbing%2C%0A%0AI%27d%20like%20a%20quote.%0A%0AProject%20address%3A%0AWork%20needed%3A%0ATiming%3A%0AMy%20name%20and%20phone%3A%0A">Request a quote</a>
+</div>
+</div></section>
+<div class="wrap close"><p>A first look at your new site.</p></div>
+</main>
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Premier Plumbing LLC site. Company name typeset; riser diagram is an original illustration; services, owner credentials, contact details and project names from premierplumbingllc.com.</div></footer>
+<div class="bar light"><a class="btn burg" href="tel:+12625474582">Call (262) 547-4582</a><a class="btn line" href="mailto:premierplbg@gmail.com?subject=Quote%20request&amp;body=Hello%20Premier%20Plumbing%2C%0A%0AI%27d%20like%20a%20quote.%0A%0AProject%20address%3A%0AWork%20needed%3A%0ATiming%3A%0AMy%20name%20and%20phone%3A%0A">Get a quote</a></div>
+<script>
+(function(){
+var d=document;d.documentElement.classList.add('js');
+var btns=[].slice.call(d.querySelectorAll('.floor')),panels=[].slice.call(d.querySelectorAll('.panel'));
+function show(f){btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.f===f)});panels.forEach(function(p){p.classList.toggle('on',p.id==='p-'+f)})}
+function link(p){
+var s=p.querySelector('input:checked').value,b=p.dataset.b;
+var body="Hello Premier Plumbing,\n\nI'd like a quote.\n\nBuilding: "+b+"\nWork needed: "+s+"\nProject address:\nTiming:\nMy name and phone:\n\nDetails:\n";
+p.querySelector('.quote').href='mailto:premierplbg@gmail.com?subject='+encodeURIComponent('Quote request: '+b+' - '+s)+'&body='+encodeURIComponent(body);
+}
+btns.forEach(function(b){b.addEventListener('click',function(){
+show(b.dataset.f);
+if(window.matchMedia('(max-width:1020px)').matches)d.getElementById('p-'+b.dataset.f).scrollIntoView({block:'nearest'});
+})});
+panels.forEach(function(p){p.addEventListener('change',function(){link(p)});link(p)});
+show('health');
+})();
+</script>
+</body>
+</html>
