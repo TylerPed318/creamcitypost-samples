@@ -13,6 +13,10 @@
 - Dec 25 scheduled run (~8 AM CT): CCP-370, 371, 372 and 373 v1 shipped, 0 credits (Sonnet helpers; all photo-free with drawn art; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-374 (Dec 25 ~2 PM CT, scheduled run)
+in progress — CCP-375 (Dec 25 ~2 PM CT, scheduled run)
+in progress — CCP-376 (Dec 25 ~2 PM CT, scheduled run)
+in progress — CCP-377 (Dec 25 ~2 PM CT, scheduled run)
 done — CCP-370 v1 (Dec 25 ~8 AM CT scheduled run; 0 credits; ready1a2ad8c61524d98b SENT to Tyler only; photo-free, guard-line motif round a cutaway house, 'Close the gaps' 9-pest 3-step picker to mailto; site phone 392-3807 used vs company-ids 424-3404, flagged; typeset name)
 done — CCP-371 v1 (Dec 25 ~8 AM CT scheduled run; 0 credits; ready1a2ad8c624ef917c SENT to Tyler only; photo-free, night hornet-nest hero, month + sighting + 38-town service finder to mailto, WTMJ story; season months are my reading; founder also started BMI (CCP-372), flagged; typeset name)
 done — CCP-372 v1 (Dec 25 ~8 AM CT scheduled run; 0 credits; ready1a2ad8c65cb03f89 SENT to Tyler only; photo-free, letterpress slogan hero with U-turn arrow, 6-insect 'Kill it, or call a beekeeper?' picker; opening year left out (1995 vs 1992 per Bee Man site); typeset name)
