@@ -13,6 +13,10 @@
 - Dec 24 scheduled run (~2 PM CT): CCP-366, 367, 368 and 369 v1 shipped, 0 credits (Sonnet helpers; all photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-370 (Dec 25 8:08 AM CT, scheduled run)
+in progress — CCP-371 (Dec 25 8:08 AM CT, scheduled run)
+in progress — CCP-372 (Dec 25 8:08 AM CT, scheduled run)
+in progress — CCP-373 (Dec 25 8:08 AM CT, scheduled run)
 done — CCP-366 v1 (Dec 24 ~2 PM CT scheduled run; 0 credits; ready1a2a9af0552b0ce8 SENT to Tyler only; to-scale 14x7x4.5 truck-bed filler to sms/mailto, demolition band, AJ + amy mcmurtrie verbatim; email vs site domain spelling and BBB Spark Award win/nominee to confirm; 4 Wix photos/logo hotlinked unseen)
 done — CCP-367 v1 (Dec 24 ~2 PM CT scheduled run; 0 credits; ready1a2a9af04f2651b3 SENT to Tyler only; clear-path room in 3 steps, discreet chooser to mailto, kitchen before/after slider; photo-privacy promise vs gallery flagged; i0.wp.com photos/logo unseen)
 done — CCP-368 v1 (Dec 24 ~2 PM CT scheduled run; 0 credits; ready1a2a9af06d48e16f SENT to Tyler only; draggable wand on carpet hero, floor-plan picker + town to mailto, open-now; $ offers and certified/licensed left out; typeset name; 3 small photos i0.wp.com unseen)
