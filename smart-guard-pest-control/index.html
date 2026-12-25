@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Smart Guard Pest Control — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffdf59'/%3E%3Cpath d='M32 9 54 27v28H10V27z' fill='none' stroke='%23ee3484' stroke-width='7' stroke-linejoin='round'/%3E%3Cpath d='M22 38l8 8 13-15' fill='none' stroke='%234d185b' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;900&display=swap" rel="stylesheet">
+<style>
+:root{--yellow:#ffdf59;--purple:#4d185b;--teal:#0c585b;--pink:#ee3484;--white:#fff;--cream:#fff6c9;--gold:#f2c522;--lilac:#e9d7ee;--mint:#cfe9e4;--deep:#35103f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font:400 17px/1.5 Rubik,system-ui,sans-serif;background:var(--yellow);color:var(--purple)}
+a{color:inherit}
+h1,h2,h3{font-weight:900;line-height:1.02;letter-spacing:-.015em;text-wrap:balance}
+.wrap{max-width:1280px;margin-inline:auto;padding-inline:clamp(16px,3.5vw,40px)}
+:focus-visible{outline:3px solid var(--purple);outline-offset:3px;box-shadow:0 0 0 7px var(--white)}
+header{position:sticky;top:0;z-index:20;background:var(--yellow);border-bottom:4px solid var(--purple)}
+.bar{display:flex;align-items:center;gap:24px;min-height:76px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:48px;margin-right:auto}
+.brand svg{width:40px;height:40px;flex:none}
+.brand b{font-weight:900;font-size:1.35rem;line-height:.95;text-transform:uppercase;display:block}
+.brand span{display:block;font-size:.74rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--teal);margin-top:3px}
+nav{display:flex;gap:4px}
+nav a{min-height:44px;display:flex;align-items:center;padding:0 12px;font-weight:500;text-decoration:none;border-bottom:4px solid transparent}
+nav a:hover{border-color:var(--pink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:10px 22px;border-radius:999px;border:3px solid var(--purple);font:900 1rem/1.1 Rubik,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--pink)}
+.solid{background:var(--purple);color:var(--white)}
+.line{background:var(--white);color:var(--purple)}
+header .btn{min-height:48px;padding:8px 18px}
+.btn svg{width:18px;height:18px;flex:none}
+/* hero */
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,372px);gap:32px;align-items:end;padding-top:24px;padding-bottom:22px}
+h1{font-size:clamp(2.05rem,4.6vw,4.1rem)}
+h1 em{font-style:normal;position:relative;white-space:nowrap;background:linear-gradient(transparent 68%,var(--white) 68%,var(--white) 92%,transparent 92%)}
+.intro p{font-size:1.1rem;margin-bottom:18px;max-width:30em}
+.ctas{display:flex;gap:10px;flex-wrap:nowrap}
+.stage{display:grid;grid-template-columns:minmax(0,4.4fr) minmax(0,7.6fr);grid-template-areas:"panel art";gap:28px;align-items:start;padding-bottom:44px}
+.art{grid-area:art;min-width:0;position:sticky;top:96px}
+.art svg{display:block;width:100%;height:auto}
+.panel{grid-area:panel;background:var(--purple);color:var(--white);border-radius:26px;padding:22px;box-shadow:10px 10px 0 var(--pink)}
+.panel h2{font-size:1.9rem;color:var(--yellow)}
+.panel .hint{margin:4px 0 14px;font-size:.98rem}
+.panel :focus-visible{outline-color:var(--yellow);box-shadow:none}
+.pests{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;border:0}
+.pests button{min-height:46px;border:2px solid #b98cc6;background:transparent;color:var(--white);border-radius:12px;font:500 .94rem/1.15 Rubik,sans-serif;padding:6px 4px;cursor:pointer}
+.pests button:hover{border-color:var(--yellow)}
+.pests button[aria-pressed=true]{background:var(--yellow);border-color:var(--yellow);color:var(--purple);font-weight:900}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:16px 0 0;position:relative}
+.steps::before{content:"";position:absolute;left:16%;right:16%;top:19px;height:6px;background:var(--pink)}
+.steps button{position:relative;background:none;border:0;color:var(--white);font:500 .86rem/1.2 Rubik,sans-serif;display:flex;flex-direction:column;align-items:center;gap:6px;min-height:66px;cursor:pointer}
+.steps i{font-style:normal;font-weight:900;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--purple);border:4px solid var(--pink);font-size:1.05rem}
+.steps button[aria-pressed=true] i{background:var(--yellow);color:var(--purple);border-color:var(--white)}
+.steps button[aria-pressed=true]{font-weight:900;color:var(--yellow)}
+.out{background:var(--white);color:var(--purple);border-radius:16px;padding:16px;margin-top:14px}
+.out h3{font-size:1.25rem;margin-bottom:6px}
+.out p{min-height:4.5em;font-size:.98rem}
+.out ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 14px}
+.out li{display:flex;align-items:center;gap:6px;font-size:.84rem;font-weight:500;background:var(--lilac);border-radius:99px;padding:3px 10px 3px 3px}
+.out li b{width:22px;height:22px;border-radius:50%;background:var(--pink);color:var(--deep);display:grid;place-items:center;font-size:.8rem}
+.out li.done{background:var(--mint)}
+.out li.done b{background:var(--teal);color:var(--white)}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.acts .btn{flex:1 1 150px;min-height:48px;padding:8px 14px;font-size:.95rem}
+.next{margin-top:12px;width:100%;min-height:46px;background:var(--yellow);color:var(--purple);border-color:var(--yellow)}
+.panel .next:hover{box-shadow:4px 4px 0 var(--pink)}
+/* svg states */
+.spotg .ring{fill:var(--pink);stroke:var(--white);stroke-width:4}
+.spotg text{font:900 24px Rubik,sans-serif;fill:var(--deep);text-anchor:middle}
+.spotg .halo{fill:none;stroke:var(--pink);stroke-width:5;stroke-dasharray:7 7}
+[data-step="2"] .spotg .ring,[data-step="3"] .spotg .ring{fill:var(--teal)}
+[data-step="2"] .spotg text,[data-step="3"] .spotg text{fill:var(--white)}
+[data-step="2"] .spotg .halo{stroke:var(--teal);stroke-dasharray:none}
+[data-step="3"] .spotg .halo,[data-step="2"] .bug,[data-step="3"] .bug{display:none}
+#plugs,#barrier{opacity:0;transition:opacity .4s}
+[data-step="2"] #plugs,#art.tm[data-step="2"] #barrier,#art[data-step="3"] #barrier{opacity:1}
+/* strip */
+.strip{background:var(--teal);color:var(--white);border-block:8px solid var(--pink)}
+.strip ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-block:22px}
+.strip b{display:block;font-weight:900;font-size:1.25rem;color:var(--yellow);line-height:1.15}
+.strip span{font-size:.95rem}
+/* method */
+.method{padding-block:64px 60px}
+h2.big{font-size:clamp(2rem,4.6vw,3.8rem);max-width:14em}
+.track{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:36px;position:relative}
+.track::before{content:"";position:absolute;left:calc(-50vw + 50%);right:calc(-50vw + 50%);top:40px;height:16px;background:var(--pink)}
+.track li{position:relative}
+.track svg{width:96px;height:96px;display:block;margin-bottom:16px}
+.track h3{font-size:1.45rem;margin-bottom:8px}
+.track p{max-width:24em}
+.also{margin-top:36px;border:4px solid var(--purple);border-radius:20px;background:var(--cream);padding:18px 22px}
+/* contact */
+.contact{background:var(--white);border-top:4px solid var(--purple);padding-block:60px}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:start}
+.card{background:var(--purple);color:var(--white);border-radius:26px;padding:28px;box-shadow:10px 10px 0 var(--yellow)}
+.card h2{color:var(--yellow);font-size:2rem;margin-bottom:14px}
+.card a.row{display:flex;align-items:center;min-height:52px;font-weight:900;font-size:1.6rem;text-decoration:none}
+.card a.mail{font-size:1.02rem;font-weight:500;overflow-wrap:anywhere;text-decoration:underline}
+.card address{font-style:normal;margin-top:10px;padding-top:14px;border-top:4px solid var(--pink)}
+.card :focus-visible{outline-color:var(--yellow);box-shadow:none}
+.faq h2{font-size:clamp(1.8rem,3vw,2.6rem);margin-bottom:16px}
+.faq p{font-size:1.1rem;margin-bottom:14px;max-width:30em}
+.faq a.more{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
+/* closer */
+.closer{text-align:center;padding-block:48px 56px}
+.loop{position:relative;max-width:760px;margin-inline:auto;border:14px solid var(--pink);border-radius:56px;padding:40px 20px;box-shadow:0 0 0 6px var(--purple),inset 0 0 0 6px var(--purple)}
+.loop h2{font-size:clamp(1.8rem,4vw,3rem);margin-bottom:20px}
+.loop .btn{font-size:1.15rem}
+footer{background:var(--deep);color:var(--white);font-size:.9rem;padding-block:24px;text-align:center}
+.dock{display:none}
+@media(min-width:921px) and (max-width:1180px){.stage{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}.pests button{font-size:.82rem;padding:6px 1px}.panel{padding:18px}}
+@media(max-width:920px){
+ .intro{grid-template-columns:minmax(0,1fr);gap:12px;padding-top:18px;padding-bottom:12px}
+ h1 em{white-space:normal}
+ .intro p{font-size:1rem;margin-bottom:14px}
+ .stage{grid-template-columns:minmax(0,1fr);grid-template-areas:"art" "panel";gap:12px}
+ .art{position:static;max-width:680px;margin-inline:auto;width:100%}
+ .strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cgrid,.track{grid-template-columns:minmax(0,1fr)}
+ .track::before{left:40px;right:auto;top:0;bottom:0;width:16px;height:auto}
+ .track li{display:grid;grid-template-columns:96px minmax(0,1fr);column-gap:16px;align-content:start}
+ .track svg{grid-row:span 2}
+ .track h3{font-size:1.2rem}
+}
+@media(max-width:700px){
+ header{top:-45px}
+ .bar{flex-wrap:wrap;gap:0 10px;min-height:0;padding-bottom:8px}
+ nav{order:-1;width:100%;justify-content:space-between;border-bottom:1px solid var(--purple);margin-bottom:8px}
+ nav a{padding:0 6px;font-size:.92rem}
+ .brand b{font-size:1.02rem}.brand span{font-size:.62rem}.brand svg{width:34px;height:34px}
+ header .btn{padding:8px 14px;font-size:.92rem}
+ .ctas .btn{padding:8px 14px;font-size:.95rem;flex:1 1 auto}
+ .panel{padding:14px}
+ .pests{gap:6px}
+ .pests button{font-size:.84rem;padding:6px 0;min-width:0}
+ .panel h2{font-size:1.5rem}
+ .stage{padding-bottom:36px}
+}
+@media(max-width:600px){
+ body{padding-bottom:76px}
+ .dock{display:flex;gap:8px;position:fixed;inset:auto 0 0 0;z-index:30;background:var(--white);border-top:4px solid var(--purple);padding:10px 12px}
+ .dock .btn{flex:1;min-height:50px;padding:6px 10px;font-size:.95rem}
+ .dock .btn:first-child{flex:1.7}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Smart Guard Pest Control, top of page">
+   <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6 56 26v32H8V26z" fill="#fff" stroke="#ee3484" stroke-width="7" stroke-linejoin="round"/><path d="M20 39l9 9 16-18" fill="none" stroke="#4d185b" stroke-width="7"/></svg>
+   <span style="margin:0;letter-spacing:0;text-transform:none;color:inherit;font-size:1rem"><b>Smart Guard</b><span>Pest Control</span></span>
+  </a>
+  <nav aria-label="Main">
+   <a href="https://smartguardpestcontrol.us/index.html#services">Services</a>
+   <a href="https://smartguardpestcontrol.us/about.html">About</a>
+   <a href="https://smartguardpestcontrol.us/index.html#faq">FAQ</a>
+   <a href="https://smartguardpestcontrol.us/contact.html">Contact</a>
+  </nav>
+  <a class="btn solid" href="tel:+14143923807" aria-label="Call (414) 392-3807">Call<span class="num">392-3807</span></a>
+ </div>
+</header>
+<main id="top">
+<section aria-labelledby="h">
+ <div class="wrap intro">
+  <h1 id="h">Reliable Pest Control for <em>Milwaukee</em> Homes and Businesses</h1>
+  <div>
+   <p>Residential and commercial pest control in the 53225 area and surrounding neighborhoods.</p>
+   <div class="ctas">
+    <a class="btn solid" href="tel:+14143923807">Call (414) 392-3807</a>
+    <a class="btn line" href="#gaps">Pick a pest</a>
+   </div>
+  </div>
+ </div>
+ <div class="wrap stage" id="gaps">
+  <div class="art">
+<svg id="art" data-step="1" viewBox="0 0 800 640" role="img" aria-labelledby="artT">
+<title id="artT">Cutaway of a Milwaukee bungalow inside a guard line</title>
+<!-- field -->
+<path d="M400 24 772 250V580Q772 618 734 618H66Q28 618 28 580V250Z" fill="#fff6c9"/>
+<circle cx="668" cy="232" r="40" fill="#fff"/><path d="M600 262q10-24 36-16 14-22 38-8 30-4 32 24z" fill="#fff"/>
+<!-- ground -->
+<path d="M31 462H769V580Q769 615 734 615H66Q31 615 31 580Z" fill="#4d185b"/>
+<path d="M31 462H769v20H31z" fill="#0c585b"/>
+<g fill="#0c585b"><path d="M44 464l6-17 5 17zM60 464l8-22 5 22zM112 464l5-15 6 15zM668 464l7-18 5 18zM744 464l7-21 5 21zM690 464l4-13 6 13z"/></g>
+<g fill="#6b3479"><circle cx="70" cy="530" r="7"/><circle cx="128" cy="580" r="5"/><circle cx="650" cy="548" r="9"/><circle cx="720" cy="510" r="5"/><circle cx="600" cy="595" r="6"/><circle cx="180" cy="598" r="6"/></g>
+<!-- tree/shrub left -->
+<path d="M66 462V372h12v90z" fill="#4d185b"/>
+<circle cx="72" cy="346" r="34" fill="#0c585b"/><circle cx="56" cy="374" r="20" fill="#0c585b"/><circle cx="90" cy="374" r="18" fill="#0c585b"/><path d="M72 312a34 34 0 0 1 0 68c14-18 16-46 0-68z" fill="#08474a"/>
+<!-- basement -->
+<path d="M180 450H570V574H180Z" fill="#35103f"/>
+<path d="M194 462H556V560H194Z" fill="#e9d7ee"/>
+<path d="M194 462H556v13H194z" fill="#c9aed2"/>
+<g stroke="#4d185b" stroke-width="4" fill="#fff"><rect x="214" y="494" width="46" height="66" rx="20"/><rect x="286" y="508" width="54" height="52" rx="5"/><circle cx="313" cy="536" r="15" fill="#cfe9e4"/></g>
+<path d="M237 494v-20h60v-12" fill="none" stroke="#4d185b" stroke-width="5"/>
+<g stroke="#4d185b" stroke-width="5" fill="none"><path d="M440 560v-70M540 560v-70M440 504h100M440 536h100"/></g>
+<g fill="#ffdf59" stroke="#4d185b" stroke-width="3"><rect x="450" y="482" width="30" height="22"/><rect x="488" y="514" width="40" height="22"/><rect x="452" y="540" width="26" height="20" fill="#cfe9e4"/></g>
+<!-- main floor -->
+<path d="M180 262H570V462H180Z" fill="#4d185b"/>
+<path d="M194 272H370V448H194Z" fill="#cfe9e4"/><path d="M382 272H556V448H382Z" fill="#fff"/>
+<path d="M194 272H370v16H194zM382 272h174v16H382z" fill="#4d185b" opacity=".13"/>
+<!-- living -->
+<rect x="212" y="304" width="62" height="54" fill="#fff" stroke="#4d185b" stroke-width="5"/><path d="M243 304v54M212 331h62" stroke="#4d185b" stroke-width="3"/>
+<g fill="#0c585b"><rect x="220" y="382" width="108" height="40" rx="14"/><rect x="208" y="402" width="132" height="30" rx="10"/><path d="M216 432h8v16h-8zM324 432h8v16h-8z"/></g>
+<path d="M274 404v26" stroke="#cfe9e4" stroke-width="3"/>
+<path d="M352 448v-84" stroke="#4d185b" stroke-width="4"/><path d="M340 366l5-28h14l5 28z" fill="#ffdf59" stroke="#4d185b" stroke-width="3"/>
+<!-- bedroom -->
+<rect x="480" y="304" width="52" height="46" fill="#cfe9e4" stroke="#4d185b" stroke-width="5"/>
+<path d="M400 448V370h16v78zM536 448v-44h10v44z" fill="#4d185b"/>
+<rect x="414" y="404" width="128" height="24" fill="#ffdf59" stroke="#4d185b" stroke-width="4"/>
+<path d="M452 402h90v26h-90z" fill="#ee3484"/><rect x="418" y="390" width="34" height="16" rx="8" fill="#fff" stroke="#4d185b" stroke-width="3"/>
+<path d="M194 440H370M382 440H556" stroke="#4d185b" stroke-width="3"/>
+<!-- roof and attic -->
+<path d="M140 276 375 108 612 276Z" fill="#35103f"/>
+<path d="M190 262 375 132 560 262Z" fill="#fff0a8"/>
+<path d="M375 132 560 262H500Z" fill="#f2c522" opacity=".55"/>
+<path d="M230 262l145-102 145 102M300 262v-50M450 262v-50M375 262V160" fill="none" stroke="#4d185b" stroke-width="4" opacity=".45"/>
+<path d="M122 278 375 94 630 278 616 290 375 118 136 290Z" fill="#0c585b"/>
+<path d="M375 94 630 278 616 290 375 118Z" fill="#08474a"/>
+<path d="M136 290h52v-12h-36zM616 290h-46v-12h30z" fill="#4d185b"/>
+<path d="M484 172v-54h34v78z" fill="#ee3484" stroke="#4d185b" stroke-width="5"/><path d="M478 118h46" stroke="#4d185b" stroke-width="9"/>
+<circle cx="375" cy="200" r="19" fill="#cfe9e4" stroke="#4d185b" stroke-width="5"/><path d="M375 181v38M356 200h38" stroke="#4d185b" stroke-width="3"/>
+<!-- porch -->
+<path d="M106 362 130 328H182v34z" fill="#0c585b" stroke="#4d185b" stroke-width="5" stroke-linejoin="round"/>
+<g fill="#fff" stroke="#4d185b" stroke-width="4"><path d="M118 362h14v70h-14z"/></g>
+<path d="M148 370h32v62h-32z" fill="#ee3484" stroke="#4d185b" stroke-width="4"/><circle cx="155" cy="402" r="3.5" fill="#ffdf59"/>
+<g fill="#f2c522" stroke="#4d185b" stroke-width="4" stroke-linejoin="round"><path d="M108 432h72v12h-72z"/><path d="M100 444h80v10h-80zM90 454h90v10H90z"/></g>
+<!-- deck -->
+<g stroke="#4d185b" stroke-width="4" fill="#f2c522"><path d="M602 434h12v28h-12zM660 434h12v28h-12z"/><path d="M570 420h114v14H570z"/><path fill="none" d="M584 420v-36M600 420v-36M616 420v-36M632 420v-36M648 420v-36M664 420v-36M679 420v-36"/><path d="M570 376h114v10H570z"/></g>
+<!-- bucket of water -->
+<path d="M706 432h44l-6 32h-32z" fill="#ee3484" stroke="#4d185b" stroke-width="4"/><ellipse cx="728" cy="432" rx="22" ry="6" fill="#cfe9e4" stroke="#4d185b" stroke-width="3"/>
+<!-- foundation brick (cream city) -->
+<g stroke="#f2c522" stroke-width="12" stroke-dasharray="22 4" fill="none"><path d="M180 455H570"/><path d="M180 568H570"/></g>
+<!-- perimeter barrier -->
+<g id="barrier" fill="none"><path d="M112 456H168V590H582V456H690" stroke="#cfe9e4" stroke-width="11" stroke-linejoin="round"/><path d="M112 456H168V590H582V456H690" stroke="#0c585b" stroke-width="3" stroke-dasharray="3 9"/></g>
+<!-- guard line -->
+<path id="shadow" d="M400 24 772 250V580Q772 618 734 618H66Q28 618 28 580V250Z" fill="none" stroke="#4d185b" stroke-width="18" stroke-linejoin="round" transform="translate(5 6)"/>
+<path id="guard" d="M400 24 772 250V580Q772 618 734 618H66Q28 618 28 580V250Z" fill="none" stroke="#ee3484" stroke-width="18" stroke-linejoin="round"/>
+<g id="plugs"></g>
+<g id="marks"></g>
+</svg>
+  </div>
+  <div class="panel">
+   <h2>Close the gaps</h2>
+   <p class="hint">Pick what you're seeing, then follow the three steps.</p>
+   <fieldset class="pests" id="pests" aria-label="Choose a pest"></fieldset>
+   <div class="steps" id="steps" role="group" aria-label="Three steps">
+    <button type="button" data-s="1" aria-pressed="true"><i>1</i>Inspect</button>
+    <button type="button" data-s="2" aria-pressed="false"><i>2</i>Treat &amp; exclude</button>
+    <button type="button" data-s="3" aria-pressed="false"><i>3</i>Guard</button>
+   </div>
+   <div class="out">
+    <div aria-live="polite" aria-atomic="true">
+     <h3 id="t">Ants: inspect</h3>
+     <p id="c">We check inside and out for outdoor nests, indoor trails, entry cracks and the food sources drawing them in.</p>
+     <ol id="places"></ol>
+    </div>
+    <div class="acts">
+     <a class="btn line" id="mail" href="mailto:ramos@smartguardpestcontrol.us?subject=Pest%20problem%3A%20Ants">Email about ants</a>
+     <a class="btn solid" href="tel:+14143923807">Call 392-3807</a>
+    </div>
+   </div>
+   <button type="button" class="btn next" id="next">Next: treat &amp; exclude</button>
+  </div>
+ </div>
+</section>
+
+<section class="strip" aria-label="At a glance">
+ <ul class="wrap">
+  <li><b>Homes &amp; businesses</b><span>Residential and commercial service</span></li>
+  <li><b>Milwaukee 53225</b><span>And surrounding neighborhoods</span></li>
+  <li><b>Inside and out</b><span>Comprehensive site inspection</span></li>
+  <li><b>Species-specific</b><span>Treatment matched to the pest</span></li>
+ </ul>
+</section>
+
+<section class="method wrap" aria-labelledby="m">
+ <h2 class="big" id="m">Find it. Clear it. Guard the line.</h2>
+ <ol class="track">
+  <li><svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="44" fill="#fff" stroke="#4d185b" stroke-width="7"/><circle cx="43" cy="43" r="18" fill="#cfe9e4" stroke="#4d185b" stroke-width="7"/><path d="M56 56l17 17" stroke="#4d185b" stroke-width="10" stroke-linecap="round"/></svg>
+   <h3>1. Comprehensive Site Inspection</h3><p>Inside and out: colonies, entry cracks, food sources and attractants.</p></li>
+  <li><svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="44" fill="#4d185b"/><g fill="#ffdf59"><path d="M22 28h24v12H22zM50 28h24v12H50zM22 44h10v12H22zM36 44h24v12H36zM64 44h10v12H64zM22 60h24v12H22zM50 60h24v12H50z"/></g></svg>
+   <h3>2. Targeted Eradication &amp; Exclusion</h3><p>Species-specific treatment, plus sealing the routes pests use to get in.</p></li>
+  <li><svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="44" fill="#0c585b"/><path d="M48 18 76 40v36H20V40z" fill="none" stroke="#ffdf59" stroke-width="7" stroke-linejoin="round"/><path d="M36 68V52l12-9 12 9v16z" fill="#fff"/></svg>
+   <h3>3. Preventive Perimeter Defense</h3><p>An ongoing barrier around your foundation and grounds.</p></li>
+ </ol>
+ <p class="also"><b>Also ask about</b> lawn &amp; garden turf and landscape treatments, and seasonal perimeter barriers with exterior maintenance.</p>
+</section>
+
+<section class="contact" aria-labelledby="ct">
+ <div class="wrap cgrid">
+  <div class="card">
+   <h2 id="ct">Talk to Smart Guard</h2>
+   <a class="row" href="tel:+14143923807">(414) 392-3807</a>
+   <a class="row mail" href="mailto:ramos@smartguardpestcontrol.us?subject=Pest%20control%20question">ramos@smartguardpestcontrol.us</a>
+   <address>10428 W Silver Spring Dr<br>Milwaukee, WI 53225</address>
+  </div>
+  <div class="faq">
+   <h2>Do I need to leave home during treatment?</h2>
+   <p>Most standard treatments don't require leaving home.</p>
+   <p>Extensive bed bug or flea services come with preparation instructions.</p>
+   <a class="more" href="https://smartguardpestcontrol.us/index.html#faq">Read the FAQ</a>
+  </div>
+ </div>
+</section>
+
+<section class="closer wrap">
+ <div class="loop">
+  <h2>A first look at your new site</h2>
+  <a class="btn solid" href="tel:+14143923807">Call (414) 392-3807</a>
+ </div>
+</section>
+</main>
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Smart Guard Pest Control site. Services, process, FAQ and contact details from smartguardpestcontrol.us; illustrations drawn for this concept.</div></footer>
+<div class="dock"><a class="btn solid" href="tel:+14143923807">Call (414) 392-3807</a><a class="btn line" href="mailto:ramos@smartguardpestcontrol.us?subject=Pest%20control%20question">Email</a></div>
+<script>
+(function(){
+// spots: [x, y, label]; gaps: points on the guard line
+var P=[
+{n:'Ants',w:'ants',s:[[118,488,'Outdoor nests'],[300,436,'Indoor trails']],g:[[28,470],[280,618]],c:['We check inside and out for outdoor nests, indoor trails, entry cracks and the food sources drawing them in.','Species-specific ant treatment goes after both the outdoor nests and the indoor trails, and entry routes get sealed.','An ongoing barrier around your foundation and grounds keeps watch on the way back in.']},
+{n:'Termites',w:'termites',s:[[180,520,'Foundation'],[570,520,'Perimeter']],g:[[150,618],[650,618]],c:['Termite detection starts with a close inspection of the property, inside and out.','Perimeter barriers are set up to stand between termites and your structure.','Preventive perimeter defense continues around the foundation and grounds.']},
+{n:'Cockroaches',w:'cockroaches',s:[[372,366,'Hidden harborage'],[362,524,'More harborage']],g:[[772,520],[400,618]],c:['We look for hidden harborage, along with the food sources and cracks that support it.','A multi-phase cleanout works through the hidden harborage, and entry routes get sealed.','Ongoing perimeter defense helps guard against a new wave.']},
+{n:'Rodents',w:'mice or rats',s:[[188,446,'Entry gaps'],[410,536,'Inside'],[640,478,'Outside']],g:[[28,430],[772,462]],c:['We look for the gaps mice and rats use, plus activity and attractants inside and out.','Exclusion sealing closes the way in, with interior removal for the ones already there.','Exterior defense keeps working around the outside of the building.']},
+{n:'Bed bugs',w:'bed bugs',s:[[482,402,'Mattresses'],[258,398,'Furniture'],[544,444,'Baseboards']],g:[[772,360]],c:['We go room by room, checking mattresses, furniture and baseboards.','Room-by-room treatment covers mattresses, furniture and baseboards. You get preparation instructions for extensive service.','Ongoing preventive service and exterior maintenance look after the rest of the property.']},
+{n:'Mosquitoes',w:'mosquitoes',s:[[728,424,'Breeding sites'],[90,336,'Yard']],g:[[772,400],[28,330]],c:['We walk the yard looking for the places mosquitoes breed.','Yard treatments go on, and breeding sites are reduced.','Mosquito service is for the warmer months, when the yard needs guarding.']},
+{n:'Spiders',w:'spiders',s:[[270,514,'Basement'],[563,330,'Siding'],[325,296,'Living areas']],g:[[772,330],[500,618]],c:['We check basements, siding and living areas for webs and activity.','Webs come down and targeted treatments go where spiders are settling.','Seasonal perimeter barriers and exterior maintenance keep the outside in check.']},
+{n:'Wasps & bees',w:'wasps or bees',s:[[150,292,'Overhangs'],[590,286,'Soffits'],[634,438,'Decks'],[558,370,'Wall voids']],g:[[772,290],[28,280]],c:['We look for nests at overhangs, soffits, decks and wall voids.','Nests are removed from the spots where they are built.','Exterior maintenance keeps an eye on the places nests like to start.']},
+{n:'Wildlife',w:'wildlife',s:[[268,206,'Entry point'],[480,232,'Inside']],g:[[190,152],[610,152]],c:['We inspect to find where the animal is and how it is getting in.','Humane trapping and extraction, followed by exclusion to close the entry.','Exclusion and exterior defense help keep your place off limits.']}];
+
+var NS='http://www.w3.org/2000/svg',art=document.getElementById('art'),guard=document.getElementById('guard'),shadow=document.getElementById('shadow'),
+marks=document.getElementById('marks'),plugs=document.getElementById('plugs'),L=guard.getTotalLength(),cur=0,step=1;
+function at(pt){var best=0,d=1e9;for(var l=0;l<L;l+=3){var p=guard.getPointAtLength(l),e=(p.x-pt[0])*(p.x-pt[0])+(p.y-pt[1])*(p.y-pt[1]);if(e<d){d=e;best=l}}return best}
+function el(t,a,par){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);par.appendChild(e);return e}
+function bug(i,x,y,g){var b=el('g',{'class':'bug',transform:'translate('+x+' '+y+')',fill:'#35103f',stroke:'#35103f','stroke-width':3,'stroke-linecap':'round'},g);
+ var h='';
+ if(i===0||i===1)h='<circle cx="-9" r="6"/><circle r="4.5"/><ellipse cx="10" rx="8" ry="6"/><path fill="none" d="M-3 0-9 11M2 0v12M5 0l8 11M-3 0-9-11M2 0v-12M5 0l8-11M-13-3l-7-7"/>';
+ else if(i===2||i===4)h='<ellipse rx="14" ry="10"/><circle cx="-15" r="5"/><path fill="none" d="M-8-8-14-16M2-10v-8M10-7l8-8M-8 8-14 16M2 10v8M10 7l8 8M-18-2l-10-9"/>';
+ else if(i===3)h='<ellipse cx="3" rx="16" ry="11"/><circle cx="-13" cy="-2" r="8"/><circle cx="-14" cy="-11" r="5"/><path fill="none" d="M18 3q18 2 14 16"/>';
+ else if(i===5)h='<ellipse rx="12" ry="4"/><path fill="#fff" d="M-2-2Q-10-22 4-18 10-10 2-2"/><path fill="none" d="M-11 0l-12 6M-4 3l-7 13M4 3l5 13"/>';
+ else if(i===6)h='<circle r="9"/><circle cx="-9" r="5"/><path fill="none" d="M-4-6-14-18-22-10M2-8l2-13 11-4M8-4l11-7 4 9M-4 6-14 18-22 10M2 8l2 13 11 4M8 4l11 7 4-9"/>';
+ else if(i===7)h='<ellipse fill="#fff" cx="0" cy="-12" rx="7" ry="11"/><ellipse cx="3" rx="15" ry="9" fill="#ffdf59"/><path d="M0-8v16M9-7V7" fill="none" stroke-width="4"/><circle cx="-14" r="6"/>';
+ else h='<path d="M-18 12Q-20-10-12-20l8 10h12l8-10q8 10 6 32Z"/><path fill="#fff" stroke="none" d="M-12-2h10l-3 8h-6zM4-2h10l-1 8H7z"/><circle cx="1" cy="9" r="3" fill="#ee3484" stroke="none"/>';
+ b.innerHTML=h;}
+function draw(){
+ var p=P[cur];art.setAttribute('data-step',step);art.classList.toggle('tm',cur===1);
+ marks.textContent='';plugs.textContent='';
+ var cuts=p.g.map(at).sort(function(a,b){return a-b}),W=66,dash=[],pos=0;
+ cuts.forEach(function(c){var a=Math.max(pos,c-W/2),b=Math.min(L,c+W/2);dash.push(a-pos,b-a);pos=b;
+  var d={d:guard.getAttribute('d'),fill:'none','stroke-dasharray':'0 '+a+' '+(b-a)+' '+L};
+  el('path',Object.assign({stroke:'#4d185b','stroke-width':30},d),plugs);
+  el('path',Object.assign({stroke:'#ffdf59','stroke-width':16},d),plugs);
+  [a,b].forEach(function(l){var q=guard.getPointAtLength(l);el('circle',{cx:q.x,cy:q.y,r:9,fill:'#fff',stroke:'#4d185b','stroke-width':4},plugs)});
+ });
+ dash.push(L-pos,0);
+ var v=step===1?dash.join(' '):'none';
+ guard.setAttribute('stroke-dasharray',v);shadow.setAttribute('stroke-dasharray',v);
+ guard.setAttribute('stroke-width',step===3?22:18);
+ var list=document.getElementById('places');list.textContent='';
+ p.s.forEach(function(s,i){
+  var g=el('g',{'class':'spotg'},marks),x=s[0],y=s[1];
+  el('circle',{'class':'halo',cx:x,cy:y,r:34},g);
+  bug(cur,x+(x>600?-30:30),y-24,g);
+  el('circle',{'class':'ring',cx:x,cy:y,r:21},g);
+  el('text',{x:x,y:y+8},g).textContent=step===1?i+1:'✓';
+  var li=document.createElement('li'),b=document.createElement('b');b.textContent=step===1?i+1:'✓';li.appendChild(b);li.appendChild(document.createTextNode(s[2]));if(step>1)li.className='done';list.appendChild(li);
+ });
+ document.getElementById('t').textContent=p.n+': '+['inspect','treat & exclude','guard'][step-1];
+ document.getElementById('c').textContent=p.c[step-1];
+ document.getElementById('artT').textContent=p.n+', step '+step+': '+p.s.map(function(s){return s[2]}).join(', ')+(step===1?'. The guard line has gaps.':step===2?'. Gaps sealed.':'. The guard line is closed.');
+ var m=document.getElementById('mail');m.textContent='Email about '+p.n.toLowerCase();
+ m.href='mailto:ramos@smartguardpestcontrol.us?subject='+encodeURIComponent('Pest problem: '+p.n)+'&body='+encodeURIComponent("Hello,\n\nI'm seeing "+p.w+" and would like to ask about an inspection.\n\nAddress or ZIP:\nHome or business:\nWhere I've noticed it:\n");
+ document.getElementById('next').textContent=['Next: treat & exclude','Next: guard the line','Start over at inspect'][step-1];
+ [].forEach.call(document.querySelectorAll('#steps button'),function(b){b.setAttribute('aria-pressed',+b.dataset.s===step)});
+ [].forEach.call(document.querySelectorAll('#pests button'),function(b,i){b.setAttribute('aria-pressed',i===cur)});
+}
+P.forEach(function(p,i){var b=document.createElement('button');b.type='button';b.textContent=p.n;b.onclick=function(){cur=i;step=1;draw()};document.getElementById('pests').appendChild(b)});
+[].forEach.call(document.querySelectorAll('#steps button'),function(b){b.onclick=function(){step=+b.dataset.s;draw()}});
+document.getElementById('next').onclick=function(){step=step%3+1;draw()};
+draw();
+})();
+</script>
+</body>
+</html>
