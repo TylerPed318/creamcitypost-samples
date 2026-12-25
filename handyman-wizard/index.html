@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Handyman Wizard — Website concept by Cream City Post</title>
+<meta name="description" content="Odd jobs and small home repairs in Pewaukee, Wisconsin. Call (262) 888-9305.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232b2d30'/%3E%3Cpath d='M12 36l11 12L44 20' fill='none' stroke='%23d98a2b' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M50 7l3 8 8 3-8 3-3 8-3-8-8-3 8-3z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600;700;800&family=Caveat:wght@600&family=Grenze+Gotisch:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+--gray:#b9bcbe;--mist:#eceded;--char:#3a3d40;--night:#27292c;--ink:#1f2124;--white:#fff;--amber:#d98a2b;--amber-lt:#f2b766;--amber-dk:#8a5312;--soft:#d5d7d9;
+--paper:#fbf8f0;--edge:#e4dccb;--rule:#cdd3d8;--margin:#dfae7a;--pen:#2c3550;
+--wood:#8b6a4c;--wood2:#836347;--seam:#4f3a29;--grain:#6e5139;--leather:#34373b;--steel:#cfd3d6;--steeld:#7d8287;--blade:#f1cd6b;--bare:#e7c596;--shadow:rgba(20,12,6,.32);--gutter:rgba(70,55,30,.09);--shine:rgba(255,255,255,.6);--line:rgba(58,61,64,.18);--hair:rgba(255,255,255,.16);
+--body:"Albert Sans",system-ui,sans-serif;--disp:"Grenze Gotisch",Georgia,serif;--hand:"Caveat","Segoe Print",cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--body);color:var(--ink);background:var(--white);line-height:1.55;font-size:1.0625rem}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:1180px;margin-inline:auto;padding-inline:22px}
+h1,h2,.brand{font-family:var(--disp);font-weight:700;line-height:1;letter-spacing:.004em}
+h2{font-size:clamp(2.2rem,4.6vw,3.3rem)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.light :focus-visible{outline-color:var(--ink)}
+.light .card :focus-visible{outline-color:var(--amber-lt)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:10px 22px;border-radius:8px;border:2px solid transparent;font:700 1rem/1.2 var(--body);text-decoration:none;white-space:nowrap;cursor:pointer;transition:transform .15s,background-color .15s,color .15s}
+.btn:hover{transform:translateY(-2px)}
+.gold{background:var(--amber);color:var(--ink)}
+.gold:hover{background:var(--amber-lt)}
+.ghost{border-color:var(--gray);color:var(--white);background:transparent}
+.ghost:hover{background:var(--white);color:var(--ink)}
+.line{border-color:var(--char);color:var(--ink);background:var(--white)}
+.line:hover{background:var(--char);color:var(--white)}
+.ico{width:18px;height:18px;flex:none;fill:currentColor}
+
+header{position:sticky;top:0;z-index:20;background:var(--night);color:var(--white);border-bottom:1px solid var(--hair)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:68px}
+.brand{font-size:1.85rem;text-decoration:none;display:flex;align-items:center;gap:8px;min-height:44px;white-space:nowrap}
+.brand svg{width:30px;height:30px;flex:none}
+nav{display:flex;gap:6px;margin-left:auto}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:600;font-size:.95rem}
+nav a:hover{color:var(--amber-lt)}
+header .btn{min-height:46px;padding:8px 18px}
+.short{display:none}
+
+.hero{background:var(--night);color:var(--white)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:44px;align-items:center;padding-block:56px 64px}
+.hero .wrap>*{min-width:0}
+h1{font-size:clamp(2.55rem,4.9vw,3.9rem);text-wrap:balance}
+h1 em{font-style:normal;color:var(--amber-lt)}
+blockquote{margin-top:20px;font-size:1.12rem;color:var(--soft);max-width:34em}
+blockquote footer{font-size:.88rem;margin-top:6px;color:var(--gray)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.frame{border:8px solid var(--char);border-radius:16px;overflow:hidden;box-shadow:14px 14px 0 var(--amber)}
+.bench{width:100%;height:auto}
+.wood{fill:var(--wood)}.wood2{fill:var(--wood2)}
+.seam{stroke:var(--seam);stroke-width:3;fill:none}
+.grain{stroke:var(--grain);stroke-width:1.5;fill:none;opacity:.65}
+.ln{stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
+.shadow{fill:var(--shadow)}
+.steel{fill:var(--steel)}.steeld{fill:var(--steeld)}.amber{fill:var(--amber)}.brass{fill:var(--amber)}
+.shine{stroke:var(--shine);stroke-width:2.5;stroke-linecap:round;fill:none}
+.facet,.grip{stroke:var(--amber-dk);stroke-width:2.5;stroke-linecap:round;fill:none}
+.leather{fill:var(--leather)}.tool{fill:none;stroke:var(--amber);stroke-width:1.5;stroke-dasharray:6 5;opacity:.75}
+.edge{fill:var(--edge)}.paper{fill:var(--paper)}.gutter{fill:var(--gutter)}
+.rule{stroke:var(--rule);stroke-width:1.4}.margin{stroke:var(--margin);stroke-width:1.4}
+.title{font:700 42px var(--disp);fill:var(--ink)}
+.hand{font:600 29px var(--hand);fill:var(--pen)}
+.box{fill:var(--white);stroke:var(--char);stroke-width:2}
+.tick{fill:none;stroke:var(--amber);stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;animation:draw .35s ease-out var(--d) both}
+@keyframes draw{from{stroke-dashoffset:1;opacity:0}1%{opacity:1}to{stroke-dashoffset:0}}
+.ribbon,.blade{fill:var(--amber)}.blade{fill:var(--blade)}
+.ticks{stroke:var(--ink);stroke-width:1.5}.num{font:700 12px var(--body);fill:var(--ink)}
+.case{fill:var(--char)}.casei{fill:var(--leather)}
+.bare{fill:var(--bare)}.lead{fill:var(--ink)}
+.spark{fill:var(--amber);stroke:var(--amber-dk);stroke-width:1}
+.trail .spark{transform-box:fill-box;transform-origin:center;animation:twinkle 2.4s ease-in-out var(--d) infinite}
+@keyframes twinkle{50%{transform:scale(.45);opacity:.5}}
+
+.proof{background:var(--gray)}
+.proof ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-block:18px}
+.proof li{min-width:0;display:flex;flex-direction:column;justify-content:center;font-size:.92rem;line-height:1.35}
+.proof strong{font-size:1.1rem;font-weight:800}
+.proof a{display:flex;flex-direction:column;min-height:44px;justify-content:center;text-underline-offset:3px}
+
+.list{background:var(--mist);padding-block:66px 72px}
+.head{max-width:40em;margin-bottom:30px}
+.head p{margin-top:12px}
+.work{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:34px;align-items:start}
+.work>*{min-width:0}
+.house{width:100%;height:auto;background:var(--white);border:2px solid var(--char);border-radius:12px;padding:8px}
+.h-ground{fill:var(--gray)}.h-roof{fill:var(--char)}.h-attic{fill:var(--mist)}.h-brick{fill:var(--gray)}.h-cap{fill:var(--char)}
+.hl{stroke:var(--ink);stroke-width:2.5;fill-opacity:1;stroke-linejoin:round}
+path.hl:not([class*="h-"]){fill:none}
+.hw{fill:none;stroke:var(--ink);stroke-width:5;stroke-linejoin:round}
+.room{fill:var(--white);cursor:pointer;transition:fill .2s}
+.room:hover{fill:var(--mist)}
+.room.on{fill:var(--amber-lt)}
+.furn{pointer-events:none}
+.f{fill:none;stroke:var(--char);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.fw{fill:var(--white);stroke:var(--char);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.badge{display:none;pointer-events:none}.badge.show{display:block}
+.badge circle{fill:var(--ink)}.badge text{font:800 14px var(--body);fill:var(--white)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tabs button,.jobs button{min-height:46px;border-radius:99px;border:2px solid var(--char);background:var(--white);color:var(--ink);font:600 .95rem var(--body);padding:8px 16px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--char);color:var(--white)}
+.jobs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;padding:16px;background:var(--white);border-radius:12px;border:2px dashed var(--char);min-height:80px;align-content:flex-start}
+.jobs h3{width:100%;font-size:.95rem}
+.jobs button{border-width:1.5px;border-radius:8px}
+.jobs button::before{content:"+ ";font-weight:800}
+.jobs button[aria-pressed=true]{background:var(--amber);border-color:var(--ink)}
+.jobs button[aria-pressed=true]::before{content:"✓ "}
+.status{margin-top:10px;font-weight:700;font-size:.95rem;min-height:1.6em}
+.jump{display:none}
+
+.pad{background:var(--paper);border-radius:6px 14px 14px 6px;border:2px solid var(--ink);border-left:16px solid var(--char);box-shadow:10px 10px 0 var(--gray);padding:20px 18px 20px}
+.pad h3{font:700 2.3rem/1 var(--disp);display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.pad h3 span{font:700 .9rem var(--body);color:var(--char)}
+.pad ol{list-style:none;margin-top:12px;background:repeating-linear-gradient(transparent 0 57px,var(--rule) 57px 58px);min-height:348px}
+.pad li{display:flex;align-items:center;gap:8px;height:58px;min-width:0}
+.pad li p{flex:1;min-width:0;font:600 1.55rem/1 var(--hand);color:var(--pen)}
+.pad li small{display:block;font:600 .74rem/1.3 var(--body);color:var(--char)}
+.pad li button{min-width:44px;min-height:44px;border-radius:8px;border:1.5px solid var(--char);background:var(--white);color:var(--ink);font:700 .78rem var(--body);cursor:pointer;padding:0 8px}
+.pad li .first{font:800 .78rem var(--body);background:var(--amber);border-radius:8px;padding:6px 8px;white-space:nowrap}
+.pad li.new p{animation:write .7s steps(18) both}
+@keyframes write{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.pad li.empty{font:600 1.45rem var(--hand);color:var(--char);height:116px}
+.send{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.send .btn{min-width:0;padding-inline:8px}
+.send .gold{grid-column:1/-1;border-color:var(--ink)}
+.send [aria-disabled=true]{background:var(--mist);color:var(--char);border-color:var(--char);border-style:dashed;cursor:not-allowed;transform:none}
+.note{font-size:.86rem;margin-top:10px;min-height:1.4em}
+
+.say{padding-block:68px}
+.cols{display:flex;flex-wrap:wrap;gap:34px;align-items:flex-start}
+.cols>*{flex:1 1 300px;min-width:0}
+.score{display:inline-flex;align-items:center;gap:10px;min-height:48px;margin-top:14px;font-weight:800;font-size:1.3rem;text-underline-offset:4px}
+.star{color:var(--amber);font-size:1.6rem}
+.themes{list-style:none;margin-top:14px}
+.themes li{display:flex;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);font-weight:700;font-size:1.15rem}
+.themes svg{width:24px;height:24px;flex:none}
+.say p.more{margin-top:16px}
+figure{display:flex;flex-direction:column;justify-content:center}
+figure .ph{aspect-ratio:4/3;background:var(--gray);border-radius:12px;overflow:hidden}
+figure img{width:100%;height:100%;object-fit:cover}
+figcaption{margin-top:10px;font-size:.92rem;color:var(--char);font-weight:600}
+.card{background:var(--char);color:var(--white);border-radius:12px;padding:28px 24px;box-shadow:10px 10px 0 var(--amber)}
+.card h2{font-size:2.3rem}
+.card .big{display:flex;align-items:center;min-height:52px;margin-top:14px;font-size:clamp(1.6rem,3vw,2rem);font-weight:800;text-underline-offset:5px}
+address{font-style:normal;margin-top:10px;color:var(--soft)}
+.card .cta{margin-top:20px}
+
+.close{background:var(--night);color:var(--white);text-align:center;padding-block:56px}
+.close h2 svg{width:44px;height:44px;margin:0 auto 10px}
+.close p{margin-top:10px;color:var(--soft)}
+.close .cta{justify-content:center}
+body>footer{background:var(--ink);color:var(--soft);font-size:.84rem;padding-block:22px}
+.callbar{display:none}
+
+@media(max-width:920px){
+ nav{display:none}
+ .hero .wrap{grid-template-columns:minmax(0,1fr);gap:22px;padding-block:24px 48px}
+ .work{grid-template-columns:minmax(0,1fr)}
+ .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+ body{padding-bottom:calc(76px + env(safe-area-inset-bottom));font-size:1rem}
+ .wrap{padding-inline:16px}
+ .bar{min-height:62px;gap:8px}
+ .brand{font-size:1.6rem}.brand svg{width:26px;height:26px}
+ .full{display:none}.short{display:inline}
+ h1{font-size:2.6rem}
+ .hero .wrap{gap:18px;padding-block:18px 42px}
+ blockquote{margin-top:12px;font-size:.98rem;line-height:1.45}
+ .cta{margin-top:16px}
+ .hero .cta{flex-wrap:nowrap;gap:8px}
+ .hero .cta .btn{font-size:.92rem;padding-inline:12px;flex:1 1 auto}
+ .frame{border-width:5px;box-shadow:6px 6px 0 var(--amber);margin-right:6px}
+ .list{padding-block:44px 52px}
+ .house{padding:2px}
+ .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .tabs button{padding:6px;font-size:.88rem}
+ .jump{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:3px}
+ .pad{border-left-width:9px;padding:18px 12px;box-shadow:6px 6px 0 var(--gray);margin-right:6px}
+ .say{padding-block:48px}
+ .cols>*{flex-basis:100%}
+ .card{box-shadow:6px 6px 0 var(--amber)}
+ .callbar{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--ink);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+ .callbar .btn{padding-inline:8px;font-size:.95rem}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></symbol><symbol id="ck" viewBox="0 0 32 32"><path d="M4 18l7 8L24 9" fill="none" stroke="var(--amber)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M26 1l1.4 4.6L32 7l-4.6 1.4L26 13l-1.4-4.6L20 7l4.6-1.4z" fill="var(--amber)"/></symbol></svg>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top"><svg aria-hidden="true"><use href="#ck"/></svg>Handyman Wizard</a>
+  <nav aria-label="Page"><a href="#your-list">Your list</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+  <a class="btn gold" href="tel:+12628889305" aria-label="Call Handyman Wizard at (262) 888-9305"><svg class="ico" aria-hidden="true"><use href="#ph"/></svg><span class="full">(262) 888-9305</span><span class="short">Call</span></a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <h1>Odd jobs and small home repairs in <em>Pewaukee</em></h1>
+   <blockquote><p>“We are here to take care of the odd jobs and small jobs around your home so you can get them checked off your list!”</p><footer>Handyman Wizard, Pewaukee, Wisconsin</footer></blockquote>
+   <div class="cta"><a class="btn gold" href="tel:+12628889305">Call (262) 888-9305</a><a class="btn ghost" href="#your-list">Start your list</a></div>
+  </div>
+  <div class="frame"><svg class="bench" viewBox="0 0 640 520" role="img" aria-label="Drawing of an open notebook on a workbench. A to-do list is being checked off with a carpenter's pencil, beside a tape measure and a screwdriver."><rect class="wood" width="640" height="520"/><rect class="wood" y="0" width="640" height="104"/><path class="seam" d="M0 0H640"/><path class="grain" d="M0 30C90 22 150 44 260 34S470 20 640 36M0 74C130 66 210 86 340 76S540 70 640 80"/><rect class="wood2" y="104" width="640" height="104"/><path class="seam" d="M0 104H640"/><path class="grain" d="M0 134C90 126 150 148 260 138S470 124 640 140M0 178C130 170 210 190 340 180S540 174 640 184"/><rect class="wood" y="208" width="640" height="104"/><path class="seam" d="M0 208H640"/><path class="grain" d="M0 238C90 230 150 252 260 242S470 228 640 244M0 282C130 274 210 294 340 284S540 278 640 288"/><rect class="wood2" y="312" width="640" height="104"/><path class="seam" d="M0 312H640"/><path class="grain" d="M0 342C90 334 150 356 260 346S470 332 640 348M0 386C130 378 210 398 340 388S540 382 640 392"/><rect class="wood" y="416" width="640" height="104"/><path class="seam" d="M0 416H640"/><path class="grain" d="M0 446C90 438 150 460 260 450S470 436 640 452M0 490C130 482 210 502 340 492S540 486 640 496"/><g transform="translate(150 20) rotate(2)"><rect class="shadow" x="4" y="12" width="340" height="30" rx="14"/><rect class="steel ln" x="128" y="14" width="190" height="14" rx="2"/><path class="steel ln" d="M318 14l22 3v8l-22 3z"/><path class="shine" d="M134 18H312"/><rect class="steeld ln" x="112" y="8" width="22" height="26" rx="3"/><path class="amber ln" d="M16 4H96C108 4 114 10 114 14V28C114 32 108 38 96 38H16C6 38 0 31 0 21S6 4 16 4Z"/><path class="grip" d="M24 12H90M24 21H90M24 30H90"/></g><g transform="rotate(-2 320 250)"><rect class="shadow" x="42" y="90" width="574" height="338" rx="16"/><rect class="leather ln" x="34" y="74" width="572" height="340" rx="14"/><rect class="tool" x="42" y="82" width="556" height="324" rx="9"/><path class="brass ln" d="M34 104V88Q34 74 48 74H64ZM606 104V88Q606 74 592 74H576ZM34 384V400Q34 414 48 414H64ZM606 384V400Q606 414 592 414H576Z"/><path class="edge ln" d="M52 100C130 84 250 84 320 106C390 84 510 84 588 100V398C510 386 390 386 320 404C250 386 130 386 52 398Z"/><path class="paper ln" d="M58 94C136 78 250 80 320 102V394C250 376 136 376 58 388Z"/><path class="paper ln" d="M582 94C504 78 390 80 320 102V394C390 376 504 376 582 388Z"/><path class="gutter" d="M292 93Q312 98 320 102V394Q312 388 292 383Z"/><path class="gutter" d="M348 93Q328 98 320 102V394Q328 388 348 383Z"/><path class="rule" d="M80 188H296M344 188H560"/><path class="rule" d="M80 240H296M344 240H560"/><path class="rule" d="M80 292H296M344 292H560"/><path class="rule" d="M80 344H296M344 344H560"/><path class="margin" d="M116 118V366M380 118V366"/><text class="title" x="190" y="140" text-anchor="middle">The List</text><rect class="box" x="86" y="160" width="19" height="19" rx="3"/><text class="hand" x="124" y="178">Loose trim</text><path class="tick" style="--d:0.5s" pathLength="1" d="M89 168l7 9l17 -23"/><rect class="box" x="86" y="212" width="19" height="19" rx="3"/><text class="hand" x="124" y="230">Sticking door</text><path class="tick" style="--d:1.05s" pathLength="1" d="M89 220l7 9l17 -23"/><rect class="box" x="86" y="264" width="19" height="19" rx="3"/><text class="hand" x="124" y="282">Wobbly shelf</text><path class="tick" style="--d:1.6s" pathLength="1" d="M89 272l7 9l17 -23"/><rect class="box" x="86" y="316" width="19" height="19" rx="3"/><text class="hand" x="124" y="334">Squeaky hinge</text><path class="tick" style="--d:2.1500000000000004s" pathLength="1" d="M89 324l7 9l17 -23"/><rect class="box" x="350" y="160" width="19" height="19" rx="3"/><text class="hand" x="388" y="178">Dripping faucet</text><path class="tick" style="--d:2.7s" pathLength="1" d="M353 168l7 9l17 -23"/><rect class="box" x="350" y="212" width="19" height="19" rx="3"/><text class="hand" x="388" y="230">Torn screen</text><path class="tick" style="--d:3.25s" pathLength="1" d="M353 220l7 9l17 -23"/><rect class="box" x="350" y="264" width="19" height="19" rx="3"/><text class="hand" x="388" y="282">Loose handrail</text><path class="tick" style="--d:3.8000000000000003s" pathLength="1" d="M353 272l7 9l17 -23"/><rect class="box" x="350" y="316" width="19" height="19" rx="3"/><text class="hand" x="388" y="334">Cracked caulk</text><path class="ribbon ln" d="M312 102L328 102L334 440L323 428L312 442Z"/></g><g transform="translate(26 392)"><ellipse class="shadow" cx="66" cy="104" rx="70" ry="14"/><path class="blade ln" d="M96 74H304V100H96Z"/><path class="ticks" d="M132 74v13M140 74v7M148 74v7M156 74v7M164 74v7M172 74v13M180 74v7M188 74v7M196 74v7M204 74v7M212 74v13M220 74v7M228 74v7M236 74v7M244 74v7M252 74v13M260 74v7M268 74v7M276 74v7M284 74v7M292 74v13"/><text class="num" x="172" y="97" text-anchor="middle">1</text><text class="num" x="212" y="97" text-anchor="middle">2</text><text class="num" x="252" y="97" text-anchor="middle">3</text><path class="steel ln" d="M302 71h9v34h-9z"/><path class="case ln" d="M28 4H76Q116 4 116 46V90Q116 108 98 108H28Q4 108 4 84V28Q4 4 28 4Z"/><circle class="casei ln" cx="56" cy="54" r="34"/><circle class="amber ln" cx="56" cy="54" r="13"/><circle class="steel" cx="56" cy="54" r="4"/><rect class="amber ln" x="40" y="-3" width="34" height="13" rx="4"/></g><g class="trail"><path class="spark" style="--d:0.2s" d="M344 302L345.44 306.56L350 308L345.44 309.44L344 314L342.56 309.44L338 308L342.56 306.56Z"/><path class="spark" style="--d:0.5s" d="M358 284L360.4 291.6L368 294L360.4 296.4L358 304L355.6 296.4L348 294L355.6 291.6Z"/><path class="spark" style="--d:0.9s" d="M339 327L340.2 330.8L344 332L340.2 333.2L339 337L337.8 333.2L334 332L337.8 330.8Z"/><path class="spark" style="--d:1.3s" d="M391 295L392.68 300.32L398 302L392.68 303.68L391 309L389.32 303.68L384 302L389.32 300.32Z"/><path class="spark" style="--d:0.7s" d="M350 344L351.92 350.08L358 352L351.92 353.92L350 360L348.08 353.92L342 352L348.08 350.08Z"/><path class="spark" style="--d:1.1s" d="M326 315L326.72 317.28L329 318L326.72 318.72L326 321L325.28 318.72L323 318L325.28 317.28Z"/><path class="spark" style="--d:0.4s" d="M400 314L400.96 317.04L404 318L400.96 318.96L400 322L399.04 318.96L396 318L399.04 317.04Z"/></g><g class="pencil"><g transform="translate(362 327) rotate(57) scale(.84)"><path class="shadow" d="M14 8L58 -2L262 -2V34H58Z"/><path class="bare ln" d="M2 -2L48 -17V17L2 4Z"/><path class="lead" d="M0 1L15 -5V8L0 4Z"/><path class="amber ln" d="M48 -17C56 -12 56 -8 49 -5C57 0 57 4 49 7C55 11 55 14 48 17H250V-17Z"/><path class="shine" d="M62 -8H240"/><path class="facet" d="M60 8H250"/><rect class="case ln" x="214" y="-17" width="14" height="34"/><path class="bare ln" d="M250 -17h8v34h-8z"/></g></g></svg></div>
+ </div>
+</section>
+
+<section class="proof" aria-label="At a glance">
+ <ul class="wrap">
+  <li><a href="https://www.google.com/maps/place/Handyman+Wizard/@43.0694413,-88.2946021,17z" target="_blank" rel="noopener"><strong>★ 4.7 on Google</strong><span>See the listing</span></a></li>
+  <li><strong>Pewaukee, WI</strong><span>Your local handyman</span></li>
+  <li><strong>Trim work</strong><span>and general repairs</span></li>
+  <li><strong>Odd and small jobs</strong><span>around your home</span></li>
+ </ul>
+</section>
+
+<section class="list light" id="your-list" aria-labelledby="list-h">
+ <div class="wrap">
+  <div class="head"><h2 id="list-h">Got one of these? Ask.</h2><p>Not sure if it counts as a small job? Put it on the list and ask. Pick a room, tap what needs attention, then text the list over.</p></div>
+  <div class="work">
+   <div>
+    <svg class="house" viewBox="0 0 650 440" aria-hidden="true" focusable="false"><path class="h-ground" d="M0 402H650V440H0Z"/><path class="hl" d="M0 402H650"/><path class="h-brick hl" d="M392 96V48H428V122"/><path class="h-cap hl" d="M386 40H434V50H386Z"/><path class="h-roof hl" d="M30 154L270 30L510 154Z"/><path class="h-attic hl" d="M92 144L270 52L448 144Z"/><path class="hl" d="M243 118a27 27 0 0 1 54 0v14h-54zM270 91v41M243 114h54"/><path class="h-roof hl" d="M480 252L566 236L640 290H480Z"/><rect class="room" data-room="bed" x="60" y="150" width="240" height="120"/><rect class="room" data-room="bath" x="300" y="150" width="180" height="120"/><rect class="room" data-room="living" x="60" y="270" width="190" height="130"/><rect class="room" data-room="kitchen" x="250" y="270" width="140" height="130"/><rect class="room" data-room="entry" x="390" y="270" width="90" height="130"/><rect class="room" data-room="garage" x="480" y="290" width="150" height="110"/><g class="furn"><path class="f" d="M84 176h54v46H84zM111 176v46M84 199h54"/><path class="fw" d="M88 262v-34h8v12h92q12 0 12 12v10M88 252h112"/><path class="f" d="M100 240q0-9 14-9t14 9z"/><path class="fw" d="M224 270V178h54v92"/><path class="f" d="M251 178v92M243 224h3M256 224h3"/></g><g class="furn"><path class="f" d="M326 178h34v34h-34z"/><path class="fw" d="M322 228h44l-6 14h-32z"/><path class="f" d="M344 242v28M344 228v-8h10"/><path class="fw" d="M390 240h76v10q0 14-14 14h-48q-14 0-14-14z"/><path class="f" d="M399 264v6M457 264v6M466 240v-44h-14v8M400 188h34v5h-34zM406 193v22h22v-22"/></g><g class="furn"><path class="fw" d="M82 388v-42q0-8 9-8t9 8v12h80v-12q0-8 9-8t9 8v42z"/><path class="f" d="M100 358v-24q0-6 8-6h64q8 0 8 6v24M140 328v30M92 388v12M190 388v12"/><path class="fw" d="M106 290h54v26h-54z"/><path class="f" d="M112 310l12-11 9 8 9-6 12 9M222 400v-72M208 328h28l-6-22h-16z"/></g><g class="furn"><path class="fw" d="M262 284h50v34h-50zM328 284h50v34h-50z"/><path class="f" d="M287 284v34M353 284v34M282 308v5M292 308v5M348 308v5M358 308v5"/><path class="fw" d="M260 350h120v50H260z"/><path class="f" d="M254 350h132M300 350v50M340 350v50M266 364h28M306 364h28M346 364h28M318 350v-14q0-8 10-7v7"/></g><g class="furn"><path class="fw" d="M408 400v-94h54v94"/><path class="f" d="M416 314h38v30h-38zM416 354h38v36h-38zM451 350a3 3 0 1 0 .1 0M424 292h22"/></g><g class="furn"><path class="fw" d="M494 310h70M494 334h70"/><path class="f" d="M500 310v-10h16v10M524 310v-14h22v14M500 334v-12h28v12M498 310v30M560 310v30"/><path class="fw" d="M580 400v-54h38v54"/><path class="f" d="M580 360h38M580 374h38M580 388h38"/><path class="f" d="M500 400v-26h50v26M492 374h66"/></g><path class="hw" d="M60 150H480V400H60ZM60 270H480M300 150V270M250 270V400M390 270V400M480 290H630V400H480"/><g class="badge" data-badge="bed" transform="translate(282 168)"><circle r="13"/><text y="5" text-anchor="middle">1</text></g><g class="badge" data-badge="bath" transform="translate(462 168)"><circle r="13"/><text y="5" text-anchor="middle">1</text></g><g class="badge" data-badge="living" transform="translate(232 288)"><circle r="13"/><text y="5" text-anchor="middle">1</text></g><g class="badge" data-badge="kitchen" transform="translate(372 288)"><circle r="13"/><text y="5" text-anchor="middle">1</text></g><g class="badge" data-badge="entry" transform="translate(462 288)"><circle r="13"/><text y="5" text-anchor="middle">1</text></g><g class="badge" data-badge="garage" transform="translate(612 308)"><circle r="13"/><text y="5" text-anchor="middle">1</text></g><path class="spark"  d="M590 94L593.84 106.16L606 110L593.84 113.84L590 126L586.16 113.84L574 110L586.16 106.16Z"/><path class="spark"  d="M555 142L556.92 148.08L563 150L556.92 151.92L555 158L553.08 151.92L547 150L553.08 148.08Z"/><path class="spark"  d="M78 70L80.4 77.6L88 80L80.4 82.4L78 90L75.6 82.4L68 80L75.6 77.6Z"/></svg>
+    <div class="tabs" role="group" aria-label="Pick a room"></div>
+    <div class="jobs" role="group" aria-labelledby="room-h"></div>
+    <p class="status" role="status" aria-live="polite"></p>
+    <a class="jump" href="#pad">See your list ↓</a>
+   </div>
+   <div class="pad" id="pad">
+    <h3>Your list <span id="count">0 of 6</span></h3>
+    <ol id="items" aria-label="Jobs on your list, first job on top"></ol>
+    <div class="send">
+     <a class="btn gold" id="text">Text the list</a>
+     <a class="btn line" href="tel:+12628889305">Call</a>
+     <button type="button" class="btn line" id="copy">Copy</button>
+    </div>
+    <p class="note" id="note" role="status">Texts go to (262) 888-9305 from your own phone.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="say light" id="reviews" aria-labelledby="rev-h">
+ <div class="wrap cols">
+  <div>
+   <h2 id="rev-h">What reviews mention</h2>
+   <a class="score" href="https://www.google.com/maps/place/Handyman+Wizard/@43.0694413,-88.2946021,17z" target="_blank" rel="noopener"><span class="star" aria-hidden="true">★</span>4.7 on Google</a>
+   <ul class="themes">
+    <li><svg aria-hidden="true"><use href="#ck"/></svg>Quality workmanship</li>
+    <li><svg aria-hidden="true"><use href="#ck"/></svg>Reasonable cost</li>
+    <li><svg aria-hidden="true"><use href="#ck"/></svg>Pleasant and professional</li>
+   </ul>
+   <p class="more">Reviewers bring up trim work, general repairs, and work at a home and an apartment building.</p>
+  </div>
+  <figure>
+   <div class="ph"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6tXYLQyYSCCWRRYTU2WEMdM5FfwgUjUl5xq7OJZyMjc7pqjSJe1FJamIjtNrquRm5iR-bzqj-jdohiEBEaSkeaCYmjJ3oEnYpkPP2-uMzkhp-XD2EEYX7wkR45O75yTbZF7Yo=s0" alt="A finished garage interior" width="1632" height="1224" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></div>
+   <figcaption>Finished garage</figcaption>
+  </figure>
+  <div class="card" id="contact">
+   <h2>Check it off</h2>
+   <a class="big" href="tel:+12628889305">(262) 888-9305</a>
+   <address>N27W27484 Woodland Dr<br>Pewaukee, WI 53072</address>
+   <p style="margin-top:16px">“Call to see how we can help you with your odd or small job today!”</p>
+   <div class="cta"><a class="btn gold" href="tel:+12628889305">Call now</a><a class="btn ghost" href="sms:+12628889305">Send a text</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="close">
+ <div class="wrap">
+  <h2><svg aria-hidden="true"><use href="#ck"/></svg>A first look at your new site</h2>
+  <p>Handyman Wizard, odd jobs and small home repairs in Pewaukee.</p>
+  <div class="cta"><a class="btn gold" href="tel:+12628889305">Call (262) 888-9305</a></div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Handyman Wizard site. Business details, rating and photo from the Google listing; illustrations drawn for this concept.</div></footer>
+
+<div class="callbar"><a class="btn gold" href="tel:+12628889305">Call (262) 888-9305</a><a class="btn ghost" href="#your-list">Your list</a></div>
+
+<script>
+(function(){
+var MAX=6,NUM='+12628889305';
+var rooms={
+ bed:['Bedroom',['Sticking door','Squeaky hinge','Closet door off track','Torn screen']],
+ bath:['Bathroom',['Dripping faucet','Loose towel bar','Cracked caulk']],
+ living:['Living room',['Loose trim','Ding in the wall','Picture or shelf to hang']],
+ kitchen:['Kitchen',['Loose cabinet door','Sticky drawer','Dripping faucet']],
+ entry:['Entry',['Front door that sticks','Loose handrail','Squeaky stair']],
+ garage:['Garage',['Wobbly shelf','Side door won’t latch','Something else to ask about']]
+};
+var list=[],room='living',fresh=null;
+var $=function(s){return document.querySelector(s)},tabs=$('.tabs'),jobs=$('.jobs'),ol=$('#items'),status=$('.status'),text=$('#text'),copy=$('#copy'),note=$('#note');
+function el(t,txt){var e=document.createElement(t);if(txt!=null)e.textContent=txt;return e}
+function find(r,j){return list.findIndex(function(i){return i.r===r&&i.j===j})}
+function message(){return 'Hi Handyman Wizard, here is my list:\n'+list.map(function(i,n){return (n+1)+'. '+i.j+' ('+rooms[i.r][0].toLowerCase()+')'}).join('\n')+'\nCan you help?'}
+Object.keys(rooms).forEach(function(k){var b=el('button',rooms[k][0]);b.type='button';b.dataset.k=k;b.onclick=function(){pick(k)};tabs.appendChild(b)});
+document.querySelectorAll('.room').forEach(function(r){r.addEventListener('click',function(){pick(r.dataset.room)})});
+function pick(k){
+ room=k;
+ [].forEach.call(tabs.children,function(b){b.setAttribute('aria-pressed',b.dataset.k===k)});
+ document.querySelectorAll('.room').forEach(function(r){r.classList.toggle('on',r.dataset.room===k)});
+ jobs.textContent='';var h=el('h3',rooms[k][0]+': what needs attention?');h.id='room-h';jobs.appendChild(h);
+ rooms[k][1].forEach(function(j){
+  var b=el('button',j);b.type='button';b.setAttribute('aria-pressed',find(k,j)>-1);
+  b.onclick=function(){
+   var at=find(k,j);
+   if(at>-1){list.splice(at,1);status.textContent=j+' is off your list.'}
+   else if(list.length>=MAX){status.textContent='That’s six. Send these first, or take one off to swap.';return}
+   else{list.push({r:k,j:j});fresh=k+j;status.textContent=j+' is on your list ('+list.length+' of '+MAX+').'}
+   b.setAttribute('aria-pressed',at<0);draw();
+  };
+  jobs.appendChild(b);
+ });
+}
+function draw(focus){
+ ol.textContent='';
+ if(!list.length){var e=el('li','Nothing written yet. Tap a job to add it.');e.className='empty';ol.appendChild(e)}
+ list.forEach(function(i,n){
+  var li=el('li'),p=el('p',i.j);p.appendChild(el('small',rooms[i.r][0]));li.appendChild(p);
+  if(fresh===i.r+i.j)li.className='new';
+  if(n===0){var f=el('span','Do first');f.className='first';li.appendChild(f)}
+  else{var u=el('button','↑ First');u.type='button';u.setAttribute('aria-label','Do '+i.j+' first');u.onclick=function(){list.unshift(list.splice(n,1)[0]);status.textContent=i.j+' moved to the top.';draw(0)};li.appendChild(u)}
+  var x=el('button','✕');x.type='button';x.setAttribute('aria-label','Remove '+i.j);x.onclick=function(){list.splice(n,1);status.textContent=i.j+' is off your list.';pick(room);draw(Math.min(n,list.length-1))};li.appendChild(x);
+  ol.appendChild(li);
+ });
+ fresh=null;
+ if(focus!=null){var t=ol.children[focus]&&ol.children[focus].querySelector('button');(t||tabs.querySelector('[aria-pressed=true]')).focus()}
+ $('#count').textContent=list.length+' of '+MAX;
+ $('.jump').textContent='See your list ('+list.length+') ↓';
+ if(list.length){text.href='sms:'+NUM+'?&body='+encodeURIComponent(message());text.removeAttribute('aria-disabled');text.removeAttribute('role');text.removeAttribute('tabindex');copy.removeAttribute('aria-disabled')}
+ else{text.removeAttribute('href');text.setAttribute('role','link');text.setAttribute('tabindex','0');text.setAttribute('aria-disabled','true');copy.setAttribute('aria-disabled','true')}
+ document.querySelectorAll('.badge').forEach(function(g){var c=list.filter(function(i){return i.r===g.dataset.badge}).length;g.classList.toggle('show',c>0);g.querySelector('text').textContent=c});
+ note.textContent='Texts go to (262) 888-9305 from your own phone.';
+}
+function needOne(){note.textContent='Add a job to your list first.'}
+text.addEventListener('click',function(){if(!list.length)needOne()});
+text.addEventListener('keydown',function(e){if(e.key==='Enter'&&!list.length)needOne()});
+copy.onclick=function(){
+ if(!list.length)return needOne();
+ var m=message();
+ function old(){var t=el('textarea');t.value=m;document.body.appendChild(t);t.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}t.remove();copy.focus();note.textContent=ok?'Copied your list.':'Copy didn’t work here. Use Text the list, or call.'}
+ if(navigator.clipboard)navigator.clipboard.writeText(m).then(function(){note.textContent='Copied your list.'},old);else old();
+};
+pick(room);draw();
+})();
+</script>
+</body>
+</html>
