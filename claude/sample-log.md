@@ -8,15 +8,15 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 24 scheduled run (~8 AM CT): CCP-362, 363, 364 and 365 v1 shipped, 0 credits (Sonnet helpers; 362/363/364 photo-free, 365 photos and 364 logo hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 24 scheduled run (~2 PM CT): CCP-366, 367, 368 and 369 v1 shipped, 0 credits (Sonnet helpers; all photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 25 scheduled run (~8 AM CT): CCP-370, 371, 372 and 373 v1 shipped, 0 credits (Sonnet helpers; all photo-free with drawn art; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 25 scheduled run (~2 PM CT): CCP-374, 375, 376 and 377 v1 shipped, 0 credits (Sonnet helpers; all photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-374 (Dec 25 ~2 PM CT, scheduled run)
-in progress — CCP-375 (Dec 25 ~2 PM CT, scheduled run)
-in progress — CCP-376 (Dec 25 ~2 PM CT, scheduled run)
-in progress — CCP-377 (Dec 25 ~2 PM CT, scheduled run)
+done — CCP-374 v1 (Dec 25 ~2 PM CT scheduled run; 0 credits; ready1a2aed5e96223106 SENT to Tyler only; paint-store shelf motif, 10-can 'Mix your job at the counter' ticket to mailto + open-now, Cannariato verbatim; insured to confirm; typeset name; 4 cloudfront photos hotlinked via i0.wp.com unseen)
+done — CCP-375 v1 (Dec 25 ~2 PM CT scheduled run; 0 credits; ready1a2aed5e979319b2 SENT to Tyler only; tall pine with climber through hero, 7-spot 'From crown to stump' picker to call/mailto, 24 Hour only on storm damage, T. Hudson verbatim; brother wording, Jeane's number and wood hauling to confirm; photos/logo i0.wp.com unseen)
+done — CCP-376 v1 (Dec 25 ~2 PM CT scheduled run; 0 credits; ready1a2aed5ea1d41fec SENT to Tyler only; landscape-plan motif, 8-area 'Draw up your yard' with green/snow switch to mailto; BBB A+ and 'five years' left out; photos/logo i0.wp.com unseen, two captions neutral)
+done — CCP-377 v1 (Dec 25 ~2 PM CT scheduled run; 0 credits; ready1a2aed5efd91d3f4 SENT to Tyler only; no website; spellbook to-do list hero, 'Your list' room picker to sms/copy/call; Matt and Google quotes left out; texting, address and example jobs to confirm; Higgsfield people shots skipped per design rules; 1 Google photo unseen)
 done — CCP-370 v1 (Dec 25 ~8 AM CT scheduled run; 0 credits; ready1a2ad8c61524d98b SENT to Tyler only; photo-free, guard-line motif round a cutaway house, 'Close the gaps' 9-pest 3-step picker to mailto; site phone 392-3807 used vs company-ids 424-3404, flagged; typeset name)
 done — CCP-371 v1 (Dec 25 ~8 AM CT scheduled run; 0 credits; ready1a2ad8c624ef917c SENT to Tyler only; photo-free, night hornet-nest hero, month + sighting + 38-town service finder to mailto, WTMJ story; season months are my reading; founder also started BMI (CCP-372), flagged; typeset name)
 done — CCP-372 v1 (Dec 25 ~8 AM CT scheduled run; 0 credits; ready1a2ad8c65cb03f89 SENT to Tyler only; photo-free, letterpress slogan hero with U-turn arrow, 6-insect 'Kill it, or call a beekeeper?' picker; opening year left out (1995 vs 1992 per Bee Man site); typeset name)
@@ -180,6 +180,10 @@ CCP-370 brief1a2ad58da2498072 handled; v1 ready1a2ad8c61524d98b SENT, 0 credits.
 CCP-371 brief1a2ad590c4fedc70 handled; v1 ready1a2ad8c624ef917c SENT, 0 credits.
 CCP-372 brief1a2ad591bc5fd9bf handled; v1 ready1a2ad8c65cb03f89 SENT, 0 credits.
 CCP-373 brief1a2ad5926f31bd11 handled; v1 ready1a2ad8c662573fbc SENT, 0 credits.
+CCP-374 brief1a2aeadcedb75042 handled; v1 ready1a2aed5e96223106 SENT, 0 credits.
+CCP-375 brief1a2aeae1009c03bc handled; v1 ready1a2aed5e979319b2 SENT, 0 credits.
+CCP-376 brief1a2aeae44dc16c43 handled; v1 ready1a2aed5ea1d41fec SENT, 0 credits.
+CCP-377 brief1a2aeaf02f6cdb09 handled; v1 ready1a2aed5efd91d3f4 SENT, 0 credits.
 CCP-333 brief1a28e6fddc93dcc7 handled; v1 ready1a28ea42bee8f5c5 SENT, 0 credits.
 CCP-335 brief1a28e7004cd5ad3e handled; v1 ready1a28ea42bd227d7f SENT, 0 credits.
 CCP-345 brief1a28e702ac415d90 handled; v1 ready1a28ea42d1a06487 SENT, 0 credits.
@@ -459,6 +463,10 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-371 | Bee Man Of Wisconsin LLC | Bee & wasp removal, Brookfield | brief 1a2ad590c4fedc70 | v1 | bee-man-of-wisconsin/ | Ready emailed Dec 25; Month/sighting/town service finder, photo-free, 0 credits |
 | CCP-372 | BMI Pest Control Services | Pest control, Brookfield | brief 1a2ad591bc5fd9bf | v1 | bmi-pest-control/ | Ready emailed Dec 25; Six-insect ID picker, photo-free, 0 credits |
 | CCP-373 | Grossmeyer Painting LLC | Painting, Delafield | brief 1a2ad5926f31bd11 | v1 | grossmeyer-painting/ | Ready emailed Dec 25; Paint-by-number job list, photo-free, 0 credits |
+| CCP-374 | Badgerland Painting | Painting, Oconomowoc | brief 1a2aeadcedb75042 | v1 | badgerland-painting/ | Ready emailed Dec 25; Paint-store counter job ticket, 0 credits |
+| CCP-375 | Kossow Tree Service LLC | Tree service, Oconomowoc | brief 1a2aeae1009c03bc | v1 | kossow-tree-service/ | Ready emailed Dec 25; Crown-to-stump climber picker, 0 credits |
+| CCP-376 | Brothers Rodriguez Landscaping LLC | Landscaping, Waukesha | brief 1a2aeae44dc16c43 | v1 | brothers-rodriguez-landscaping/ | Ready emailed Dec 25; Plan-view yard builder, 0 credits |
+| CCP-377 | Handyman Wizard | Handyman, Pewaukee | brief 1a2aeaf02f6cdb09 | v1 | handyman-wizard/ | Ready emailed Dec 25; Room-by-room to-do notebook, 0 credits |
 | CCP-325 | Urban's Plumbing | Plumbing, Menomonee Falls | brief 1a2842389edb63c1 | v1 | urbans-plumbing/ | Ready emailed Dec 17; service finder + county check, photo-free, 0 credits |
 | CCP-322 | Zombor Home Repair | Handyman, Pewaukee (Facebook only) | brief 1a284235fd9195c5 | v2 | zombor-home-repair/ | v2 ready emailed Dec 17 (builder note removed); pick-a-door quote, photo-free, 0 credits |
 | CCP-321 | Zapata painting LLC | Painting, Waukesha (Facebook only) | brief 1a2842329b0392a1 | v2 | zapata-painting/ | v2 ready emailed Dec 17 (builder note removed); project planner, photo-free, 0 credits |
