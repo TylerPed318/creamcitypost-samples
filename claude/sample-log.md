@@ -13,6 +13,10 @@
 - Dec 26 scheduled run (~8 AM CT): CCP-378, 379, 380 and 381 v1 shipped, 0 credits (Sonnet helpers; 378/381 photo-free, 379/380 photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-382 (Dec 26 2:05 PM CT, scheduled run)
+in progress — CCP-383 (Dec 26 2:05 PM CT, scheduled run)
+in progress — CCP-384 (Dec 26 2:05 PM CT, scheduled run)
+in progress — CCP-385 (Dec 26 2:05 PM CT, scheduled run)
 done — CCP-378 v1 (Dec 26 ~8 AM CT scheduled run; 0 credits; ready1a2b2b2f34299e81 SENT to Tyler only; photo-free, measuring-pole motif, tree-height slider with call notes; 3.7 rating and unverified services left out; address and services to confirm)
 done — CCP-379 v1 (Dec 26 ~8 AM CT scheduled run; 0 credits; ready1a2b2b2f48f17960 SENT to Tyler only; four-season band, crew-day planner with posted $159/crew hour to mailto, Goggins + Anderson verbatim; $99 graphic vs $159 and snow limited to City of Waukesha flagged; 5 photos/logo cloudfront hotlinked unseen)
 done — CCP-380 v1 (Dec 26 ~8 AM CT scheduled run; 0 credits; ready1a2b2b2f6be10147 SENT to Tyler only; half-framed half-finished room hero, basement layer slider with call notes; services from HomeAdvisor profile and address mismatch flagged; 1 Google plaza photo unseen; typeset name)
