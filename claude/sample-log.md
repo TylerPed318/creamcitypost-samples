@@ -8,15 +8,15 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 24 scheduled run (~2 PM CT): CCP-366, 367, 368 and 369 v1 shipped, 0 credits (Sonnet helpers; all photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 25 scheduled run (~8 AM CT): CCP-370, 371, 372 and 373 v1 shipped, 0 credits (Sonnet helpers; all photo-free with drawn art; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 25 scheduled run (~2 PM CT): CCP-374, 375, 376 and 377 v1 shipped, 0 credits (Sonnet helpers; all photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 26 scheduled run (~8 AM CT): CCP-378, 379, 380 and 381 v1 shipped, 0 credits (Sonnet helpers; 378/381 photo-free, 379/380 photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-378 (Dec 26 ~8:05 AM CT, scheduled run)
-in progress — CCP-379 (Dec 26 ~8:05 AM CT, scheduled run)
-in progress — CCP-380 (Dec 26 ~8:05 AM CT, scheduled run)
-in progress — CCP-381 (Dec 26 ~8:05 AM CT, scheduled run)
+done — CCP-378 v1 (Dec 26 ~8 AM CT scheduled run; 0 credits; ready1a2b2b2f34299e81 SENT to Tyler only; photo-free, measuring-pole motif, tree-height slider with call notes; 3.7 rating and unverified services left out; address and services to confirm)
+done — CCP-379 v1 (Dec 26 ~8 AM CT scheduled run; 0 credits; ready1a2b2b2f48f17960 SENT to Tyler only; four-season band, crew-day planner with posted $159/crew hour to mailto, Goggins + Anderson verbatim; $99 graphic vs $159 and snow limited to City of Waukesha flagged; 5 photos/logo cloudfront hotlinked unseen)
+done — CCP-380 v1 (Dec 26 ~8 AM CT scheduled run; 0 credits; ready1a2b2b2f6be10147 SENT to Tyler only; half-framed half-finished room hero, basement layer slider with call notes; services from HomeAdvisor profile and address mismatch flagged; 1 Google plaza photo unseen; typeset name)
+done — CCP-381 v1 (Dec 26 ~8 AM CT scheduled run; 0 credits; ready1a2b2b2f9eb1687f SENT to Tyler only; photo-free, night plow hero, 3-property tap-to-clear map to mailto; live site is password-locked so facts from brief only; typeset name)
 done — CCP-374 v1 (Dec 25 ~2 PM CT scheduled run; 0 credits; ready1a2aed5e96223106 SENT to Tyler only; paint-store shelf motif, 10-can 'Mix your job at the counter' ticket to mailto + open-now, Cannariato verbatim; insured to confirm; typeset name; 4 cloudfront photos hotlinked via i0.wp.com unseen)
 done — CCP-375 v1 (Dec 25 ~2 PM CT scheduled run; 0 credits; ready1a2aed5e979319b2 SENT to Tyler only; tall pine with climber through hero, 7-spot 'From crown to stump' picker to call/mailto, 24 Hour only on storm damage, T. Hudson verbatim; brother wording, Jeane's number and wood hauling to confirm; photos/logo i0.wp.com unseen)
 done — CCP-376 v1 (Dec 25 ~2 PM CT scheduled run; 0 credits; ready1a2aed5ea1d41fec SENT to Tyler only; landscape-plan motif, 8-area 'Draw up your yard' with green/snow switch to mailto; BBB A+ and 'five years' left out; photos/logo i0.wp.com unseen, two captions neutral)
@@ -188,6 +188,10 @@ CCP-374 brief1a2aeadcedb75042 handled; v1 ready1a2aed5e96223106 SENT, 0 credits.
 CCP-375 brief1a2aeae1009c03bc handled; v1 ready1a2aed5e979319b2 SENT, 0 credits.
 CCP-376 brief1a2aeae44dc16c43 handled; v1 ready1a2aed5ea1d41fec SENT, 0 credits.
 CCP-377 brief1a2aeaf02f6cdb09 handled; v1 ready1a2aed5efd91d3f4 SENT, 0 credits.
+CCP-378 brief1a2b27c7822c0704 handled; v1 ready1a2b2b2f34299e81 SENT, 0 credits.
+CCP-379 brief1a2b27c97706e5df handled; v1 ready1a2b2b2f48f17960 SENT, 0 credits.
+CCP-380 brief1a2b27cac38a5e26 handled; v1 ready1a2b2b2f6be10147 SENT, 0 credits.
+CCP-381 brief1a2b27cc58f8f5dc handled; v1 ready1a2b2b2f9eb1687f SENT, 0 credits.
 CCP-333 brief1a28e6fddc93dcc7 handled; v1 ready1a28ea42bee8f5c5 SENT, 0 credits.
 CCP-335 brief1a28e7004cd5ad3e handled; v1 ready1a28ea42bd227d7f SENT, 0 credits.
 CCP-345 brief1a28e702ac415d90 handled; v1 ready1a28ea42d1a06487 SENT, 0 credits.
@@ -471,6 +475,10 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-375 | Kossow Tree Service LLC | Tree service, Oconomowoc | brief 1a2aeae1009c03bc | v1 | kossow-tree-service/ | Ready emailed Dec 25; Crown-to-stump climber picker, 0 credits |
 | CCP-376 | Brothers Rodriguez Landscaping LLC | Landscaping, Waukesha | brief 1a2aeae44dc16c43 | v1 | brothers-rodriguez-landscaping/ | Ready emailed Dec 25; Plan-view yard builder, 0 credits |
 | CCP-377 | Handyman Wizard | Handyman, Pewaukee | brief 1a2aeaf02f6cdb09 | v1 | handyman-wizard/ | Ready emailed Dec 25; Room-by-room to-do notebook, 0 credits |
+| CCP-378 | Vertical Landscapes | Tree service, Oconomowoc | brief 1a2b27c7822c0704 | v1 | vertical-landscapes/ | Ready emailed Dec 26; Size-up-your-tree height slider, photo-free, 0 credits |
+| CCP-379 | Paul Terry Services | Landscaping & snow, Waukesha | brief 1a2b27c97706e5df | v1 | paul-terry-services/ | Ready emailed Dec 26; On-Demand crew-day planner, photos unseen, 0 credits |
+| CCP-380 | Bayshore Construction Services | Construction, Oconomowoc | brief 1a2b27cac38a5e26 | v1 | bayshore-construction-services/ | Ready emailed Dec 26; Studs-to-finished basement slider, 0 credits |
+| CCP-381 | Snowplow Pros LLC | Snow removal, Franklin | brief 1a2b27cc58f8f5dc | v1 | snowplow-pros/ | Ready emailed Dec 26; Clear-your-property plow map, photo-free, 0 credits |
 | CCP-325 | Urban's Plumbing | Plumbing, Menomonee Falls | brief 1a2842389edb63c1 | v1 | urbans-plumbing/ | Ready emailed Dec 17; service finder + county check, photo-free, 0 credits |
 | CCP-322 | Zombor Home Repair | Handyman, Pewaukee (Facebook only) | brief 1a284235fd9195c5 | v2 | zombor-home-repair/ | v2 ready emailed Dec 17 (builder note removed); pick-a-door quote, photo-free, 0 credits |
 | CCP-321 | Zapata painting LLC | Painting, Waukesha (Facebook only) | brief 1a2842329b0392a1 | v2 | zapata-painting/ | v2 ready emailed Dec 17 (builder note removed); project planner, photo-free, 0 credits |
