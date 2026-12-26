@@ -13,6 +13,10 @@
 - Dec 25 scheduled run (~2 PM CT): CCP-374, 375, 376 and 377 v1 shipped, 0 credits (Sonnet helpers; all photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-378 (Dec 26 ~8:05 AM CT, scheduled run)
+in progress — CCP-379 (Dec 26 ~8:05 AM CT, scheduled run)
+in progress — CCP-380 (Dec 26 ~8:05 AM CT, scheduled run)
+in progress — CCP-381 (Dec 26 ~8:05 AM CT, scheduled run)
 done — CCP-374 v1 (Dec 25 ~2 PM CT scheduled run; 0 credits; ready1a2aed5e96223106 SENT to Tyler only; paint-store shelf motif, 10-can 'Mix your job at the counter' ticket to mailto + open-now, Cannariato verbatim; insured to confirm; typeset name; 4 cloudfront photos hotlinked via i0.wp.com unseen)
 done — CCP-375 v1 (Dec 25 ~2 PM CT scheduled run; 0 credits; ready1a2aed5e979319b2 SENT to Tyler only; tall pine with climber through hero, 7-spot 'From crown to stump' picker to call/mailto, 24 Hour only on storm damage, T. Hudson verbatim; brother wording, Jeane's number and wood hauling to confirm; photos/logo i0.wp.com unseen)
 done — CCP-376 v1 (Dec 25 ~2 PM CT scheduled run; 0 credits; ready1a2aed5ea1d41fec SENT to Tyler only; landscape-plan motif, 8-area 'Draw up your yard' with green/snow switch to mailto; BBB A+ and 'five years' left out; photos/logo i0.wp.com unseen, two captions neutral)
