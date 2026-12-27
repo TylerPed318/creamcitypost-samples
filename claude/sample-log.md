@@ -8,15 +8,15 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 26 scheduled run (~8 AM CT): CCP-378, 379, 380 and 381 v1 shipped, 0 credits (Sonnet helpers; 378/381 photo-free, 379/380 photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 26 scheduled run (~2 PM CT): CCP-382, 383, 384 and 385 v1 shipped, 0 credits (Sonnet helpers; 382 photo-free, 383/384/385 photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 27 scheduled run (~8 AM CT): CCP-386, 387, 388 and 389 v1 shipped, 0 credits (Sonnet helpers; all photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 27 scheduled run (~2 PM CT): CCP-390, 391, 392 and 393 v1 shipped, 0 credits (Sonnet helpers; 393 photo-free, other photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-390 (Dec 27 2:05 PM CT, scheduled run)
-in progress — CCP-391 (Dec 27 2:05 PM CT, scheduled run)
-in progress — CCP-392 (Dec 27 2:05 PM CT, scheduled run)
-in progress — CCP-393 (Dec 27 2:05 PM CT, scheduled run)
+done — CCP-390 v1 (Dec 27 ~2 PM CT scheduled run; 0 credits; ready1a2b923a8d45eeaa SENT to Tyler only; color-block doors, "Paint the door" faux-wood brush with note to sms/mailto; joined before/after shown whole, no slider; insured and 24-48 hour estimates to confirm; Wix logo and 2 photos hotlinked unseen)
+done — CCP-391 v1 (Dec 27 ~2 PM CT scheduled run; 0 credits; ready1a2b923aaf289e49 SENT to Tyler only; porch before/after slider + "Five doors" job note to mailto + open-now; 19 years vs over a decade left out; emails conflict; logo and 4 photos hotlinked unseen)
+done — CCP-392 v1 (Dec 27 ~2 PM CT scheduled run; 0 credits; ready1a2b923ad6cc789c SENT to Tyler only; swing-stage motif, "Build the finish schedule" to mailto + open-now; 1917 vs 1916 flagged; history/services pages robots-blocked so facts from brief; typeset name; 4 photos i0.wp.com unseen)
+done — CCP-393 v1 (Dec 27 ~2 PM CT scheduled run; 0 credits; ready1a2b923ae7d52a28 SENT to Tyler only; photo-free, inside-the-garage "What is the door doing?" 8-state door with call notes to mailto; MyTech USA network site flagged as possible lead-gen; 5.0 unverified; logo i0.wp.com unseen)
 done — CCP-386 v1 (Dec 27 ~8 AM CT scheduled run; 0 credits; ready1a2b7d9571e4f2b8 SENT to Tyler only; four-season commercial site plan with checkable services to mailto + open-now; season grouping and Green-Keeper spelling to confirm; logo and 4 photos hotlinked unseen)
 done — CCP-387 v1 (Dec 27 ~8 AM CT scheduled run; 0 credits; ready1a2b7d9592558560 SENT to Tyler only; cut-stone wall layout, "Lay out your backyard" 8-piece plan to mailto + open-now; Jerry main number, BBB and guaranteed left out; 1200px hero may look soft; logo and 4 photos hotlinked unseen)
 done — CCP-388 v1 (Dec 27 ~8 AM CT scheduled run; 0 credits; ready1a2b7d95b297569b SENT to Tyler only; real Pewaukee before/after slider + 7-step under-the-pavers drawing; 40+ reviews vs 10 flagged, 4.9 shown without count; logo and 5 photos hotlinked unseen)
@@ -212,6 +212,10 @@ CCP-386 brief1a2b79d2ae6ec646 handled; v1 ready1a2b7d9571e4f2b8 SENT, 0 credits.
 CCP-387 brief1a2b79d4c1aaa98e handled; v1 ready1a2b7d9592558560 SENT, 0 credits.
 CCP-388 brief1a2b79d73ecf2e33 handled; v1 ready1a2b7d95b297569b SENT, 0 credits.
 CCP-389 brief1a2b79d8ccd10f1b handled; v1 ready1a2b7d95ea5fc873 SENT, 0 credits.
+CCP-390 brief1a2b8e954fb1e9f2 handled; v1 ready1a2b923a8d45eeaa SENT, 0 credits.
+CCP-391 brief1a2b8e98b5754170 handled; v1 ready1a2b923aaf289e49 SENT, 0 credits.
+CCP-392 brief1a2b8e9b67f9de4b handled; v1 ready1a2b923ad6cc789c SENT, 0 credits.
+CCP-393 brief1a2b8e9dcf2f4831 handled; v1 ready1a2b923ae7d52a28 SENT, 0 credits.
 CCP-333 brief1a28e6fddc93dcc7 handled; v1 ready1a28ea42bee8f5c5 SENT, 0 credits.
 CCP-335 brief1a28e7004cd5ad3e handled; v1 ready1a28ea42bd227d7f SENT, 0 credits.
 CCP-345 brief1a28e702ac415d90 handled; v1 ready1a28ea42d1a06487 SENT, 0 credits.
@@ -507,6 +511,10 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-387 | LSI Landscape Specialists Inc. | Hardscaping, Waukesha | brief 1a2b79d4c1aaa98e | v1 | lsi-landscape-specialists/ | Ready emailed Dec 27; Lay-out-your-backyard plan, photos unseen, 0 credits |
 | CCP-388 | Oasis Lawncare & Landscape | Landscaping, Waukesha | brief 1a2b79d73ecf2e33 | v1 | oasis-lawncare-landscape/ | Ready emailed Dec 27; Pewaukee before/after + 7-step section, photos unseen, 0 credits |
 | CCP-389 | Supreme Stump Grinding LLC | Stump grinding, Waukesha County | brief 1a2b79d8ccd10f1b | v1 | supreme-stump-grinding/ | Ready emailed Dec 27; Grind-it-down slider, photos unseen, 0 credits |
+| CCP-390 | We Paint Doors and More | Painting, Brookfield | brief 1a2b8e954fb1e9f2 | v1 | we-paint-doors-and-more/ | Ready emailed Dec 27; Paint the door brush, 0 credits |
+| CCP-391 | A Fresh New Look Home Improvements | Remodeling/handyman, New Berlin | brief 1a2b8e98b5754170 | v1 | a-fresh-new-look/ | Ready emailed Dec 27; Porch slider + Five doors, 0 credits |
+| CCP-392 | State Painting Co | Commercial painting, New Berlin | brief 1a2b8e9b67f9de4b | v1 | state-painting-co/ | Ready emailed Dec 27; Finish schedule builder, 0 credits |
+| CCP-393 | Same Day Garage Door Repair Milwaukee | Garage doors, Milwaukee | brief 1a2b8e9dcf2f4831 | v1 | same-day-garage-door-repair/ | Ready emailed Dec 27; What is the door doing? picker, 0 credits |
 | CCP-325 | Urban's Plumbing | Plumbing, Menomonee Falls | brief 1a2842389edb63c1 | v1 | urbans-plumbing/ | Ready emailed Dec 17; service finder + county check, photo-free, 0 credits |
 | CCP-322 | Zombor Home Repair | Handyman, Pewaukee (Facebook only) | brief 1a284235fd9195c5 | v2 | zombor-home-repair/ | v2 ready emailed Dec 17 (builder note removed); pick-a-door quote, photo-free, 0 credits |
 | CCP-321 | Zapata painting LLC | Painting, Waukesha (Facebook only) | brief 1a2842329b0392a1 | v2 | zapata-painting/ | v2 ready emailed Dec 17 (builder note removed); project planner, photo-free, 0 credits |
