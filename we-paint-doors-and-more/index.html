@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>We Paint Doors and More — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%224%22%20fill%3D%22%23ffee9a%22/%3E%3Crect%20x%3D%227%22%20y%3D%223%22%20width%3D%2218%22%20height%3D%2229%22%20fill%3D%22%23132ec3%22/%3E%3Crect%20x%3D%2210%22%20y%3D%227%22%20width%3D%2212%22%20height%3D%228%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.5%22/%3E%3Ccircle%20cx%3D%2221%22%20cy%3D%2219%22%20r%3D%222%22%20fill%3D%22%23ff4143%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#132ec3;--coral:#ff4143;--yellow:#ffee9a;--mint:#b6f4e9;--peach:#ffcbad;--cream:#f8f4f1;--ink:#000;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font:400 1.06rem/1.55 Figtree,system-ui,sans-serif;background:var(--cream);color:var(--ink)}
+h1,h2,h3,.disp{font-family:'Dela Gothic One','Arial Black',sans-serif;font-weight:400;line-height:1.08}
+h2{font-size:clamp(2rem,4.6vw,3.8rem)}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 7px var(--white)}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:clamp(18px,4vw,40px)}
+header{position:sticky;top:0;z-index:20;background:var(--white);border-bottom:4px solid var(--ink)}
+.bar{display:flex;align-items:center;gap:14px;min-height:76px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0;margin-right:auto;min-height:56px}
+.brand img{width:56px;height:56px;flex:none}
+.brand span{font:400 1.05rem/1.15 'Dela Gothic One',sans-serif}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font-weight:800;text-decoration:none}
+nav a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.phonenav{display:none}
+@media(max-width:1000px){header .num{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 22px;border:3px solid var(--ink);font-weight:800;text-decoration:none;white-space:nowrap;background:var(--white);color:var(--ink);box-shadow:5px 5px 0 var(--ink);transition:transform .15s,box-shadow .15s;font-size:1rem}
+.btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--ink)}
+.btn.blue{background:var(--blue);color:var(--white)}
+header .btn{min-height:46px;box-shadow:4px 4px 0 var(--coral)}
+.hero{background:var(--yellow);border-bottom:4px solid var(--ink);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;padding-top:clamp(26px,5vw,72px);padding-bottom:clamp(40px,6vw,84px)}
+h1{color:var(--blue);font-size:clamp(2.55rem,6.4vw,5.6rem);line-height:1.02}
+h1 span{display:block}
+.hero p.sub{font-size:clamp(1.05rem,1.6vw,1.3rem);max-width:31em;margin:18px 0 24px;font-weight:600}
+.ctas{display:flex;flex-wrap:wrap;gap:16px}
+.frame{background:var(--white);border:14px solid var(--ink);transform:rotate(2.5deg);box-shadow:16px 18px 0 var(--coral);max-width:500px;width:100%;justify-self:center}
+.frame img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.frame figcaption{padding:10px 12px;font-weight:800;border-top:4px solid var(--ink)}
+.proof{background:var(--blue);color:var(--white)}
+.proof ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding-top:22px;padding-bottom:22px}
+.proof b{display:block;font:400 1.3rem/1.2 'Dela Gothic One',sans-serif;color:var(--yellow)}
+section.block{padding-block:clamp(56px,8vw,108px)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.head p{max-width:30em;font-weight:600}
+.studio{background:var(--mint);border-bottom:4px solid var(--ink)}
+.stage{border:4px solid var(--ink);background:var(--white);padding:clamp(10px,2vw,22px);box-shadow:14px 14px 0 var(--blue)}
+canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;cursor:ew-resize;touch-action:pan-y}
+.brushrow{display:grid;grid-template-columns:auto minmax(0,1fr) 4.2em;gap:14px;align-items:center;margin-top:12px;font-weight:800}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:48px;background:transparent}
+input[type=range]::-webkit-slider-runnable-track{height:14px;border:3px solid var(--ink);background:var(--peach)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:40px;height:44px;margin-top:-18px;border:3px solid var(--ink);background:var(--coral)}
+input[type=range]::-moz-range-track{height:10px;border:3px solid var(--ink);background:var(--peach)}
+input[type=range]::-moz-range-thumb{width:36px;height:40px;border:3px solid var(--ink);border-radius:0;background:var(--coral)}
+.note{font-size:.9rem;margin-top:6px}
+.build{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:52px;align-items:start}
+fieldset{border:0;min-width:0;margin-bottom:26px}
+legend{font:400 1.2rem/1.3 'Dela Gothic One',sans-serif;margin-bottom:12px}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opts label{position:relative;cursor:pointer}
+.opts input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
+.opts span{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 16px;border:3px solid var(--ink);background:var(--white);font-weight:800}
+.tone i{width:24px;height:30px;border:2px solid var(--ink)}
+.opts input:checked+span{background:var(--ink);color:var(--white)}
+.tone input:checked+span i{border-color:var(--white)}
+.opts input:focus-visible+span{outline:3px solid var(--blue);outline-offset:3px}
+.msg{background:var(--yellow);border:4px solid var(--ink);padding:22px}
+.msg h3{font-size:1.2rem;margin-bottom:10px}
+#preview{background:var(--white);border:3px solid var(--ink);padding:14px 16px;margin-bottom:20px;overflow-wrap:anywhere;min-height:7.5em}
+.services{background:var(--cream)}
+.doors{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;align-items:end;border-bottom:10px solid var(--ink);padding:0 4px}
+.door{position:relative;border:4px solid var(--ink);border-bottom:0;padding:16px 16px 26px;display:flex;flex-direction:column;gap:14px;min-height:460px}
+.door:nth-child(even){min-height:500px}
+.pane{border:3px solid;border-color:rgba(0,0,0,.45) rgba(255,255,255,.55) rgba(255,255,255,.55) rgba(0,0,0,.45);padding:14px 10px;min-height:150px}
+.pane.low{flex:1;display:flex;align-items:flex-end}
+.door h3{font-size:clamp(1.15rem,1.55vw,1.4rem)}
+.door p{font-weight:600;font-size:1rem}
+.knob{align-self:flex-end;width:30px;height:30px;border-radius:50%;background:var(--yellow);border:3px solid var(--ink);box-shadow:inset -4px -4px 0 rgba(0,0,0,.25);margin:-2px 0}
+.hinge{position:absolute;left:-4px;width:12px;height:38px;background:var(--ink)}
+.h1{top:44px}.h2{bottom:56px}
+.blue{background:var(--blue);color:var(--white)}.coral{background:var(--coral)}.mint{background:var(--mint)}.peach{background:var(--peach)}.door.cream{background:var(--white)}
+.services .door.cream .knob{background:var(--coral)}
+.ryan{background:var(--blue);color:var(--white);border-block:4px solid var(--ink)}
+.ryan .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}
+.portrait{border:14px solid var(--ink);background:var(--blue);max-width:400px;width:100%;justify-self:center;transform:rotate(-2deg);box-shadow:-14px 16px 0 var(--yellow)}
+.portrait img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.portrait figcaption{padding:8px 12px;background:var(--white);color:var(--ink);font-weight:800}
+.ryan blockquote{font:400 clamp(1.6rem,3.2vw,2.7rem)/1.18 'Dela Gothic One',sans-serif;color:var(--yellow);margin-bottom:22px}
+.ryan p{max-width:34em;font-size:1.15rem}
+.words{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,4vw,60px);align-items:start}
+.words h2{margin-bottom:30px}
+.q{border:4px solid var(--ink);padding:24px 26px;margin-bottom:22px;background:var(--peach)}
+.q+.q{background:var(--mint);margin-left:clamp(0px,4vw,56px)}
+.q p{font-size:1.25rem;font-weight:600;margin-bottom:12px}
+.q cite{font-style:normal;font-weight:800}
+.card{background:var(--white);border:4px solid var(--ink);box-shadow:14px 14px 0 var(--coral);padding:26px}
+.card h3{font-size:1.6rem;margin-bottom:14px;color:var(--blue)}
+.card dl div{border-top:3px solid var(--ink);padding:8px 0}
+.card dt{font-weight:800;font-size:.9rem}
+.card dd a{display:inline-flex;align-items:center;min-height:44px;font-weight:800;font-size:1.1rem;overflow-wrap:anywhere}
+.card dd{overflow-wrap:anywhere}
+.card .btn{width:100%;margin-top:16px}
+.closer{background:var(--coral);border-top:4px solid var(--ink);text-align:right}
+.closer .wrap{padding-top:64px;padding-bottom:64px}
+.closer p{font-weight:600;margin:14px 0 24px;font-size:1.2rem}
+.closer .ctas{justify-content:flex-end}
+footer{background:var(--ink);color:var(--white);font-size:.92rem}
+footer .wrap{padding-top:30px;padding-bottom:30px}
+[data-callbar]{display:none}
+@media(max-width:960px){
+ .hero .wrap,.build,.ryan .wrap,.words{grid-template-columns:minmax(0,1fr)}
+ .doors{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}
+ .door,.door:nth-child(even){min-height:340px;border-bottom:4px solid var(--ink)}
+ .door:first-child{grid-column:1/-1;min-height:280px}
+ .doors{border-bottom:0;padding:0}
+ .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:700px){header nav{display:none}.phonenav{display:flex;justify-content:center;gap:10px;background:var(--white);border-bottom:3px solid var(--ink)}}
+@media(max-width:600px){
+ .bar{min-height:68px;gap:10px}.brand img{width:48px;height:48px}.brand span{font-size:.8rem}
+ header .btn{padding:0 14px;font-size:.92rem}
+ h1{font-size:clamp(2.2rem,11.2vw,3rem)}
+ .hero .wrap{padding-top:18px;gap:26px}
+ .hero p.sub{margin:12px 0 16px;font-size:1rem}
+ .ctas{gap:12px}.hero .ctas{flex-wrap:nowrap}.hero .btn{font-size:.92rem;padding:0 12px;flex:1 1 auto}
+ .frame{border-width:10px;box-shadow:9px 10px 0 var(--coral);width:96%}
+ canvas{aspect-ratio:4/3}
+ .brushrow{grid-template-columns:minmax(0,1fr) 3.4em;gap:4px 10px}.brushrow label{grid-column:1/-1}
+ .door{padding:12px 10px 18px}.door h3{font-size:1rem}.pane{padding:10px 6px;min-height:110px}.door:first-child h3{font-size:1.3rem}
+ .closer{text-align:left}.closer .ctas{justify-content:flex-start}
+ body{padding-bottom:80px}
+ [data-callbar]{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:10px;position:fixed;bottom:0;left:0;right:0;z-index:30;padding:10px 12px;background:var(--white);border-top:4px solid var(--ink)}
+ [data-callbar] .btn{box-shadow:none;min-height:50px;padding:0 8px;font-size:.95rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="https://www.wepaintdoorsandmore.com/"><img src="https://static.wixstatic.com/media/f500e5_7da65ee51c2b4c8cbd2a965e489c71d9~mv2.png/v1/fill/w_240,h_240,al_c,q_90/logo.png" width="56" height="56" alt="We Paint Doors and More logo" onerror="this.remove()"><span>We Paint<br>Doors and More</span></a>
+<nav aria-label="Pages"><a href="https://www.wepaintdoorsandmore.com/">Home</a><a href="https://www.wepaintdoorsandmore.com/services-4">Services</a><a href="https://www.wepaintdoorsandmore.com/contact">Contact</a></nav>
+<a class="btn blue" href="tel:+14147048874" aria-label="Call 414.704.8874">Call<span class="num">&nbsp;414.704.8874</span></a>
+</div></header>
+<nav class="phonenav" aria-label="Pages"><a href="https://www.wepaintdoorsandmore.com/">Home</a><a href="https://www.wepaintdoorsandmore.com/services-4">Services</a><a href="https://www.wepaintdoorsandmore.com/contact">Contact</a></nav>
+<main>
+<section class="hero"><div class="wrap">
+<div>
+<h1><span>Looks like</span> <span>wood.</span> <span>It's paint.</span></h1>
+<p class="sub">Faux wood garage door painting in Brookfield, from We Paint Doors and More.</p>
+<div class="ctas"><a class="btn blue" href="tel:+14147048874">Call 414.704.8874</a><a class="btn" href="#paint">Paint the door</a></div>
+</div>
+<figure class="frame" data-hero-visual><img src="https://static.wixstatic.com/media/f500e5_03f09e03c54449cd8d9727cf3702ed89~mv2.jpg/v1/fill/w_1400,h_1400,al_c,q_85/garage.jpg" width="1400" height="1400" alt="A garage door shown before and after painting" onerror="this.closest('figure').style.display='none'"><figcaption>One garage door, before and after</figcaption></figure>
+</div></section>
+<div class="proof"><ul class="wrap">
+<li><b>Licensed &amp; Insured</b>Residential and commercial</li>
+<li><b>15+ years</b>Owner Ryan Povlick's painting experience</li>
+<li><b>Since 2022</b>When Ryan launched the business</li>
+<li><b>24-48 hours</b>For estimates</li>
+</ul></div>
+
+<section class="block studio" id="paint" aria-labelledby="ph"><div class="wrap">
+<div class="head"><h2 id="ph">Paint the door</h2><p>Drag the brush across the plain white door and watch the wood grain show up. Then try another tone.</p></div>
+<div class="stage">
+<canvas id="door" width="1600" height="900" role="img" aria-label="Illustration of a double garage door being painted from white to a wood look"></canvas>
+<div class="brushrow"><label for="brush">Drag the brush</label><input id="brush" type="range" min="0" max="100" value="38"><output id="pct" for="brush">38%</output></div>
+<p class="note">Illustration only.</p>
+</div>
+<div class="build">
+<div>
+<fieldset><legend>Wood tone</legend><div class="opts"><label class="tone"><input type="radio" name="tone" value="Light"><span><i style="background:#c99256"></i>Light</span></label><label class="tone"><input type="radio" name="tone" value="Medium" checked><span><i style="background:#97572a"></i>Medium</span></label><label class="tone"><input type="radio" name="tone" value="Dark"><span><i style="background:#55301b"></i>Dark</span></label></div></fieldset>
+<fieldset><legend>What else is on the list?</legend><div class="opts"><label class="chip"><input type="checkbox" name="job" value="Interior painting"><span>Interior painting</span></label><label class="chip"><input type="checkbox" name="job" value="Exterior painting"><span>Exterior painting</span></label><label class="chip"><input type="checkbox" name="job" value="Cabinets"><span>Cabinets</span></label><label class="chip"><input type="checkbox" name="job" value="Doors (paint or stain)"><span>Doors (paint or stain)</span></label><label class="chip"><input type="checkbox" name="job" value="Wood staining"><span>Wood staining</span></label><label class="chip"><input type="checkbox" name="job" value="Drywall"><span>Drywall</span></label><label class="chip"><input type="checkbox" name="job" value="Flooring installation"><span>Flooring installation</span></label></div></fieldset>
+</div>
+<div class="msg"><h3>Your note to Ryan</h3><p id="preview" aria-live="polite">Hi Ryan, I'd like an estimate.</p>
+<div class="ctas"><a class="btn blue" id="sms" href="sms:+14147048874?&body=Hi%20Ryan%2C%20I%27d%20like%20an%20estimate.">Text it to Ryan</a><a class="btn" id="mail" href="mailto:wepaintdoorsandmore@gmail.com?subject=Estimate%20request&body=Hi%20Ryan%2C%20I%27d%20like%20an%20estimate.">Email it</a></div></div>
+</div>
+</div></section>
+
+<section class="block services" aria-labelledby="sh"><div class="wrap">
+<div class="head"><h2 id="sh">Doors, walls, floors</h2><p>Residential and commercial work, from the stain on the wood to the floor under it.</p></div>
+<ul class="doors"><li class="door blue"><i class="hinge h1" aria-hidden="true"></i><i class="hinge h2" aria-hidden="true"></i>
+<div class="pane"><h3>Wood staining</h3></div><i class="knob" aria-hidden="true"></i><div class="pane low"><p>Faux and real wood, including the faux wood look on garage doors.</p></div></li><li class="door coral"><i class="hinge h1" aria-hidden="true"></i><i class="hinge h2" aria-hidden="true"></i>
+<div class="pane"><h3>Inside &amp; out</h3></div><i class="knob" aria-hidden="true"></i><div class="pane low"><p>Interior and exterior painting for homes and businesses.</p></div></li><li class="door mint"><i class="hinge h1" aria-hidden="true"></i><i class="hinge h2" aria-hidden="true"></i>
+<div class="pane"><h3>Cabinets &amp; doors</h3></div><i class="knob" aria-hidden="true"></i><div class="pane low"><p>Cabinet work, and doors refinished with paint or stain.</p></div></li><li class="door peach"><i class="hinge h1" aria-hidden="true"></i><i class="hinge h2" aria-hidden="true"></i>
+<div class="pane"><h3>Drywall</h3></div><i class="knob" aria-hidden="true"></i><div class="pane low"><p>New drywall and replacement.</p></div></li><li class="door cream"><i class="hinge h1" aria-hidden="true"></i><i class="hinge h2" aria-hidden="true"></i>
+<div class="pane"><h3>Floors</h3></div><i class="knob" aria-hidden="true"></i><div class="pane low"><p>Flooring installation.</p></div></li></ul>
+</div></section>
+
+<section class="block ryan" aria-label="Owner"><div class="wrap">
+<figure class="portrait"><img src="https://static.wixstatic.com/media/f500e5_c0cd689cc1cf4aba8cbab56d8e7163f2~mv2.jpg/v1/fill/w_800,h_800,al_c,q_85/ryan.jpg" width="800" height="800" loading="lazy" alt="Ryan Povlick, owner of We Paint Doors and More" onerror="this.closest('figure').style.display='none'"><figcaption>Ryan Povlick, owner</figcaption></figure>
+<div><blockquote>"We Specialize in Faux and Real Wood Staining, But We'll Paint Anything!!"</blockquote>
+<p>Ryan Povlick has over 15 years of painting experience and launched the business in 2022, initially specializing in faux wood garage door painting.</p></div>
+</div></section>
+
+<section class="block"><div class="wrap words">
+<div><h2>From customers</h2>
+<figure class="q"><blockquote><p>"Absolutely amazing attention to detail. These guys did a fantastic job on our basement ceiling."</p></blockquote><figcaption><cite>Michael M., New Berlin</cite></figcaption></figure>
+<figure class="q"><blockquote><p>"…painting our garage door to have a faux wood look. It looks very realistic, and we are happy with the finished product!"</p></blockquote><figcaption><cite>Abby P., Greendale</cite></figcaption></figure>
+</div>
+<aside class="card" aria-labelledby="ch"><h3 id="ch">Get an estimate</h3>
+<dl>
+<div><dt>Call</dt><dd><a href="tel:+14147048874">414.704.8874</a></dd></div>
+<div><dt>Text</dt><dd><a href="sms:+14147048874?&body=Hi%20Ryan%2C%20I%27d%20like%20an%20estimate.">Same number, texts welcomed</a></dd></div>
+<div><dt>Email</dt><dd><a href="mailto:wepaintdoorsandmore@gmail.com?subject=Estimate%20request&body=Hi%20Ryan%2C%20I%27d%20like%20an%20estimate.">wepaintdoorsandmore@gmail.com</a></dd></div>
+<div><dt>Address</dt><dd>2205 N Calhoun Rd, Brookfield, WI</dd></div>
+</dl>
+<a class="btn blue" href="tel:+14147048874">Call Ryan</a></aside>
+</div></section>
+
+<section class="closer"><div class="wrap"><h2>A first look at your new site</h2>
+<p>We Paint Doors and More, Brookfield.</p>
+<div class="ctas"><a class="btn" href="tel:+14147048874">Call 414.704.8874</a></div></div></section>
+</main>
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official We Paint Doors and More site. Business facts, reviews, logo and photos come from wepaintdoorsandmore.com; the painted door and door panels are drawn illustrations.</div></footer>
+<div data-callbar><a class="btn blue" href="tel:+14147048874">Call 414.704.8874</a><a class="btn" href="sms:+14147048874?&body=Hi%20Ryan%2C%20I%27d%20like%20an%20estimate." id="barsms">Text Ryan</a></div>
+<script>
+(function(){
+var cv=document.getElementById('door'),x=cv.getContext('2d'),range=document.getElementById('brush'),out=document.getElementById('pct');
+var TONES={Light:['#c99256','#8a5526','#e6bd84'],Medium:['#97572a','#54290f','#bd7d45'],Dark:['#55301b','#24120a','#7d4c2d']};
+var tone='Medium',W,H,white,wood;
+function rng(s){return function(){s=(s*16807)%2147483647;return s/2147483647}}
+function grain(c,px,py,w,h,t,r,vert){
+ c.save();c.beginPath();c.rect(px,py,w,h);c.clip();
+ c.translate(px+w/2,py+h/2);if(vert){c.rotate(Math.PI/2);var q=w;w=h;h=q}
+ c.fillStyle=t[0];c.fillRect(-w/2,-h/2,w,h);
+ var k=w>150&&r()>.35?{x:(r()-.5)*w*.6,y:(r()-.5)*h*.4,s:7+r()*8}:null;
+ for(var y=-h/2-8;y<h/2+8;y+=2.5+r()*5){
+  var a=1+r()*4,f=.006+r()*.012,p=r()*9;
+  c.strokeStyle=r()<.72?t[1]:t[2];c.globalAlpha=.18+r()*.55;c.lineWidth=.6+r()*r()*4;c.beginPath();
+  for(var i=-w/2;i<=w/2+8;i+=8){
+   var yy=y+Math.sin(i*f+p)*a;
+   if(k){var dx=(i-k.x)/(k.s*4),dy=y-k.y;yy+=(dy<0?-1:1)*k.s*1.3*Math.exp(-dx*dx)*Math.exp(-Math.abs(dy)/(k.s*2))}
+   i===-w/2?c.moveTo(i,yy):c.lineTo(i,yy)}
+  c.stroke()}
+ if(k){for(var n=4;n>0;n--){c.globalAlpha=n==1?.95:.55;c.beginPath();c.ellipse(k.x,k.y,k.s*n*.62,k.s*n*.27,0,0,7);if(n==1){c.fillStyle=t[1];c.fill()}else{c.strokeStyle=t[1];c.lineWidth=1.6;c.stroke()}}}
+ c.restore();c.globalAlpha=1}
+function bevel(c,px,py,w,h,d){
+ function poly(col,pts){c.fillStyle=col;c.beginPath();pts.forEach(function(p,i){i?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1])});c.fill()}
+ var X=px+w,Y=py+h;
+ poly('rgba(0,0,0,.34)',[[px,py],[X,py],[X-d,py+d],[px+d,py+d]]);
+ poly('rgba(0,0,0,.22)',[[px,py],[px+d,py+d],[px+d,Y-d],[px,Y]]);
+ poly('rgba(255,255,255,.34)',[[px,Y],[px+d,Y-d],[X-d,Y-d],[X,Y]]);
+ poly('rgba(255,255,255,.22)',[[X,py],[X,Y],[X-d,Y-d],[X-d,py+d]]);
+ c.strokeStyle='rgba(0,0,0,.28)';c.lineWidth=2;c.strokeRect(px+d*2,py+d*2,w-d*4,h-d*4)}
+function render(isWood){
+ var o=document.createElement('canvas');o.width=W;o.height=H;var c=o.getContext('2d'),t=TONES[tone],r=rng(4111);
+ var f=30,dx=f,dy=f,dw=W-f*2,dh=H-f-24,sh=dh/4,cols=W/H>1.5?4:3,st=30,pw=(dw-st*(cols+1))/cols;
+ c.fillStyle='#132ec3';c.fillRect(0,0,W,H);c.fillStyle='#000';c.fillRect(dx-9,dy-9,dw+18,dh+9);
+ c.fillStyle='#777';c.fillRect(0,H-24,W,24);
+ for(var row=0;row<4;row++){var y=dy+row*sh;
+  if(isWood){grain(c,dx,y,dw,sh,t,r,false);for(var s=0;s<=cols;s++)grain(c,dx+s*(pw+st),y,st,sh,t,r,true)}
+  else{c.fillStyle='#f4f3f0';c.fillRect(dx,y,dw,sh)}
+  for(var i=0;i<cols;i++){var px=dx+st+i*(pw+st),py=y+26,ph=sh-52;
+   if(isWood)grain(c,px,py,pw,ph,t,r,false);else{c.fillStyle='#fbfaf8';c.fillRect(px,py,pw,ph)}
+   bevel(c,px,py,pw,ph,12)}
+  c.fillStyle='rgba(0,0,0,.45)';c.fillRect(dx,y+sh-4,dw,4);c.fillStyle='rgba(255,255,255,.35)';c.fillRect(dx,y,dw,2)}
+ [.3,.7].forEach(function(p){c.fillStyle='#111';c.fillRect(W*p-36,dy+sh*3-9,72,14)});
+ return o}
+function draw(){
+ var p=+range.value/100,edge=30+p*(W-60);
+ x.drawImage(white,0,0);
+ if(p>0){x.save();x.beginPath();x.rect(0,0,edge,H);x.clip();x.drawImage(wood,0,0);x.restore()}
+ var bx=Math.max(34,Math.min(W-34,edge)),by=H*.36,t=TONES[tone];
+ x.fillStyle=t[1];x.fillRect(bx-4,30,8,H-54);
+ x.lineWidth=5;x.strokeStyle='#000';
+ x.fillStyle=t[0];x.fillRect(bx-27,by,54,70);x.strokeRect(bx-27,by,54,70);
+ x.fillStyle='#d5d5d5';x.fillRect(bx-31,by+70,62,34);x.strokeRect(bx-31,by+70,62,34);
+ x.fillStyle='#ff4143';x.fillRect(bx-15,by+104,30,118);x.strokeRect(bx-15,by+104,30,118);
+ out.textContent=range.value+'%';range.setAttribute('aria-valuetext',range.value+' percent painted')}
+function size(){var small=cv.clientWidth<520;W=small?1000:1600;H=small?750:900;cv.width=W;cv.height=H;white=render(false);wood=render(true);draw()}
+var small=null;addEventListener('resize',function(){var s=cv.clientWidth<520;if(s!==small){small=s;size()}});small=cv.clientWidth<520;size();
+range.addEventListener('input',draw);
+var down=false;
+function at(e){var b=cv.getBoundingClientRect(),ux=(e.clientX-b.left)/b.width*W;range.value=Math.round(Math.max(0,Math.min(1,(ux-30)/(W-60)))*100);draw()}
+cv.addEventListener('pointerdown',function(e){down=true;cv.setPointerCapture(e.pointerId);at(e)});
+cv.addEventListener('pointermove',function(e){if(down)at(e)});
+['pointerup','pointercancel'].forEach(function(n){cv.addEventListener(n,function(){down=false})});
+function note(){
+ var jobs=[].map.call(document.querySelectorAll('input[name=job]:checked'),function(i){return i.value.toLowerCase()});
+ var m="Hi Ryan, I'd like an estimate on a faux wood garage door in a "+tone.toLowerCase()+" wood tone.";
+ if(jobs.length)m+=' Also on my list: '+jobs.join(', ')+'.';
+ document.getElementById('preview').textContent=m;
+ var e=encodeURIComponent(m).replace(/'/g,'%27');
+ document.getElementById('sms').href='sms:+14147048874?&body='+e;
+ document.getElementById('mail').href='mailto:wepaintdoorsandmore@gmail.com?subject='+encodeURIComponent('Estimate request')+'&body='+e}
+document.querySelectorAll('input[name=tone],input[name=job]').forEach(function(i){i.addEventListener('change',function(){
+ if(i.name==='tone'){tone=i.value;wood=render(true);if(+range.value<15)range.value=60;draw()}note()})});
+note();
+})();
+</script>
+</body>
+</html>
