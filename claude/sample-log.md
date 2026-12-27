@@ -8,15 +8,15 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 25 scheduled run (~2 PM CT): CCP-374, 375, 376 and 377 v1 shipped, 0 credits (Sonnet helpers; all photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 26 scheduled run (~8 AM CT): CCP-378, 379, 380 and 381 v1 shipped, 0 credits (Sonnet helpers; 378/381 photo-free, 379/380 photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 26 scheduled run (~2 PM CT): CCP-382, 383, 384 and 385 v1 shipped, 0 credits (Sonnet helpers; 382 photo-free, 383/384/385 photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 27 scheduled run (~8 AM CT): CCP-386, 387, 388 and 389 v1 shipped, 0 credits (Sonnet helpers; all photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-386 (Dec 27 8:05 AM CT, scheduled run)
-in progress — CCP-387 (Dec 27 8:05 AM CT, scheduled run)
-in progress — CCP-388 (Dec 27 8:05 AM CT, scheduled run)
-in progress — CCP-389 (Dec 27 8:05 AM CT, scheduled run)
+done — CCP-386 v1 (Dec 27 ~8 AM CT scheduled run; 0 credits; ready1a2b7d9571e4f2b8 SENT to Tyler only; four-season commercial site plan with checkable services to mailto + open-now; season grouping and Green-Keeper spelling to confirm; logo and 4 photos hotlinked unseen)
+done — CCP-387 v1 (Dec 27 ~8 AM CT scheduled run; 0 credits; ready1a2b7d9592558560 SENT to Tyler only; cut-stone wall layout, "Lay out your backyard" 8-piece plan to mailto + open-now; Jerry main number, BBB and guaranteed left out; 1200px hero may look soft; logo and 4 photos hotlinked unseen)
+done — CCP-388 v1 (Dec 27 ~8 AM CT scheduled run; 0 credits; ready1a2b7d95b297569b SENT to Tyler only; real Pewaukee before/after slider + 7-step under-the-pavers drawing; 40+ reviews vs 10 flagged, 4.9 shown without count; logo and 5 photos hotlinked unseen)
+done — CCP-389 v1 (Dec 27 ~8 AM CT scheduled run; 0 credits; ready1a2b7d95ea5fc873 SENT to Tyler only; ground-line layout, "Grind it down" stump slider with job note to mailto; no before/after pair; insured to confirm; Wix logo and 4 photos hotlinked unseen)
 done — CCP-382 v1 (Dec 26 ~2 PM CT scheduled run; 0 credits; ready1a2b3fb3c6bf7d24 SENT to Tyler only; photo-free, pressed-slab hero, "Size your slab" cubic-yard drawing; services, town and phone to confirm; stock photo skipped; typeset name)
 done — CCP-383 v1 (Dec 26 ~2 PM CT scheduled run; 0 credits; ready1a2b3fb3f4a7a8be SENT to Tyler only; branded Carpet Factory Outlet per their site, D and L name flagged; trailer of rolls, "Lay it in your room" floor switcher + open-now; 2 photos hotlinked unseen; typeset name)
 done — CCP-384 v1 (Dec 26 ~2 PM CT scheduled run; 0 credits; ready1a2b3fb40af26b5f SENT to Tyler only; door-panel layout, roll-up door with job card + 20 towns + office open-now to mailto; 24-hour line, 40 years and joined before/after graphics left out; logo and 3 photos hotlinked unseen)
@@ -204,6 +204,10 @@ CCP-382 brief1a2b3c081304c89a handled; v1 ready1a2b3fb3c6bf7d24 SENT, 0 credits.
 CCP-383 brief1a2b3c0b163a0a81 handled; v1 ready1a2b3fb3f4a7a8be SENT, 0 credits.
 CCP-384 brief1a2b3c0dc2bf9805 handled; v1 ready1a2b3fb40af26b5f SENT, 0 credits.
 CCP-385 brief1a2b3c0ff4e53c74 handled; v1 ready1a2b3fb406672785 SENT, 0 credits.
+CCP-386 brief1a2b79d2ae6ec646 handled; v1 ready1a2b7d9571e4f2b8 SENT, 0 credits.
+CCP-387 brief1a2b79d4c1aaa98e handled; v1 ready1a2b7d9592558560 SENT, 0 credits.
+CCP-388 brief1a2b79d73ecf2e33 handled; v1 ready1a2b7d95b297569b SENT, 0 credits.
+CCP-389 brief1a2b79d8ccd10f1b handled; v1 ready1a2b7d95ea5fc873 SENT, 0 credits.
 CCP-333 brief1a28e6fddc93dcc7 handled; v1 ready1a28ea42bee8f5c5 SENT, 0 credits.
 CCP-335 brief1a28e7004cd5ad3e handled; v1 ready1a28ea42bd227d7f SENT, 0 credits.
 CCP-345 brief1a28e702ac415d90 handled; v1 ready1a28ea42d1a06487 SENT, 0 credits.
@@ -495,6 +499,10 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-383 | D and L Carpet Services | Flooring store, Milwaukee | brief 1a2b3c0b163a0a81 | v1 | carpet-factory-outlet/ | Ready emailed Dec 26; Branded Carpet Factory Outlet; Lay-it-in-your-room picker, photos unseen, 0 credits |
 | CCP-384 | Advance Overhead Door Inc | Garage doors, Milwaukee | brief 1a2b3c0dc2bf9805 | v1 | advance-overhead-door/ | Ready emailed Dec 26; Roll-it-up door job card, photos unseen, 0 credits |
 | CCP-385 | Subterranean Sewer Experts | Sewer repair, Milwaukee | brief 1a2b3c0ff4e53c74 | v1 | subterranean-sewer-experts/ | Ready emailed Dec 26; Run-the-camera cutaway, photos unseen, 0 credits |
+| CCP-386 | JK Green Keeper, Inc. | Landscape maintenance, Waukesha | brief 1a2b79d2ae6ec646 | v1 | jk-green-keeper/ | Ready emailed Dec 27; Four-season property plan, photos unseen, 0 credits |
+| CCP-387 | LSI Landscape Specialists Inc. | Hardscaping, Waukesha | brief 1a2b79d4c1aaa98e | v1 | lsi-landscape-specialists/ | Ready emailed Dec 27; Lay-out-your-backyard plan, photos unseen, 0 credits |
+| CCP-388 | Oasis Lawncare & Landscape | Landscaping, Waukesha | brief 1a2b79d73ecf2e33 | v1 | oasis-lawncare-landscape/ | Ready emailed Dec 27; Pewaukee before/after + 7-step section, photos unseen, 0 credits |
+| CCP-389 | Supreme Stump Grinding LLC | Stump grinding, Waukesha County | brief 1a2b79d8ccd10f1b | v1 | supreme-stump-grinding/ | Ready emailed Dec 27; Grind-it-down slider, photos unseen, 0 credits |
 | CCP-325 | Urban's Plumbing | Plumbing, Menomonee Falls | brief 1a2842389edb63c1 | v1 | urbans-plumbing/ | Ready emailed Dec 17; service finder + county check, photo-free, 0 credits |
 | CCP-322 | Zombor Home Repair | Handyman, Pewaukee (Facebook only) | brief 1a284235fd9195c5 | v2 | zombor-home-repair/ | v2 ready emailed Dec 17 (builder note removed); pick-a-door quote, photo-free, 0 credits |
 | CCP-321 | Zapata painting LLC | Painting, Waukesha (Facebook only) | brief 1a2842329b0392a1 | v2 | zapata-painting/ | v2 ready emailed Dec 17 (builder note removed); project planner, photo-free, 0 credits |
