@@ -13,6 +13,10 @@
 - Dec 26 scheduled run (~2 PM CT): CCP-382, 383, 384 and 385 v1 shipped, 0 credits (Sonnet helpers; 382 photo-free, 383/384/385 photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-386 (Dec 27 8:05 AM CT, scheduled run)
+in progress — CCP-387 (Dec 27 8:05 AM CT, scheduled run)
+in progress — CCP-388 (Dec 27 8:05 AM CT, scheduled run)
+in progress — CCP-389 (Dec 27 8:05 AM CT, scheduled run)
 done — CCP-382 v1 (Dec 26 ~2 PM CT scheduled run; 0 credits; ready1a2b3fb3c6bf7d24 SENT to Tyler only; photo-free, pressed-slab hero, "Size your slab" cubic-yard drawing; services, town and phone to confirm; stock photo skipped; typeset name)
 done — CCP-383 v1 (Dec 26 ~2 PM CT scheduled run; 0 credits; ready1a2b3fb3f4a7a8be SENT to Tyler only; branded Carpet Factory Outlet per their site, D and L name flagged; trailer of rolls, "Lay it in your room" floor switcher + open-now; 2 photos hotlinked unseen; typeset name)
 done — CCP-384 v1 (Dec 26 ~2 PM CT scheduled run; 0 credits; ready1a2b3fb40af26b5f SENT to Tyler only; door-panel layout, roll-up door with job card + 20 towns + office open-now to mailto; 24-hour line, 40 years and joined before/after graphics left out; logo and 3 photos hotlinked unseen)
