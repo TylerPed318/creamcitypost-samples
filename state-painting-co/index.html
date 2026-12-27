@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>State Painting Co — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23131933'/%3E%3Cpath d='M9 0V21M23 0V21' stroke='%23fff' stroke-width='2'/%3E%3Crect x='4' y='20' width='24' height='5' fill='%23b15b22'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;700&family=Libre+Franklin:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#2484ba;--steel:#8aadc1;--teal:#1a5366;--orange:#b15b22;--navy:#131933;--white:#fff;--mist:#eef3f6;--rail:0px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{font:400 1.0625rem/1.65 "Libre Franklin",system-ui,sans-serif;color:var(--navy);background:var(--white);padding-right:var(--rail);overflow-x:clip}
+h1,h2,h3{font-family:Antonio,"Arial Narrow",sans-serif;text-transform:uppercase;line-height:.95;font-weight:700}
+h2{font-size:clamp(2.6rem,6vw,5rem)}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.dark :focus-visible,.dark:focus-visible{outline-color:#fff}
+.wrap{max-width:1240px;margin:0 auto;padding-left:clamp(20px,4vw,48px);padding-right:clamp(20px,4vw,48px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;font:700 .95rem "Libre Franklin",sans-serif;text-decoration:none;white-space:nowrap;border:2px solid var(--navy);color:var(--navy);background:transparent;cursor:pointer}
+.btn.o{background:var(--orange);border-color:var(--orange);color:#fff}
+.btn:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+.dark .btn{border-color:#fff;color:#fff}
+.dark .btn.o{border-color:var(--orange);background:var(--orange)}
+.dark .btn:hover{background:#fff;border-color:#fff;color:var(--navy)}
+
+header{margin-right:calc(-1*var(--rail));padding-right:var(--rail);position:sticky;top:0;z-index:30;background:#fff;border-bottom:4px solid var(--orange)}
+.hd{display:flex;align-items:center;gap:24px;min-height:76px;flex-wrap:wrap}
+.name{font:700 1.65rem/1 Antonio,sans-serif;text-transform:uppercase;letter-spacing:.02em;color:var(--navy);text-decoration:none;margin-right:auto;min-height:44px;display:flex;align-items:center}
+nav{display:flex;gap:4px}
+nav a{min-height:44px;display:flex;align-items:center;padding:0 12px;color:var(--navy);text-decoration:none;font-weight:500;font-size:.95rem}
+nav a:hover{box-shadow:inset 0 -3px var(--blue)}
+.hd .btn{min-height:46px;padding:0 18px}
+
+.hero{position:relative;z-index:2}
+.hg{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,64px);align-items:stretch}
+.htext{align-self:center;padding-top:48px;padding-bottom:64px}
+h1{font-size:clamp(4rem,10.4vw,9.4rem);line-height:.9}
+h1 span{display:block}
+h1 .yr{color:var(--orange)}
+.lede{max-width:30em;margin:26px 0 30px;font-size:1.15rem}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.hang{position:relative;padding-top:92px;margin-bottom:-90px}
+.hang .rope{position:absolute;top:0;height:92px;width:3px;background:var(--navy)}
+.rope.a{left:12%}.rope.b{right:12%}
+.stage{position:relative;height:100%;min-height:620px;border-top:16px solid var(--navy);border-bottom:6px solid var(--orange);background:var(--navy);box-shadow:-18px 18px 0 var(--steel)}
+.stage>img,.stage>svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stage>img{z-index:1}
+.stage::before,.stage::after{content:"";position:absolute;top:-30px;width:26px;height:18px;border:4px solid var(--navy);border-bottom:0;border-radius:14px 14px 0 0}
+.stage::before{left:calc(12% - 11px)}.stage::after{right:calc(12% - 11px)}
+
+.proof{background:var(--navy);color:#fff;border-bottom:4px solid var(--orange)}
+.proof ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px;padding-top:120px;padding-bottom:30px}
+.proof li{font:500 clamp(1.3rem,2.2vw,1.9rem)/1.1 Antonio,sans-serif;text-transform:uppercase;border-left:3px solid var(--steel);padding-left:14px}
+
+.hung{display:inline-block;position:relative;padding-top:30px;margin-bottom:20px}
+.hung::before,.hung::after{content:"";position:absolute;top:0;width:2px;height:30px;background:currentColor}
+.hung::before{left:14px}.hung::after{right:14px}
+.hung span{display:block;padding:6px 30px 7px;background:var(--orange);color:#fff;font:700 1rem Antonio,sans-serif;text-transform:uppercase;letter-spacing:.14em;border-bottom:4px solid var(--navy)}
+.dark .hung span{border-bottom-color:#fff}
+
+.fin{background:var(--mist);padding-bottom:88px}
+.fin .intro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:end;margin-bottom:36px}
+.board{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.55fr);gap:0;border:2px solid var(--navy);background:#fff}
+.draw{padding:16px}
+.draw svg{width:100%;height:auto;display:block}
+.note{font-size:.82rem;color:var(--teal);margin-top:8px}
+.z{cursor:pointer}
+.z .f{fill:#fff;stroke:var(--navy);stroke-width:2.5;transition:fill .25s}
+.z:hover .f{fill:#d5e2ea}
+.z.on .f{stroke:var(--orange);stroke-width:7}
+.z text{font:700 19px Antonio,sans-serif;letter-spacing:.04em;fill:var(--navy);text-transform:uppercase;pointer-events:none}
+.z.done text{fill:#fff}
+.side{border-left:2px solid var(--navy);padding:22px}
+.side h3,.sched h3{font-size:1.7rem;margin-bottom:12px}
+.surfs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:22px}
+.surfs button{min-height:48px;padding:6px 10px;font:500 .86rem/1.2 "Libre Franklin",sans-serif;background:#fff;color:var(--navy);border:1.5px solid var(--teal);cursor:pointer;text-align:left}
+.surfs button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.surfs button.done{box-shadow:inset 5px 0 var(--orange)}
+fieldset{border:0}
+legend{font-weight:700;margin-bottom:8px}
+.opt{display:flex;align-items:center;gap:12px;min-height:48px;border-bottom:1px solid #c9d8e1;cursor:pointer}
+.opt input{width:22px;height:22px;accent-color:var(--orange);flex:none}
+.sw{width:18px;height:18px;margin-left:auto;flex:none}
+.sched{margin-top:32px;background:var(--navy);color:#fff;padding:28px clamp(16px,3vw,36px)}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--teal);vertical-align:middle;overflow-wrap:break-word}
+th{font:500 1rem Antonio,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--steel)}
+th:last-child,td:last-child{width:92px;text-align:right;padding-right:0}
+td button{min-height:44px;min-width:80px;background:transparent;color:#fff;border:1px solid var(--steel);font:500 .85rem "Libre Franklin",sans-serif;cursor:pointer}
+.empty td{text-align:left!important;color:var(--steel);width:auto!important;height:60px}
+.sched .row{margin-top:22px}
+.btn[aria-disabled=true]{opacity:.75;border-style:dashed;background:transparent!important;color:#fff!important;border-color:var(--steel)!important;cursor:default}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+.work{padding-top:72px}
+.work h2{margin-bottom:36px}
+.photos{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);grid-template-rows:auto auto;gap:24px}
+figure{display:flex;flex-direction:column}
+figure img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block;background:var(--steel)}
+figure.big{grid-row:span 2}
+figure.big img{flex:1;aspect-ratio:auto;min-height:0;height:100%}
+figcaption{font-size:.9rem;padding-top:8px;border-top:3px solid var(--orange);margin-top:8px}
+
+.story{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(28px,5vw,72px);padding-top:88px;padding-bottom:88px;align-items:start}
+blockquote{font:500 clamp(2rem,4.2vw,3.5rem)/1.08 Antonio,sans-serif;text-transform:uppercase;border-left:8px solid var(--orange);padding-left:24px;margin:8px 0 28px}
+.story p+p{margin-top:16px}
+.card{background:var(--navy);color:#fff;padding:32px;box-shadow:16px 16px 0 var(--steel)}
+.card h3{font-size:2rem;margin-bottom:14px}
+.card a:not(.btn){color:#fff;display:inline-flex;min-height:44px;align-items:center;overflow-wrap:anywhere}
+.card address{font-style:normal;margin:8px 0}
+.open{display:flex;gap:10px;align-items:center;font-weight:700;margin-bottom:14px}
+.open i{width:12px;height:12px;border-radius:50%;background:var(--steel);flex:none}
+.open.yes i{background:#5ddc8a}.open.no i{background:#ff9d5c}
+.hours{border-top:1px solid var(--teal);margin:16px 0 22px;padding-top:12px}
+
+.close{background:var(--teal);color:#fff;padding-bottom:72px}
+.close h2{max-width:14em;margin-bottom:28px}
+footer{background:var(--navy);color:#dbe6ec;font-size:.85rem;padding-top:28px;padding-bottom:28px}
+
+.rig{display:none}
+.bar{display:none}
+@media(min-width:1100px){
+ :root{--rail:96px}
+ .rig{display:block;position:fixed;z-index:20;top:80px;bottom:0;right:0;width:96px;background:#fff;border-left:1px solid var(--steel);pointer-events:none;overflow:hidden}
+ .car{position:absolute;left:0;right:0;top:0;height:170px;will-change:transform}
+ .car::before,.car::after{content:"";position:absolute;bottom:100%;height:100vh;width:2px;background:var(--navy)}
+ .car::before{left:20px}.car::after{right:20px}
+ .car svg{display:block}
+ .car b{display:block;margin:0 6px;background:var(--navy);color:#fff;text-align:center;font:700 .95rem/1.2 Antonio,sans-serif;text-transform:uppercase;letter-spacing:.08em;padding:8px 2px}
+}
+@media(max-width:900px){
+ .hg,.fin .intro,.board,.story{grid-template-columns:minmax(0,1fr)}
+ .side{border-left:0;border-top:2px solid var(--navy);padding:18px 14px}
+ .htext{padding-top:18px;padding-bottom:4px}
+ .hang{padding-top:28px;margin-bottom:-50px}
+ .hang .rope{height:28px}
+ .stage{height:460px;min-height:0;box-shadow:-10px 10px 0 var(--steel)}
+ .proof ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding-top:82px}
+}
+@media(max-width:600px){
+ html{scroll-padding-top:120px}
+ body{padding-bottom:74px}
+ .hd{gap:0 8px;min-height:0;padding-top:8px}
+ .name{font-size:1.18rem}
+ .hd .btn{padding:0 18px;min-height:44px;font-size:.92rem}
+ .hd .num{display:none}
+ nav{order:3;width:100%;justify-content:space-between;border-top:1px solid #dde6ec;margin-top:6px}
+ nav a{padding:0 6px}
+ nav{margin-top:2px}
+ .hd{padding-top:6px}
+ h1{font-size:clamp(3.6rem,19vw,5.4rem)}
+ .lede{margin:10px 0 14px;font-size:1rem;line-height:1.5}
+ .htext .row{flex-wrap:nowrap;gap:8px}
+ .htext .btn{font-size:.92rem;padding:0 12px;flex:1 1 auto}
+ .draw{padding:6px}
+ .z text{font-size:27px}
+ .photos{grid-template-columns:minmax(0,1fr)}
+ figure.big{grid-row:auto}
+ figure.big img{aspect-ratio:3/2;height:auto;flex:none}
+ .sched .row .btn,.close .btn{width:100%}
+ th:last-child,td:last-child{width:84px}
+ .bar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;z-index:40;left:0;right:0;bottom:0;padding:10px 12px;background:var(--navy);border-top:3px solid var(--orange)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<script>
+function imgFail(i){
+ if(!i.dataset.tried){i.dataset.tried=1;i.src=i.dataset.plain;return}
+ var f=i.closest('figure');if(f){f.hidden=true}else{i.remove()}
+}
+</script>
+</head>
+<body>
+<header>
+ <div class="wrap hd">
+  <a class="name" href="#top">State Painting Company</a>
+  <nav aria-label="State Painting Company pages"><a href="https://statepaintingwi.com/">Home</a><a href="https://statepaintingwi.com/our-history">Our history</a><a href="https://statepaintingwi.com/services">Services</a></nav>
+  <a class="btn o" href="tel:+14145456774" aria-label="Call 414-545-6774">Call<span class="num">&nbsp;414-545-6774</span></a>
+ </div>
+</header>
+<div class="rig" aria-hidden="true"><div class="car">
+ <svg width="96" height="70" viewBox="0 0 96 70"><path d="M20 0V52M76 0V52" stroke="#131933" stroke-width="3"/><path d="M8 34H88M8 34V52M88 34V52M48 34V52" stroke="#131933" stroke-width="3" fill="none"/><rect x="4" y="52" width="88" height="10" fill="#b15b22"/></svg>
+ <b id="carlabel">Top</b></div></div>
+
+<main id="top">
+<section class="hero" data-label="Top">
+ <div class="wrap hg">
+  <div class="htext">
+   <h1><span>Painting</span> <span>Milwaukee</span> <span class="yr">since 1917</span></h1>
+   <p class="lede">Commercial and industrial painting for general contractors and building owners across the greater Milwaukee area.</p>
+   <div class="row"><a class="btn o" href="tel:+14145456774">Call 414-545-6774</a><a class="btn" href="#schedule">Finish schedule</a></div>
+  </div>
+  <div class="hang">
+   <span class="rope a" aria-hidden="true"></span><span class="rope b" aria-hidden="true"></span>
+   <div class="stage" data-hero-visual>
+    <svg viewBox="0 0 400 600" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><rect width="400" height="600" fill="#1a5366"/><g fill="#131933"><path d="M40 40h70v90H40zM165 40h70v90h-70zM290 40h70v90h-70zM40 180h70v90H40zM165 180h70v90h-70zM290 180h70v90h-70zM40 450h70v90H40zM165 450h70v90h-70zM290 450h70v90h-70z"/></g><path d="M110 0V150M290 0V150" stroke="#fff" stroke-width="3"/><path d="M90 110H310M90 110V150M310 110V150" stroke="#fff" stroke-width="4" fill="none"/><rect x="80" y="150" width="240" height="16" fill="#b15b22"/><text x="200" y="200" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#fff">Illustration</text></svg>
+    <img src="https://i0.wp.com/statepaintingwi.com/wp-content/uploads/2020/02/Project-7.jpg?w=1600" data-plain="https://statepaintingwi.com/wp-content/uploads/2020/02/Project-7.jpg" alt="A building being worked on from a swing stage" width="1880" height="1253" onerror="imgFail(this)" fetchpriority="high">
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="proof dark" aria-label="At a glance">
+ <ul class="wrap"><li>Since 1917</li><li>Fourth Generation</li><li>Greater Milwaukee area</li><li>Commercial and industrial</li></ul>
+</section>
+
+<section class="fin" id="schedule" data-label="Finishes">
+ <div class="wrap">
+  <p class="hung "><span>Finish schedule</span></p>
+  <div class="intro">
+   <h2>Build the finish schedule</h2>
+   <p>Pick a surface on the drawing or from the list, then choose a finish. Each pick goes into your schedule, ready to email to Kevin or read over the phone.</p>
+  </div>
+  <div class="board">
+   <div class="draw">
+    <svg id="bldg" viewBox="0 0 800 520" aria-hidden="true">
+     <path d="M0 492H800" stroke="#131933" stroke-width="4"/>
+     <g class="z" data-s="ext"><path class="f" d="M20 110H92V492H20z"/><path d="M38 145h36v40H38zM38 225h36v40H38zM38 305h36v40H38z" fill="#8aadc1"/><text transform="translate(64 485) rotate(-90)">Exterior</text></g>
+     <path d="M20 110V92H442V110" fill="#131933"/>
+     <g class="z" data-s="ceil"><path class="f" d="M92 110H442V170H92z"/><text x="112" y="148">Ceiling</text></g>
+     <g class="z" data-s="wall"><path class="f" d="M92 170H442V440H92z"/><text x="112" y="204">Walls</text></g>
+     <g class="z" data-s="gfx"><path class="f" d="M112 232H272V332H112z"/><text x="160" y="290">Graphics</text></g>
+     <g class="z" data-s="trim"><path class="f" d="M304 260H420V440H304z"/><path d="M320 276H404V440M320 440V276M362 276V440" fill="none" stroke="#131933" stroke-width="2"/><text x="340" y="250">Trim</text></g>
+     <g class="z" data-s="floor"><path class="f" d="M92 440H442V492H92z"/><text x="112" y="473">Floor</text></g>
+     <g class="z" data-s="sanc"><path class="f" d="M442 492V190L532 60L622 190V492z"/><path d="M500 300V215q32-48 64 0v85zM532 184V300M500 250H564M532 60V26M518 40H546" fill="none" stroke="#131933" stroke-width="3"/><path d="M468 420H596M468 448H596" stroke="#8aadc1" stroke-width="9"/><text x="486" y="380">Sanctuary</text></g>
+     <g class="z" data-s="plant"><path class="f" d="M622 492V240L682 200V240L742 200V240L790 208V492z"/><path d="M640 280H775M640 300H775M740 300V360" stroke="#8aadc1" stroke-width="7" fill="none"/><path d="M646 405q22-18 44 0v87h-44zM706 405q22-18 44 0v87h-44z" fill="#8aadc1"/><text x="650" y="350">Plant</text></g>
+    </svg>
+    <p class="note">Illustration: a drawn building section, not a project.</p>
+   </div>
+   <div class="side">
+    <h3>1. Surface</h3>
+    <div class="surfs" id="surfs" role="group" aria-label="Surfaces"></div>
+    <h3>2. Finish</h3>
+    <fieldset><legend id="leg"></legend><div id="opts"></div></fieldset>
+   </div>
+  </div>
+  <div class="sched dark">
+   <h3>Your schedule</h3>
+   <table><thead><tr><th scope="col">Surface</th><th scope="col">Finish</th><th scope="col"><span class="sr">Remove</span></th></tr></thead><tbody id="rows"></tbody></table>
+   <p class="sr" aria-live="polite" id="say"></p>
+   <div class="row"><a class="btn o" id="mail" aria-disabled="true" role="link" tabindex="0">Pick a finish to email</a><a class="btn" href="tel:+14145456774">Read it over: 414-545-6774</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="work wrap" data-label="Photos">
+ <p class="hung "><span>Photos</span></p>
+ <h2>Inside and out</h2>
+ <div class="photos">
+  <figure class="big"><img src="https://i0.wp.com/statepaintingwi.com/wp-content/uploads/2020/02/Project-9.jpg?w=1200" data-plain="https://statepaintingwi.com/wp-content/uploads/2020/02/Project-9.jpg" alt="Interior of a church" width="1880" height="1253" onerror="imgFail(this)" loading="lazy"><figcaption>Church interior</figcaption></figure>
+  <figure><img src="https://i0.wp.com/statepaintingwi.com/wp-content/uploads/2020/01/k-2016-02-13-905h.jpg?w=1200" data-plain="https://statepaintingwi.com/wp-content/uploads/2020/01/k-2016-02-13-905h.jpg" alt="An atrium" width="1880" height="1253" onerror="imgFail(this)" loading="lazy"><figcaption>Atrium</figcaption></figure>
+  <figure><img src="https://i0.wp.com/statepaintingwi.com/wp-content/uploads/2020/02/NEW-Page-Title.jpg?w=1200" data-plain="https://statepaintingwi.com/wp-content/uploads/2020/02/NEW-Page-Title.jpg" alt="The State Painting Co. building" width="1920" height="1191" onerror="imgFail(this)" loading="lazy"><figcaption>State Painting Co. building</figcaption></figure>
+ </div>
+</section>
+
+<section class="story wrap" data-label="History" id="history">
+ <div>
+  <p class="hung "><span>History</span></p>
+  <h2 class="sr">Our history</h2>
+  <blockquote>“In 1916, Thomas Chmielewski began a paint contracting business in Milwaukee.”</blockquote>
+  <p>State Painting Company is run by the Fourth Generation of Tony Niemiec, Steven Niemiec, and Kevin Chmielewski, serving the greater Milwaukee area for over 100 years.</p>
+  <p><strong>“We do commercial and industrial paint jobs. We work directly with general contractors and owners to complete jobs on time and on budget.”</strong></p>
+  <p>Vinyl wallcovering, epoxy painting, faux finishing, church decorating, spray painting, graphics, industrial, woodwork finishing, interior and exterior, drywall taping and finishing.</p>
+ </div>
+ <aside class="card dark" aria-label="Contact">
+  <h3>Reach the office</h3>
+  <p class="open" id="open" aria-live="polite"><i></i><span>Office hours: Monday to Friday, 7AM to 4PM</span></p>
+  <p><a href="tel:+14145456774">414-545-6774</a></p>
+  <p><a href="mailto:kevin@st8ptg.com?subject=Painting%20project">kevin@st8ptg.com</a></p>
+  <address>16055 W Ryerson Rd.<br>New Berlin, WI 53151</address>
+  <p class="hours">Mon-Fri 7AM-4PM<br>Sat-Sun closed</p>
+  <a class="btn o" href="tel:+14145456774">Call 414-545-6774</a>
+ </aside>
+</section>
+
+<section class="close dark" data-label="Contact">
+ <div class="wrap">
+  <p class="hung "><span>Contact</span></p>
+  <h2>A first look at your new site</h2>
+  <div class="row"><a class="btn o" href="tel:+14145456774">Call 414-545-6774</a><a class="btn" href="mailto:kevin@st8ptg.com?subject=Painting%20project">Email Kevin</a></div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official State Painting Co site. Facts and photos come from statepaintingwi.com, and the drawings are illustrations.</div></footer>
+<div class="bar dark" data-callbar><a class="btn o" href="tel:+14145456774">Call 414-545-6774</a><a class="btn" href="#schedule">Schedule</a></div>
+
+<script>
+(function(){
+ var F={'Vinyl wallcovering':'#1a5366','Faux finishing':'#b15b22','Drywall taping & finishing':'#4d6b7d','Interior & exterior':'#1c6a96','Epoxy painting':'#131933','Spray painting':'#2b4a7a','Woodwork finishing':'#7a3f18','Graphics':'#a3471a','Church decorating':'#5a3d6b','Industrial':'#3d4450'};
+ var S=[
+  ['wall','Walls',['Vinyl wallcovering','Faux finishing','Drywall taping & finishing','Interior & exterior']],
+  ['floor','Floor',['Epoxy painting']],
+  ['ceil','Ceiling',['Spray painting','Drywall taping & finishing','Interior & exterior']],
+  ['trim','Wood trim and doors',['Woodwork finishing','Spray painting']],
+  ['ext','Exterior',['Interior & exterior','Spray painting']],
+  ['gfx','Wall graphics',['Graphics']],
+  ['sanc','Sanctuary',['Church decorating','Faux finishing','Woodwork finishing']],
+  ['plant','Plant / industrial area',['Industrial','Spray painting','Epoxy painting']]];
+ var pick={},cur='wall';
+ var $=function(id){return document.getElementById(id)};
+ function get(k){return S.filter(function(s){return s[0]===k})[0]}
+ S.forEach(function(s){
+  var b=document.createElement('button');b.type='button';b.textContent=s[1];b.dataset.s=s[0];
+  b.onclick=function(){select(s[0])};$('surfs').appendChild(b)});
+ document.querySelectorAll('#bldg .z').forEach(function(g){g.addEventListener('click',function(){select(g.dataset.s)})});
+ function select(k){
+  cur=k;var s=get(k);$('leg').textContent=s[1];$('opts').textContent='';
+  s[2].forEach(function(n){
+   var l=document.createElement('label');l.className='opt';
+   var r=document.createElement('input');r.type='radio';r.name='fin';r.checked=pick[k]===n;
+   r.onchange=function(){pick[k]=n;draw();$('say').textContent=s[1]+': '+n+' added to your schedule.'};
+   var t=document.createElement('span');t.textContent=n;
+   var w=document.createElement('span');w.className='sw';w.style.background=F[n];w.setAttribute('aria-hidden','true');
+   l.append(r,t,w);$('opts').appendChild(l)});
+  draw();
+ }
+ function draw(){
+  document.querySelectorAll('#surfs button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.s===cur);b.classList.toggle('done',!!pick[b.dataset.s])});
+  document.querySelectorAll('#bldg .z').forEach(function(g){
+   var n=pick[g.dataset.s];g.classList.toggle('on',g.dataset.s===cur);g.classList.toggle('done',!!n);
+   g.querySelector('.f').style.fill=n?F[n]:''});
+  var rows=$('rows');rows.textContent='';var lines=[];
+  S.forEach(function(s){
+   var n=pick[s[0]];if(!n)return;lines.push(s[1]+': '+n);
+   var tr=rows.insertRow();tr.insertCell().textContent=s[1];tr.insertCell().textContent=n;
+   var x=document.createElement('button');x.type='button';x.textContent='Remove';x.setAttribute('aria-label','Remove '+s[1]);
+   x.onclick=function(){delete pick[s[0]];select(cur);$('say').textContent=s[1]+' removed.';document.querySelector('#surfs button[data-s="'+s[0]+'"]').focus({preventScroll:true})};
+   tr.insertCell().appendChild(x)});
+  var m=$('mail');
+  if(!lines.length){
+   var tr=rows.insertRow();tr.className='empty';var c=tr.insertCell();c.colSpan=3;c.textContent='Nothing scheduled yet. Start with a surface above.';
+   m.removeAttribute('href');m.setAttribute('aria-disabled','true');m.setAttribute('tabindex','0');m.setAttribute('role','link');m.textContent='Pick a finish to email';
+  }else{
+   m.href='mailto:kevin@st8ptg.com?subject='+encodeURIComponent('Finish schedule')+'&body='+encodeURIComponent('Kevin,\n\nHere is our finish schedule:\n\n'+lines.join('\n')+'\n\nProject:\nName and phone:\n');
+   m.removeAttribute('aria-disabled');m.removeAttribute('tabindex');m.removeAttribute('role');m.textContent='Email schedule to Kevin';
+  }
+ }
+ select('wall');
+
+ function hours(){
+  var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+  var t=+p.hour*60+ +p.minute,wd=['Sat','Sun'].indexOf(p.weekday)<0,o=wd&&t>=420&&t<960;
+  var el=$('open');el.className='open '+(o?'yes':'no');
+  var msg=o?'Office open now, until 4PM':'Office closed now. Opens '+(wd&&t<420?'today':(['Fri','Sat','Sun'].indexOf(p.weekday)>=0?'Monday':'tomorrow'))+' at 7AM';
+  var s=el.querySelector('span');if(s.textContent!==msg)s.textContent=msg;
+ }
+ hours();setInterval(hours,60000);
+
+ var car=document.querySelector('.car'),lab=$('carlabel'),secs=[].slice.call(document.querySelectorAll('[data-label]'));
+ function ride(){
+  var max=document.documentElement.scrollHeight-innerHeight,p=max>0?Math.min(1,scrollY/max):0;
+  car.style.transform='translateY('+(20+p*Math.max(0,innerHeight-80-200))+'px)';
+  var n='Top';secs.forEach(function(s){if(s.getBoundingClientRect().top<innerHeight*.45)n=s.dataset.label});lab.textContent=n;
+ }
+ addEventListener('scroll',ride,{passive:true});addEventListener('resize',ride);ride();
+})();
+</script>
+</body>
+</html>
