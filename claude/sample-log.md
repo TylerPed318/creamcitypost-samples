@@ -13,6 +13,10 @@
 - Dec 27 scheduled run (~8 AM CT): CCP-386, 387, 388 and 389 v1 shipped, 0 credits (Sonnet helpers; all photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-390 (Dec 27 2:05 PM CT, scheduled run)
+in progress — CCP-391 (Dec 27 2:05 PM CT, scheduled run)
+in progress — CCP-392 (Dec 27 2:05 PM CT, scheduled run)
+in progress — CCP-393 (Dec 27 2:05 PM CT, scheduled run)
 done — CCP-386 v1 (Dec 27 ~8 AM CT scheduled run; 0 credits; ready1a2b7d9571e4f2b8 SENT to Tyler only; four-season commercial site plan with checkable services to mailto + open-now; season grouping and Green-Keeper spelling to confirm; logo and 4 photos hotlinked unseen)
 done — CCP-387 v1 (Dec 27 ~8 AM CT scheduled run; 0 credits; ready1a2b7d9592558560 SENT to Tyler only; cut-stone wall layout, "Lay out your backyard" 8-piece plan to mailto + open-now; Jerry main number, BBB and guaranteed left out; 1200px hero may look soft; logo and 4 photos hotlinked unseen)
 done — CCP-388 v1 (Dec 27 ~8 AM CT scheduled run; 0 credits; ready1a2b7d95b297569b SENT to Tyler only; real Pewaukee before/after slider + 7-step under-the-pavers drawing; 40+ reviews vs 10 flagged, 4.9 shown without count; logo and 5 photos hotlinked unseen)
