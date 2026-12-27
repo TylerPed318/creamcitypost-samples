@@ -13,6 +13,7 @@
 - Dec 27 scheduled run (~2 PM CT): CCP-390, 391, 392 and 393 v1 shipped, 0 credits (Sonnet helpers; 393 photo-free, other photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-392 v2 (Dec 27 ~5:05 PM CT, scheduled run)
 done — CCP-390 v1 (Dec 27 ~2 PM CT scheduled run; 0 credits; ready1a2b923a8d45eeaa SENT to Tyler only; color-block doors, "Paint the door" faux-wood brush with note to sms/mailto; joined before/after shown whole, no slider; insured and 24-48 hour estimates to confirm; Wix logo and 2 photos hotlinked unseen)
 done — CCP-391 v1 (Dec 27 ~2 PM CT scheduled run; 0 credits; ready1a2b923aaf289e49 SENT to Tyler only; porch before/after slider + "Five doors" job note to mailto + open-now; 19 years vs over a decade left out; emails conflict; logo and 4 photos hotlinked unseen)
 done — CCP-392 v1 (Dec 27 ~2 PM CT scheduled run; 0 credits; ready1a2b923ad6cc789c SENT to Tyler only; swing-stage motif, "Build the finish schedule" to mailto + open-now; 1917 vs 1916 flagged; history/services pages robots-blocked so facts from brief; typeset name; 4 photos i0.wp.com unseen)
