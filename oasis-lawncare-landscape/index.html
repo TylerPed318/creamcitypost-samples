@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Oasis Lawncare &amp; Landscape — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20fill%3D%22%23102b50%22/%3E%3Cpath%20fill%3D%22%2385c944%22%20d%3D%22M3%205h15v10H3zM20%205h9v10h-9zM3%2017h8v10H3zM13%2017h16v10H13z%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@800&family=Mulish:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#102b50;--blue:#064caf;--slate:#243044;--green:#85c944;--light:#eef3f8;--white:#fff;--line:#c5d2e2;--mute:#c3d0e3;--sand:#d9b97c;--base:#596273;--soil:#5b4330}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Mulish,system-ui,sans-serif;color:var(--slate);background:var(--white);line-height:1.55}
+h1,h2,h3{font-family:'Albert Sans',system-ui,sans-serif;font-weight:800;letter-spacing:-.035em;line-height:1.02;color:var(--navy);margin:0 0 .5em;text-wrap:balance}
+h2{font-size:clamp(2rem,4.6vw,3.6rem)}
+img{display:block;max-width:100%}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.dark :focus-visible{outline-color:var(--green)}
+.wrap{width:100%;max-width:1248px;margin-inline:auto;padding-inline:24px}
+.grid>*{min-width:0}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--white);padding:12px;z-index:30}
+header{position:sticky;top:0;z-index:20;background:var(--white);border-bottom:2px solid var(--navy)}
+.bar{display:flex;align-items:center;gap:16px;min-height:76px}
+.logo{display:flex;align-items:center;min-height:58px;margin-right:auto}
+.logo img{height:58px;width:89px;object-fit:contain}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;color:var(--navy);font-weight:700;text-decoration:none}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--green);text-decoration-thickness:3px}
+.menu{display:none;position:relative}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:10px 22px;font:800 1rem Mulish,system-ui,sans-serif;text-decoration:none;border:2px solid var(--navy);background:var(--navy);color:var(--white);white-space:nowrap;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--green)}
+.btn.g{background:var(--green);border-color:var(--green);color:var(--navy)}
+.dark .btn.g:hover{box-shadow:4px 4px 0 var(--white)}
+.btn.o{background:transparent;color:var(--navy)}
+.dark .btn.o{color:var(--white);border-color:var(--white)}
+.dark{background-color:var(--navy);color:var(--white)}
+.dark h1,.dark h2,.dark h3{color:var(--white)}
+.joints{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='80'%3E%3Cpath d='M0 .5H160M0 40.5H160M.5 0V40M80.5 40V80' stroke='%237f9ccc' stroke-opacity='.22' fill='none'/%3E%3C/svg%3E")}
+.hero{overflow:hidden}
+.hgrid{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,13fr);align-items:center;gap:48px;padding-left:max(24px,calc((100% - 1200px)/2))}
+.hcopy{padding:56px 0}
+h1{font-size:clamp(2.15rem,4.5vw,4.3rem);margin-bottom:20px}
+h1 span{color:var(--green)}
+.sub{font-size:1.15rem;color:var(--mute);max-width:32em;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.photo{position:relative;margin:40px 0 40px;height:clamp(420px,44vw,600px);background:var(--base);box-shadow:-16px 16px 0 var(--green)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.strip{display:grid;grid-template-rows:30px 18px 32px 34px;font-weight:800;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
+.strip div{display:flex;align-items:center;justify-content:flex-end;padding-right:max(24px,calc((100% - 1200px)/2))}
+.strip span{padding:0 8px;line-height:16px}
+.s1{background:repeating-linear-gradient(90deg,#b9c3d1 0 116px,var(--navy) 116px 120px)}.s1 span{background:var(--white);color:var(--navy)}
+.s2{background:var(--sand);color:var(--navy)}
+.s3{background:radial-gradient(circle,#8b95a6 2.5px,transparent 3px) 0 0/14px 11px var(--base)}.s3 span{background:var(--navy)}
+.s4{background:radial-gradient(circle,#7b5d43 2px,transparent 2.5px) 0 0/23px 17px var(--soil)}
+.proof{display:grid;grid-template-columns:1fr 1.25fr 1.35fr 1fr;gap:4px;background:var(--navy);padding:4px 0;margin:0;list-style:none}
+.proof li{background:var(--light);padding:20px 24px;min-width:0;display:flex;flex-direction:column;justify-content:center}
+.proof strong{font:800 1.45rem/1.15 'Albert Sans',system-ui,sans-serif;color:var(--navy);letter-spacing:-.02em}
+.proof a{display:inline-flex;align-items:center;min-height:44px}
+.proof li:last-child{background:var(--green);color:var(--navy)}
+section.pad{padding:clamp(56px,8vw,104px) 0}
+.lead{max-width:40em;font-size:1.08rem;margin:0 0 32px}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+figure{margin:0}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.ba div{position:relative;aspect-ratio:1;background:var(--base);min-width:0}
+.ba img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;top:12px;padding:5px 12px;background:var(--navy);color:var(--white);font-weight:800;font-size:.9rem}
+.tag.l{left:12px}.tag.r{right:12px;background:var(--green);color:var(--navy)}
+.ba input,.handle{display:none}
+.js .ba{display:block;position:relative;aspect-ratio:1;overflow:hidden;--v:.5;--x:calc(22px + (100% - 44px)*var(--v))}
+.js .ba div{position:absolute;inset:0}
+.js .ba .before{z-index:1;clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.js .ba .after .tag{right:12px}
+.js .ba input{display:block;position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;z-index:3;cursor:ew-resize;touch-action:pan-y;-webkit-appearance:none;appearance:none}
+.ba input::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:600px}
+.ba input::-moz-range-thumb{width:44px;height:600px;border:0}
+.js .handle{display:block;position:absolute;z-index:2;top:0;bottom:0;left:var(--x);width:4px;margin-left:-2px;background:var(--white);pointer-events:none}
+.handle:after{content:"\2194";position:absolute;top:50%;left:50%;width:52px;height:52px;margin:-26px;display:grid;place-items:center;background:var(--green);color:var(--navy);border:3px solid var(--white);font:800 1.5rem sans-serif}
+.ba input:focus-visible~.handle{outline:4px solid var(--blue);outline-offset:2px}
+figcaption{font-size:.92rem;padding-top:10px}
+.section-box{border:2px solid var(--navy);background:var(--light)}
+#sec{display:block;width:100%;height:auto}
+#sec text{font:800 17px Mulish,sans-serif;fill:var(--blue)}
+#sec .pv rect{fill:#aeb8c6;stroke:var(--navy);stroke-width:2}
+#sec .pv.new rect{fill:#9ca8ba}
+#sec .pv,#sec g{transition:transform .6s ease,opacity .45s}
+#sec .grime{fill:#5d6150;opacity:0}
+#sec .sag,#sec .grade,#sec .spray,#sec .tamp,#sec .tight{opacity:0}
+#sec .loose{opacity:1}
+.now{margin:0;padding:14px 18px;background:var(--navy);color:var(--white);min-height:104px}
+.now b{display:block;font:800 1.25rem 'Albert Sans',sans-serif}
+.ctrl{display:none;gap:8px;margin-top:10px}.js .ctrl{display:flex}
+.ctrl .btn{flex:1;min-height:48px}.ctrl .btn:disabled{opacity:.45;cursor:default;transform:none;box-shadow:none}
+.steps{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.steps button{width:100%;height:100%;display:flex;gap:14px;text-align:left;align-items:flex-start;min-height:52px;padding:12px;border:0;background:var(--light);font:inherit;color:var(--slate)}
+.steps b{flex:none;width:30px;height:30px;display:grid;place-items:center;background:var(--navy);color:var(--white)}
+.steps em{display:block;font-style:normal;font-size:.92rem}
+.js .steps{grid-template-columns:repeat(7,minmax(0,1fr));margin:0 0 20px}
+.js .steps button{justify-content:center;padding:7px 0;cursor:pointer;min-height:48px;border-bottom:6px solid var(--line)}
+.js .steps span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.js .steps button.done{border-color:var(--navy)}
+.js .steps button[aria-current]{background:var(--green);border-color:var(--navy)}
+.sink{margin-top:56px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;padding:32px clamp(20px,4vw,44px)}
+.sink h3{font-size:clamp(1.8rem,3.6vw,2.8rem);margin:0 0 6px}
+.sink p{margin:0;color:var(--mute)}
+.work{background:var(--light)}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start;justify-items:center}
+.shots>*{width:100%;max-width:380px}
+.shots img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;background:var(--base)}
+.shots figure:nth-child(2){margin-top:56px}
+.grading{aspect-ratio:1;padding:28px;display:flex;flex-direction:column;justify-content:flex-end}
+.grading strong{font:800 clamp(2.8rem,5.5vw,4.6rem)/1 'Albert Sans',sans-serif;letter-spacing:-.04em;color:var(--green)}
+.grading h3{font-size:1.4rem;margin:8px 0}.grading p{margin:0;color:var(--mute)}
+.svc{list-style:none;padding:0;margin:48px 0 0;display:flex;flex-wrap:wrap;gap:4px}
+.svc li{flex:1 0 auto;background:var(--white);border:1px solid var(--line);padding:10px 16px;font-weight:700;color:var(--navy)}
+.talk{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:start}
+blockquote{margin:0 0 28px;padding:0 0 0 24px;border-left:8px solid var(--green)}
+blockquote p{margin:0 0 8px;font:800 clamp(1.25rem,2.2vw,1.7rem)/1.3 'Albert Sans',sans-serif;color:var(--navy);letter-spacing:-.02em}
+blockquote footer{font-weight:700}
+.tl{display:inline-flex;align-items:center;min-height:44px;font-weight:800}
+.card{padding:32px 28px}
+.card a:not(.btn){color:var(--white);display:inline-flex;align-items:center;min-height:44px;font-weight:700;overflow-wrap:anywhere}
+.card p{margin:0 0 8px;color:var(--mute)}
+.card .num{font:800 clamp(2rem,3.4vw,2.8rem)/1.1 'Albert Sans',sans-serif;color:var(--green)!important;letter-spacing:-.03em;min-height:56px}
+.social{display:flex;gap:24px}
+.close{background:var(--green);color:var(--navy);padding:44px 0}
+.close .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.close h2{margin:0;font-size:clamp(1.7rem,3.5vw,2.6rem)}
+footer.site{padding:28px 0;font-size:.9rem;color:var(--mute)}
+.callbar{display:none}
+@media(max-width:1000px){
+ nav.wide{display:none}.menu{display:block}
+ .menu summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;padding:0 12px;border:2px solid var(--navy);font-weight:800;color:var(--navy)}
+ .menu nav{position:absolute;right:0;top:52px;width:220px;background:var(--white);border:2px solid var(--navy);display:flex;flex-direction:column;padding:6px}
+ .hgrid,.job,.talk{grid-template-columns:minmax(0,1fr)}
+ .hgrid{padding:0;gap:0}
+ .hcopy{padding:40px 24px}
+ .photo{margin:0 0 28px 24px;height:440px}
+ .job{max-width:620px}
+ .proof{grid-template-columns:1fr 1fr}
+ .shots{grid-template-columns:minmax(0,1fr)}.shots figure:nth-child(2){margin-top:0}
+ .sink{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+ .wrap{padding-inline:18px}
+ .bar{gap:8px;min-height:72px}
+ .bar .btn{min-height:44px;padding:0 12px;font-size:.92rem}
+ .logo img{height:52px;width:80px}
+ .menu summary{padding:0 8px}
+ .hcopy{padding:22px 18px 24px}
+ h1{font-size:clamp(1.95rem,8.6vw,2.5rem);margin-bottom:12px}
+ .sub{font-size:1rem;margin-bottom:16px}
+ .btns{display:grid;grid-template-columns:minmax(0,1fr)}
+ .btns .second{display:none}
+ .photo{margin:0 0 20px 18px;height:320px;box-shadow:-10px 10px 0 var(--green)}
+ .proof li{padding:14px}.proof strong{font-size:1.15rem}
+ .steps{grid-template-columns:minmax(0,1fr)}
+ .js .steps{gap:2px}
+ .sink .btns .second,.card .second{display:inline-flex}
+ body{padding-bottom:76px}
+ .callbar{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:8px;position:fixed;z-index:25;bottom:0;left:0;right:0;padding:8px;background:var(--navy);border-top:3px solid var(--green)}
+ .callbar .btn{min-height:48px;padding:0 8px}
+ .callbar .o{color:var(--white);border-color:var(--white)}
+}
+@media(prefers-reduced-motion:reduce){*,#sec g,#sec .pv{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="logo" href="#main" aria-label="Oasis Lawncare &amp; Landscape, top of page"><img src="https://oasislandscapingwi.com/wp-content/uploads/2025/02/2025-Logo-300x196.png" alt="Oasis Lawncare &amp; Landscape logo" width="300" height="196"></a>
+<nav class="wide" aria-label="Main"><a href="https://oasislandscapingwi.com/services/">Services</a><a href="https://oasislandscapingwi.com/projects/">Projects</a><a href="https://oasislandscapingwi.com/service-areas/">Service areas</a><a href="https://oasislandscapingwi.com/about-us/">About</a><a href="https://oasislandscapingwi.com/contact-us/">Contact</a></nav>
+<details class="menu"><summary>Menu</summary><nav aria-label="Main"><a href="https://oasislandscapingwi.com/services/">Services</a><a href="https://oasislandscapingwi.com/projects/">Projects</a><a href="https://oasislandscapingwi.com/service-areas/">Service areas</a><a href="https://oasislandscapingwi.com/about-us/">About</a><a href="https://oasislandscapingwi.com/contact-us/">Contact</a></nav></details>
+<a class="btn" href="tel:+12626133794" aria-label="Call 262-613-3794">262-613-3794</a>
+</div></header>
+<main id="main">
+<div class="hero dark joints">
+<div class="hgrid grid">
+<div class="hcopy">
+<h1>Paver patios, retaining walls <span>and landscape installation</span> in Waukesha County</h1>
+<p class="sub">Family-built and rooted in Waukesha. It starts under the pavers, with the base and the grade.</p>
+<div class="btns"><a class="btn g" href="tel:+12626133794">Call 262-613-3794</a><a class="btn o second" href="#pewaukee">See a patio repair</a></div>
+</div>
+<figure class="photo"><img src="https://oasislandscapingwi.com/wp-content/uploads/2026/08/homepage-paver-patio-hero-1600.webp" alt="Paver patio" width="1600" height="1067" fetchpriority="high"></figure>
+</div>
+<div class="strip" aria-label="Patio layers: pavers, sand, compacted base, soil" role="img"><div class="s1"><span>Pavers</span></div><div class="s2"><span>Sand</span></div><div class="s3"><span>Compacted base</span></div><div class="s4"><span>Soil</span></div></div>
+</div>
+
+<ul class="proof">
+<li><strong><span aria-hidden="true">★</span> 4.9 on Google</strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Oasis+Lawncare+Landscape+Waukesha+WI">See the listing</a></li>
+<li><strong>Founded in 2023</strong><span>Family-built. Rooted in Waukesha.</span></li>
+<li><strong>Local, insured crew</strong><span>Serving Waukesha County</span></li>
+<li><strong>Free estimates</strong><span>Call or email to ask</span></li>
+</ul>
+
+<section class="pad" id="pewaukee" aria-labelledby="ph"><div class="wrap">
+<h2 id="ph">A Pewaukee patio, taken up and set right</h2>
+<p class="lead">Paver patio releveling and base repair, approximately 251 sq ft: 209 sq ft of patio and 42 sq ft of sidewalk. Drag the photo, then step through the seven stages of the repair.</p>
+<div class="job grid">
+<figure>
+<div class="ba">
+<div class="before"><img src="https://oasislandscapingwi.com/wp-content/uploads/2026/08/pewaukee-paver-patio-before-releveling-base-repair-1200.webp" alt="Pewaukee paver patio before releveling and base repair" width="1200" height="1200" loading="lazy"><span class="tag l">Before</span></div>
+<div class="after"><img src="https://oasislandscapingwi.com/wp-content/uploads/2026/08/pewaukee-paver-patio-after-releveling-base-repair-1200.webp" alt="The same Pewaukee paver patio after releveling and base repair" width="1200" height="1200" loading="lazy"><span class="tag r">After</span></div>
+<input type="range" min="0" max="100" value="50" aria-label="Before and after: slide right to show more of the before photo">
+<span class="handle" aria-hidden="true"></span>
+</div>
+<figcaption>Camera angle may differ slightly between photos.</figcaption>
+</figure>
+<div>
+<ol class="steps" id="steps"><li><button type="button" data-s="0"><b>1</b><span><strong>Power washing</strong><em>The patio surface was power washed first.</em></span></button></li><li><button type="button" data-s="1"><b>2</b><span><strong>Pavers lifted and saved</strong><em>The existing pavers were taken up and set aside to use again.</em></span></button></li><li><button type="button" data-s="2"><b>3</b><span><strong>Base inspected and compacted</strong><em>With the pavers out, the base was checked and compacted.</em></span></button></li><li><button type="button" data-s="3"><b>4</b><span><strong>Grades adjusted</strong><em>The grades were corrected before anything went back down.</em></span></button></li><li><button type="button" data-s="4"><b>5</b><span><strong>Pavers reinstalled</strong><em>The pavers went back in, predominantly the original ones.</em></span></button></li><li><button type="button" data-s="5"><b>6</b><span><strong>Locking sand</strong><em>Locking sand was applied to the paver joints.</em></span></button></li><li><button type="button" data-s="6"><b>7</b><span><strong>EdgeCrete edging</strong><em>EdgeCrete edging was installed around the pavers.</em></span></button></li></ol>
+<div class="section-box"><svg id="sec" viewBox="0 0 640 320" role="img" aria-labelledby="sect secd"><title id="sect">Cross-section of the patio repair</title><desc id="secd">Illustration of pavers on sand over a compacted base and soil.</desc>
+<rect width="640" height="320" fill="#eef3f8"/>
+<path class="soil" d="M0 250H640V320H0Z" fill="#5b4330"/><circle cx="49" cy="270" r="3.4" fill="#8a6a4c"/><circle cx="290" cy="289" r="2.6" fill="#8a6a4c"/><circle cx="361" cy="287" r="3.4" fill="#8a6a4c"/><circle cx="302" cy="267" r="1.8" fill="#8a6a4c"/><circle cx="314" cy="284" r="2.6" fill="#8a6a4c"/><circle cx="218" cy="267" r="2.7" fill="#8a6a4c"/><circle cx="299" cy="282" r="3.9" fill="#8a6a4c"/><circle cx="389" cy="268" r="2.6" fill="#8a6a4c"/><circle cx="482" cy="288" r="2.8" fill="#8a6a4c"/><circle cx="563" cy="272" r="2.4" fill="#8a6a4c"/><circle cx="303" cy="276" r="1.6" fill="#8a6a4c"/><circle cx="390" cy="280" r="3.5" fill="#8a6a4c"/><circle cx="312" cy="305" r="2.1" fill="#8a6a4c"/><circle cx="540" cy="258" r="1.5" fill="#8a6a4c"/><circle cx="551" cy="267" r="2.8" fill="#8a6a4c"/><circle cx="177" cy="261" r="1.5" fill="#8a6a4c"/><circle cx="484" cy="280" r="3.9" fill="#8a6a4c"/><circle cx="379" cy="293" r="1.6" fill="#8a6a4c"/><circle cx="197" cy="273" r="1.5" fill="#8a6a4c"/><circle cx="450" cy="279" r="3.6" fill="#8a6a4c"/><circle cx="625" cy="292" r="3.5" fill="#8a6a4c"/><circle cx="468" cy="277" r="2.2" fill="#8a6a4c"/><circle cx="518" cy="284" r="3.3" fill="#8a6a4c"/><circle cx="355" cy="260" r="1.6" fill="#8a6a4c"/><circle cx="46" cy="298" r="4.0" fill="#8a6a4c"/><circle cx="177" cy="306" r="3.5" fill="#8a6a4c"/><circle cx="261" cy="266" r="3.4" fill="#8a6a4c"/><circle cx="430" cy="290" r="3.4" fill="#8a6a4c"/><circle cx="353" cy="293" r="1.8" fill="#8a6a4c"/><circle cx="25" cy="268" r="1.6" fill="#8a6a4c"/><circle cx="505" cy="299" r="1.7" fill="#8a6a4c"/><circle cx="479" cy="287" r="2.8" fill="#8a6a4c"/><circle cx="625" cy="290" r="2.5" fill="#8a6a4c"/><circle cx="538" cy="298" r="1.9" fill="#8a6a4c"/><circle cx="195" cy="262" r="3.2" fill="#8a6a4c"/><circle cx="568" cy="264" r="2.5" fill="#8a6a4c"/><circle cx="368" cy="286" r="2.6" fill="#8a6a4c"/><circle cx="269" cy="286" r="2.2" fill="#8a6a4c"/><circle cx="550" cy="267" r="2.9" fill="#8a6a4c"/><circle cx="151" cy="291" r="1.6" fill="#8a6a4c"/><circle cx="505" cy="272" r="3.6" fill="#8a6a4c"/><circle cx="607" cy="297" r="2.2" fill="#8a6a4c"/><circle cx="332" cy="294" r="3.0" fill="#8a6a4c"/><circle cx="126" cy="289" r="1.8" fill="#8a6a4c"/><circle cx="282" cy="264" r="2.6" fill="#8a6a4c"/><circle cx="85" cy="281" r="1.6" fill="#8a6a4c"/><circle cx="506" cy="306" r="3.9" fill="#8a6a4c"/><circle cx="466" cy="270" r="2.3" fill="#8a6a4c"/><circle cx="362" cy="269" r="3.1" fill="#8a6a4c"/><circle cx="414" cy="278" r="1.6" fill="#8a6a4c"/><circle cx="227" cy="260" r="3.9" fill="#8a6a4c"/><circle cx="333" cy="297" r="2.5" fill="#8a6a4c"/><circle cx="296" cy="260" r="1.8" fill="#8a6a4c"/><circle cx="264" cy="284" r="4.0" fill="#8a6a4c"/><circle cx="89" cy="289" r="2.1" fill="#8a6a4c"/><circle cx="212" cy="305" r="1.7" fill="#8a6a4c"/><circle cx="546" cy="265" r="3.4" fill="#8a6a4c"/><circle cx="134" cy="298" r="3.6" fill="#8a6a4c"/><circle cx="13" cy="276" r="3.9" fill="#8a6a4c"/><circle cx="79" cy="285" r="2.2" fill="#8a6a4c"/><circle cx="502" cy="287" r="2.2" fill="#8a6a4c"/><circle cx="567" cy="293" r="1.6" fill="#8a6a4c"/><circle cx="249" cy="289" r="3.9" fill="#8a6a4c"/><circle cx="155" cy="267" r="3.8" fill="#8a6a4c"/><circle cx="190" cy="302" r="4.0" fill="#8a6a4c"/><circle cx="415" cy="299" r="1.5" fill="#8a6a4c"/><circle cx="409" cy="261" r="2.0" fill="#8a6a4c"/><circle cx="188" cy="277" r="2.0" fill="#8a6a4c"/><circle cx="141" cy="267" r="1.6" fill="#8a6a4c"/><circle cx="163" cy="292" r="2.0" fill="#8a6a4c"/>
+<g class="sag" style="opacity:0"><path d="M0 150H64C200 150 230 182 330 180S470 150 576 150H640V250H0Z" fill="#596273"/></g>
+<g class="flat"><path d="M0 150H64L576 156H640V250H0Z" fill="#596273"/></g>
+<g class="loose"><circle cx="251" cy="220" r="3.4" fill="#8d97a6"/><circle cx="386" cy="241" r="3.5" fill="#8d97a6"/><circle cx="602" cy="187" r="3.5" fill="#8d97a6"/><circle cx="488" cy="199" r="3.4" fill="#8d97a6"/><circle cx="204" cy="228" r="3.2" fill="#8d97a6"/><circle cx="570" cy="213" r="3.0" fill="#8d97a6"/><circle cx="162" cy="197" r="3.6" fill="#8d97a6"/><circle cx="543" cy="207" r="3.9" fill="#8d97a6"/><circle cx="73" cy="193" r="3.9" fill="#8d97a6"/><circle cx="613" cy="185" r="2.8" fill="#8d97a6"/><circle cx="39" cy="235" r="4.2" fill="#8d97a6"/><circle cx="492" cy="221" r="3.8" fill="#8d97a6"/><circle cx="404" cy="228" r="4.0" fill="#8d97a6"/><circle cx="445" cy="208" r="3.8" fill="#8d97a6"/><circle cx="598" cy="211" r="4.4" fill="#8d97a6"/><circle cx="145" cy="239" r="2.9" fill="#8d97a6"/><circle cx="44" cy="191" r="3.2" fill="#8d97a6"/><circle cx="272" cy="226" r="3.1" fill="#8d97a6"/><circle cx="316" cy="209" r="3.3" fill="#8d97a6"/><circle cx="403" cy="219" r="2.9" fill="#8d97a6"/><circle cx="607" cy="209" r="3.5" fill="#8d97a6"/><circle cx="352" cy="226" r="4.3" fill="#8d97a6"/><circle cx="37" cy="237" r="2.7" fill="#8d97a6"/><circle cx="628" cy="225" r="3.7" fill="#8d97a6"/><circle cx="342" cy="217" r="4.3" fill="#8d97a6"/><circle cx="590" cy="189" r="3.8" fill="#8d97a6"/><circle cx="224" cy="223" r="4.1" fill="#8d97a6"/><circle cx="595" cy="200" r="2.7" fill="#8d97a6"/><circle cx="72" cy="213" r="4.1" fill="#8d97a6"/><circle cx="503" cy="188" r="2.9" fill="#8d97a6"/><circle cx="76" cy="209" r="4.2" fill="#8d97a6"/><circle cx="28" cy="201" r="3.1" fill="#8d97a6"/><circle cx="433" cy="238" r="2.3" fill="#8d97a6"/><circle cx="627" cy="222" r="3.9" fill="#8d97a6"/><circle cx="394" cy="228" r="3.5" fill="#8d97a6"/><circle cx="572" cy="239" r="4.3" fill="#8d97a6"/><circle cx="293" cy="215" r="2.6" fill="#8d97a6"/><circle cx="44" cy="202" r="2.0" fill="#8d97a6"/><circle cx="118" cy="221" r="3.3" fill="#8d97a6"/><circle cx="210" cy="209" r="2.7" fill="#8d97a6"/><circle cx="277" cy="192" r="3.7" fill="#8d97a6"/><circle cx="355" cy="203" r="2.9" fill="#8d97a6"/><circle cx="149" cy="240" r="4.2" fill="#8d97a6"/><circle cx="393" cy="212" r="4.2" fill="#8d97a6"/><circle cx="403" cy="224" r="4.2" fill="#8d97a6"/><circle cx="580" cy="189" r="3.6" fill="#8d97a6"/><circle cx="527" cy="200" r="3.1" fill="#8d97a6"/><circle cx="251" cy="242" r="2.8" fill="#8d97a6"/><circle cx="272" cy="216" r="2.8" fill="#8d97a6"/><circle cx="355" cy="183" r="4.0" fill="#8d97a6"/><circle cx="601" cy="203" r="2.1" fill="#8d97a6"/><circle cx="611" cy="223" r="2.3" fill="#8d97a6"/><circle cx="348" cy="212" r="2.9" fill="#8d97a6"/><circle cx="369" cy="221" r="3.8" fill="#8d97a6"/><circle cx="509" cy="184" r="3.5" fill="#8d97a6"/><circle cx="29" cy="206" r="2.6" fill="#8d97a6"/><circle cx="475" cy="202" r="3.5" fill="#8d97a6"/><circle cx="335" cy="194" r="2.9" fill="#8d97a6"/><circle cx="328" cy="231" r="2.9" fill="#8d97a6"/><circle cx="617" cy="199" r="2.8" fill="#8d97a6"/><circle cx="394" cy="189" r="3.9" fill="#8d97a6"/><circle cx="35" cy="219" r="3.7" fill="#8d97a6"/><circle cx="142" cy="202" r="3.3" fill="#8d97a6"/><circle cx="283" cy="198" r="2.8" fill="#8d97a6"/><circle cx="453" cy="224" r="3.7" fill="#8d97a6"/><circle cx="112" cy="221" r="2.8" fill="#8d97a6"/><circle cx="349" cy="226" r="4.1" fill="#8d97a6"/><circle cx="456" cy="234" r="4.1" fill="#8d97a6"/><circle cx="181" cy="188" r="2.8" fill="#8d97a6"/><circle cx="231" cy="239" r="3.4" fill="#8d97a6"/></g><g class="tight"><circle cx="285" cy="208" r="3.6" fill="#aab3c0"/><circle cx="42" cy="204" r="2.6" fill="#aab3c0"/><circle cx="596" cy="203" r="3.7" fill="#aab3c0"/><circle cx="356" cy="190" r="3.6" fill="#aab3c0"/><circle cx="361" cy="196" r="2.8" fill="#aab3c0"/><circle cx="538" cy="214" r="2.9" fill="#aab3c0"/><circle cx="434" cy="217" r="2.8" fill="#aab3c0"/><circle cx="427" cy="184" r="3.8" fill="#aab3c0"/><circle cx="167" cy="205" r="2.0" fill="#aab3c0"/><circle cx="530" cy="235" r="3.1" fill="#aab3c0"/><circle cx="235" cy="184" r="3.5" fill="#aab3c0"/><circle cx="539" cy="216" r="3.1" fill="#aab3c0"/><circle cx="240" cy="188" r="3.7" fill="#aab3c0"/><circle cx="301" cy="195" r="3.6" fill="#aab3c0"/><circle cx="54" cy="184" r="3.8" fill="#aab3c0"/><circle cx="532" cy="205" r="3.8" fill="#aab3c0"/><circle cx="448" cy="186" r="2.0" fill="#aab3c0"/><circle cx="131" cy="201" r="3.0" fill="#aab3c0"/><circle cx="252" cy="182" r="3.0" fill="#aab3c0"/><circle cx="431" cy="186" r="3.9" fill="#aab3c0"/><circle cx="124" cy="223" r="2.3" fill="#aab3c0"/><circle cx="561" cy="241" r="3.6" fill="#aab3c0"/><circle cx="70" cy="225" r="2.4" fill="#aab3c0"/><circle cx="133" cy="195" r="2.3" fill="#aab3c0"/><circle cx="288" cy="196" r="3.6" fill="#aab3c0"/><circle cx="15" cy="242" r="3.3" fill="#aab3c0"/><circle cx="417" cy="186" r="3.5" fill="#aab3c0"/><circle cx="262" cy="214" r="3.2" fill="#aab3c0"/><circle cx="540" cy="234" r="2.1" fill="#aab3c0"/><circle cx="338" cy="180" r="3.7" fill="#aab3c0"/><circle cx="137" cy="185" r="2.2" fill="#aab3c0"/><circle cx="78" cy="241" r="3.9" fill="#aab3c0"/><circle cx="96" cy="244" r="3.0" fill="#aab3c0"/><circle cx="168" cy="220" r="2.1" fill="#aab3c0"/><circle cx="403" cy="229" r="3.2" fill="#aab3c0"/><circle cx="377" cy="213" r="2.4" fill="#aab3c0"/><circle cx="344" cy="234" r="2.2" fill="#aab3c0"/><circle cx="576" cy="180" r="3.4" fill="#aab3c0"/><circle cx="397" cy="190" r="3.1" fill="#aab3c0"/><circle cx="51" cy="227" r="2.9" fill="#aab3c0"/><circle cx="562" cy="228" r="3.3" fill="#aab3c0"/><circle cx="52" cy="235" r="2.1" fill="#aab3c0"/><circle cx="516" cy="220" r="2.8" fill="#aab3c0"/><circle cx="436" cy="238" r="2.0" fill="#aab3c0"/><circle cx="231" cy="214" r="3.4" fill="#aab3c0"/><circle cx="81" cy="234" r="2.4" fill="#aab3c0"/><circle cx="141" cy="183" r="3.9" fill="#aab3c0"/><circle cx="391" cy="213" r="2.2" fill="#aab3c0"/><circle cx="134" cy="228" r="3.3" fill="#aab3c0"/><circle cx="334" cy="193" r="3.6" fill="#aab3c0"/><circle cx="13" cy="240" r="2.3" fill="#aab3c0"/><circle cx="406" cy="185" r="3.1" fill="#aab3c0"/><circle cx="585" cy="192" r="3.3" fill="#aab3c0"/><circle cx="392" cy="202" r="3.6" fill="#aab3c0"/><circle cx="357" cy="195" r="2.1" fill="#aab3c0"/><circle cx="125" cy="241" r="3.7" fill="#aab3c0"/><circle cx="299" cy="218" r="3.6" fill="#aab3c0"/><circle cx="45" cy="210" r="2.2" fill="#aab3c0"/><circle cx="110" cy="187" r="3.1" fill="#aab3c0"/><circle cx="585" cy="203" r="3.7" fill="#aab3c0"/><circle cx="255" cy="203" r="3.3" fill="#aab3c0"/><circle cx="473" cy="230" r="2.5" fill="#aab3c0"/><circle cx="621" cy="230" r="3.9" fill="#aab3c0"/><circle cx="577" cy="233" r="3.9" fill="#aab3c0"/><circle cx="392" cy="244" r="2.5" fill="#aab3c0"/><circle cx="430" cy="200" r="2.8" fill="#aab3c0"/><circle cx="590" cy="241" r="2.3" fill="#aab3c0"/><circle cx="418" cy="199" r="2.3" fill="#aab3c0"/><circle cx="517" cy="241" r="3.8" fill="#aab3c0"/><circle cx="537" cy="236" r="3.2" fill="#aab3c0"/><circle cx="198" cy="197" r="2.5" fill="#aab3c0"/><circle cx="211" cy="198" r="3.2" fill="#aab3c0"/><circle cx="330" cy="209" r="3.7" fill="#aab3c0"/><circle cx="558" cy="217" r="3.3" fill="#aab3c0"/><circle cx="431" cy="214" r="3.8" fill="#aab3c0"/><circle cx="322" cy="182" r="2.5" fill="#aab3c0"/><circle cx="399" cy="205" r="2.3" fill="#aab3c0"/><circle cx="377" cy="210" r="2.6" fill="#aab3c0"/><circle cx="155" cy="233" r="4.0" fill="#aab3c0"/><circle cx="499" cy="206" r="2.9" fill="#aab3c0"/><circle cx="578" cy="183" r="3.0" fill="#aab3c0"/><circle cx="82" cy="231" r="3.6" fill="#aab3c0"/><circle cx="54" cy="239" r="3.8" fill="#aab3c0"/><circle cx="248" cy="188" r="3.9" fill="#aab3c0"/><circle cx="268" cy="210" r="3.8" fill="#aab3c0"/><circle cx="272" cy="197" r="2.4" fill="#aab3c0"/><circle cx="45" cy="212" r="2.3" fill="#aab3c0"/><circle cx="54" cy="220" r="2.4" fill="#aab3c0"/><circle cx="101" cy="190" r="2.2" fill="#aab3c0"/><circle cx="278" cy="217" r="2.1" fill="#aab3c0"/><circle cx="471" cy="223" r="2.0" fill="#aab3c0"/><circle cx="350" cy="222" r="2.9" fill="#aab3c0"/><circle cx="505" cy="189" r="2.4" fill="#aab3c0"/><circle cx="607" cy="242" r="2.8" fill="#aab3c0"/><circle cx="565" cy="220" r="2.2" fill="#aab3c0"/><circle cx="289" cy="189" r="3.3" fill="#aab3c0"/><circle cx="123" cy="236" r="3.8" fill="#aab3c0"/><circle cx="264" cy="192" r="3.1" fill="#aab3c0"/><circle cx="391" cy="227" r="3.5" fill="#aab3c0"/><circle cx="310" cy="213" r="2.2" fill="#aab3c0"/><circle cx="354" cy="194" r="3.3" fill="#aab3c0"/><circle cx="528" cy="225" r="2.1" fill="#aab3c0"/><circle cx="309" cy="203" r="3.3" fill="#aab3c0"/><circle cx="161" cy="202" r="2.7" fill="#aab3c0"/><circle cx="473" cy="195" r="2.2" fill="#aab3c0"/><circle cx="581" cy="198" r="3.8" fill="#aab3c0"/><circle cx="619" cy="233" r="3.1" fill="#aab3c0"/><circle cx="199" cy="238" r="3.0" fill="#aab3c0"/><circle cx="188" cy="188" r="2.2" fill="#aab3c0"/><circle cx="193" cy="230" r="2.7" fill="#aab3c0"/><circle cx="280" cy="214" r="2.8" fill="#aab3c0"/><circle cx="147" cy="185" r="3.0" fill="#aab3c0"/><circle cx="285" cy="211" r="3.4" fill="#aab3c0"/><circle cx="535" cy="225" r="3.8" fill="#aab3c0"/><circle cx="421" cy="237" r="3.1" fill="#aab3c0"/><circle cx="78" cy="225" r="3.0" fill="#aab3c0"/><circle cx="122" cy="199" r="2.5" fill="#aab3c0"/><circle cx="110" cy="194" r="3.1" fill="#aab3c0"/><circle cx="122" cy="203" r="3.4" fill="#aab3c0"/><circle cx="588" cy="233" r="3.3" fill="#aab3c0"/><circle cx="408" cy="196" r="3.2" fill="#aab3c0"/><circle cx="157" cy="230" r="3.6" fill="#aab3c0"/><circle cx="565" cy="201" r="3.1" fill="#aab3c0"/><circle cx="214" cy="212" r="2.7" fill="#aab3c0"/><circle cx="308" cy="183" r="3.7" fill="#aab3c0"/><circle cx="463" cy="232" r="3.9" fill="#aab3c0"/><circle cx="400" cy="220" r="3.1" fill="#aab3c0"/><circle cx="605" cy="219" r="3.3" fill="#aab3c0"/><circle cx="549" cy="218" r="3.8" fill="#aab3c0"/><circle cx="503" cy="183" r="3.2" fill="#aab3c0"/><circle cx="10" cy="193" r="3.5" fill="#aab3c0"/><circle cx="247" cy="242" r="2.3" fill="#aab3c0"/><circle cx="479" cy="205" r="2.4" fill="#aab3c0"/><circle cx="550" cy="207" r="2.1" fill="#aab3c0"/><circle cx="520" cy="236" r="2.2" fill="#aab3c0"/><circle cx="298" cy="199" r="2.3" fill="#aab3c0"/><circle cx="98" cy="186" r="2.1" fill="#aab3c0"/><circle cx="247" cy="244" r="2.2" fill="#aab3c0"/><circle cx="559" cy="182" r="3.9" fill="#aab3c0"/><circle cx="338" cy="222" r="3.7" fill="#aab3c0"/><circle cx="145" cy="190" r="3.7" fill="#aab3c0"/><circle cx="623" cy="184" r="3.4" fill="#aab3c0"/><circle cx="359" cy="206" r="3.9" fill="#aab3c0"/><circle cx="212" cy="235" r="3.4" fill="#aab3c0"/><circle cx="234" cy="242" r="2.6" fill="#aab3c0"/><circle cx="51" cy="232" r="2.2" fill="#aab3c0"/><circle cx="213" cy="200" r="2.8" fill="#aab3c0"/><circle cx="492" cy="188" r="3.1" fill="#aab3c0"/><circle cx="440" cy="206" r="3.3" fill="#aab3c0"/><circle cx="319" cy="182" r="2.9" fill="#aab3c0"/><circle cx="419" cy="236" r="2.4" fill="#aab3c0"/><circle cx="46" cy="212" r="2.7" fill="#aab3c0"/><circle cx="387" cy="237" r="3.1" fill="#aab3c0"/><circle cx="618" cy="231" r="2.4" fill="#aab3c0"/><circle cx="10" cy="206" r="2.5" fill="#aab3c0"/><circle cx="386" cy="198" r="3.7" fill="#aab3c0"/><circle cx="554" cy="204" r="2.3" fill="#aab3c0"/><circle cx="30" cy="201" r="3.2" fill="#aab3c0"/><circle cx="523" cy="201" r="3.3" fill="#aab3c0"/><circle cx="150" cy="194" r="3.2" fill="#aab3c0"/><circle cx="461" cy="242" r="2.4" fill="#aab3c0"/><circle cx="30" cy="231" r="2.9" fill="#aab3c0"/><circle cx="425" cy="184" r="3.4" fill="#aab3c0"/><circle cx="60" cy="210" r="2.8" fill="#aab3c0"/><circle cx="414" cy="243" r="2.1" fill="#aab3c0"/><circle cx="232" cy="210" r="2.2" fill="#aab3c0"/><circle cx="493" cy="204" r="2.3" fill="#aab3c0"/><circle cx="126" cy="224" r="3.8" fill="#aab3c0"/><circle cx="616" cy="186" r="3.6" fill="#aab3c0"/><circle cx="305" cy="215" r="4.0" fill="#aab3c0"/><circle cx="484" cy="218" r="3.0" fill="#aab3c0"/><circle cx="582" cy="214" r="2.1" fill="#aab3c0"/><circle cx="353" cy="224" r="2.6" fill="#aab3c0"/><circle cx="66" cy="235" r="3.9" fill="#aab3c0"/><circle cx="614" cy="180" r="2.2" fill="#aab3c0"/><circle cx="100" cy="182" r="2.3" fill="#aab3c0"/><circle cx="45" cy="241" r="2.1" fill="#aab3c0"/><circle cx="529" cy="222" r="2.4" fill="#aab3c0"/><circle cx="496" cy="223" r="3.6" fill="#aab3c0"/><circle cx="367" cy="184" r="2.8" fill="#aab3c0"/><circle cx="629" cy="230" r="2.2" fill="#aab3c0"/><circle cx="308" cy="203" r="3.7" fill="#aab3c0"/><circle cx="125" cy="244" r="2.8" fill="#aab3c0"/><circle cx="350" cy="231" r="2.3" fill="#aab3c0"/><circle cx="403" cy="225" r="3.8" fill="#aab3c0"/><circle cx="379" cy="233" r="2.9" fill="#aab3c0"/><circle cx="463" cy="241" r="2.7" fill="#aab3c0"/><circle cx="181" cy="244" r="3.4" fill="#aab3c0"/><circle cx="628" cy="229" r="3.9" fill="#aab3c0"/><circle cx="51" cy="199" r="2.3" fill="#aab3c0"/><circle cx="31" cy="239" r="2.2" fill="#aab3c0"/><circle cx="107" cy="220" r="2.5" fill="#aab3c0"/><circle cx="65" cy="186" r="2.9" fill="#aab3c0"/><circle cx="349" cy="227" r="2.0" fill="#aab3c0"/><circle cx="207" cy="231" r="3.6" fill="#aab3c0"/><circle cx="115" cy="223" r="3.1" fill="#aab3c0"/><circle cx="120" cy="237" r="2.2" fill="#aab3c0"/><circle cx="223" cy="210" r="3.4" fill="#aab3c0"/><circle cx="164" cy="198" r="3.2" fill="#aab3c0"/><circle cx="19" cy="194" r="2.5" fill="#aab3c0"/><circle cx="221" cy="208" r="3.7" fill="#aab3c0"/><circle cx="535" cy="233" r="3.0" fill="#aab3c0"/><circle cx="626" cy="220" r="3.6" fill="#aab3c0"/><circle cx="556" cy="204" r="2.9" fill="#aab3c0"/><circle cx="89" cy="185" r="3.7" fill="#aab3c0"/><circle cx="123" cy="183" r="3.7" fill="#aab3c0"/><circle cx="111" cy="205" r="3.9" fill="#aab3c0"/><circle cx="269" cy="190" r="2.2" fill="#aab3c0"/><circle cx="416" cy="208" r="3.7" fill="#aab3c0"/><circle cx="119" cy="242" r="3.5" fill="#aab3c0"/><circle cx="362" cy="231" r="3.2" fill="#aab3c0"/><circle cx="464" cy="194" r="2.6" fill="#aab3c0"/><circle cx="616" cy="236" r="3.6" fill="#aab3c0"/><circle cx="218" cy="194" r="3.1" fill="#aab3c0"/><circle cx="483" cy="218" r="3.5" fill="#aab3c0"/><circle cx="87" cy="223" r="2.7" fill="#aab3c0"/><circle cx="504" cy="189" r="3.8" fill="#aab3c0"/><circle cx="381" cy="234" r="3.6" fill="#aab3c0"/><circle cx="76" cy="207" r="2.5" fill="#aab3c0"/><circle cx="71" cy="222" r="2.5" fill="#aab3c0"/><circle cx="457" cy="190" r="2.5" fill="#aab3c0"/><circle cx="338" cy="201" r="3.5" fill="#aab3c0"/><circle cx="219" cy="207" r="3.7" fill="#aab3c0"/><circle cx="482" cy="233" r="2.7" fill="#aab3c0"/><circle cx="203" cy="232" r="3.0" fill="#aab3c0"/><circle cx="424" cy="240" r="4.0" fill="#aab3c0"/><circle cx="43" cy="217" r="3.9" fill="#aab3c0"/><circle cx="26" cy="203" r="3.8" fill="#aab3c0"/><circle cx="36" cy="199" r="2.6" fill="#aab3c0"/><circle cx="539" cy="187" r="3.3" fill="#aab3c0"/></g>
+<g class="sag" style="opacity:0"><path d="M64 150C200 150 230 182 330 180S470 150 576 150" fill="none" stroke="#d9b97c" stroke-width="12"/></g>
+<g class="flat bed"><path d="M64 153L576 159" fill="none" stroke="#d9b97c" stroke-width="7"/></g>
+<g class="grade"><path d="M40 108L600 117" stroke="#064caf" stroke-width="3" stroke-dasharray="10 7" fill="none"/><path d="M40 98v20M600 107v20" stroke="#064caf" stroke-width="3"/><text x="44" y="94">Grade line</text></g>
+<g class="pavers"><g class="pv" style="transform:translate(0,0)"><rect x="64" y="120" width="60" height="30" rx="2"/><g class="grime"><circle cx="78" cy="126" r="4"/><circle cx="102" cy="130" r="6"/><circle cx="114" cy="124" r="3"/></g></g><g class="pv" style="transform:translate(0,0)"><rect x="128" y="120" width="60" height="30" rx="2"/><g class="grime"><circle cx="142" cy="126" r="4"/><circle cx="166" cy="130" r="6"/><circle cx="178" cy="124" r="3"/></g></g><g class="pv" style="transform:translate(0,0)"><rect x="192" y="120" width="60" height="30" rx="2"/><g class="grime"><circle cx="206" cy="126" r="4"/><circle cx="230" cy="130" r="6"/><circle cx="242" cy="124" r="3"/></g></g><g class="pv" style="transform:translate(0,0)"><rect x="256" y="120" width="60" height="30" rx="2"/><g class="grime"><circle cx="270" cy="126" r="4"/><circle cx="294" cy="130" r="6"/><circle cx="306" cy="124" r="3"/></g></g><g class="pv new" style="transform:translate(0,0)"><rect x="320" y="120" width="60" height="30" rx="2"/><g class="grime"><circle cx="334" cy="126" r="4"/><circle cx="358" cy="130" r="6"/><circle cx="370" cy="124" r="3"/></g></g><g class="pv" style="transform:translate(0,0)"><rect x="384" y="120" width="60" height="30" rx="2"/><g class="grime"><circle cx="398" cy="126" r="4"/><circle cx="422" cy="130" r="6"/><circle cx="434" cy="124" r="3"/></g></g><g class="pv" style="transform:translate(0,0)"><rect x="448" y="120" width="60" height="30" rx="2"/><g class="grime"><circle cx="462" cy="126" r="4"/><circle cx="486" cy="130" r="6"/><circle cx="498" cy="124" r="3"/></g></g><g class="pv" style="transform:translate(0,0)"><rect x="512" y="120" width="60" height="30" rx="2"/><g class="grime"><circle cx="526" cy="126" r="4"/><circle cx="550" cy="130" r="6"/><circle cx="562" cy="124" r="3"/></g></g></g>
+<g class="sand" fill="#e8c67f"><rect x="124" y="121" width="4" height="29"/><rect x="188" y="121" width="4" height="29"/><rect x="252" y="121" width="4" height="29"/><rect x="316" y="121" width="4" height="29"/><rect x="380" y="121" width="4" height="29"/><rect x="444" y="121" width="4" height="29"/><rect x="508" y="121" width="4" height="29"/><path d="M66 116h508v4H66z"/></g>
+<g class="edge" fill="#85c944" stroke="#102b50" stroke-width="2"><path d="M62 126v34H30q6-30 32-34z"/><path d="M574 126v34h34q-8-30-34-34z"/></g>
+<g class="spray" stroke="#064caf" stroke-width="4" stroke-linecap="round" fill="none"><path d="M470 40l34-22 8 10-34 22z" fill="#102b50" stroke="none"/><path d="M466 52l-50 50M474 58l-28 52M460 46l-70 34M482 60l-4 48"/></g>
+<g class="tamp"><path d="M290 40h60M320 40v60" stroke="#102b50" stroke-width="10" fill="none"/><rect x="276" y="100" width="88" height="22" fill="#102b50"/><path d="M262 132v26M378 132v26M252 148l10 12 10-12M368 148l10 12 10-12" stroke="#85c944" stroke-width="5" fill="none"/></g>
+</svg><p class="now" id="now" aria-live="polite"><b>Seven steps, one patio</b>Power washing, lifting the pavers, compacting the base, grading, reinstalling, locking sand and edging.</p></div>
+<div class="ctrl"><button class="btn o" type="button" id="back">Back</button><button class="btn" type="button" id="next">Next step</button></div>
+</div>
+</div>
+<div class="sink dark joints">
+<div><h3>Is your patio sinking?</h3><p>Tell Oasis where it is, about how big it is and what you're seeing. Estimates are free.</p></div>
+<div class="btns"><a class="btn g" href="tel:+12626133794">Call 262-613-3794</a><a class="btn o second" href="mailto:contact@oasislandscapingwi.com?subject=Sinking%20patio%20estimate&amp;body=Hi%20Oasis%2C%0A%0AMy%20patio%20is%20sinking%20and%20I'd%20like%20a%20free%20estimate.%0A%0AMy%20name%3A%0APhone%3A%0AStreet%20address%20or%20town%3A%0AApproximate%20patio%20size%3A%0AWhat%20I'm%20seeing%20(low%20spots%2C%20wobbly%20pavers%2C%20pooling%20water%2C%20loose%20edges)%3A%0A%0AI%20can%20attach%20photos.%0A%0AThank%20you">Email your patio details</a></div>
+</div>
+</div></section>
+
+<section class="pad work" aria-labelledby="wh"><div class="wrap">
+<h2 id="wh">Beds, rock and lawns too</h2>
+<div class="shots grid">
+<figure><img src="https://oasislandscapingwi.com/wp-content/uploads/2026/08/sussex-mississippi-river-rock-landscape-after-600.webp" alt="Mississippi River rock bed in Sussex" width="600" height="600" loading="lazy"><figcaption><strong>Sussex rock renovation.</strong> Overgrown bed cleared and reshaped around the existing tree, then fabric, edging and Mississippi River rock.</figcaption></figure>
+<figure><img src="https://oasislandscapingwi.com/wp-content/uploads/2026/08/homepage-mulch-service-card-600.webp" alt="Mulch bed" width="600" height="600" loading="lazy"><figcaption><strong>Mulch beds.</strong> Decorative rock and mulch beds, with paver borders and edging available.</figcaption></figure>
+<div class="grading dark joints"><strong>4,263</strong><h3>sq ft in Waukesha, approximately</h3><p>Residential grading and lawn restoration: grade corrected, blended topsoil, premium seed and straw mulch.</p></div>
+</div>
+<ul class="svc" aria-label="Services"><li>Landscape installation</li><li>Planting</li><li>Decorative rock and mulch beds</li><li>Sod installation</li><li>Lawn seeding</li><li>Retaining walls</li><li>Paver patios</li><li>Paver walkways</li><li>Paver borders and edging</li><li>Fencing</li><li>Drainage and grading</li><li>Snow removal</li><li>Weekly lawn mowing</li></ul>
+</div></section>
+
+<section class="pad" aria-labelledby="rh"><div class="wrap talk grid">
+<div>
+<h2 id="rh">From Oasis customers</h2>
+<blockquote><p>"Marino and Rafael are great people to work with. They explain what they can do and are honest and have great workers. You won't be disappointed."</p><footer>George Brown</footer></blockquote>
+<blockquote><p>"Oasis Landscape did a fantastic job executing a sizeable bed edging and mulch installation project."</p><footer>Jim Connell</footer></blockquote>
+<a class="tl" href="https://www.google.com/maps/search/?api=1&amp;query=Oasis+Lawncare+Landscape+Waukesha+WI">★ 4.9 on Google</a>
+</div>
+<div class="card dark joints">
+<h3>Get a free estimate</h3>
+<a class="num" href="tel:+12626133794">262-613-3794</a>
+<p><a href="mailto:contact@oasislandscapingwi.com?subject=Free%20estimate%20request&amp;body=Hi%20Oasis%2C%0A%0AI'd%20like%20a%20free%20estimate%20for%3A%0A%0AMy%20town%3A%0AMy%20phone%3A%0A%0AThank%20you">contact@oasislandscapingwi.com</a></p>
+<p>Waukesha, Wisconsin<br>Local, insured crew serving Waukesha County</p>
+<div class="social"><a href="https://www.instagram.com/oasislandscapingwi/">Instagram</a><a href="https://www.facebook.com/oasislandscapingllc">Facebook</a></div>
+</div>
+</div></section>
+
+<div class="close"><div class="wrap"><h2>A first look at your new site</h2><a class="btn" href="tel:+12626133794">Call 262-613-3794</a></div></div>
+</main>
+<footer class="site dark"><div class="wrap">Website by Cream City Post · Independent website concept, not the official Oasis Lawncare &amp; Landscape site. Logo, services, project details, photos and reviews from oasislandscapingwi.com; rating from Google.</div></footer>
+<div class="callbar"><a class="btn g" href="tel:+12626133794">Call 262-613-3794</a><a class="btn o" href="mailto:contact@oasislandscapingwi.com?subject=Free%20estimate%20request&amp;body=Hi%20Oasis%2C%0A%0AI'd%20like%20a%20free%20estimate%20for%3A%0A%0AMy%20town%3A%0AMy%20phone%3A%0A%0AThank%20you">Email</a></div>
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var ba=document.querySelector('.ba'),r=ba.querySelector('input');
+function slide(){ba.style.setProperty('--v',r.value/100);r.setAttribute('aria-valuetext',r.value+'% before photo, '+(100-r.value)+'% after photo')}
+r.addEventListener('input',slide);slide();
+var svg=document.getElementById('sec'),now=document.getElementById('now'),btns=[].slice.call(document.querySelectorAll('#steps button')),back=document.getElementById('back'),next=document.getElementById('next'),cur=0;
+var pv=svg.querySelectorAll('.pv');
+var sagY=[0,8,19,28,30,19,7,0];
+function all(s,o){[].forEach.call(svg.querySelectorAll(s),function(e){e.style.opacity=o?1:0})}
+function show(i){
+ cur=i;
+ [].forEach.call(pv,function(p,k){
+  var t;
+  if(i===0)t='translate(0px,'+sagY[k]+'px)';
+  else if(i<4)t='translate('+(k%4*66+(k<4?0:8)-k*64+130)+'px,'+(k<4?-58:-90)+'px)';
+  else t='translate(0px,'+(k*.8)+'px)';
+  p.style.transform=t;
+ });
+ all('.grime',0);
+ [].forEach.call(svg.querySelectorAll('.grime'),function(g,k){if(i===0&&k<4)g.style.opacity=1});
+ all('.sag',i<3);all('.flat',i>=3);
+ all('.loose',i<2);all('.tight',i>=2);
+ all('.spray',i===0);all('.tamp',i===2);all('.grade',i===3);
+ all('.sand',i>=5);all('.edge',i>=6);
+ var b=btns[i];
+ now.innerHTML='<b>Step '+(i+1)+' of 7: '+b.querySelector('strong').textContent+'</b>'+b.querySelector('em').textContent;
+ document.getElementById('secd').textContent=b.querySelector('em').textContent;
+ btns.forEach(function(x,k){x.classList.toggle('done',k<i);if(k===i)x.setAttribute('aria-current','step');else x.removeAttribute('aria-current')});
+ back.disabled=i===0;next.textContent=i===6?'Start over':'Next step';
+}
+btns.forEach(function(b,i){b.addEventListener('click',function(){show(i)})});
+back.addEventListener('click',function(){show(Math.max(0,cur-1))});
+next.addEventListener('click',function(){show(cur===6?0:cur+1)});
+show(0);
+var m=document.querySelector('.menu');document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.open){m.open=false;m.querySelector('summary').focus()}});
+})();
+</script>
+</body>
+</html>
