@@ -13,6 +13,7 @@
 - Dec 28 scheduled run (~8 AM CT): CCP-394 and 395 v1 shipped, 0 credits (Sonnet helpers; 394 photo-free, 395 photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-396 (Dec 28 ~2:08 PM CT, scheduled run)
 done — CCP-394 v1 (Dec 28 ~8 AM CT scheduled run; 0 credits; ready1a2bd00a0c44417f SENT to Tyler only; photo-free, dirty-carpet hero with wand swath, "Tap what needs cleaning" room to one-visit ticket and mailto; email domain and 5.0 to confirm; typeset name)
 done — CCP-395 v1 (Dec 28 ~8 AM CT scheduled run; 0 credits; ready1a2bd00a3c19b617 SENT to Tyler only; drawn limb over crane photo, "Walk the limb" 4-stop climber to mailto; logo and 4 photos i0.wp.com unseen)
 done — CCP-392 v2 (Dec 27 ~5 PM CT scheduled run; 0 credits; ready1a2b9c1b01a3403e SENT to Tyler only; 1916 removed from history quote, 1917 kept; start year, name and photos still to confirm)
