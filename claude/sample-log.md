@@ -8,12 +8,12 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 27 scheduled run (~2 PM CT): CCP-390, 391, 392 and 393 v1 shipped, 0 credits (Sonnet helpers; 393 photo-free, other photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 27 scheduled run (~5 PM CT): CCP-392 v2 shipped (founding-year copy fix), 0 credits. Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 28 scheduled run (~8 AM CT): CCP-394 and 395 v1 shipped, 0 credits (Sonnet helpers; 394 photo-free, 395 photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 28 scheduled run (~2 PM CT): CCP-396 v1 shipped, 0 credits (Sonnet helper; photos hotlinked unseen; live page confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-396 (Dec 28 ~2:08 PM CT, scheduled run)
+done — CCP-396 v1 (Dec 28 ~2 PM CT scheduled run; 0 credits; ready1a2be49af6715b15 SENT to Tyler only; viewfinder motif, 6-job "photo quote" shot list to mailto; photo-by-email, shot lists, 4.9 and 2025 award to confirm; typeset name; 4 photos hotlinked unseen)
 done — CCP-394 v1 (Dec 28 ~8 AM CT scheduled run; 0 credits; ready1a2bd00a0c44417f SENT to Tyler only; photo-free, dirty-carpet hero with wand swath, "Tap what needs cleaning" room to one-visit ticket and mailto; email domain and 5.0 to confirm; typeset name)
 done — CCP-395 v1 (Dec 28 ~8 AM CT scheduled run; 0 credits; ready1a2bd00a3c19b617 SENT to Tyler only; drawn limb over crane photo, "Walk the limb" 4-stop climber to mailto; logo and 4 photos i0.wp.com unseen)
 done — CCP-392 v2 (Dec 27 ~5 PM CT scheduled run; 0 credits; ready1a2b9c1b01a3403e SENT to Tyler only; 1916 removed from history quote, 1917 kept; start year, name and photos still to confirm)
@@ -222,6 +222,7 @@ CCP-392 brief1a2b8e9b67f9de4b handled; v1 ready1a2b923ad6cc789c SENT, 0 credits.
 CCP-393 brief1a2b8e9dcf2f4831 handled; v1 ready1a2b923ae7d52a28 SENT, 0 credits.
 CCP-394 brief1a2bcc881cad217d handled; v1 ready1a2bd00a0c44417f SENT, 0 credits.
 CCP-395 brief1a2bcc8ae54d57df handled; v1 ready1a2bd00a3c19b617 SENT, 0 credits.
+CCP-396 brief1a2be0d9a1b49bfe handled; v1 ready1a2be49af6715b15 SENT, 0 credits.
 CCP-333 brief1a28e6fddc93dcc7 handled; v1 ready1a28ea42bee8f5c5 SENT, 0 credits.
 CCP-335 brief1a28e7004cd5ad3e handled; v1 ready1a28ea42bd227d7f SENT, 0 credits.
 CCP-345 brief1a28e702ac415d90 handled; v1 ready1a28ea42d1a06487 SENT, 0 credits.
@@ -523,6 +524,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-393 | Same Day Garage Door Repair Milwaukee | Garage doors, Milwaukee | brief 1a2b8e9dcf2f4831 | v1 | same-day-garage-door-repair/ | Ready emailed Dec 27; What is the door doing? picker, 0 credits |
 | CCP-394 | T.E.G Carpet & Furniture Steam Cleaning | Carpet cleaning, Milwaukee | brief 1a2bcc881cad217d | v1 | teg-carpet-steam-cleaning/ | Ready emailed Dec 28; Tap what needs cleaning room, 0 credits |
 | CCP-395 | Limbwalkers Tree Service | Tree service, Muskego | brief 1a2bcc8ae54d57df | v1 | limbwalkers-tree-service/ | Ready emailed Dec 28; Walk the limb climber, 0 credits |
+| CCP-396 | Trusted Electric | Electrical, Pewaukee | brief 1a2be0d9a1b49bfe | v1 | trusted-electric/ | Ready emailed Dec 28; photo-quote shot list, photos unseen, 0 credits |
 | CCP-325 | Urban's Plumbing | Plumbing, Menomonee Falls | brief 1a2842389edb63c1 | v1 | urbans-plumbing/ | Ready emailed Dec 17; service finder + county check, photo-free, 0 credits |
 | CCP-322 | Zombor Home Repair | Handyman, Pewaukee (Facebook only) | brief 1a284235fd9195c5 | v2 | zombor-home-repair/ | v2 ready emailed Dec 17 (builder note removed); pick-a-door quote, photo-free, 0 credits |
 | CCP-321 | Zapata painting LLC | Painting, Waukesha (Facebook only) | brief 1a2842329b0392a1 | v2 | zapata-painting/ | v2 ready emailed Dec 17 (builder note removed); project planner, photo-free, 0 credits |
