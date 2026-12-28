@@ -13,6 +13,8 @@
 - Dec 27 scheduled run (~5 PM CT): CCP-392 v2 shipped (founding-year copy fix), 0 credits. Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-394 (Dec 28 8:07 AM CT, scheduled run)
+in progress — CCP-395 (Dec 28 8:07 AM CT, scheduled run)
 done — CCP-392 v2 (Dec 27 ~5 PM CT scheduled run; 0 credits; ready1a2b9c1b01a3403e SENT to Tyler only; 1916 removed from history quote, 1917 kept; start year, name and photos still to confirm)
 done — CCP-390 v1 (Dec 27 ~2 PM CT scheduled run; 0 credits; ready1a2b923a8d45eeaa SENT to Tyler only; color-block doors, "Paint the door" faux-wood brush with note to sms/mailto; joined before/after shown whole, no slider; insured and 24-48 hour estimates to confirm; Wix logo and 2 photos hotlinked unseen)
 done — CCP-391 v1 (Dec 27 ~2 PM CT scheduled run; 0 credits; ready1a2b923aaf289e49 SENT to Tyler only; porch before/after slider + "Five doors" job note to mailto + open-now; 19 years vs over a decade left out; emails conflict; logo and 4 photos hotlinked unseen)
