@@ -13,6 +13,10 @@
 - Dec 28 scheduled run (~2 PM CT): CCP-396 v1 shipped, 0 credits (Sonnet helper; photos hotlinked unseen; live page confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-400 (Dec 29 ~2:05 PM CT, scheduled run)
+in progress — CCP-401 (Dec 29 ~2:05 PM CT, scheduled run)
+in progress — CCP-402 (Dec 29 ~2:05 PM CT, scheduled run)
+in progress — CCP-410 (Dec 29 ~2:05 PM CT, scheduled run)
 done — CCP-396 v1 (Dec 28 ~2 PM CT scheduled run; 0 credits; ready1a2be49af6715b15 SENT to Tyler only; viewfinder motif, 6-job "photo quote" shot list to mailto; photo-by-email, shot lists, 4.9 and 2025 award to confirm; typeset name; 4 photos hotlinked unseen)
 done — CCP-394 v1 (Dec 28 ~8 AM CT scheduled run; 0 credits; ready1a2bd00a0c44417f SENT to Tyler only; photo-free, dirty-carpet hero with wand swath, "Tap what needs cleaning" room to one-visit ticket and mailto; email domain and 5.0 to confirm; typeset name)
 done — CCP-395 v1 (Dec 28 ~8 AM CT scheduled run; 0 credits; ready1a2bd00a3c19b617 SENT to Tyler only; drawn limb over crane photo, "Walk the limb" 4-stop climber to mailto; logo and 4 photos i0.wp.com unseen)
