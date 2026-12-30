@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Quality Pro Painting — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23292d6a'/%3E%3Crect x='6' y='6' width='18' height='8' rx='2' fill='%23fed03d'/%3E%3Cpath d='M24 10h3v8H16v3' fill='none' stroke='%23fff' stroke-width='2'/%3E%3Crect x='14' y='21' width='4' height='8' rx='1' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#292d6a;--blue:#0268b4;--yellow:#fed03d;--red:#cf2e2e;--white:#fff;--plaster:#f2efe8;--plaster2:#e6e1d6;--ink:#1d2047;--soft:#4a4d6c;--line:#cfc9ba;
+--tile:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='112' viewBox='0 0 80 112'%3E%3Crect width='80' height='112' fill='%23292d6a'/%3E%3Cg fill='none' stroke='%230268b4' stroke-width='3'%3E%3Cpath d='M0 56C0 25 18 6 40 0C62 6 80 25 80 56C80 87 62 106 40 112C18 106 0 87 0 56Z'/%3E%3C/g%3E%3Cpath d='M40 96V40' stroke='%23fed03d' stroke-width='2.500'/%3E%3Cpath d='M40 20C49 28 49 39 40 46C31 39 31 28 40 20Z' fill='%23fed03d'/%3E%3Cg fill='%230268b4'%3E%3Cpath d='M40 68C25 68 16 58 15 45C30 46 39 54 40 68ZM40 68C55 68 64 58 65 45C50 46 41 54 40 68Z'/%3E%3C/g%3E%3Cg fill='%23fff'%3E%3Cpath d='M40 90C30 90 23 83 22 74C32 75 39 80 40 90ZM40 90C50 90 57 83 58 74C48 75 41 80 40 90Z'/%3E%3C/g%3E%3Cg fill='%23fed03d'%3E%3Ccircle cx='0' cy='0' r='9'/%3E%3Ccircle cx='80' cy='0' r='9'/%3E%3Ccircle cx='0' cy='112' r='9'/%3E%3Ccircle cx='80' cy='112' r='9'/%3E%3C/g%3E%3C/svg%3E")}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:400 17px/1.55 "Work Sans",system-ui,sans-serif;color:var(--ink);background:var(--plaster)}
+h1,h2,h3{font-family:Syne,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.01em}
+h2{font-size:clamp(1.9rem,3.8vw,3.1rem)}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.navy :focus-visible{outline-color:var(--yellow)}
+.wrap{max-width:1180px;margin:0 auto;padding-left:24px;padding-right:24px}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:4px solid var(--navy)}
+.bar{display:flex;align-items:center;gap:14px;min-height:70px;max-width:1360px;margin:0 auto;padding:6px 20px}
+.logo{display:flex;align-items:center;min-height:44px;text-decoration:none;margin-right:auto}
+.logo img{width:150px;max-width:100%;height:auto}
+.logo b{font:800 1.05rem/1 Syne,sans-serif;color:var(--navy)}
+nav ul{list-style:none;display:flex;gap:2px}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 10px;color:var(--navy);text-decoration:none;font-weight:500;font-size:.95rem}
+nav a:hover{box-shadow:inset 0 -4px var(--yellow)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:10px 22px;font:600 1rem/1.2 "Work Sans",sans-serif;text-decoration:none;border:2px solid var(--navy);color:var(--navy);background:transparent;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--navy)}
+.btn.y{background:var(--yellow)}
+.btn.n{background:var(--navy);color:#fff}
+.btn.n:hover{box-shadow:4px 4px 0 var(--yellow)}
+header .btn{min-height:44px;padding:8px 16px;white-space:nowrap}
+details.menu{display:none}
+details.menu summary{list-style:none;width:44px;height:44px;border:2px solid var(--navy);display:grid;place-items:center;cursor:pointer}
+details.menu summary::-webkit-details-marker{display:none}
+details.menu ul{position:absolute;left:0;right:0;top:100%;background:#fff;list-style:none;border-bottom:4px solid var(--navy);padding:8px 20px}
+details.menu a{display:flex;align-items:center;min-height:48px;color:var(--navy);text-decoration:none;font-weight:600;border-bottom:1px solid var(--line)}
+@media(max-width:1179px){nav.wide{display:none}details.menu{display:block}}
+
+/* hero: a wall hung in drops */
+.hero{display:grid;grid-template-columns:minmax(0,45fr) minmax(0,55fr);height:clamp(560px,calc(100svh - 74px),720px);background:var(--plaster);border-bottom:4px solid var(--navy)}
+.copy{align-self:center;padding:24px clamp(20px,3.4vw,56px)}
+.copy h1{font-size:clamp(2.6rem,5vw,4.6rem);margin-bottom:20px;color:var(--navy)}
+.copy h1>span{display:block;white-space:nowrap}
+.sw{position:relative;isolation:isolate;display:inline-block}
+.sw svg{position:absolute;left:-3%;bottom:-.04em;width:108%;height:.42em;z-index:-1}
+.pp{background:repeating-linear-gradient(90deg,#0268b4 0 .11em,#292d6a .11em .15em,#0268b4 .15em .18em,#292d6a .18em .22em);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.12em;margin-bottom:-.12em}
+.copy p{font-size:clamp(1.02rem,1.4vw,1.2rem);max-width:30em;color:var(--soft)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.wall{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr);min-height:0;border-left:2px solid var(--line)}
+.drop{position:relative;min-height:0;overflow:hidden;box-shadow:inset 1px 0 rgba(255,255,255,.55),inset -1px 0 rgba(29,32,71,.28)}
+.photo{background:#8d8a84}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.paint{background:var(--plaster2)}
+.paint svg{width:100%;height:100%;display:block}
+.paper{background:var(--tile) 0 0/80px 112px}
+.paper::after,.sheet::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.1),transparent 30%,transparent 80%,rgba(0,0,0,.14))}
+.hang{background:var(--plaster);overflow:hidden}
+.hang::before{content:"";position:absolute;left:0;right:0;top:80%;border-top:1.5px dashed #8b877c}
+.sheet{position:absolute;left:0;width:calc(100% - 26px);top:0;height:60%;background:var(--tile) 0 0/80px 112px;filter:drop-shadow(3px 0 3px rgba(29,32,71,.25))}
+.curl{position:absolute;left:0;width:calc(100% - 26px);top:calc(60% - 2px);height:92px;display:block}
+.plumb{position:absolute;right:12px;top:0;height:82%;width:1.5px;background:var(--navy)}
+.plumb i{position:absolute;top:-1px;left:-4px;width:9px;height:9px;border-radius:50%;background:var(--red)}
+.plumb svg{position:absolute;top:100%;left:-10px;width:21px;height:48px}
+@media(max-width:939px){.hero{display:flex;flex-direction:column;height:auto}.copy{align-self:stretch;padding:22px 20px 20px}.copy h1{font-size:clamp(2.45rem,11.4vw,4.8rem);margin-bottom:12px}.copy p{line-height:1.45}.cta{margin-top:16px;gap:10px}.cta .btn{padding-left:16px;padding-right:16px}.wall{height:clamp(340px,52vw,470px);border-left:0;border-top:2px solid var(--line);grid-template-columns:minmax(0,1.9fr) minmax(0,.9fr) minmax(0,1fr) minmax(0,1.1fr)}.paper,.sheet{background-size:56px 78.4px}}
+
+.navy{background:var(--navy);color:#fff}
+.proof ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.proof li{padding:20px 18px;border-left:1px solid rgba(255,255,255,.3);font-weight:500;line-height:1.35}
+.proof li b{display:block;font:700 1.08rem/1.25 Syne,sans-serif;color:var(--yellow);margin-bottom:4px}
+@media(max-width:800px){.proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}.proof li{padding:16px 12px}}
+
+section.pad{padding-top:clamp(56px,7vw,96px);padding-bottom:clamp(56px,7vw,96px)}
+.lead{max-width:36em;color:var(--soft);margin-top:12px}
+
+/* planner */
+.places{display:flex;flex-wrap:wrap;gap:0;margin:28px 0 20px;border:2px solid var(--navy);width:max-content;max-width:100%;background:#fff}
+.places button{min-height:48px;padding:8px 20px;border:0;background:transparent;font:600 .98rem "Work Sans",sans-serif;color:var(--navy);cursor:pointer}
+.places button[aria-pressed=true],.chips button[aria-pressed=true]{background:var(--navy);color:#fff}
+@media(max-width:560px){.places{width:100%;display:grid;grid-template-columns:1fr 1fr}}
+.planner{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:940px){.planner{grid-template-columns:minmax(0,1fr)}}
+.room{background:#fff;padding:10px;border:2px solid var(--navy);box-shadow:10px 10px 0 var(--yellow)}
+.room svg{display:block;width:100%;height:auto;touch-action:manipulation}
+.room [data-s]{cursor:pointer}
+.hint{font-size:.88rem;color:var(--soft);margin-top:18px}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chips button{min-height:48px;padding:6px 8px;border:2px solid var(--navy);background:#fff;color:var(--navy);font:600 .92rem/1.2 "Work Sans",sans-serif;cursor:pointer}
+.panel h3{font-size:1.25rem;margin:22px 0 10px}
+.sws{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.sws button{display:flex;flex-direction:column;align-items:stretch;gap:5px;min-height:76px;padding:4px;border:2px solid transparent;background:transparent;font:500 .78rem/1.2 "Work Sans",sans-serif;color:var(--ink);cursor:pointer}
+.sws button span{display:block;height:46px;border:1px solid rgba(29,32,71,.35)}
+.sws button[aria-pressed=true]{border-color:var(--navy);background:#fff;font-weight:600}
+.sws.paperrow{grid-template-columns:repeat(3,minmax(0,1fr))}
+.lbl{display:block;font-weight:600;font-size:.9rem;margin:12px 0 6px}
+.skip{margin-top:10px;min-height:44px;background:none;border:0;text-decoration:underline;color:var(--blue);font:500 .92rem "Work Sans",sans-serif;cursor:pointer}
+.note{margin-top:36px;background:#fff;border-top:8px solid var(--blue);padding:24px clamp(18px,3vw,36px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+.note h3{font-size:1.1rem;margin-bottom:8px;color:var(--navy)}
+.note p{font-size:clamp(1.05rem,1.6vw,1.3rem);line-height:1.45}
+.note .cta{margin:0}
+@media(max-width:800px){.note{grid-template-columns:minmax(0,1fr)}}
+
+/* process */
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:36px;counter-reset:s}
+.proc{border-top:4px solid var(--navy);background:var(--plaster2)}
+.steps li{counter-increment:s;padding:0 22px 28px;border-left:1px solid #8f8a7c;box-shadow:inset 1px 0 #fff;background:var(--plaster)}
+.steps li::before{content:counter(s);display:block;margin:0 -22px 20px;padding:14px 22px;height:100px;font:800 2.2rem/72px Syne,sans-serif;color:var(--navy);background:linear-gradient(var(--yellow),var(--yellow)) 22px 14px/60px 72px no-repeat,var(--tile) 0 0/80px 112px;text-indent:19px}
+.steps h3{font-size:1.35rem;margin-bottom:8px;color:var(--navy)}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* work */
+.services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 48px;margin:28px 0 40px}
+.services h3{font-size:1.3rem;border-bottom:3px solid var(--navy);padding-bottom:8px;margin-bottom:10px;color:var(--navy)}
+.services ul{list-style:none;columns:2;column-gap:20px}
+.services li{padding:5px 0;break-inside:avoid}
+@media(max-width:720px){.services{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.services ul{columns:1}}
+.gal{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:20px;align-items:start}
+.gal2{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,3fr);gap:20px;margin-top:20px;align-items:stretch}
+figure{background:#fff;padding:8px 8px 0;min-width:0}
+figure div{background:#8d8a84;aspect-ratio:3/2;overflow:hidden}
+figure img{width:100%;height:100%;object-fit:cover;display:block}
+figcaption{padding:10px 4px;font-size:.92rem;font-weight:500}
+.tall div{aspect-ratio:auto;height:473px}
+.gal>figure:last-child,.gal2>figure:first-child{max-width:376px;width:100%}
+.gal2 div{height:300px;aspect-ratio:auto}
+.places2{padding:22px 20px}
+.places2 h3{color:var(--yellow);font-size:1.15rem;margin-bottom:10px}
+.places2 p{font-size:.95rem}
+@media(max-width:940px){.gal,.gal2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.gal>figure:first-child,.places2{grid-column:1/-1}.tall div{height:300px}.gal2>figure div{height:260px}}
+@media(max-width:600px){.gal,.gal2{grid-template-columns:minmax(0,1fr)}.gal>figure,.gal2>figure{justify-self:center;max-width:376px;width:100%}.tall div{height:420px}}
+
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.contact h2{font-size:clamp(1.9rem,3.2vw,2.6rem)}
+.card{background:#fff;color:var(--ink);padding:clamp(22px,3vw,38px);box-shadow:12px 12px 0 var(--yellow)}
+.card dl div{padding:12px 0;border-bottom:1px solid var(--line)}
+.card dt{font-size:.85rem;font-weight:600;color:var(--soft)}
+.card dd{font-size:1.1rem;overflow-wrap:anywhere}
+.card dd a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:800px){.contact{grid-template-columns:minmax(0,1fr)}}
+.closer{padding-top:40px;padding-bottom:40px;text-align:center}
+.closer h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--navy)}
+footer{border-top:1px solid var(--line);padding:24px 20px;font-size:.86rem;color:var(--soft);text-align:center}
+.callbar{display:none}
+@media(max-width:600px){body{padding-bottom:76px}.callbar{display:grid;grid-template-columns:1.25fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:3px solid var(--navy);padding:9px 10px}.callbar .btn{min-height:48px;padding:6px;font-size:.93rem}.bar{gap:8px;padding-left:12px;padding-right:12px}.logo img{width:116px}header .btn{padding:8px 9px;font-size:.88rem}.wrap{padding-left:18px;padding-right:18px}}
+@media(max-width:600px){.copy{padding:16px 18px}.copy h1{font-size:clamp(2.2rem,10.6vw,3.4rem)}.copy p{font-size:.98rem}.copy .cta{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;margin-top:12px}.copy .cta .btn{padding:8px 6px;font-size:.9rem;min-height:46px;white-space:nowrap}}
+@media(min-width:601px) and (max-width:939px){.copy h1{font-size:4rem}.wall{height:400px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<div class="bar">
+<a class="logo" href="#top" aria-label="Quality Pro Painting"><img src="https://i0.wp.com/qualitypropaintingwi.com/wp-content/uploads/2023/10/quality-pro-logo.png" width="333" height="95" alt="Quality Pro Painting" onerror="this.outerHTML='<b>Quality Pro Painting</b>'"></a>
+<nav class="wide" aria-label="Main"><ul></ul></nav>
+<a class="btn y" href="tel:+14149493635" aria-label="Call (414) 949-3635">(414) 949-3635</a>
+<details class="menu"><summary aria-label="Menu"><svg width="20" height="14" aria-hidden="true"><path d="M0 1h20M0 7h20M0 13h20" stroke="#292d6a" stroke-width="2"/></svg></summary><ul></ul></details>
+</div>
+</header>
+
+<main id="top">
+<div class="hero">
+<div class="copy">
+<h1><span><span class="sw">Paint<svg viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M4 26C40 14 90 10 197 8L190 14L198 17C140 20 90 24 55 30L60 33C35 34 18 36 6 37L12 31Z" fill="#fed03d"/></svg></span> it</span><span>or <span class="pp">paper</span> it.</span></h1>
+<p>Residential and commercial painting and wallpaper installation, from Brookfield to Milwaukee and surrounding areas.</p>
+<div class="cta"><a class="btn n" href="tel:+14149493635">Call (414) 949-3635</a><a class="btn" href="#plan">Try it on a room</a></div>
+</div>
+<div class="wall" data-hero-visual>
+<div class="drop photo"><img src="https://i0.wp.com/qualitypropaintingwi.com/wp-content/uploads/2021/10/IMG_2314.jpg" width="1024" height="1365" alt="A building lobby" onerror="this.style.display='none'"></div>
+<div class="drop paint" aria-hidden="true">
+<svg viewBox="0 0 200 700" preserveAspectRatio="xMidYMin slice">
+<defs><linearGradient id="wet" x1="0" x2="1"><stop offset="0" stop-color="#014f8c"/><stop offset=".25" stop-color="#0268b4"/><stop offset=".55" stop-color="#1a7cc6"/><stop offset="1" stop-color="#02599c"/></linearGradient>
+<linearGradient id="roll" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#4aa0dd"/><stop offset=".35" stop-color="#0d75c0"/><stop offset="1" stop-color="#013c6c"/></linearGradient></defs>
+<path d="M36 0H166L164 90L169 190L163 300L168 420L165 468C150 462 138 478 122 470S96 476 84 470S54 478 36 468L39 360L33 240L38 130Z" fill="url(#wet)"/>
+<path d="M58 0V250M66 270V440M142 30V180M135 200V330" stroke="#fff" stroke-opacity=".28" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M30 0V120M172 60V300" stroke="#0268b4" stroke-width="3" stroke-dasharray="40 9 90 6" fill="none"/>
+<path d="M150 0h8v128a4.500 4.500 0 1 1-8 0ZM54 0h6v76a3.500 3.500 0 1 1-6 0Z" fill="#014f8c"/>
+<g transform="translate(0 6)"><ellipse cx="103" cy="512" rx="78" ry="9" fill="#1d2047" opacity=".14"/>
+<rect x="34" y="456" width="132" height="44" rx="10" fill="url(#roll)"/>
+<path d="M44 466H152" stroke="#fff" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/>
+<rect x="28" y="462" width="8" height="32" rx="2" fill="#292d6a"/><rect x="164" y="462" width="8" height="32" rx="2" fill="#292d6a"/>
+<path d="M172 478H184V528L102 548V574" fill="none" stroke="#6e7280" stroke-width="7" stroke-linejoin="round"/>
+<path d="M172 476.500H182.500V526L100 546V574" fill="none" stroke="#d6d8de" stroke-width="2" stroke-linejoin="round"/>
+<path d="M90 570H114L112 650Q102 662 92 650Z" fill="#fed03d" stroke="#292d6a" stroke-width="3"/>
+<path d="M97 580V640" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/><rect x="88" y="566" width="28" height="12" fill="#292d6a"/></g>
+</svg>
+</div>
+<div class="drop paper" aria-hidden="true"></div>
+<div class="drop hang" aria-hidden="true">
+<div class="sheet"></div>
+<svg class="curl" viewBox="0 0 150 92" preserveAspectRatio="none">
+<defs><linearGradient id="back" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#b9b3a3"/><stop offset=".3" stop-color="#fff"/><stop offset=".7" stop-color="#f4f1e8"/><stop offset="1" stop-color="#aaa393"/></linearGradient></defs>
+<path d="M6 58Q75 90 150 52L150 70Q80 100 8 74Z" fill="#1d2047" opacity=".16"/>
+<path d="M0 0C30 14 100 16 150 0V40C105 58 45 66 0 54Z" fill="url(#back)"/>
+<path d="M0 54C45 66 105 58 150 40C152 52 146 60 136 63C96 76 45 82 6 72C-1 68-1 60 0 54Z" fill="#292d6a"/>
+<path d="M14 65C55 74 105 68 140 55" stroke="#fed03d" stroke-width="3" stroke-dasharray="10 14" fill="none"/>
+<path d="M0 54C45 66 105 58 150 40" stroke="#fff" stroke-width="2" fill="none"/>
+<path d="M6 72C-1 68 0 58 8 58C14 59 14 66 9 66" stroke="#fff" stroke-width="2" fill="none"/>
+</svg>
+<div class="plumb"><i></i><svg viewBox="0 0 21 48"><path d="M8 0h5v8H8z" fill="#8a6a1c"/><path d="M3 8H18L19 18L10.500 47L2 18Z" fill="#c99a2c" stroke="#5f480f" stroke-width="1"/><path d="M6 11L6.500 19L10 38" stroke="#ffe9a8" stroke-width="2" fill="none"/></svg></div>
+</div>
+</div>
+</div>
+
+<div class="navy proof"><div class="wrap"><ul>
+<li><b>Licensed and insured</b>Locally owned and operated</li>
+<li><b>Free consultations</b>With detailed estimates</li>
+<li><b>Homes and businesses</b>Inside and out, paint and paper</li>
+<li><b>Evenings and weekends</b>Scheduling for commercial sites</li>
+</ul></div></div>
+
+<section class="pad" id="plan"><div class="wrap">
+<h2>Paint or paper?</h2>
+<p class="lead">Pick a place, tap a surface, then try a color or a pattern. We turn your picks into a short note you can send or read over the phone.</p>
+<div class="places" role="group" aria-label="Choose a place">
+<button type="button" data-p="home" aria-pressed="true">Home room</button><button type="button" data-p="hotel" aria-pressed="false">Hotel hallway</button><button type="button" data-p="office" aria-pressed="false">Office</button><button type="button" data-p="rest" aria-pressed="false">Restaurant</button>
+</div>
+<div class="planner">
+<div>
+<div class="room"><svg id="room" viewBox="0 0 800 520" role="img" aria-label="Drawing of a room. Use the surface buttons to choose what to change."></svg></div>
+<p class="hint">Colors and patterns are only for planning. They are not a product list, and screens show color differently than a wall does.</p>
+</div>
+<div class="panel">
+<div class="chips" role="group" aria-label="Choose a surface">
+<button type="button" data-c="feature">Feature wall</button><button type="button" data-c="sides">Side walls</button><button type="button" data-c="trim">Trim and baseboards</button><button type="button" data-c="ceiling">Ceiling</button>
+</div>
+<h3 id="stitle"></h3>
+<span class="lbl">Paint</span><div class="sws" id="paints"></div>
+<div id="paperbox"><span class="lbl">Wallpaper</span><div class="sws paperrow" id="papers"></div></div>
+<button type="button" class="skip" id="skip">Leave this surface out of my note</button>
+</div>
+</div>
+<div class="note">
+<div><h3>Your job note</h3><p id="note" aria-live="polite"></p></div>
+<div class="cta"><a class="btn n" id="mail" href="mailto:office@qualityprowis.com">Email this note</a><a class="btn y" href="tel:+14149493635">Call (414) 949-3635</a></div>
+</div>
+</div></section>
+
+<section class="pad proc"><div class="wrap">
+<h2>How a wallpaper job goes</h2>
+<ol class="steps">
+<li><h3>Estimate</h3><p>We visit, help you choose a design and set a date to prep.</p></li>
+<li><h3>Prep</h3><p>We move and protect furniture, repair drywall, take off electrical plates, sand and lay drop cloths.</p></li>
+<li><h3>Installation</h3><p>We remove the old wallpaper, prep and prime the wall, and hang the new paper.</p></li>
+<li><h3>Follow-up</h3><p>Touch-ups, a final walkthrough with you and a full cleanup.</p></li>
+</ol>
+</div></section>
+
+<section class="pad"><div class="wrap">
+<h2>Homes, hotels and everything between</h2>
+<div class="services">
+<div><h3>What we do</h3><ul><li>Residential painting</li><li>Commercial painting</li><li>Exterior painting</li><li>Wallpaper installation</li><li>Drywall repairs</li><li>Cabinetry</li><li>Crown molding</li><li>Baseboards</li></ul></div>
+<div><h3>Commercial places</h3><ul><li>Hotels</li><li>Offices</li><li>Restaurants</li><li>Health care</li><li>Apartments and condos</li><li>Warehouses</li><li>Underground parking garages</li><li>New construction</li></ul></div>
+</div>
+<div class="gal">
+<figure class="tall"><div><img loading="lazy" src="https://i0.wp.com/qualitypropaintingwi.com/wp-content/uploads/2021/10/IMG_0269.jpg" width="1334" height="890" alt="Milwaukee Millwork building" onerror="this.style.display='none'"></div><figcaption>Milwaukee Millwork building</figcaption></figure>
+<figure class="tall"><div><img loading="lazy" src="https://i0.wp.com/qualitypropaintingwi.com/wp-content/uploads/2021/10/wallpaper7.jpg" width="360" height="473" alt="Hotel hallway wallpaper installation project" onerror="this.style.display='none'"></div><figcaption>Hotel hallway wallpaper installation project</figcaption></figure>
+</div>
+<div class="gal2">
+<figure><div><img loading="lazy" src="https://i0.wp.com/qualitypropaintingwi.com/wp-content/uploads/2021/10/IMG_9819.jpg" width="360" height="300" alt="Renaissance Hotel Wauwatosa" onerror="this.style.display='none'"></div><figcaption>Renaissance Hotel Wauwatosa</figcaption></figure>
+<figure><div><img loading="lazy" src="https://i0.wp.com/qualitypropaintingwi.com/wp-content/uploads/2021/10/IMG_9257.jpg" width="1032" height="774" alt="An industrial building" onerror="this.style.display='none'"></div><figcaption>Industrial building</figcaption></figure>
+<div class="navy places2"><h3>Open for business while we work?</h3><p>Ask about evening and weekend scheduling for commercial sites.</p></div>
+</div>
+</div></section>
+
+<section class="pad navy" id="contact"><div class="wrap contact">
+<div>
+<h2>Start with a free consultation</h2>
+<p style="margin-top:14px;max-width:28em">Tell us about the room, the hallway or the whole building. We'll put together a detailed estimate.</p>
+<div class="cta"><a class="btn y" href="tel:+14149493635" style="border-color:var(--yellow)">Call (414) 949-3635</a></div>
+</div>
+<div class="card"><dl>
+<div><dt>Phone</dt><dd><a href="tel:+14149493635">(414) 949-3635</a></dd></div>
+<div><dt>Email</dt><dd><a href="mailto:office@qualityprowis.com">office@qualityprowis.com</a></dd></div>
+<div><dt>Address</dt><dd>4465 N 124th St Unit D<br>Brookfield, WI 53005</dd></div>
+<div><dt>Service area</dt><dd>Milwaukee and surrounding areas</dd></div>
+</dl></div>
+</div></section>
+
+<div class="closer wrap"><h2>A first look at your new site</h2></div>
+</main>
+<footer>Website by Cream City Post · Independent website concept, not the official Quality Pro Painting site. Logo, services, contact details and photos from qualitypropaintingwi.com.</footer>
+<div class="callbar" data-callbar><a class="btn n" href="tel:+14149493635">Call (414) 949-3635</a><a class="btn y" href="#plan">Paint or paper?</a></div>
+
+<script>
+(function(){
+var B='https://qualitypropaintingwi.com';
+var links=[['Residential','/services/residential-painting/'],['Commercial','/services/commercial-painting/'],['Exterior','/exterior-painting/'],['Wallpaper','/services/wallpaper-installation/'],['Gallery','/gallery/'],['About','/about/']].map(function(l){return '<li><a href="'+B+l[1]+'">'+l[0]+'</a></li>'}).join('');
+document.querySelectorAll('nav.wide ul,details.menu ul').forEach(function(u){u.innerHTML=links});
+
+var PAINT={white:['White','#f4f1ea'],navy:['Navy','#292d6a'],blue:['Blue','#0268b4'],yellow:['Yellow','#fed03d']};
+var PAPER={arch:['Tulip arch'],fern:['Leaf stripe'],deco:['Half sun']};
+var TILES={
+arch:[60,84,'<g transform="scale(.75)"><rect width="80" height="112" fill="#292d6a"/><path d="M0 56C0 25 18 6 40 0C62 6 80 25 80 56C80 87 62 106 40 112C18 106 0 87 0 56Z" fill="none" stroke="#0268b4" stroke-width="3"/><path d="M40 96V40" stroke="#fed03d" stroke-width="2.5"/><path d="M40 20C49 28 49 39 40 46C31 39 31 28 40 20Z" fill="#fed03d"/><path d="M40 68C25 68 16 58 15 45C30 46 39 54 40 68ZM40 68C55 68 64 58 65 45C50 46 41 54 40 68Z" fill="#0268b4"/><path d="M40 90C30 90 23 83 22 74C32 75 39 80 40 90ZM40 90C50 90 57 83 58 74C48 75 41 80 40 90Z" fill="#fff"/><path d="M0 0h9A9 9 0 0 1 0 9ZM80 0v9A9 9 0 0 1 71 0ZM0 112v-9A9 9 0 0 1 9 112ZM80 112h-9A9 9 0 0 1 80 103Z" fill="#fed03d"/></g>'],
+fern:[48,60,'<rect width="48" height="60" fill="#eef3f8"/><path d="M0 0V60M48 0V60" stroke="#0268b4" stroke-width="5"/><path d="M24 0V60" stroke="#292d6a" stroke-width="1.6"/><path d="M24 22C14 22 8 16 8 7C18 8 24 13 24 22ZM24 52C34 52 40 46 40 37C30 38 24 43 24 52Z" fill="#292d6a"/><path d="M24 22C34 22 40 16 40 7C30 8 24 13 24 22ZM24 52C14 52 8 46 8 37C18 38 24 43 24 52Z" fill="#0268b4"/><circle cx="12" cy="29" r="2.5" fill="#cf2e2e"/><circle cx="36" cy="59" r="2.5" fill="#cf2e2e"/>'],
+deco:[56,56,'<rect width="56" height="56" fill="#fdf6df"/><g fill="none" stroke="#292d6a" stroke-width="2"><path d="M0 28A28 28 0 0 1 56 28M9 28A19 19 0 0 1 47 28M-28 56A28 28 0 0 1 28 56M28 56A28 28 0 0 1 84 56M-19 56A19 19 0 0 1 19 56M37 56A19 19 0 0 1 75 56"/></g><path d="M18 28a10 10 0 0 1 20 0ZM-10 56a10 10 0 0 1 20 0ZM46 56a10 10 0 0 1 20 0Z" fill="#fed03d"/><path d="M0 28H56M0 56H56" stroke="#0268b4" stroke-width="2"/>']};
+var NAMES={feature:'Feature wall',sides:'Side walls',trim:'Trim and baseboards',ceiling:'Ceiling'};
+var PLACE={home:'a room at home',hotel:'a hotel hallway',office:'an office',rest:'a restaurant'};
+var st={feature:{t:'paper',v:'arch',on:false},sides:{t:'paint',v:'white',on:false},trim:{t:'paint',v:'white',on:false},ceiling:{t:'paint',v:'white',on:false}};
+st.sides.v='yellow';
+var place='home',cur='feature';
+var svg=document.getElementById('room');
+
+function fill(k){var s=st[k];return s.t==='paper'?'url(#p-'+s.v+')':PAINT[s.v][1]}
+function poly(pts,f,extra){return '<polygon points="'+pts+'" fill="'+f+'" '+(extra||'')+'/>'}
+/* side walls: screen x from 0 (near) to 200 (corner) */
+function top(d){return d*.5}
+function bot(d){return 520-d*.6}
+function SX(side,d){return side?800-d:d}
+function at(side,d,t){return SX(side,d)+','+(top(d)+t*(bot(d)-top(d))).toFixed(1)}
+function quad(side,d1,d2,t1,t2,f,extra){return poly([at(side,d1,t1),at(side,d2,t1),at(side,d2,t2),at(side,d1,t2)].join(' '),f,extra)}
+function sideWall(side){
+ if(st.sides.t==='paint')return quad(side,0,200,0,1,fill('sides'));
+ var n=40,u=0,o='<g clip-path="url(#c'+side+')">';
+ for(var i=0;i<n;i++){var d=i*5,m=d+2.5,sc=(bot(m)-top(m))/300,a=sc*.62,w=5/a,c=top(m),slope=(.5-.6)/2;
+  var x=side?800-d-5:d, u0=side?-u-w:u;
+  /* local (u,v) maps to screen, lightly skewed so pattern rows follow the wall */
+  var b=(side?-slope:slope), e=x-a*u0;
+  o+='<g transform="matrix('+a+','+(b*a)+',0,'+sc+','+e+','+(c-b*a*(u0+w/2))+')"><rect x="'+(u0-.4)+'" y="-12" width="'+(w+1)+'" height="324" fill="'+fill('sides')+'"/></g>';
+  u+=w;}
+ return o+'</g>';
+}
+function shade(){return '<polygon points="0,0 200,100 200,400 0,520" fill="url(#shL)"/><polygon points="800,0 600,100 600,400 800,520" fill="url(#shR)"/>'}
+function door(side,d1,d2,tc){
+ return quad(side,d1,d2,.17,1,tc,'stroke="#1d2047" stroke-width="1.5"')+quad(side,d1+9,d2-7,.21,1,'#8a6746','stroke="#3f2c1c" stroke-width="1.5"')+quad(side,d1+17,d2-14,.27,.52,'none','stroke="#5f4329" stroke-width="2"')+quad(side,d1+17,d2-14,.6,.9,'none','stroke="#5f4329" stroke-width="2"')+'<circle cx="'+SX(side,d2-15)+'" cy="'+(top(d2-15)+.57*(bot(d2-15)-top(d2-15)))+'" r="4" fill="#fed03d" stroke="#3f2c1c"/>';
+}
+function plant(x,y,s){return '<g transform="translate('+x+' '+y+') scale('+s+')"><ellipse cx="0" cy="2" rx="30" ry="6" fill="#000" opacity=".18"/><path d="M0-42C-4-80-30-88-44-82C-36-66-20-58 0-42C4-92 30-108 46-104C40-80 22-66 0-42C-2-86-4-110 6-128C20-108 14-78 0-42" fill="#3f7a57" stroke="#23503a" stroke-width="2"/><path d="M-20-44H20L15 0H-15Z" fill="#b9573d" stroke="#6b2b1b" stroke-width="2"/></g>'}
+function chair(x,y,flip){return '<g transform="translate('+x+' '+y+') scale('+(flip?-1:1)+' 1)" stroke="#3a2a1c" stroke-width="7" fill="none" stroke-linecap="round"><path d="M-30-112V0M-30-62H22V0M-30-106Q-18-112-12-108L-14-62"/></g>'}
+function pendant(x,len){return '<path d="M'+x+' 56V'+len+'" stroke="#1d2047" stroke-width="2"/><path d="M'+(x-26)+' '+(len+26)+'Q'+(x-24)+' '+len+' '+x+' '+len+'Q'+(x+24)+' '+len+' '+(x+26)+' '+(len+26)+'Z" fill="#cf2e2e" stroke="#6d1616" stroke-width="2"/><ellipse cx="'+x+'" cy="'+(len+27)+'" rx="18" ry="5" fill="#ffe9a0"/>'}
+
+function things(tc){
+ var sh=function(x,y,r){return '<ellipse cx="'+x+'" cy="'+y+'" rx="'+r+'" ry="11" fill="#000" opacity=".18"/>'};
+ if(place==='home')return door(1,45,135,tc)
+  +'<polygon points="190,430 610,430 690,505 110,505" fill="#b9573d" opacity=".9"/><polygon points="205,437 595,437 660,497 140,497" fill="none" stroke="#f2efe8" stroke-width="3"/>'
+  +'<g stroke="#1d2047" stroke-width="2"><rect x="346" y="166" width="108" height="78" fill="#fff" stroke-width="5"/><path d="M356 234L386 200L404 218L420 196L444 234Z" fill="#8fb3c9"/><circle cx="373" cy="188" r="8" fill="#fed03d"/></g>'
+  +sh(400,432,160)+'<g fill="#c9c3b6" stroke="#4b463b" stroke-width="2.5"><path d="M270 296Q270 284 284 284H516Q530 284 530 296V370H270Z"/><path d="M270 352H530V402H270Z" fill="#bdb6a7"/><rect x="246" y="326" width="42" height="84" rx="14"/><rect x="512" y="326" width="42" height="84" rx="14"/><path d="M400 290V368" fill="none"/><path d="M290 410v18M510 410v18" stroke-width="7"/></g><path d="M300 318l48-6 6 44-50 6Z" fill="#cf2e2e" stroke="#6d1616" stroke-width="2"/><path d="M452 314l48 6-4 42-50-4Z" fill="#fed03d" stroke="#7b6112" stroke-width="2"/>'
+  +'<path d="M184 424V210" stroke="#1d2047" stroke-width="4"/><ellipse cx="184" cy="426" rx="22" ry="5" fill="#1d2047"/><path d="M162 222L170 180H198L206 222Z" fill="#fff3c4" stroke="#1d2047" stroke-width="2"/>'+plant(628,440,1);
+ if(place==='hotel'){var sc=function(x,y){return '<ellipse cx="'+x+'" cy="'+(y-14)+'" rx="28" ry="38" fill="url(#glow)"/><path d="M'+(x-11)+' '+(y-18)+'H'+(x+11)+'L'+(x+7)+' '+y+'H'+(x-7)+'Z" fill="#fff3c4" stroke="#1d2047" stroke-width="2"/><path d="M'+x+' '+y+'v14" stroke="#8a6a1c" stroke-width="4"/>'};
+  return door(0,35,100,tc)+door(0,135,180,tc)+door(1,35,100,tc)+door(1,135,180,tc)
+  +'<polygon points="325,400 475,400 620,520 180,520" fill="#8c2632"/><polygon points="338,400 462,400 588,520 212,520" fill="none" stroke="#fed03d" stroke-width="3"/>'
+  +sc(283,220)+sc(517,220)+sh(400,404,80)+'<g stroke="#2b1d10" stroke-width="2" fill="#6e4b2f"><rect x="328" y="328" width="144" height="12"/><path d="M338 340v60M462 340v60" stroke="#2b1d10" stroke-width="7"/></g><path d="M388 328Q372 308 390 292V280H410V292Q428 308 412 328Z" fill="#0268b4" stroke="#013c6c" stroke-width="2"/><path d="M400 280C390 250 374 246 366 248M400 280C402 244 414 232 424 232M400 280C414 262 428 262 436 268" stroke="#3f7a57" stroke-width="3" fill="none"/>';}
+ if(place==='office')return door(0,45,130,tc)
+  +'<g><rect x="452" y="140" width="126" height="142" fill="'+tc+'" stroke="#1d2047" stroke-width="1.5"/><rect x="461" y="149" width="108" height="124" fill="#bcd9ee" stroke="#1d2047" stroke-width="1.5"/><path d="M515 149V273M461 211H569" stroke="'+tc+'" stroke-width="6"/><path d="M470 196L500 160M524 262L558 224" stroke="#fff" stroke-width="4" opacity=".8"/></g>'
+  +sh(365,452,150)+'<g stroke="#1d2047" stroke-width="2.5"><path d="M324 262h60q12 0 12 14v96h-84v-96q0-14 12-14Z" fill="#3b4177"/><path d="M354 372v62M326 446l28-12 28 12" fill="none" stroke-width="6"/><rect x="232" y="340" width="268" height="16" fill="#b88a5a"/><path d="M246 356V448M486 356V448" stroke-width="9"/><rect x="402" y="356" width="78" height="56" fill="#a57849"/><path d="M426 378h30"/><rect x="392" y="272" width="88" height="54" fill="#1d2047"/><path d="M400 318L430 280" stroke="#4a5aa0"/><path d="M436 326v14M418 340h36" stroke-width="5"/><path d="M270 340l8-34h28" fill="none" stroke-width="4"/><path d="M300 298l26 6-8 16Z" fill="#fed03d"/></g>'+plant(586,446,1.05)+pendant(250,110);
+ return '<g fill="#8c2632" stroke="#3d0d14" stroke-width="2.5"><rect x="214" y="300" width="372" height="76" rx="10"/><path d="M276 302v72M338 302v72M400 302v72M462 302v72M524 302v72" fill="none"/><rect x="208" y="370" width="384" height="30"/></g>'
+  +pendant(300,150)+pendant(500,150)+[250,550].map(function(x){return sh(x,468,88)+chair(x-78,466,false)+chair(x+78,466,true)+'<g stroke="#1d2047" stroke-width="2"><path d="M'+(x-62)+' 376H'+(x+62)+'L'+(x+52)+' 438Q'+x+' 450 '+(x-52)+' 438Z" fill="#fff"/><ellipse cx="'+x+'" cy="376" rx="62" ry="10" fill="#fff"/><path d="M'+x+' 446V466M'+(x-22)+' 468H'+(x+22)+'" stroke-width="6"/><path d="M'+(x-8)+' 346h16l-2 14q-6 8-12 0ZM'+x+' 366v10" fill="#cfe4f2"/><ellipse cx="'+(x-32)+'" cy="375" rx="15" ry="3" fill="#e8e5dc"/><ellipse cx="'+(x+32)+'" cy="375" rx="15" ry="3" fill="#e8e5dc"/></g>'}).join('');
+}
+
+function draw(){
+ var tc=fill('trim'),defs='<defs>';
+ Object.keys(TILES).forEach(function(k){var t=TILES[k];defs+='<pattern id="p-'+k+'" patternUnits="userSpaceOnUse" width="'+t[0]+'" height="'+t[1]+'">'+t[2]+'</pattern>'});
+ defs+='<clipPath id="c0"><polygon points="0,0 200,100 200,400 0,520"/></clipPath><clipPath id="c1"><polygon points="800,0 600,100 600,400 800,520"/></clipPath>'
+ +'<linearGradient id="shL" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity=".2"/></linearGradient><linearGradient id="shR" x1="1" x2="0"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient><radialGradient id="glow"><stop offset="0" stop-color="#fff0a8" stop-opacity=".95"/><stop offset="1" stop-color="#fff0a8" stop-opacity="0"/></radialGradient></defs>';
+ var o=defs;
+ o+='<g data-s="ceiling">'+poly('0,0 800,0 600,100 200,100',fill('ceiling'))+poly('0,0 800,0 600,100 200,100','#000','opacity=".07"')+'</g>';
+ o+=poly('0,520 200,400 600,400 800,520','#c49a6c');
+ for(var i=0;i<=12;i++){var x=200+i*400/12;o+='<path d="M'+x+' 400L'+(400+(x-400)*1.5)+' 520" stroke="#8f6a43" stroke-width="1.5"/>'}
+ o+='<g data-s="feature"><rect x="200" y="100" width="400" height="300" fill="'+fill('feature')+'"/></g>';
+ o+='<g data-s="sides">'+sideWall(0)+sideWall(1)+shade()+'</g>';
+ o+='<path d="M200 100V400M600 100V400" stroke="#1d2047" stroke-width="1.5" opacity=".5"/>';
+ var ed='stroke="#1d2047" stroke-width="1.2" stroke-linejoin="round"';
+ o+='<g data-s="trim">'+poly('200,100 600,100 600,114 200,114',tc,ed)+poly('200,382 600,382 600,400 200,400',tc,ed)
+ +poly('0,0 200,100 200,114 0,28',tc,ed)+poly('800,0 600,100 600,114 800,28',tc,ed)+poly('0,488 200,382 200,400 0,520',tc,ed)+poly('800,488 600,382 600,400 800,520',tc,ed)
+ +'<path d="M0 17L200 109H600L800 17M200 387H600" fill="none" stroke="#1d2047" stroke-opacity=".35"/></g>';
+ o+='<g data-s="things">'+things(tc)+'</g>';
+ var hl={feature:['204,118 596,118 596,378 204,378'],sides:['6,36 194,121 194,374 6,478','794,36 606,121 606,374 794,478'],trim:['200,101 600,101 600,113 200,113','201,383 599,383 599,399 201,399','4,492 197,386 197,397 4,514','796,492 603,386 603,397 796,514'],ceiling:['30,6 770,6 596,94 204,94']}[cur];
+ hl.forEach(function(p){o+=poly(p,'none','stroke="#fff" stroke-width="5" pointer-events="none"')+poly(p,'none','stroke="#cf2e2e" stroke-width="3" stroke-dasharray="11 7" pointer-events="none"')});
+ svg.innerHTML=o;
+}
+function swatch(k){var t=TILES[k];return '<svg width="100%" height="46" aria-hidden="true"><defs><pattern id="s-'+k+'" patternUnits="userSpaceOnUse" width="'+t[0]+'" height="'+t[1]+'">'+t[2]+'</pattern></defs><rect width="100%" height="46" fill="url(#s-'+k+')"/></svg>'}
+var paints=document.getElementById('paints'),papers=document.getElementById('papers');
+Object.keys(PAINT).forEach(function(k){paints.insertAdjacentHTML('beforeend','<button type="button" data-t="paint" data-v="'+k+'"><span style="background:'+PAINT[k][1]+'"></span>'+PAINT[k][0]+'</button>')});
+Object.keys(PAPER).forEach(function(k){papers.insertAdjacentHTML('beforeend','<button type="button" data-t="paper" data-v="'+k+'">'+swatch(k)+PAPER[k][0]+'</button>')});
+
+function join(a){return a.length<2?a.join(''):a.length===2?a[0]+' and '+a[1]:a.slice(0,-1).join(', ')+' and '+a[a.length-1]}
+function note(){
+ var parts=[],picks=[];
+ Object.keys(NAMES).forEach(function(k){var s=st[k];if(!s.on)return;var n=NAMES[k].toLowerCase();
+  parts.push('the '+n+' '+(s.t==='paper'?'papered':'painted'));
+  picks.push(n+': '+(s.t==='paper'?PAPER[s.v][0].toLowerCase()+' pattern':PAINT[s.v][0].toLowerCase()+' paint'))});
+ var text=parts.length?"I'd like "+join(parts)+' in '+PLACE[place]+'.':"I'd like to talk about painting or wallpaper in "+PLACE[place]+'.';
+ var idea=picks.length?' Planning ideas I tried: '+picks.join('; ')+'.':'';
+ document.getElementById('note').textContent=text+idea;
+ document.getElementById('mail').href='mailto:office@qualityprowis.com?subject='+encodeURIComponent('Estimate request for '+PLACE[place])+'&body='+encodeURIComponent('Hello,\n\n'+text+idea+'\n\nCould I set up a free consultation and estimate?\n\nMy name:\nMy phone:');
+}
+function ui(){
+ document.querySelectorAll('[data-c]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.c===cur)});
+ document.getElementById('stitle').textContent=NAMES[cur];
+ var only=cur==='trim'||cur==='ceiling';
+ document.getElementById('paperbox').hidden=only;
+ document.querySelectorAll('[data-t]').forEach(function(b){b.setAttribute('aria-pressed',st[cur].on&&st[cur].t===b.dataset.t&&st[cur].v===b.dataset.v)});
+ document.getElementById('skip').hidden=!st[cur].on;
+}
+document.querySelector('.places').addEventListener('click',function(e){var b=e.target.closest('[data-p]');if(!b)return;place=b.dataset.p;document.querySelectorAll('[data-p]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});draw();note()});
+document.querySelector('.chips').addEventListener('click',function(e){var b=e.target.closest('[data-c]');if(!b)return;cur=b.dataset.c;draw();ui()});
+svg.addEventListener('click',function(e){var g=e.target.closest('[data-s]');if(!g||g.dataset.s==='things')return;cur=g.dataset.s;draw();ui()});
+document.querySelector('.panel').addEventListener('click',function(e){var b=e.target.closest('[data-t]');if(!b)return;st[cur]={t:b.dataset.t,v:b.dataset.v,on:true};draw();ui();note()});
+document.getElementById('skip').addEventListener('click',function(){st[cur].on=false;ui();note();document.querySelector('[data-c="'+cur+'"]').focus()});
+draw();ui();note();
+})();
+</script>
+</body>
+</html>

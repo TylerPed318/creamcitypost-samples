@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Wisconsin Concrete Coatings — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23083e60'/%3E%3Cpath d='M8 20l13-8 8 9-10 8z' fill='%23fff'/%3E%3Cpath d='M36 12l18 6-6 13-12-5z' fill='%232062af'/%3E%3Cpath d='M14 36l16-3 3 17-14 3z' fill='%232062af'/%3E%3Cpath d='M39 37l15 4-8 14-12-8z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#2062af;--deep:#083e60;--char:#252525;--mist:#faf9f9;--white:#fff;--line:#dfe2e5;--muted:#4f565c;--pad:clamp(18px,4.5vw,56px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--white);color:var(--char);font:500 17px/1.55 "Hanken Grotesk",system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.08;margin:0;color:var(--deep);letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,48px);font-weight:700}
+p{margin:0}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{width:100%;max-width:1288px;margin-inline:auto;padding-inline:var(--pad)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:10px 24px;border:2px solid var(--blue);border-radius:4px;background:var(--blue);color:var(--white);font:700 16px/1.2 Sora,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--deep);border-color:var(--deep)}
+.btn.line{background:var(--white);color:var(--deep);border-color:var(--deep)}
+.btn.line:hover{background:var(--deep);color:var(--white)}
+.btn:disabled{background:#e8eaec;border-color:#e8eaec;color:#565d63;cursor:not-allowed}
+
+header{position:sticky;top:0;z-index:20;background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;height:76px}
+.logo{display:flex;align-items:center;min-height:52px;margin-right:auto;min-width:0;text-decoration:none}
+.logo img{display:block;height:52px;width:auto;max-width:100%;object-fit:contain}
+.logo b{font:800 15px/1.15 Sora,sans-serif;color:var(--deep)}
+nav.wide{display:flex;gap:2px}
+nav.wide a,.menu a{display:flex;align-items:center;min-height:44px;padding:0 10px;color:var(--char);text-decoration:none;font-weight:600;font-size:15.5px;white-space:nowrap}
+nav.wide a:hover,.menu a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:6px}
+header .btn{min-height:46px;padding:8px 16px;white-space:nowrap;font-size:15px}
+.menu{display:none;position:relative}
+.menu summary{list-style:none;cursor:pointer;width:46px;height:46px;display:grid;place-items:center;border:2px solid var(--line);border-radius:4px}
+.menu summary::-webkit-details-marker{display:none}
+.menu div{position:absolute;right:0;top:56px;background:var(--white);border:1px solid var(--line);box-shadow:0 18px 40px rgba(8,62,96,.18);padding:8px;min-width:230px}
+@media(max-width:1199px){nav.wide{display:none}.menu{display:block}}
+
+.hero{position:relative;overflow:hidden}
+.hero canvas{display:block;width:100%}
+.hero-copy{padding-block:26px 20px}
+.hero h1{font-size:clamp(33px,8.6vw,54px);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero .sub{margin-top:14px;color:var(--muted);font-size:clamp(16px,1.4vw,19px);max-width:31em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.hero canvas{height:clamp(360px,62vw,540px)}
+@media(min-width:1000px){
+ .hero{height:clamp(660px,calc(100vh - 76px),860px)}
+ .hero canvas{position:absolute;inset:0;height:100%}
+ .hero-copy{position:relative;z-index:1;padding-block:clamp(30px,5.5vh,62px) 0;pointer-events:none}
+ .hero-copy>*{max-width:min(520px,39vw);pointer-events:auto}
+ .hero .hero-copy .sub{max-width:min(490px,38vw)}
+ .hero .cta .btn{padding-inline:18px}
+ .hero h1{font-size:clamp(40px,4vw,58px)}
+}
+
+.proof{background:var(--deep);color:var(--white)}
+.proof ul{list-style:none;margin-block:0;padding-block:8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px}
+.proof li{padding-block:14px;font-size:15px;line-height:1.4;color:#d5e3ee}
+.proof b{display:block;font:700 16px/1.25 Sora,sans-serif;color:var(--white);margin-bottom:4px}
+@media(min-width:900px){.proof ul{grid-template-columns:1.3fr 1fr 1.2fr .8fr}}
+
+section.pad{padding-block:clamp(60px,8vw,120px)}
+.head{display:grid;gap:14px;margin-bottom:34px}
+.head p{color:var(--muted);max-width:34em}
+@media(min-width:900px){.head{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:end;gap:48px}}
+
+#broadcast{background:var(--mist);border-bottom:1px solid var(--line)}
+.studio{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+@media(min-width:1000px){.studio{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:36px}.stage{position:sticky;top:96px;align-self:start}}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;list-style:none;margin:0 0 10px;padding:0}
+.steps li{border-top:5px solid var(--line);padding-top:7px;font:600 13px/1.3 Sora,sans-serif;color:var(--muted)}
+.steps li.on{border-color:var(--blue);color:var(--deep)}
+#floor{display:block;width:100%;aspect-ratio:4/3;background:#a9aba9;touch-action:pan-y;cursor:crosshair;border:1px solid var(--line)}
+@media(min-width:700px){#floor{aspect-ratio:3/2}}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.acts .btn{flex:1 1 150px}
+.hint{margin-top:10px;font-size:15px;color:var(--muted)}
+fieldset{border:0;margin:0 0 20px;padding:0;min-width:0}
+legend{font:700 15px Sora,sans-serif;color:var(--deep);padding:0;margin-bottom:10px}
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px}
+.sw label{position:relative;display:block;cursor:pointer;text-align:center;font-size:13px;font-weight:600;line-height:1.2;min-height:70px}
+.sw input,.where input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.sw i{display:block;height:44px;border-radius:3px;background:#999 center/cover;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18);margin-bottom:5px}
+.sw input:checked+i{box-shadow:0 0 0 2px var(--white),0 0 0 5px var(--blue)}
+.sw input:checked~span{color:var(--blue);font-weight:700}
+.sw input:focus-visible+i{outline:3px solid var(--char);outline-offset:6px}
+.note{background:var(--deep);color:var(--white);border-radius:6px;padding:22px}
+.note small{display:block;font-size:14px;color:#bcd3e6;margin-bottom:6px}
+.note output{display:block;font:700 22px/1.25 Sora,sans-serif}
+.note .blend{margin-top:6px;color:#d5e3ee;font-size:15px}
+.where{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:16px 0}
+.where label{position:relative}
+.where span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;padding:6px 8px;border:1px solid #7fa3c0;border-radius:4px;font-size:15px;font-weight:600}
+.where input:checked+span{background:var(--white);color:var(--deep);border-color:var(--white)}
+.where input:focus-visible+span{outline:3px solid var(--white);outline-offset:2px}
+.note .btn{width:100%;background:var(--white);border-color:var(--white);color:var(--deep)}
+.note .btn:hover{background:#dcebf7}
+.honest{font-size:14px;color:var(--muted);margin-top:12px}
+
+.slab{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;align-items:center}
+@media(min-width:960px){.slab{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:48px}}
+.slab figure{margin:0}
+.slab svg{display:block;width:100%;height:auto}
+.slab figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.layers{list-style:none;margin:0;padding:0;counter-reset:n}
+.layers li{counter-increment:n;display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;padding:13px 0;border-top:1px solid var(--line)}
+.layers li::before{content:counter(n);width:32px;height:32px;border-radius:50%;background:var(--deep);color:var(--white);display:grid;place-items:center;font:700 14px Sora,sans-serif}
+.layers b{display:block;font:600 17px/1.3 Sora,sans-serif;color:var(--deep)}
+.layers span{font-size:15px;color:var(--muted)}
+
+#work{background:var(--mist)}
+.work{display:grid;grid-template-columns:minmax(0,1fr);gap:30px}
+.work figure{margin:0}
+.work .ph{display:block;background:#d8dde1;overflow:hidden}
+.work img{display:block;width:100%;height:100%;object-fit:cover}
+.work .a .ph{aspect-ratio:72/35}
+.work .b .ph{aspect-ratio:4/3}
+.work .c{width:100%;max-width:270px}
+.work .c .ph{aspect-ratio:4/3}
+.work h3{font-size:21px;margin-top:16px}
+.work p{color:var(--muted);font-size:16px;margin-top:4px}
+.work a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+@media(min-width:760px){.work{grid-template-columns:minmax(0,1fr) 270px}.work .a{grid-column:1/-1;max-width:936px}}
+@media(min-width:1100px){.work{grid-template-columns:minmax(0,1.75fr) minmax(0,1.15fr) 270px;gap:28px;align-items:start}.work .a{grid-column:auto}.work .b{margin-top:44px}.work .c{margin-top:88px}}
+
+.contact{display:grid;grid-template-columns:minmax(0,1fr);border:1px solid var(--line);box-shadow:14px 14px 0 var(--deep);margin-right:14px}
+@media(min-width:900px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}}
+.contact>div{padding:clamp(22px,4vw,48px)}
+.contact>div+div{background:var(--mist)}
+.badge{display:inline-flex;align-items:center;gap:8px;font:700 14px Sora,sans-serif;padding:7px 12px;border-radius:99px;background:#eceef0;color:var(--char);margin-bottom:18px}
+.badge::before{content:"";width:10px;height:10px;border-radius:50%;background:#70777d}
+.badge.open{background:#e3f1e7;color:#155c2e}.badge.open::before{background:#1c7a3d}
+.num{display:inline-flex;align-items:center;min-height:56px;font:800 clamp(28px,4vw,42px) Sora,sans-serif;color:var(--blue);text-decoration:none;letter-spacing:-.03em}
+dl{margin:14px 0 0}
+dt{font:700 14px Sora,sans-serif;color:var(--deep);margin-top:16px}
+dd{margin:2px 0 0}
+.counties{list-style:none;margin:14px 0 24px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+.counties li{border-bottom:1px solid var(--line);padding:8px 0;font-weight:600}
+.warr{border-left:4px solid var(--blue);padding-left:14px;font-size:15px}
+.warr a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+h3.c{font-size:23px}
+
+.closer{padding-block:20px 70px;text-align:center}
+.closer h2{font-size:clamp(24px,3vw,32px)}
+.closer p{color:var(--muted);margin:10px auto 20px;max-width:32em}
+footer{background:var(--char);color:#d6d6d6;font-size:14px}
+footer .wrap{padding-block:28px}
+.callbar{display:none}
+@media(max-width:600px){
+ body{padding-bottom:76px}
+ .callbar{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--white);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+ .callbar .btn{padding-inline:8px;min-height:50px;font-size:14.5px}
+ .bar{gap:8px}
+ header .btn{padding-inline:10px;font-size:14px}
+ .logo img{max-width:140px}
+ .hero-copy .cta .btn{flex:1 1 140px;min-height:48px;padding-inline:8px;font-size:14px;white-space:nowrap}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="#top" aria-label="Wisconsin Concrete Coatings, top of page"><img src="https://irp.cdn-website.com/7992ae74/dms3rep/multi/opt/WisconsinConcreteCoatings_Logo-1-384h.png" alt="Wisconsin Concrete Coatings" height="52" onerror="this.outerHTML='<b>Wisconsin<br>Concrete Coatings</b>'"></a>
+  <nav class="wide" aria-label="Main">
+   <a href="https://www.wiconcretecoatings.com/services/residential-floors">Residential</a>
+   <a href="https://www.wiconcretecoatings.com/services/commercial-floors">Commercial</a>
+   <a href="https://www.wiconcretecoatings.com/services/concrete-polishing">Polishing</a>
+   <a href="https://www.wiconcretecoatings.com/floor-colors">Floor colors</a>
+   <a href="https://www.wiconcretecoatings.com/storage-solutions">Storage</a>
+   <a href="https://www.wiconcretecoatings.com/about-us">About</a>
+  </nav>
+  <a class="btn" href="tel:+12628048028">(262) 804-8028</a>
+  <details class="menu"><summary aria-label="Menu"><svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><path d="M0 1h22M0 8h22M0 15h22" stroke="#083e60" stroke-width="2"/></svg></summary>
+   <div>
+    <a href="https://www.wiconcretecoatings.com/services/residential-floors">Residential floors</a>
+    <a href="https://www.wiconcretecoatings.com/services/commercial-floors">Commercial floors</a>
+    <a href="https://www.wiconcretecoatings.com/services/concrete-polishing">Concrete polishing</a>
+    <a href="https://www.wiconcretecoatings.com/floor-colors">Floor colors</a>
+    <a href="https://www.wiconcretecoatings.com/storage-solutions">Storage solutions</a>
+    <a href="https://www.wiconcretecoatings.com/about-us">About us</a>
+   </div>
+  </details>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <div class="wrap hero-copy">
+  <h1>Polyurea floor coatings for Wisconsin <em>homes and businesses.</em></h1>
+  <p class="sub">Coatings, concrete polishing and garage storage from Oconomowoc. Most jobs take about one day, and estimates are free.</p>
+  <div class="cta">
+   <a class="btn" href="tel:+12628048028">Call (262) 804-8028</a>
+   <a class="btn line" href="#broadcast">Try a floor color</a>
+  </div>
+ </div>
+ <canvas id="hero" data-hero-visual role="img" aria-label="Drawing of a garage with a sectional door and storage cabinets. The floor is bare concrete on the left, then a taped edge, then a glossy chip-flake coating."></canvas>
+</div>
+
+<div class="proof">
+ <ul class="wrap">
+  <li><b>National Dealer of the Year</b>CoatingCon 2024 award</li>
+  <li><b>About one day</b>Most jobs take about that long</li>
+  <li><b>Made for Wisconsin floors</b>Slip-resistant when wet; resists road salt and moisture</li>
+  <li><b>Free estimates</b>Homes and businesses</li>
+ </ul>
+</div>
+
+<section class="pad" id="broadcast">
+ <div class="wrap">
+  <div class="head">
+   <h2>Broadcast your floor</h2>
+   <p>Pick one of 25 blends, then tap or drag across the concrete to throw chips. When the floor is full, roll on the clear coat.</p>
+  </div>
+  <div class="studio">
+   <div class="stage">
+    <ol class="steps" aria-label="Coating steps">
+     <li id="s1" class="on">Polyurea basecoat</li><li id="s2" class="on">Chip broadcast</li><li id="s3">Clear coat</li>
+    </ol>
+    <canvas id="floor" role="img" aria-label="Garage floor preview. Use the Fill the floor button to cover it without dragging."></canvas>
+    <div class="acts">
+     <button type="button" class="btn" id="fill">Fill the floor</button>
+     <button type="button" class="btn line" id="coat" disabled>Clear coat</button>
+     <button type="button" class="btn line" id="reset">Start over</button>
+    </div>
+    <p class="hint" id="status" role="status" aria-live="polite">Part of the floor is thrown. Drag sideways to add more, or fill it.</p>
+    <p class="honest">On-screen chips only suggest the blend. Ask to see the real samples.</p>
+   </div>
+   <div>
+    <fieldset><legend>Main colors</legend><div class="sw" id="main"></div></fieldset>
+    <fieldset><legend>Premium colors</legend><div class="sw" id="prem"></div></fieldset>
+    <div class="note">
+     <small>Your call note</small>
+     <output id="ask" aria-live="polite">Ask for Fortress in a garage</output>
+     <p class="blend" id="blend">Gray, white and blue chips</p>
+     <fieldset class="where" id="where" style="margin:16px 0"><legend class="vh" style="position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden">Where is the floor?</legend>
+      <label><input type="radio" name="where" value="in a garage" checked><span>Garage</span></label>
+      <label><input type="radio" name="where" value="in a basement"><span>Basement</span></label>
+      <label><input type="radio" name="where" value="on a porch or patio"><span>Porch or patio</span></label>
+      <label><input type="radio" name="where" value="in a shop or business"><span>Shop or business</span></label>
+     </fieldset>
+     <a class="btn" href="tel:+12628048028">Call (262) 804-8028</a>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="pad">
+ <div class="wrap">
+  <div class="head">
+   <h2>What goes on top of your slab</h2>
+   <p>A coating is only as good as the concrete under it, so the work starts with grinding and repairs.</p>
+  </div>
+  <div class="slab">
+   <figure>
+    <svg id="cut" viewBox="0 0 760 430" role="img" aria-label="Cutaway of a coated slab: ground concrete with a repaired crack, then basecoat, then chips, then clear coat, each layer stepped back to show the one below."></svg>
+    <figcaption>Layer thickness is drawn large so you can see it.</figcaption>
+   </figure>
+   <ol class="layers">
+    <li><div><b>Diamond grinding</b><span>The slab is ground, with dust-controlled vacuuming.</span></div></li>
+    <li><div><b>Concrete repairs</b><span>Damaged concrete is repaired before anything goes on.</span></div></li>
+    <li><div><b>Polyurea basecoat</b><span>A self-priming basecoat goes over the slab.</span></div></li>
+    <li><div><b>Chip broadcast</b><span>Decorative chips are thrown into the basecoat.</span></div></li>
+    <li><div><b>Cleanup</b><span>Loose flakes are cleaned up.</span></div></li>
+    <li><div><b>Polyaspartic clear coat</b><span>A UV-stable clear coat seals it.</span></div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="pad" id="work">
+ <div class="wrap">
+  <div class="head">
+   <h2>Floors, polishing and storage</h2>
+   <p>For the garage at home, and for commercial spaces too.</p>
+  </div>
+  <div class="work">
+   <figure class="a">
+    <span class="ph"><img src="https://irp.cdn-website.com/7992ae74/dms3rep/multi/Hero_home_web-5-f3535e6e.jpg" alt="A finished coated floor" width="1440" height="700" loading="lazy" onerror="this.style.display='none'"></span>
+    <figcaption><h3>Residential floors</h3><p>Polyurea coatings for the floors at home.</p><a href="https://www.wiconcretecoatings.com/services/residential-floors">Residential floors</a></figcaption>
+   </figure>
+   <figure class="b">
+    <span class="ph"><img src="https://irp.cdn-website.com/7992ae74/dms3rep/multi/content-image-cupboard-960x720.webp" alt="Garage storage cabinets" width="960" height="720" loading="lazy" onerror="this.style.display='none'"></span>
+    <figcaption><h3>Garage storage</h3><p>Cabinets to get things up and off the new floor.</p><a href="https://www.wiconcretecoatings.com/storage-solutions">Storage solutions</a></figcaption>
+   </figure>
+   <figure class="c">
+    <span class="ph"><img src="https://irp.cdn-website.com/7992ae74/dms3rep/multi/opt/Untitled-design-1-408w.jpg" alt="Empty school locker room with maroon lockers" width="408" height="306" loading="lazy" onerror="this.style.display='none'"></span>
+    <figcaption><h3>Commercial and polishing</h3><p>Commercial floor coatings and concrete polishing.</p><a href="https://www.wiconcretecoatings.com/services/commercial-floors">Commercial floors</a><br><a href="https://www.wiconcretecoatings.com/services/concrete-polishing">Concrete polishing</a></figcaption>
+   </figure>
+  </div>
+ </div>
+</section>
+
+<section class="pad" id="contact">
+ <div class="wrap">
+  <div class="contact">
+   <div>
+    <span class="badge" id="badge">Monday to Saturday, 8 to 6</span>
+    <h2>Call for a free estimate</h2>
+    <a class="num" href="tel:+12628048028">(262) 804-8028</a>
+    <dl>
+     <dt>Hours</dt><dd>Monday–Saturday 8:00 AM–6:00 PM</dd>
+     <dt>Address</dt><dd>1151 W Second St<br>Oconomowoc, WI 53066</dd>
+    </dl>
+   </div>
+   <div>
+    <h3 class="c">Where we work</h3>
+    <ul class="counties">
+     <li>Waukesha County</li><li>Dane County</li><li>Dodge County</li><li>Columbia County</li><li>Jefferson County</li><li>Kenosha County</li><li>Racine County</li><li>Walworth County</li><li>Madison</li>
+    </ul>
+    <div class="warr">Limited lifetime warranty on qualifying residential installations; terms and exclusions apply.<br><a href="https://irp.cdn-website.com/7992ae74/files/uploaded/Residential-Warranty-2020-WI-CC.pdf">Read the warranty (PDF)</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="closer wrap">
+ <h2>A first look at your new site</h2>
+ <p>One page to start: your colors, your process and a phone number that is always one tap away.</p>
+ <a class="btn line" href="tel:+12628048028">Call (262) 804-8028</a>
+</div>
+</main>
+
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Wisconsin Concrete Coatings site. Logo, services, colors, hours and photos from wiconcretecoatings.com.</div></footer>
+
+<div class="callbar" data-callbar>
+ <a class="btn" href="tel:+12628048028">Call (262) 804-8028</a>
+ <a class="btn line" href="#broadcast">Pick a color</a>
+</div>
+
+<script>
+(function(){
+"use strict";
+var C={r:'#8f2d2b',w:'#f0eee8',k:'#1f2123',b:'#c9b494',g:'#8c9095',d:'#474b51',p:'#c49a92',n:'#6b4a36',l:'#ded2ba',t:'#b48d63',u:'#2a62a0',e:'#687a5a',s:'#c69c84'};
+// name, chip colors, weights, spoken list
+var MAIN=[['Chestnut','rwkb',[4,2,2,3],'Red, white, black and beige'],['Nightfall','dkg',[4,3,2],'Dark grays'],['Pecan','bpnw',[4,2,3,2],'Beige, pink, brown and white'],['Driftwood','lg',[5,2],'Light beige and gray'],['Domino','kwg',[4,4,2],'Black, white and gray'],['Slate Stone','gwd',[5,3,1],'Gray and white'],['Sandstone','swk',[6,3,1],'Pink-tan, white and black'],['Pebble Beach','gwb',[4,3,3],'Gray, white and beige'],['Smoke','gwd',[3,4,2],'Gray and white'],['River Rock','bng',[4,3,3],'Beige, brown and gray'],['Madras','gb',[5,4],'Gray and beige'],['Fortress','gwu',[5,3,2],'Gray, white and blue'],['Cabin Fever','gwb',[5,2,2],'Gray, white and beige'],['Twilight','kwg',[5,2,3],'Black, white and gray']];
+var PREM=[['Basil','ewb',[5,2,3],'Green, white and beige'],['Blue Jay','gwku',[3,3,1,4],'Gray, white, black and blue'],['Cardinal','gwr',[4,3,3],'Gray, white and red'],['Cinnamon','pwg',[5,3,2],'Pink, white and gray'],['Coffee Bean','gbk',[2,4,3],'Gray, beige and black'],['Fog','gw',[3,6],'Gray and white'],['Hog','rwgk',[3,2,2,4],'Red, white, gray and black'],['Latte','tnw',[5,2,3],'Tan, brown and white'],['Nutmeg','wgb',[4,2,5],'White, gray and beige'],['Olive Grove','gwb',[3,3,4],'Gray, white and beige'],['Sea Serpent','gu',[4,5],'Gray and blue']];
+var ALL=MAIN.concat(PREM),DEF=ALL[11];
+function rng(a){return function(){a=(a+0x6D2B79F5)|0;var t=Math.imul(a^(a>>>15),1|a);t=(t+Math.imul(t^(t>>>7),61|t))^t;return((t^(t>>>14))>>>0)/4294967296}}
+function mix(a,b,f){var x=parseInt(a.slice(1),16),y=parseInt(b.slice(1),16),o=0;[16,8,0].forEach(function(s){o|=Math.round(((x>>s)&255)*(1-f)+((y>>s)&255)*f)<<s});return'#'+(o+0x1000000).toString(16).slice(1)}
+function baseOf(c){var R=0,G=0,B=0,T=0;for(var i=0;i<c[1].length;i++){var v=parseInt(C[c[1][i]].slice(1),16),w=c[2][i];R+=(v>>16)*w;G+=((v>>8)&255)*w;B+=(v&255)*w;T+=w}return'#'+((1<<24)+(Math.round(R/T)<<16)+(Math.round(G/T)<<8)+Math.round(B/T)).toString(16).slice(1)}
+function picker(c,r){var tot=c[2].reduce(function(a,b){return a+b},0);return function(){var v=r()*tot,i=0;while((v-=c[2][i])>0)i++;return i}}
+// an angular flake: 3 to 6 uneven corners
+function shard(r,rad){var n=3+(r()*3.4|0),a=r()*6.283,o=[],el=.6+r()*.5;for(var i=0;i<n;i++){var t=a+(i+r()*.7-.35)*6.283/n,m=rad*(.55+r()*.75);o.push(Math.cos(t)*m,Math.sin(t)*m*el)}return o}
+
+/* ---------- scene geometry ---------- */
+function poly(x,pts,fill){x.beginPath();x.moveTo(pts[0],pts[1]);for(var i=2;i<pts.length;i+=2)x.lineTo(pts[i],pts[i+1]);x.closePath();if(fill){x.fillStyle=fill;x.fill()}}
+function box(x,a,b,w,h,f){x.fillStyle=f;x.fillRect(a,b,w,h)}
+function grad(x,x0,y0,x1,y1,stops){var g=x.createLinearGradient(x0,y0,x1,y1);for(var i=0;i<stops.length;i+=2)g.addColorStop(stops[i],stops[i+1]);return g}
+function cv(w,h,d){var c=document.createElement('canvas');c.width=Math.round(w*d);c.height=Math.round(h*d);var x=c.getContext('2d');x.scale(d,d);return[c,x]}
+
+/* back wall, sectional door, cabinets: light comes from the door windows */
+function wall(x,S){
+ var W=S.W,yb=S.yb,D=S.door,K=S.cab,u=S.u;
+ box(x,0,0,W,yb,grad(x,0,0,0,yb,[0,'#ffffff',.6,'#fbfbfa',1,'#eef0f1']));
+ // side wall in perspective
+ var rx=S.rx;
+ if(rx<W){var s=(W-S.cx)/(rx-S.cx),low=S.hy+(yb-S.hy)*s;poly(x,[rx,0,W,0,W,low,rx,yb],grad(x,rx,0,W,0,[0,'#dfe3e6',1,'#eff1f2']));x.strokeStyle='#cdd3d8';x.lineWidth=1;x.beginPath();x.moveTo(rx,0);x.lineTo(rx,yb);x.stroke()}
+ // door
+ var dx=D[0],dw=D[1]-D[0],dh=D[2],top=yb-dh,j=7*u;
+ box(x,dx-j*2,top-j*2,dw+j*4,dh+j*2,'#d3d8dc');box(x,dx-j,top-j,dw+j*2,dh+j,'#aeb6bd');
+ var ph=dh/4;
+ for(var i=0;i<4;i++){var y=top+i*ph;box(x,dx,y,dw,ph,grad(x,0,y,0,y+ph,[0,'#ffffff',1,'#e6e9ec']));
+  box(x,dx,y+ph-2*u,dw,2*u,'#b4bcc3');
+  var n=4,g=dw*.025,cw=(dw-g*(n+1))/n;
+  for(var k=0;k<n;k++){var a=dx+g+k*(cw+g),b=y+ph*.2,h=ph*.56;
+   if(i===0){box(x,a-2*u,b-2*u,cw+4*u,h+4*u,'#083e60');box(x,a,b,cw,h,grad(x,a,b,a+cw*.4,b+h,[0,'#9fc6e8',1,'#e9f4fd']));poly(x,[a+cw*.18,b,a+cw*.38,b,a+cw*.16,b+h,a,b+h,a,b+h*.8],'rgba(255,255,255,.65)')}
+   else{box(x,a,b,cw,2*u,'#cfd5da');box(x,a,b,2*u,h,'#d8dde1');box(x,a,b+h-2*u,cw,2*u,'#ffffff');box(x,a+cw-2*u,b,2*u,h,'#ffffff')}}}
+ box(x,dx+dw/2-14*u,yb-ph*.42,28*u,5*u,'#252525');box(x,dx,yb-4*u,dw,4*u,'#3a3f44');
+ // linear light above cabinets
+ var kx=K[0],kw=K[1]-K[0],kh=K[2],ly=yb-kh-34*u;
+ x.fillStyle=grad(x,0,ly,0,ly+64*u,[0,'rgba(120,180,230,.28)',1,'rgba(120,180,230,0)']);poly(x,[kx+kw*.1,ly,kx+kw*.9,ly,kx+kw,ly+64*u,kx,ly+64*u]);x.fill();
+ box(x,kx+kw*.08,ly-6*u,kw*.84,7*u,'#252525');box(x,kx+kw*.09,ly+1*u,kw*.82,3*u,'#eaf6ff');
+ // cabinets: tall locker, then base run with countertop and wall units
+ var leg=9*u,bot=yb-leg,tw=kw*.3;
+ function door(a,b,w,h,side){box(x,a,b,w,h,grad(x,a,b,a+w,b+h,[0,'#1a5684',.5,'#0d4668',1,'#083e60']));x.strokeStyle='#05293f';x.lineWidth=1.2;x.strokeRect(a+.5,b+.5,w-1,h-1);box(x,a+1,b+1,w-2,1.2,'rgba(255,255,255,.3)');if(side){var hx=side>0?a+w-9*u:a+5*u;box(x,hx,b+h*.4,3*u,Math.min(h*.26,34*u),'#d9dee3');box(x,hx+3*u,b+h*.4+2*u,1.5*u,Math.min(h*.26,34*u),'rgba(0,0,0,.3)')}}
+ function legs(a,w){box(x,a+4*u,bot,5*u,leg,'#9aa3ab');box(x,a+w-9*u,bot,5*u,leg,'#9aa3ab')}
+ x.fillStyle=grad(x,0,yb-8*u,0,yb,[0,'rgba(20,30,40,0)',1,'rgba(20,30,40,.28)']);x.fillRect(kx-6*u,yb-8*u,kw+12*u,8*u);
+ legs(kx,tw);door(kx,yb-kh,tw/2,kh-leg,1);door(kx+tw/2,yb-kh,tw/2,kh-leg,-1);
+ var bx=kx+tw+6*u,bw=kw-tw-6*u,ch=kh*.42;
+ legs(bx,bw);door(bx,yb-ch,bw/3,ch-leg,1);
+ for(var q=0;q<3;q++){var hh=(ch-leg)/3;door(bx+bw/3,yb-ch+q*hh,bw/3,hh,0);box(x,bx+bw*.44,yb-ch+q*hh+hh*.3,bw*.12,3*u,'#d9dee3')}
+ door(bx+bw*2/3,yb-ch,bw/3,ch-leg,-1);
+ box(x,bx-2*u,yb-ch-6*u,bw+4*u,6*u,'#252525');box(x,bx-2*u,yb-ch-6*u,bw+4*u,1.5*u,'#8a9096');
+ var uh=kh*.3;door(bx,yb-kh,bw/2,uh,1);door(bx+bw/2,yb-kh,bw/2,uh,-1);
+ // rail and hooks
+ var ry=yb-ch-(kh-ch-uh)*.62;box(x,bx+bw*.04,ry,bw*.92,4*u,'#9aa3ab');
+ x.strokeStyle='#4a5158';x.lineWidth=2*u;x.lineCap='round';
+ [.18,.34,.74,.86].forEach(function(f){var a=bx+bw*f;x.beginPath();x.moveTo(a,ry+4*u);x.lineTo(a,ry+16*u);x.arc(a-4*u,ry+16*u,4*u,0,2.6);x.stroke()});
+ box(x,0,yb-3*u,Math.min(rx,W),3*u,'#c3c9ce');
+}
+
+function concrete(x,S,r){
+ var W=S.W,H=S.H,yb=S.yb;
+ box(x,0,yb,W,H-yb,grad(x,0,yb,0,H,[0,'#c2c3c0',1,'#a3a5a2']));
+ for(var i=0;i<34;i++){var a=r()*W,b=yb+r()*(H-yb),R=(30+r()*110)*S.u,g=x.createRadialGradient(0,0,0,0,0,R),c=r()<.5?'255,255,255':'60,62,60';g.addColorStop(0,'rgba('+c+',.13)');g.addColorStop(1,'rgba('+c+',0)');x.save();x.translate(a,b);x.scale(1,.3);x.fillStyle=g;x.beginPath();x.arc(0,0,R,0,7);x.fill();x.restore()}
+ var n=Math.round(W*(H-yb)/70);
+ for(var k=0;k<n;k++){var px=r()*W,py=yb+r()*(H-yb),z=(py-S.hy)/(yb-S.hy);x.fillStyle=r()<.5?'rgba(45,45,42,.28)':'rgba(255,255,255,.35)';x.fillRect(px,py,z*(.5+r()),z*.55)}
+ // hairline crack
+ x.strokeStyle='rgba(60,60,56,.55)';x.lineWidth=1;x.beginPath();var cx=W*.02,cy=yb+(H-yb)*.45;x.moveTo(cx,cy);for(var m=0;m<9;m++){cx+=W*.012+r()*6;cy+=r()*14-3;x.lineTo(cx,cy)}x.stroke();
+}
+
+/* chips laid flat on the floor plane, in one-point perspective */
+function chips(x,S,color,uMin,seed){
+ var r=rng(seed),W=S.W,H=S.H,yb=S.yb,h=yb-S.hy,cx=S.cx,F=S.F,sm=(H-S.hy)/h,zn=1/sm;
+ var base=baseOf(color),pick=picker(color,r);
+ function X(u,z){return cx+u/z}
+ // basecoat
+ var lo=uMin===null?-cx-50:uMin;
+ poly(x,[X(lo,1),yb,X(W,1),yb,X(W,1)+W,H,X(lo,zn),H],base);
+ var area=W*F*(1-zn*zn)/2,sizes=[[1.5*S.k,.55],[2.7*S.k,.6],[4.4*S.k,.32]];
+ sizes.forEach(function(sz,li){
+  var n=Math.min(26000,Math.round(area*sz[1]/(sz[0]*sz[0]*2.3))),paths=color[1].split('').map(function(){return new Path2D()}),shade=new Path2D();
+  for(var i=0;i<n;i++){
+   var z=Math.sqrt(zn*zn+r()*(1-zn*zn)),u=-cx*z+r()*W*z;
+   if(uMin!==null&&u<uMin+sz[0]*1.2)continue;
+   var sh=shard(r,sz[0]*(.75+r()*.6)),p=paths[pick()];
+   for(var j=0;j<sh.length;j+=2){var zz=z+sh[j+1]/F,sx=X(u+sh[j],zz),sy=S.hy+h/zz;j?p.lineTo(sx,sy):p.moveTo(sx,sy)}
+   p.closePath();
+  }
+  paths.forEach(function(p,i){x.fillStyle=C[color[1][(i+li)%color[1].length]];var k=(i+li)%color[1].length;x.fillStyle=C[color[1][i]];x.fill(p)});
+ });
+ // depth shading at the wall
+ x.save();poly(x,[X(lo,1),yb,X(W,1),yb,X(W,1)+W,H,X(lo,zn),H]);x.clip();box(x,0,yb,W,H-yb,grad(x,0,yb,0,H,[0,'rgba(8,30,50,.16)',.35,'rgba(8,30,50,0)']));x.restore();
+}
+
+/* clear coat: mirror image of the wall plus window glare */
+function gloss(x,S,wl,uMin){
+ var W=S.W,H=S.H,yb=S.yb,zn=(yb-S.hy)/(H-S.hy),lo=uMin===null?-S.cx-50:uMin;
+ x.save();poly(x,[S.cx+lo,yb,W+50,yb,W+50,H,S.cx+lo/zn,H]);x.clip();
+ var d=wl.width/W,m=cv(W,H-yb,d),mx=m[1],depth=Math.min(yb,H-yb);
+ mx.save();mx.scale(1,-1);mx.drawImage(wl,0,(yb-depth)*d,wl.width,depth*d,0,-depth,W,depth);mx.restore();
+ mx.globalCompositeOperation='destination-in';mx.fillStyle=grad(mx,0,0,0,depth,[0,'rgba(0,0,0,.46)',.55,'rgba(0,0,0,.2)',1,'rgba(0,0,0,.05)']);mx.fillRect(0,0,W,H-yb);
+ x.drawImage(m[0],0,yb,W,H-yb);
+ x.globalCompositeOperation='screen';
+ var D=S.door,dw=D[1]-D[0];
+ for(var i=0;i<4;i++){var a=D[0]+dw*(.025+i*.244),w=dw*.2,y0=yb+D[2]*.6,y1=Math.min(H,yb+D[2]*1.15);
+  var p=function(px,y){return S.cx+(px-S.cx)*(y-S.hy)/(y0-S.hy)};
+  x.fillStyle=grad(x,0,y0,0,y1,[0,'rgba(210,235,255,0)',.3,'rgba(225,242,255,.55)',.7,'rgba(225,242,255,.22)',1,'rgba(210,235,255,0)']);poly(x,[a,y0,a+w,y0,p(a+w,y1),y1,p(a,y1),y1]);x.fill()}
+ x.fillStyle=grad(x,W*.3,yb,W*.75,H,[0,'rgba(255,255,255,0)',.45,'rgba(255,255,255,.02)',.52,'rgba(255,255,255,.2)',.58,'rgba(255,255,255,.03)',1,'rgba(255,255,255,0)']);x.fillRect(0,yb,W,H-yb);
+ x.restore();
+}
+
+/* ---------- hero ---------- */
+var hero=document.getElementById('hero'),heroW=0,heroH=0;
+function drawHero(){
+ var W=hero.clientWidth,H=hero.clientHeight;if(!W||(W===heroW&&Math.abs(H-heroH)<2))return;heroW=W;heroH=H;
+ var d=Math.min(window.devicePixelRatio||1,2),wide=window.innerWidth>=1000,S;
+ hero.width=Math.round(W*d);hero.height=Math.round(H*d);var x=hero.getContext('2d');x.setTransform(d,0,0,d,0,0);
+ if(wide){var yb=Math.round(H*.6),dh=Math.min(yb*.7,W*.215);
+  S={W:W,H:H,yb:yb,hy:yb-H*.23,cx:W*.64,F:W*.62,k:1.25,u:Math.min(1.25,W/1300),door:[W*.49,W*.73,dh],cab:[W*.75,W*.952,dh*.98],rx:W*.97};
+ }else{var y2=Math.round(H*.55),h2=Math.min(y2*.74,W*.36);
+  S={W:W,H:H,yb:y2,hy:y2-H*.23,cx:W*.6,F:W*.9,k:1.15,u:Math.max(.55,W/780),door:[W*.045,W*.56,h2],cab:[W*.6,W*.955,h2*.98],rx:W*.985};}
+ var wl=cv(W,H,d);wall(wl[1],S);x.drawImage(wl[0],0,0,W,H);
+ concrete(x,S,rng(3));
+ // taped edge: a line running to the vanishing point
+ var sm=(H-S.hy)/(S.yb-S.hy),u0=((wide?.19:.2)*W-S.cx)/sm;
+ chips(x,S,DEF,u0,11);gloss(x,S,wl[0],u0);
+ function edge(a,b,f){poly(x,[S.cx+a,S.yb,S.cx+b,S.yb,S.cx+b*sm,H,S.cx+a*sm,H],f)}
+ var t=9*S.u;
+ edge(u0-t,u0,'#2062af');edge(u0-t,u0-t*.82,'#5b93d3');edge(u0,u0+1.4,'rgba(10,20,30,.55)');
+}
+
+/* ---------- broadcast floor ---------- */
+var can=document.getElementById('floor'),ctx=can.getContext('2d'),S,D,wl,bare,full,mask,mx,tmp,tx,cur=DEF,cells=[],coated=false,COLS=24,ROWS=12,sweeping=0;
+var $=function(i){return document.getElementById(i)};
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
+function setup(){
+ var W=can.clientWidth,H=can.clientHeight;if(!W||(S&&S.W===W&&S.H===H))return;
+ D=Math.min(window.devicePixelRatio||1,1.6);can.width=Math.round(W*D);can.height=Math.round(H*D);
+ var yb=Math.round(H*.36),dh=Math.min(yb*.8,W*.2);
+ S={W:W,H:H,yb:yb,hy:yb-H*.26,cx:W*.5,F:W*.85,k:1.3,u:W/900,door:[W*.19,W*.6,dh],cab:[W*.64,W*.93,dh*.98],rx:W*.955};
+ var w=cv(W,H,D);wall(w[1],S);wl=w[0];
+ var b=cv(W,H,D);b[1].drawImage(wl,0,0,W,H);concrete(b[1],S,rng(9));bare=b[0];
+ var m=cv(W,H,D);mask=m[0];mx=m[1];var t=cv(W,H,D);tmp=t[0];tx=t[1];
+ makeFull();remask();paint();
+}
+function makeFull(){var f=cv(S.W,S.H,D);chips(f[1],S,cur,null,21);full=f[0]}
+function paint(){
+ ctx.setTransform(1,0,0,1,0,0);ctx.drawImage(bare,0,0);
+ tx.save();tx.setTransform(1,0,0,1,0,0);tx.globalCompositeOperation='source-over';tx.clearRect(0,0,tmp.width,tmp.height);tx.drawImage(full,0,0);tx.globalCompositeOperation='destination-in';tx.drawImage(mask,0,0);tx.restore();
+ ctx.drawImage(tmp,0,0);
+ if(coated){ctx.setTransform(D,0,0,D,0,0);gloss(ctx,S,wl,null)}
+}
+/* mask: a ragged handful of flakes; coverage is tracked on a coarse floor grid */
+var R=rng(77);
+function splat(px,py){
+ var s=(py-S.hy)/(S.yb-S.hy),rad=S.W*.05*s,ry=rad*.45;
+ mx.save();mx.beginPath();mx.rect(0,S.yb,S.W,S.H-S.yb);mx.clip();mx.fillStyle='#000';mx.beginPath();
+ var sh=[],i;for(i=0;i<18;i++){var a=i/18*6.283,m=.72+R()*.4;sh.push(px+Math.cos(a)*rad*m,py+Math.sin(a)*ry*m)}
+ mx.moveTo(sh[0],sh[1]);for(i=2;i<sh.length;i+=2)mx.lineTo(sh[i],sh[i+1]);mx.closePath();mx.fill();
+ for(i=0;i<70;i++){var t=R()*6.283,q=.7+R()*R()*.9,f=shard(R,(1.6+R()*3)*s*S.u+1),ox=px+Math.cos(t)*rad*q,oy=py+Math.sin(t)*ry*q;mx.beginPath();for(var j=0;j<f.length;j+=2){j?mx.lineTo(ox+f[j],oy+f[j+1]*.55):mx.moveTo(ox+f[j],oy+f[j+1]*.55)}mx.fill()}
+ mx.restore();
+ for(var r=0;r<ROWS;r++)for(var c=0;c<COLS;c++){var cx=(c+.5)/COLS*S.W,cy=S.yb+(r+.5)/ROWS*(S.H-S.yb),dx=(cx-px)/rad,dy=(cy-py)/ry;if(dx*dx+dy*dy<.95)cells[r*COLS+c]=1}
+}
+function coverage(){var n=0;for(var i=0;i<COLS*ROWS;i++)if(cells[i])n++;return n/(COLS*ROWS)}
+function remask(){ // rebuild after a resize
+ var old=cells.slice();mx.clearRect(0,0,S.W,S.H);
+ if(full_()){fillMask();return}
+ for(var r=0;r<ROWS;r++)for(var c=0;c<COLS;c++)if(old[r*COLS+c])splat((c+.5)/COLS*S.W,S.yb+(r+.5)/ROWS*(S.H-S.yb));
+ cells=old;
+}
+function full_(){return coverage()>.999}
+function fillMask(){mx.fillStyle='#000';mx.fillRect(0,S.yb,S.W,S.H-S.yb);for(var i=0;i<COLS*ROWS;i++)cells[i]=1}
+function say(t){var e=$('status');if(e.textContent!==t)e.textContent=t}
+function state(){
+ var f=coverage(),done=full_();
+ if(!done&&f>.9){fillMask();done=true;paint()}
+ $('s1').className=f>0?'on':'';$('s2').className=f>0?'on':'';$('s3').className=coated?'on':'';
+ $('coat').disabled=!done||coated;$('fill').disabled=done;
+ if(coated)say(cur[0]+' floor with clear coat on.');
+ else if(done)say('Floor is full. Loose flakes get cleaned up, then roll the clear coat.');
+ else if(f===0)say('Bare concrete. Tap or drag sideways to throw chips, or fill the floor.');
+ else say('Keep throwing: '+(Math.round(f*10)*10||5)+'% of the floor covered.');
+}
+var down=false,last=null;
+function at(e){var r=can.getBoundingClientRect();return[(e.clientX-r.left-can.clientLeft)*S.W/can.clientWidth,(e.clientY-r.top-can.clientTop)*S.H/can.clientHeight]}
+function throwAt(p){if(coated||p[1]<S.yb-20)return;splat(p[0],Math.max(p[1],S.yb+6));paint();state()}
+can.addEventListener('pointerdown',function(e){if(e.button>0)return;down=true;last=at(e);if(e.pointerType!=='touch'){can.setPointerCapture(e.pointerId);throwAt(last)}});
+can.addEventListener('pointermove',function(e){if(!down)return;var p=at(e);if(Math.hypot(p[0]-last[0],p[1]-last[1])>S.W*.025){throwAt(p);last=p}});
+can.addEventListener('pointerup',function(e){if(down&&e.pointerType==='touch')throwAt(at(e));down=false});
+can.addEventListener('pointercancel',function(){down=false});
+$('fill').addEventListener('click',function(){
+ if(reduce.matches){fillMask();paint();state();return}
+ var i=0,token=++sweeping;
+ (function step(){if(token!==sweeping)return;
+  for(var k=0;k<3&&i<35;k++,i++){var row=i/7|0,col=row%2?6-i%7:i%7;splat((col+.5)/7*S.W,S.yb+(row+.35)/5*(S.H-S.yb))}
+  if(i<35){paint();requestAnimationFrame(step)}else{fillMask();paint();state();$('coat').focus({preventScroll:true})}
+ })();
+});
+$('coat').addEventListener('click',function(){coated=true;paint();state()});
+$('reset').addEventListener('click',function(){sweeping++;coated=false;cells=[];mx.clearRect(0,0,S.W,S.H);paint();state()});
+function note(){
+ var w=document.querySelector('input[name=where]:checked').value;
+ $('ask').textContent='Ask for '+cur[0]+' '+w;$('blend').textContent=cur[3]+' chips';
+}
+$('where').addEventListener('change',note);
+/* swatches from the listed colors */
+function swatch(c){
+ var s=cv(96,48,1),x=s[1],r=rng(c[0].length*31+c[1].charCodeAt(0)),p=picker(c,r);
+ box(x,0,0,96,48,baseOf(c));
+ for(var i=0;i<330;i++){var f=shard(r,1.6+r()*r()*4.5),a=r()*96,b=r()*48,pts=[];for(var j=0;j<f.length;j+=2)pts.push(a+f[j],b+f[j+1]);poly(x,pts,C[c[1][p()]])}
+ return s[0].toDataURL();
+}
+ALL.forEach(function(c,i){
+ var l=document.createElement('label');
+ l.innerHTML='<input type="radio" name="color" value="'+i+'"'+(c===DEF?' checked':'')+'><i></i><span>'+c[0]+'</span>';
+ l.querySelector('i').style.backgroundImage='url('+swatch(c)+')';
+ l.firstChild.addEventListener('change',function(){cur=c;note();if(S){makeFull();paint();state()}});
+ $(i<MAIN.length?'main':'prem').appendChild(l);
+});
+
+/* ---------- slab cutaway ---------- */
+(function(){
+ var svg=$('cut'),r=rng(5),out='';
+ var DX=130,DY=-120,R=610,Y=250; // front-left corner x 20, depth vector (DX,DY)
+ function P(x,t,y){return[x+DX*t,y+DY*t]}
+ function path(pts,fill,extra){return'<path d="M'+pts.map(function(p){return p[0].toFixed(1)+' '+p[1].toFixed(1)}).join('L')+'Z" fill="'+fill+'" '+(extra||'')+'/>'}
+ function slab(x0,y,th,top,front,side){return path([P(x0,0,y),P(R,0,y),P(R,0,y+th),P(x0,0,y+th)],front)+path([P(R,0,y),P(R,1,y),P(R,1,y+th),P(R,0,y+th)],side)+path([P(x0,0,y),P(x0,1,y),P(R,1,y),P(R,0,y)],top)}
+ function flakes(x0,y,n,cols){var s='';for(var i=0;i<n;i++){var t=.02+r()*.96,x=x0+7+r()*(R-x0-14),f=shard(r,2.5+r()*r()*6.5),q=P(x,t,y),pts=[];for(var j=0;j<f.length;j+=2)pts.push([q[0]+f[j],q[1]+f[j+1]*.7]);s+=path(pts,cols[r()*cols.length|0])}return s}
+ out+='<ellipse cx="400" cy="372" rx="350" ry="20" fill="#083e60" opacity=".08"/>';
+ out+=slab(20,Y,100,'#bfc1bd','#989b97','#7f837f');
+ for(var i=0;i<230;i++){var x=24+r()*(R-28),y=Y+6+r()*88,f=shard(r,2+r()*r()*9),pts=[];for(var j=0;j<f.length;j+=2)pts.push([Math.max(21,Math.min(R-1,x+f[j])),Math.max(Y+1,Math.min(Y+99,y+f[j+1]))]);out+=path(pts,['#7b7e7a','#b4b6b2','#6d706d','#a8a39a'][r()*4|0])}
+ // grinding arcs and the repaired crack
+ [[60,.3],[95,.62],[52,.75],[120,.25]].forEach(function(a){var q=P(a[0],a[1],Y);out+='<path d="M'+(q[0]-30)+' '+q[1]+'q30 -16 60 0" fill="none" stroke="#e4e5e2" stroke-width="2"/>'});
+ var k=[P(150,.02,Y),P(128,.22,Y),P(142,.4,Y),P(118,.62,Y),P(136,.8,Y),P(124,.98,Y)];
+ out+='<polyline points="'+k.join(' ')+'" fill="none" stroke="#6f726e" stroke-width="9" stroke-linejoin="round"/><polyline points="'+k.join(' ')+'" fill="none" stroke="#d9d8d2" stroke-width="4" stroke-linejoin="round"/>';
+ var base=baseOf(DEF),cols=['#8c9095','#8c9095','#f0eee8','#2a62a0','#e4e2dc'];
+ out+=slab(215,Y-16,16,base,mix(base,'#000000',.18),mix(base,'#000000',.34));
+ out+=slab(350,Y-30,14,base,mix(base,'#000000',.1),mix(base,'#000000',.28))+flakes(350,Y-30,520,cols);
+ for(var m=0;m<120;m++){var fx=353+r()*254;out+=path([[fx,Y-28+r()*8],[fx+4+r()*5,Y-29+r()*8],[fx+2,Y-22+r()*5]],cols[r()*5|0])}
+ out+=slab(478,Y-44,14,base,mix(base,'#ffffff',.3),mix(base,'#000000',.1))+flakes(478,Y-44,260,cols)+path([P(478,0,Y-44),P(478,1,Y-44),P(R,1,Y-44),P(R,0,Y-44)],'#cfe8ff','opacity=".22"');
+ out+=path([P(505,0,Y-44),P(535,0,Y-44),P(535,1,Y-44),P(505,1,Y-44)],'#fff','opacity=".4"')+path([P(548,0,Y-44),P(558,0,Y-44),P(558,1,Y-44),P(548,1,Y-44)],'#fff','opacity=".3"');
+ out+='<path d="M478 206H610L740 86" fill="none" stroke="#fff" stroke-width="2"/>';
+ // numbered callouts, matching the list
+ [[1,70,.45,Y,45,95],[2,134,.7,Y,190,55],[3,278,.55,Y-16,320,48],[4,412,.55,Y-30,450,42],[6,540,.62,Y-44,575,36]].forEach(function(c){
+  var q=P(c[1],c[2],c[3]);out+='<line x1="'+q[0]+'" y1="'+q[1]+'" x2="'+c[4]+'" y2="'+c[5]+'" stroke="#083e60" stroke-width="1.5"/><circle cx="'+q[0]+'" cy="'+q[1]+'" r="4" fill="#083e60" stroke="#fff" stroke-width="1.5"/><circle cx="'+c[4]+'" cy="'+c[5]+'" r="24" fill="#083e60"/><text x="'+c[4]+'" y="'+(c[5]+9)+'" text-anchor="middle" font-family="Sora,sans-serif" font-weight="700" font-size="26" fill="#fff">'+c[0]+'</text>'});
+ svg.setAttribute('viewBox','0 10 760 390');svg.innerHTML=out;
+})();
+
+/* ---------- open now, Central time ---------- */
+function hours(){
+ try{var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(a){p[a.type]=a.value});
+  var m=+p.hour*60+ +p.minute,day=p.weekday!=='Sun',open=day&&m>=480&&m<1080,b=$('badge');
+  b.textContent=open?'Open now, until 6:00 PM':day&&m<480?'Closed now, opens 8:00 AM':p.weekday==='Sat'||p.weekday==='Sun'?'Closed now, opens Monday 8:00 AM':'Closed now, opens tomorrow 8:00 AM';
+  b.className='badge'+(open?' open':'');
+ }catch(e){}
+}
+hours();setInterval(hours,60000);
+
+/* start: a partly thrown floor on the right */
+for(var r0=0;r0<ROWS;r0++)for(var c0=0;c0<COLS;c0++)if(c0>=COLS*(.42+.012*(ROWS-r0))+((r0*7)%3-1))cells[r0*COLS+c0]=1;
+var t;function draw(){drawHero();setup();state()}
+draw();
+window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(draw,180)});
+document.addEventListener('click',function(e){var m=document.querySelector('.menu');if(m.open&&!m.contains(e.target))m.open=false});
+})();
+</script>
+</body>
+</html>

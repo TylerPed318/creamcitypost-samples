@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Waukesha Tree Service — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='9' fill='%231f4d2e'/%3E%3Cpath d='M24 5 37 22h-7l9 12H9l9-12h-7Z' fill='%23f6ecd6'/%3E%3Cpath d='M19 34h10v10H19z' fill='%23f6ecd6'/%3E%3Cpath d='M19 35.5 27 39l-8 3.5z' fill='%23e87517'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1f4d2e;--forest-d:#163a22;--orange:#e87517;--orange-l:#ff9a3d;--dark:#1c2420;--white:#fff;--saw:#f6ecd6;--saw-d:#eadbb8;--wood:#f1dcae;--bark:#4a3526;--bark-d:#2e2018;--night:#111a24;
+--disp:'Alfa Slab One',Rockwell,'Roboto Slab',serif;--body:'Rubik',system-ui,sans-serif;--side:clamp(16px,4vw,48px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:400 17px/1.55 var(--body);color:var(--dark);background:var(--saw);overflow-x:hidden}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.08}
+h2{font-size:clamp(2rem,4.6vw,3.4rem)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.dk :focus-visible,.hd :focus-visible{outline-color:var(--orange-l)}
+.wrap{max-width:1200px;margin-inline:auto;padding-inline:var(--side)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:10px 22px;font-weight:700;text-decoration:none;border:2px solid transparent;border-radius:4px;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-o{background:var(--orange);color:var(--dark);box-shadow:0 4px 0 var(--bark-d)}
+.btn-o:hover{background:var(--orange-l)}
+.btn-l{border-color:var(--dark);color:var(--dark)}
+.btn-l:hover{background:var(--wood)}
+
+.hd{position:sticky;top:0;z-index:30;background:var(--forest);color:var(--white);border-bottom:4px solid var(--bark-d)}
+.hd .wrap{display:flex;align-items:center;gap:12px;min-height:68px;max-width:1320px}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:48px;margin-right:auto}
+.mark svg{width:36px;height:42px;flex:none}
+.mark b{font:400 clamp(.98rem,4.2vw,1.35rem)/1.05 var(--disp);white-space:nowrap}
+.mark b span{display:block;font:500 .7rem/1.4 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--saw-d)}
+nav{display:flex;gap:2px}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;white-space:nowrap}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:3px;text-underline-offset:6px}
+.hd .btn{min-height:46px;padding:6px 14px;box-shadow:none;white-space:nowrap}
+.hd .btn .long{display:none}
+@media(min-width:620px){.hd .btn .long{display:inline}.hd .btn .short{display:none}}
+@media(max-width:1039px){nav{display:none}}
+
+/* hero */
+.hero{position:relative;background:var(--forest-d)}
+#trunk{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hcopy{position:relative;padding:0 var(--side);min-height:700px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;pointer-events:none}
+.hcopy>*{pointer-events:auto;width:fit-content}
+h1{font-size:clamp(3rem,7vw,6.2rem);line-height:.98}
+h1 span{display:block;width:fit-content}
+h1 em{font-style:normal;color:var(--forest)}
+.sub{font-size:clamp(1.05rem,1.4vw,1.2rem);max-width:25em;margin-top:16px;font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+@media(max-width:699px){
+ .hcopy{min-height:0;padding:0 20px 122px;display:flow-root}
+ h1{font-size:clamp(2.5rem,11.6vw,3.8rem)}
+ .sub{font-size:1rem;color:var(--white)}
+ .hero .btn-l{border-color:var(--saw);color:var(--saw)}
+ .hero .btn-l:hover{background:var(--bark)}
+ .hero :focus-visible{outline-color:var(--orange-l)}
+ .cta{margin-top:16px;gap:10px}
+ .cta .btn{padding:8px 16px;font-size:.98rem;min-height:48px}
+}
+
+.proof{background:var(--dark);color:var(--white)}
+.proof .wrap{display:flex;flex-wrap:wrap;gap:12px 34px;align-items:center;justify-content:space-between;padding-block:18px}
+.status{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid #5d6b63;border-radius:99px;padding:5px 14px;font-weight:700;font-size:.93rem}
+.badge i{width:10px;height:10px;border-radius:50%;background:#aab4ae}
+.badge.on i{background:#6fe08d}
+.badge.off i{background:var(--orange-l)}
+.proof ul{display:flex;flex-wrap:wrap;gap:8px 28px;list-style:none;padding:0;font-weight:500}
+.proof li{display:flex;align-items:center;gap:9px}
+.proof li::before{content:"";width:14px;height:11px;background:var(--orange);clip-path:polygon(0 0,100% 0,50% 100%)}
+
+.notch{display:block;height:44px;background:var(--c);clip-path:polygon(0 0,calc(50% - 56px) 0,50% 100%,calc(50% + 56px) 0,100% 0,100% 0,0 0);position:relative;margin-bottom:-44px;z-index:2;height:44px}
+.notch{clip-path:none;-webkit-mask:none;background:linear-gradient(var(--c),var(--c)) left top/calc(50% - 60px) 14px no-repeat,linear-gradient(var(--c),var(--c)) right top/calc(50% - 60px) 14px no-repeat}
+.notch::after{content:"";position:absolute;left:calc(50% - 61px);top:0;width:122px;height:58px;background:var(--c);clip-path:polygon(0 0,100% 0,100% 14px,50% 100%,0 14px)}
+
+section{position:relative}
+.reach{padding-block:84px 72px}
+.lede{max-width:36em;margin-top:12px}
+.tool{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:28px;margin-top:30px;align-items:start}
+@media(max-width:899px){.tool{grid-template-columns:minmax(0,1fr)}}
+.plan{background:var(--white);border:3px solid var(--dark);border-radius:6px;box-shadow:10px 10px 0 var(--saw-d);padding:6px}
+.plan svg{display:block;width:100%;height:auto;user-select:none;-webkit-user-select:none}
+.plan text{font:500 3.5px var(--body);fill:var(--dark);pointer-events:none}
+@media(max-width:600px){.plan text{font-size:4.7px}}
+.obj{stroke:var(--dark);stroke-width:.6;transition:fill .2s}
+.roof{fill:#d8cbb0}.roof.hit,.drive.hit,.road.hit{fill:#ffc07d}
+.drive{fill:#d9d8d2}.road{fill:#9aa29d}
+.line{stroke:var(--dark);fill:none;pointer-events:none}
+.line.hit{stroke:#c2410c;stroke-width:1.8}
+#tree{cursor:grab;touch-action:none}
+#tree:active{cursor:grabbing}
+#tree:focus{outline:none}
+#tree:focus-visible .ring{stroke:var(--orange);stroke-width:1.6}
+.hint{font-size:.9rem;padding:8px 6px 4px;color:#46504a}
+.panel{display:grid;gap:18px}
+label.lb,.lb{display:block;font-weight:700;min-height:44px}
+legend.lb{min-height:0}
+.lb output{font-family:var(--disp);font-weight:400;font-size:1.5rem;color:var(--forest);margin-left:8px}
+input[type=range]{width:100%;height:44px;accent-color:var(--forest)}
+.dialrow{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+#dial{width:112px;height:112px;touch-action:none;cursor:pointer;border-radius:50%;flex:none}
+.chk{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}
+.chk input{width:22px;height:22px;accent-color:var(--forest)}
+fieldset{border:0;padding:0;min-width:0}
+.jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
+.jobs label{position:relative;display:flex}
+.jobs input{position:absolute;opacity:0;width:100%;height:100%;cursor:pointer}
+.jobs span{flex:1;display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:6px 8px;border:2px solid var(--forest);border-radius:4px;background:var(--white);font-weight:500;line-height:1.25}
+.jobs input:checked+span{background:var(--forest);color:var(--white)}
+.jobs input:focus-visible+span{outline:3px solid var(--orange);outline-offset:2px}
+.note{background:var(--dark);color:var(--white);padding:22px;border-radius:6px;border-top:8px solid var(--orange)}
+.note h3{font-size:1.25rem;margin-bottom:10px}
+.note p#say{font-size:1.08rem;min-height:7.5em}
+.note .btn{width:100%;margin-top:14px;box-shadow:none}
+.note small{display:block;margin-top:12px;font-size:.86rem;color:#d5ddd8}
+.note .warn{margin-top:10px;color:#ffc48f;font-weight:700}
+
+/* services as cut logs */
+.svc{background:var(--forest);color:var(--white);padding-block:100px 80px}
+.svc .lede{color:var(--saw)}
+.logs{list-style:none;padding:0;margin-top:40px;display:grid;gap:18px}
+.log{display:flex;align-items:stretch;width:var(--w);margin-left:var(--x);filter:drop-shadow(0 8px 0 rgba(0,0,0,.28))}
+.log>svg{width:72px;flex:none;align-self:stretch;height:auto;position:relative;z-index:1;margin-right:-36px}
+.log>div{flex:1;min-width:0;padding:22px 30px 24px 56px;border-radius:0 26px 26px 0/0 50% 50% 0;background:
+ repeating-linear-gradient(177deg,transparent 0 11px,rgba(0,0,0,.28) 11px 13px,transparent 13px 23px,rgba(255,255,255,.05) 23px 24px),
+ linear-gradient(#5a4130,#4a3526 45%,#2e2018)}
+.log h3{font-size:clamp(1.35rem,2.6vw,2rem);color:var(--wood)}
+.log p{margin-top:4px}
+.ask{margin-top:36px;font-weight:500;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center}
+@media(max-width:760px){.log{width:100%;margin-left:0}.log:nth-child(even){width:94%;margin-left:6%}.log>svg{width:46px;margin-right:-23px}.log>div{padding:18px 20px 20px 36px}}
+
+.night{background:var(--night);color:var(--white)}
+.night svg{display:block;width:100%;height:auto}
+.night .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:36px;padding-block:64px}
+@media(max-width:899px){.night .grid{grid-template-columns:minmax(0,1fr)}}
+.night p{margin-top:14px;max-width:32em}
+.night .btn{margin-top:22px}
+.night .safe{font-size:.93rem;color:#c9d3de;border-left:4px solid var(--orange);padding-left:14px;margin-top:22px}
+
+.end{padding-block:80px 40px}
+.end .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:start}
+@media(max-width:899px){.end .grid{grid-template-columns:minmax(0,1fr)}}
+.map{display:block;width:100%;max-width:520px;height:auto;margin-top:24px}
+.map text{font:700 17px var(--body);fill:var(--white)}
+.card{background:var(--white);border:3px solid var(--dark);border-radius:6px;box-shadow:12px 12px 0 var(--forest);padding:clamp(20px,3vw,34px)}
+.card .big{display:flex;align-items:center;min-height:56px;font:400 clamp(1.8rem,3.6vw,2.6rem)/1.1 var(--disp);color:var(--forest);text-decoration:none;white-space:nowrap}
+.card .big:hover{text-decoration:underline;text-decoration-color:var(--orange)}
+dl{margin-top:14px}
+dt{font-weight:700;margin-top:14px;border-top:1px solid var(--saw-d);padding-top:12px}
+.card .btn{width:100%;margin-top:22px}
+.closer{text-align:center;padding:44px var(--side) 34px;border-top:3px dashed var(--bark);margin-top:56px}
+.closer h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+footer{background:var(--dark);color:#d5ddd8;font-size:.88rem;padding:26px var(--side);text-align:center}
+.bar{display:none}
+@media(max-width:600px){
+ body{padding-bottom:78px}
+ .bar{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--dark);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+ .bar .btn{box-shadow:none;padding:6px 8px;min-height:50px;font-size:.95rem}
+ .bar .btn+ .btn{border-color:var(--saw);color:var(--saw)}
+ .bar .btn+ .btn:hover{background:var(--forest)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.btn:hover{transform:none}}
+</style>
+<noscript><style>.hero{background:var(--wood)}.hero .sub{color:var(--dark)}.hero .btn-l{color:var(--dark);border-color:var(--dark)}</style></noscript>
+</head>
+<body>
+<header class="hd">
+ <div class="wrap">
+  <a class="mark" href="#top">
+   <svg viewBox="0 0 36 42" aria-hidden="true"><path d="M18 1 29 15h-6l8 10h-6l8 9H3l8-9H5l8-10H7Z" fill="#f6ecd6"/><path d="M13 34h10v8H13z" fill="#f6ecd6"/><path d="M13 34.6 21 38l-8 3.4Z" fill="#e87517"/></svg>
+   <b>Waukesha<span>Tree Service</span></b>
+  </a>
+  <nav aria-label="Page"><a href="#reach">Will it reach?</a><a href="#services">Services</a><a href="#emergency">Emergency</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn-o" href="tel:+14144414992"><span class="long">Call (414) 441-4992</span><span class="short">Call</span></a>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero" data-hero-visual>
+ <svg id="trunk" aria-hidden="true" preserveAspectRatio="none"></svg>
+ <div class="hcopy" id="hcopy">
+  <h1><span>That tree.</span> <span><em>Handled.</em></span></h1>
+  <p class="sub">Tree removal, trimming, pruning and stump grinding from a family-owned crew in Waukesha.</p>
+  <div class="cta"><a class="btn btn-o" href="tel:+14144414992">Call (414) 441-4992</a><a class="btn btn-l" href="#reach">Will it reach?</a></div>
+ </div>
+</div>
+
+<div class="proof dk">
+ <div class="wrap">
+  <div class="status" id="status"><span class="badge" id="badge"><i></i><span id="open">Open daily 8am to 6pm</span></span><strong>Emergency? Call day or night.</strong></div>
+  <ul><li>Family-owned</li><li>Fully licensed and insured</li><li>Free estimates</li></ul>
+ </div>
+</div>
+<div class="notch" style="--c:var(--dark)" aria-hidden="true"></div>
+
+<section class="reach" id="reach">
+ <div class="wrap">
+  <h2>Will it reach?</h2>
+  <p class="lede">Drag the tree to about where yours stands, then set its height and lean. You get a short note to read to us on the phone.</p>
+  <div class="tool">
+   <div class="plan">
+    <svg id="lot" viewBox="0 0 140 120" role="group" aria-label="Top-down lot plan, drawn to scale in feet">
+     <rect width="140" height="120" fill="#e4eadb"/>
+     <rect class="obj road" data-k="street" x="0" y="105" width="140" height="15"/>
+     <path d="M0 112.5H140" stroke="#fff" stroke-width=".7" stroke-dasharray="6 5"/>
+     <rect class="obj drive" data-k="driveway" x="75" y="74" width="19" height="31"/>
+     <rect class="obj roof" data-k="house" x="30" y="44" width="42" height="30"/>
+     <path d="M30 44l12 15L30 74M72 44 60 59l12 15M42 59h18" fill="none" stroke="#1c2420" stroke-width=".35"/>
+     <rect class="obj roof" data-k="garage" x="72" y="50" width="24" height="24"/>
+     <path d="M84 50V74" stroke="#1c2420" stroke-width=".35"/>
+     <rect class="obj roof" data-k="shed" x="13" y="12" width="17" height="13"/>
+     <path d="M13 18.5H30" stroke="#1c2420" stroke-width=".35"/>
+     <rect class="obj roof" data-k="neighbor" x="115" y="30" width="23" height="38"/>
+     <path d="M126.500 30V68" stroke="#1c2420" stroke-width=".35"/>
+     <path class="line" data-k="fence" d="M7 90V5H108V90" stroke-width="1.100" stroke-dasharray="3 1"/>
+     <path class="line" data-k="power" d="M0 99H140" stroke-width=".7"/>
+     <g fill="#4a3526"><circle cx="14" cy="99" r="1.800"/><circle cx="126" cy="99" r="1.800"/></g>
+     <text x="51" y="61" text-anchor="middle">House</text>
+     <text x="84" y="64" text-anchor="middle">Garage</text>
+     <text x="84.500" y="88" text-anchor="middle">Driveway</text>
+     <text x="21.500" y="31" text-anchor="middle">Shed</text>
+     <text x="126.500" y="75" text-anchor="middle">Neighbor’s</text>
+     <text x="126.500" y="80" text-anchor="middle">house</text>
+     <text x="11" y="86">Fence</text>
+     <text x="40" y="96.500" text-anchor="middle">Power line</text>
+     <text x="122" y="118" text-anchor="middle">Street</text>
+     <g transform="translate(113 91)"><path d="M0-2V1H20V-2M10-1V1" fill="none" stroke="#1c2420" stroke-width=".8"/><text x="0" y="-3.500">0</text><text x="20" y="-3.500" text-anchor="middle">20 ft</text></g>
+     <circle id="zone" fill="#e87517" fill-opacity=".13" stroke="#a84d05" stroke-width=".8" stroke-dasharray="2.500 1.800" pointer-events="none"/>
+     <g id="tree" tabindex="0" role="button" aria-label="Your tree. Use the arrow keys to move it. Hold Shift for bigger steps.">
+      <circle class="ring" r="10" fill="#fff" fill-opacity=".01" stroke="none"/>
+      <path d="M0-8C3-9 6-7 6-5 9-4 10 0 8 2 9 5 6 8 3 7 1 10-4 9-5 6-8 6-10 2-8 0-10-3-7-7-4-6-3-8-1-9 0-8Z" fill="#2f6b41" stroke="#163a22" stroke-width=".7"/>
+      <circle r="2.400" fill="#f1dcae" stroke="#4a3526" stroke-width="1"/>
+      <path id="arrow" d="M0-3V-17M-3.500-12.500 0-18l3.500 5.500" fill="none" stroke="#1c2420" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"/>
+     </g>
+    </svg>
+    <p class="hint">Drag the tree or tap a spot in the yard. Arrow keys work too.</p>
+   </div>
+   <div class="panel">
+    <div><label class="lb" for="ht">Height<output id="htv" for="ht">50 ft</output></label><input type="range" id="ht" min="15" max="90" step="5" value="50"></div>
+    <div><span class="lb">Lean</span>
+     <div class="dialrow">
+      <svg id="dial" viewBox="-50 -50 100 100" tabindex="0" role="slider" aria-label="Lean direction. Use arrow keys to turn." aria-valuemin="0" aria-valuemax="359" aria-valuenow="180">
+       <circle r="47" fill="#f1dcae" stroke="#4a3526" stroke-width="5"/>
+       <g fill="none" stroke="#b08a54" stroke-width="1"><circle r="35"/><circle r="24"/><circle r="12"/></g>
+       <g id="needle"><path d="M0-42 10-20H4V6H-4V-20H-10Z" fill="#1f4d2e"/></g>
+       <circle r="6" fill="#e87517" stroke="#1c2420" stroke-width="2"/>
+      </svg>
+      <label class="chk"><input type="checkbox" id="straight">It stands about straight</label>
+     </div>
+    </div>
+    <fieldset><legend class="lb">What do you need?</legend>
+     <div class="jobs">
+      <label><input type="radio" name="job" value="down" checked><span>Take it down</span></label>
+      <label><input type="radio" name="job" value="trim"><span>Trim or prune</span></label>
+      <label><input type="radio" name="job" value="stump"><span>Grind a stump</span></label>
+      <label><input type="radio" name="job" value="storm"><span>Storm damage</span></label>
+     </div>
+    </fieldset>
+    <div class="note dk">
+     <h3>Your call note</h3>
+     <p id="say" aria-live="polite" aria-atomic="true"></p>
+     <p class="warn" id="warn" hidden>The power line is within reach on this plan.</p>
+     <a class="btn btn-o" href="tel:+14144414992">Call (414) 441-4992</a>
+     <small>A rough picture for the phone call, not a safety check. If a line is down or a tree is on one, stay back and call We Energies or 911 first.</small>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="notch" style="--c:var(--saw)" aria-hidden="true"></div>
+<section class="svc dk" id="services">
+ <div class="wrap">
+  <h2>Cut to the job</h2>
+  <p class="lede">Four kinds of tree work. Estimates are free.</p>
+  <ul class="logs">
+   <li class="log" style="--w:100%;--x:0%"><svg class="end-grain" aria-hidden="true"></svg><div><h3>Tree removal</h3><p>For the tree that has to come down, whether it is dead, damaged or just in the wrong spot.</p></div></li>
+   <li class="log" style="--w:78%;--x:14%"><svg class="end-grain" aria-hidden="true"></svg><div><h3>Trimming</h3><p>Cut back limbs that crowd the roof, the driveway or the walk.</p></div></li>
+   <li class="log" style="--w:66%;--x:4%"><svg class="end-grain" aria-hidden="true"></svg><div><h3>Pruning</h3><p>Careful cuts to take out dead or crossing branches.</p></div></li>
+   <li class="log" style="--w:55%;--x:38%"><svg class="end-grain" aria-hidden="true"></svg><div><h3>Stump grinding</h3><p>Grind down what is left after a tree is gone.</p></div></li>
+  </ul>
+  <p class="ask"><span>Ask about cleanup when you call.</span><a class="btn btn-o" href="tel:+14144414992">Call for a free estimate</a></p>
+ </div>
+</section>
+
+<section class="night dk" id="emergency">
+ <div class="wrap grid">
+  <div>
+   <h2>Day or night emergency service</h2>
+   <p>A limb on the roof or a trunk across the driveway does not wait for morning. Call and tell us what came down and what it landed on.</p>
+   <a class="btn btn-o" href="tel:+14144414992">Call (414) 441-4992</a>
+   <p class="safe">If a line is down or a tree is on one, stay back and call We Energies or 911 first.</p>
+  </div>
+  <svg viewBox="0 0 600 400" role="img" aria-label="Drawing of a house at night with a broken tree limb resting on its roof">
+   <rect width="600" height="400" rx="8" fill="#1b2a3d"/>
+   <circle cx="490" cy="72" r="34" fill="#f6ecd6"/><circle cx="506" cy="62" r="31" fill="#1b2a3d"/>
+   <g fill="#f6ecd6"><circle cx="60" cy="50" r="2"/><circle cx="150" cy="90" r="1.500"/><circle cx="240" cy="38" r="2"/><circle cx="345" cy="76" r="1.500"/><circle cx="412" cy="28" r="2"/><circle cx="560" cy="150" r="1.500"/><circle cx="300" cy="130" r="1.200"/></g>
+   <path d="M0 330l30-60 14 22 26-58 30 52 22-30 40 74Zm430 0 36-72 18 28 30-66 34 70 20-24 32 64Z" fill="#14202f"/>
+   <rect y="325" width="600" height="75" fill="#0c131c"/>
+   <path d="M205 210H450V335H205Z" fill="#26384f"/>
+   <path d="M185 216 328 118 470 216Z" fill="#10192a" stroke="#6f86a3" stroke-width="3" stroke-linejoin="round"/>
+   <rect x="392" y="130" width="24" height="46" fill="#10192a" stroke="#6f86a3" stroke-width="2"/>
+   <g fill="#ffbf5e"><rect x="234" y="240" width="46" height="44"/><rect x="380" y="240" width="46" height="44"/></g>
+   <path d="M257 240v44M234 262h46M403 240v44M380 262h46" stroke="#26384f" stroke-width="4"/>
+   <rect x="310" y="258" width="38" height="77" fill="#10192a"/>
+   <path d="M234 325l-20 40h90l-24-40M380 325l-6 34h80l-28-34" fill="#ffbf5e" opacity=".1"/>
+   <!-- broken trunk and fallen limb -->
+   <path d="M52 340c14-50 18-110 12-168l14 12 6-24 10 26 14-10c-6 60-2 116 14 164Z" fill="#070c12"/>
+   <path d="M84 182 94 160 112 170 100 196Z" fill="#c99d5e"/>
+   <path d="M96 164C150 150 220 140 292 138L372 166 378 178 290 160C228 162 160 176 108 192Z" fill="#070c12"/>
+   <path d="M230 142l30-40 8 4-20 38M296 142l52-30 5 8-36 28M186 150l-6-48 10-2 14 46M330 156l60 0 1 9-48 4M258 160l34 40-9 6-42-44" fill="#070c12"/>
+   <path d="M96 164C150 150 220 140 292 138L372 166" fill="none" stroke="#e87517" stroke-width="2.500" opacity=".85"/>
+   <g stroke="#070c12" stroke-width="3" fill="none"><path d="M268 106l-10-18M348 112l22-8M190 102l-14-20M353 120l20 6M390 157l18-6"/></g>
+  </svg>
+ </div>
+</section>
+
+<div class="notch" style="--c:var(--night)" aria-hidden="true"></div>
+<section class="end" id="contact">
+ <div class="wrap grid">
+  <div>
+   <h2>Four counties</h2>
+   <p class="lede">We work in Waukesha, Milwaukee, Washington and Ozaukee counties.</p>
+   <svg class="map" viewBox="0 0 420 330" role="img" aria-label="Simple map of Washington, Ozaukee, Waukesha and Milwaukee counties beside Lake Michigan">
+    <path d="M330 0C322 60 318 110 326 160 318 220 336 270 340 330H420V0Z" fill="#b9d0d6"/>
+    <g stroke="#f6ecd6" stroke-width="5" stroke-linejoin="round">
+     <path d="M20 20H188V160H20Z" fill="#2f6b41"/>
+     <path d="M188 20H327C320 70 320 115 325 160H188Z" fill="#4a3526"/>
+     <path d="M20 160H212V310H20Z" fill="#1f4d2e"/>
+     <path d="M212 160H325C320 215 334 265 338 310H212Z" fill="#2e2018"/>
+    </g>
+    <g text-anchor="middle"><text x="104" y="95">Washington</text><text x="256" y="95">Ozaukee</text><text x="116" y="240">Waukesha</text><text x="270" y="220">Milwaukee</text></g>
+    <text x="378" y="150" text-anchor="middle" style="fill:#1c2420;font-weight:500;font-size:14px">Lake</text><text x="378" y="168" text-anchor="middle" style="fill:#1c2420;font-weight:500;font-size:14px">Michigan</text>
+    <path d="M96 254 108 272H84Z" fill="#e87517" transform="rotate(180 96 263)"/>
+    <text x="112" y="270" style="font-size:13px;font-weight:500">Dresser Ave</text>
+   </svg>
+  </div>
+  <div class="card">
+   <h3>Waukesha Tree Service</h3>
+   <p>Also known as Waukesha Tree Removal</p>
+   <a class="big" href="tel:+14144414992">(414) 441-4992</a>
+   <dl>
+    <dt>Address</dt><dd>1120 Dresser Ave, Waukesha, WI</dd>
+    <dt>Hours</dt><dd>Monday–Sunday, 8:00am–6:00pm</dd>
+    <dt>Emergencies</dt><dd>Call day or night.</dd>
+   </dl>
+   <a class="btn btn-o" href="tel:+14144414992">Call for a free estimate</a>
+  </div>
+ </div>
+ <div class="closer"><h2>A first look at your new site</h2></div>
+</section>
+</main>
+
+<footer>Website by Cream City Post · Independent website concept, not the official Waukesha Tree Service site. Tree mark and illustrations drawn for this concept; services, hours and contact details from the business’s published information.</footer>
+
+<div class="bar" data-callbar><a class="btn btn-o" href="tel:+14144414992">Call (414) 441-4992</a><a class="btn" href="#reach">Will it reach?</a></div>
+
+<script>
+(function(){
+var NS='http://www.w3.org/2000/svg';
+function rng(s){return function(){s=(s*16807)%2147483647;return s/2147483647}}
+function P(d,a){return '<path d="'+d+'" '+a+'/>'}
+function f(n){return Math.round(n*10)/10}
+
+/* ---------- hero trunk ---------- */
+var svg=document.getElementById('trunk'),copy=document.getElementById('hcopy'),hero=copy.parentNode;
+function bark(R,x0,x1,H){
+ var o='<rect x="'+x0+'" width="'+(x1-x0)+'" height="'+H+'" fill="#3d2b1f"/>';
+ for(var fx=x0+10;fx<x1;fx+=38+R()*30){var fd='M'+f(fx)+' -20',cx=fx;for(var fy=-20;fy<H;fy+=90){var nx=cx+(R()-.5)*34;fd+='Q'+f(cx+(R()-.5)*30)+' '+f(fy+45)+' '+f(nx)+' '+f(fy+90);cx=nx}o+=P(fd,'fill="none" stroke="#1f150e" stroke-width="'+f(3+R()*7)+'" stroke-linecap="round" opacity=".85"')}
+ var n=Math.round((x1-x0)*H/1900);
+ for(var i=0;i<n;i++){
+  var x=x0+R()*(x1-x0),y=R()*H*1.1-40,l=30+R()*110,w=4+R()*9,k=(R()-.5)*16;
+  var d='M'+f(x)+' '+f(y)+'q'+f(w+k)+' '+f(l*.4)+' '+f(k*.5)+' '+f(l)+'q'+f(-w-k*.3)+' '+f(-l*.45)+' '+f(-k*.5)+' '+f(-l)+'Z';
+  o+=P(d,'fill="'+['#1f150e','#2a1d14','#594130','#6b503b'][i%4]+'"');
+  if(i%5==0)o+=P('M'+f(x-3)+' '+f(y+8)+'q'+f(k*.4-4)+' '+f(l*.4)+' '+f(k*.5-2)+' '+f(l*.8),'fill="none" stroke="#8a6a4c" stroke-width="1.4" opacity=".7"');
+ }
+ return o;
+}
+function edge(R,x,dir,H,fill){
+ var d='M'+(x+dir*200)+' -10L'+x+' -10';
+ for(var y=0;y<=H+30;y+=26){var flare=y>H-150?Math.pow((y-(H-150))/150,2)*26:0;d+='L'+f(x+(R()-.5)*14-dir*flare)+' '+y}
+ return P(d+'L'+(x+dir*200)+' '+(H+30)+'Z','fill="'+fill+'"');
+}
+function chips(R,cx,cy,spread,n){
+ var o='';
+ for(var i=0;i<n;i++){var x=cx+(R()-.5)*spread,y=cy+R()*30-12,s=7+R()*15,a=R()*360;
+  o+='<g transform="translate('+f(x)+' '+f(y)+') rotate('+f(a)+')">'+P('M'+f(-s)+' 0L'+f(-s*.3)+' '+f(-s*.45)+' '+f(s)+' '+f(-s*.15)+' '+f(s*.5)+' '+f(s*.38)+'Z','fill="'+['#f1dcae','#e2c184','#fbeac4'][i%3]+'" stroke="#8a6230" stroke-width="1"')+P('M'+f(-s*.6)+' 0L'+f(s*.6)+' 0','stroke="#b98f52" stroke-width="1"')+'</g>';}
+ return o;
+}
+function wedge(x,y,len,h){ /* tip at x,y ; driven from the right */
+ return P('M'+x+' '+y+'L'+(x+len)+' '+(y-h*.55)+'V'+(y+h*.45)+'Z','fill="#e87517" stroke="#1c2420" stroke-width="3" stroke-linejoin="round"')
+ +P('M'+x+' '+y+'L'+(x+len)+' '+(y-h*.55)+'l9 '+(-h*.14)+'L'+f(x+len*.3)+' '+f(y-h*.3)+'Z','fill="#ffab5c" stroke="#1c2420" stroke-width="2" stroke-linejoin="round"')
+ +P('M'+(x+len)+' '+(y-h*.55)+'l9 '+(-h*.14)+'V'+f(y+h*.3)+'l-9 '+(h*.15)+'Z','fill="#a94f08" stroke="#1c2420" stroke-width="2.5" stroke-linejoin="round"')
+ +P('M'+f(x+len*.35)+' '+f(y+h*.02)+'L'+(x+len-10)+' '+f(y-h*.1),'stroke="#a94f08" stroke-width="4" stroke-linecap="round"');
+}
+function wood(R,pts,ax,ay,W){
+ /* pts: notch polygon */
+ var d='M'+pts.map(function(p){return f(p[0])+' '+f(p[1])}).join('L')+'Z';
+ var o='<clipPath id="nc"><path d="'+d+'"/></clipPath>'+P(d,'fill="#f3dfb2"')+'<g clip-path="url(#nc)" fill="none">';
+ /* growth rings around the heart of the tree */
+ var cx=ax+60,cy=ay+40,max=Math.max(W,900)*1.1;
+ for(var r=26;r<max;r+=17+R()*20){
+  var p='',ph=R()*9;
+  for(var a=0;a<=6.35;a+=.09){var rr=r+Math.sin(a*5+ph)*2.5+Math.sin(a*11+ph)*1.2;p+=(a?'L':'M')+f(cx+Math.cos(a)*rr*1.25)+' '+f(cy+Math.sin(a)*rr*.82)}
+  o+=P(p,'stroke="#c99a57" stroke-width="'+f(1+R()*2.2)+'" opacity="'+f(.2+R()*.3)+'"');
+ }
+ for(var i=0;i<70;i++){var x=R()*ax,y=R()*(ay*2);o+=P('M'+f(x)+' '+f(y)+'l'+f(20+R()*60)+' '+f((R()-.5)*3),'stroke="#b4854a" stroke-width="1" opacity=".35"')}
+ return o+'</g>';
+}
+function draw(){
+ var W=hero.clientWidth,mob=W<700,R=rng(418),o='';
+ copy.style.minHeight='';
+ var hb=hero.getBoundingClientRect(),H=hero.offsetHeight;
+ if(!mob){
+  var ax=Math.round(W*(W<1000?.86:.75)),kids=[].slice.call(copy.querySelectorAll('h1 span,.sub,.cta'));
+  var boxes=kids.map(function(e){var r=e.getBoundingClientRect();return{x:r.right-hb.left+14,t:r.top-hb.top,b:r.bottom-hb.top}});
+  var ay=(boxes[0].t+boxes[boxes.length-1].b)/2,yT=40,yB=H-40;
+  boxes.forEach(function(b){var t=Math.min(.82,b.x/ax);yT=Math.min(yT,(b.t+6-ay*t)/(1-t));yB=Math.max(yB,(b.b-4-ay*t)/(1-t))});
+  var shift=Math.max(0,28-yT),drop=Math.max(0,yB+shift-(H-44));
+  if(shift||drop){H=Math.ceil(H+shift+drop);copy.style.minHeight=H+'px';hb=hero.getBoundingClientRect();
+   boxes=kids.map(function(e){var r=e.getBoundingClientRect();return{x:r.right-hb.left+14,t:r.top-hb.top,b:r.bottom-hb.top}});
+   ay=(boxes[0].t+boxes[boxes.length-1].b)/2;yT=40;yB=H-40;
+   boxes.forEach(function(b){var t=Math.min(.82,b.x/ax);yT=Math.min(yT,(b.t+6-ay*t)/(1-t));yB=Math.max(yB,(b.b-4-ay*t)/(1-t))});}
+  o+=bark(R,0,W,H);
+  var pts=[[-30,yT-(ay-yT)*30/ax],[ax,ay],[-30,yB+(yB-ay)*30/ax]];
+  o+=wood(R,pts,ax,ay,W);
+  /* cut faces: shaded top, lit floor */
+  o+=P('M-30 '+f(pts[0][1])+'L'+ax+' '+f(ay)+'L-30 '+f(pts[0][1]+34)+'Z','fill="#b98a4c"');
+  o+=P('M-30 '+f(pts[2][1])+'L'+ax+' '+f(ay)+'L-30 '+f(pts[2][1]-30)+'Z','fill="#fbeccb"');
+  o+=P('M-30 '+f(pts[0][1])+'L'+ax+' '+f(ay)+'L-30 '+f(pts[2][1]),'fill="none" stroke="#1f150e" stroke-width="7" stroke-linejoin="round"');
+  o+=P('M-30 '+f(pts[0][1]-8)+'L'+(ax+8)+' '+f(ay)+'L-30 '+f(pts[2][1]+8),'fill="none" stroke="#a9794a" stroke-width="5"');
+  /* back cut and felling wedge */
+  var kx=ax+Math.max(34,W*.045),ky=ay-26,ex=W-26;
+  o+=edge(R,ex,1,H,'#163a22');
+  o+=P('M'+(ex+10)+' '+(ky-34)+'L'+kx+' '+(ky-3)+'V'+(ky+3)+'L'+(ex+10)+' '+(ky+22)+'Z','fill="#120c08"');
+  o+=P('M'+(ex+10)+' '+(ky-34)+'L'+kx+' '+(ky-3),'stroke="#e2c184" stroke-width="6" fill="none"');
+  o+=P('M'+(ex+10)+' '+(ky+22)+'L'+kx+' '+(ky+3),'stroke="#f3dfb2" stroke-width="4" fill="none"');
+  var len=Math.max(90,Math.min(230,(W-kx)*.72));
+  o+=wedge(W-len*1.08-12,ky-4,len,len*.36);
+  /* ground and chips */
+  o+=P('M0 '+H+'V'+(H-14)+'Q'+W*.3+' '+(H-30)+' '+W*.55+' '+(H-14)+'T'+W+' '+(H-18)+'V'+H+'Z','fill="#163a22"');
+  o+=chips(R,ax*.93,H-34,Math.min(420,W*.3),34)+chips(R,W-130,H-32,180,12);
+ }else{
+  /* phones: a true V with the headline inside it, the rest on the bark below */
+  var h1=copy.querySelector('h1'),sub=copy.querySelector('.sub'),cta=copy.querySelector('.cta');
+  h1.style.marginTop=sub.style.marginTop='0px';hb=hero.getBoundingClientRect();
+  var ax2=W-16,right=0,hh=h1.offsetHeight;
+  [].forEach.call(h1.children,function(e){right=Math.max(right,e.getBoundingClientRect().right-hb.left)});
+  var half=Math.max(140,(hh/2+2)/(1-Math.min(.8,(right+4)/ax2))),mid=half+20,floor=mid+half;
+  h1.style.marginTop=(mid-hh/2)+'px';
+  sub.style.marginTop=Math.max(12,floor+22-(mid+hh/2))+'px';
+  H=hero.offsetHeight;
+  o+=bark(R,0,W,H);
+  var y0=mid-half,y1=mid+half,sl=half/ax2*10;
+  o+=wood(R,[[-10,y0-sl],[ax2,mid],[-10,y1+sl]],ax2,mid,W);
+  o+=P('M-10 '+(y0-sl)+'L'+ax2+' '+mid+'L-10 '+(y0+18)+'Z','fill="#b98a4c"');
+  o+=P('M-10 '+(y1+sl)+'L'+ax2+' '+mid+'L-10 '+(y1-16)+'Z','fill="#fbeccb"');
+  o+=P('M-10 '+(y0-sl)+'L'+ax2+' '+mid+'L-10 '+(y1+sl),'fill="none" stroke="#1f150e" stroke-width="6"');
+  o+=P('M-10 '+(y0-sl-7)+'L'+(ax2+7)+' '+mid+'L-10 '+(y1+sl+7),'fill="none" stroke="#a9794a" stroke-width="4"');
+  var ky2=H-62;
+  o+=P('M'+W+' '+(ky2-22)+'L'+W*.34+' '+(ky2-2)+'V'+(ky2+2)+'L'+W+' '+(ky2+16)+'Z','fill="#120c08"');
+  o+=P('M'+W+' '+(ky2-22)+'L'+W*.34+' '+(ky2-2),'stroke="#e2c184" stroke-width="5" fill="none"');
+  o+=wedge(W*.56,ky2-2,W*.34,46);
+  o+=P('M0 '+H+'V'+(H-14)+'Q'+W*.4+' '+(H-28)+' '+W+' '+(H-14)+'V'+H+'Z','fill="#163a22"');
+  o+=chips(R,W*.27,H-28,W*.46,20)+chips(R,W*.85,H-22,W*.2,6);
+ }
+ svg.setAttribute('viewBox','0 0 '+W+' '+H);svg.innerHTML=o;
+}
+var lw=0;function redraw(){if(hero.clientWidth!==lw){lw=hero.clientWidth;draw()}}
+redraw();addEventListener('resize',redraw);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(draw);
+
+/* ---------- end grain on the logs ---------- */
+[].forEach.call(document.querySelectorAll('.end-grain'),function(s,i){
+ var R=rng(91+i*7),o='<ellipse cx="50" cy="50" rx="48" ry="49" fill="#2e2018"/><ellipse cx="50" cy="50" rx="41" ry="43" fill="#f1dcae" stroke="#c99a57" stroke-width="3"/>';
+ for(var r=34;r>3;r-=5+R()*4)o+='<ellipse cx="'+f(50+(34-r)*.12)+'" cy="'+f(50-(34-r)*.1)+'" rx="'+f(r)+'" ry="'+f(r*1.06)+'" fill="none" stroke="#b4854a" stroke-width="'+f(1.2+R()*1.6)+'"/>';
+ o+=P('M52 47L70 18M52 47L30 70','stroke="#8a6230" stroke-width="1.6" fill="none"');
+ s.setAttribute('viewBox','0 0 100 100');s.setAttribute('preserveAspectRatio','none');s.innerHTML=o;
+});
+
+/* ---------- open now ---------- */
+function status(){
+ try{var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()),h,m;
+  p.forEach(function(x){if(x.type==='hour')h=+x.value;if(x.type==='minute')m=+x.value});
+  var on=h*60+m>=480&&h*60+m<1080;
+  document.getElementById('badge').className='badge '+(on?'on':'off');
+  document.getElementById('open').textContent=on?'Open now until 6pm':'Closed now, opens 8am';
+ }catch(e){}
+}
+status();setInterval(status,60000);
+
+/* ---------- will it reach ---------- */
+var lot=document.getElementById('lot'),tree=document.getElementById('tree'),zone=document.getElementById('zone'),arrow=document.getElementById('arrow'),
+ht=document.getElementById('ht'),dial=document.getElementById('dial'),needle=document.getElementById('needle'),straight=document.getElementById('straight'),say=document.getElementById('say');
+var names={house:'the house',garage:'the garage',driveway:'the driveway',shed:'the shed',fence:'the fence',neighbor:'the neighbor’s house',power:'the power line',street:'the street'};
+var rects={house:[30,44,72,74],garage:[72,50,96,74],driveway:[75,74,94,105],shed:[13,12,30,25],neighbor:[115,30,138,68],street:[0,105,140,120]};
+var segs={fence:[[7,90,7,5],[7,5,108,5],[108,5,108,90]],power:[[0,99,140,99]]};
+var order=['house','garage','shed','neighbor','driveway','fence','power','street'];
+var T={x:52,y:25},ang=180,timer;
+function segDist(px,py,s){var dx=s[2]-s[0],dy=s[3]-s[1],t=Math.max(0,Math.min(1,((px-s[0])*dx+(py-s[1])*dy)/(dx*dx+dy*dy)));return Math.hypot(px-s[0]-t*dx,py-s[1]-t*dy)}
+function dist(k){
+ if(rects[k]){var r=rects[k];return Math.hypot(Math.max(r[0]-T.x,0,T.x-r[2]),Math.max(r[1]-T.y,0,T.y-r[3]))}
+ return Math.min.apply(null,segs[k].map(function(s){return segDist(T.x,T.y,s)}));
+}
+function toward(){
+ var dx=Math.sin(ang*Math.PI/180),dy=-Math.cos(ang*Math.PI/180);
+ for(var d=1;d<200;d+=.5){var x=T.x+dx*d,y=T.y+dy*d;
+  if(x<0||x>140||y<0||y>120)break;
+  for(var i=0;i<order.length;i++){var k=order[i];
+   if(rects[k]){var r=rects[k];if(x>=r[0]&&x<=r[2]&&y>=r[1]&&y<=r[3])return names[k]}
+   else if(segs[k].some(function(s){return segDist(x,y,s)<.6}))return names[k];
+  }
+ }
+ return 'open ground';
+}
+function list(a){return a.length<2?a.join(''):a.length===2?a[0]+' and '+a[1]:a.slice(0,-1).join(', ')+', and '+a[a.length-1]}
+function cap(s){return s.charAt(0).toUpperCase()+s.slice(1)}
+function update(){
+ var h=+ht.value,job=document.querySelector('input[name=job]:checked').value,stump=job==='stump';
+ tree.setAttribute('transform','translate('+T.x+' '+T.y+')');
+ zone.setAttribute('cx',T.x);zone.setAttribute('cy',T.y);zone.setAttribute('r',h);
+ zone.style.display=arrow.style.display=stump?'none':'';
+ arrow.style.display=stump||straight.checked?'none':'';
+ arrow.setAttribute('transform','rotate('+ang+')');
+ needle.setAttribute('transform','rotate('+ang+')');needle.style.opacity=straight.checked?.25:1;
+ var to=toward();
+ dial.setAttribute('aria-valuenow',ang);dial.setAttribute('aria-valuetext',straight.checked?'standing about straight':'toward '+to);
+ ht.setAttribute('aria-valuetext',h+' feet');document.getElementById('htv').textContent=h+' ft';
+ var hit=stump?[]:order.filter(function(k){return dist(k)<=h});
+ order.forEach(function(k){lot.querySelector('[data-k='+k+']').classList.toggle('hit',hit.indexOf(k)>-1)});
+ document.getElementById('warn').hidden=hit.indexOf('power')<0;
+ var text;
+ if(stump){
+  var near=order.slice().sort(function(a,b){return dist(a)-dist(b)})[0],d=Math.round(dist(near));
+  text='I have a stump I’d like ground. It is '+(d<1?'right at ':'about '+d+(d===1?' foot':' feet')+' from ')+names[near]+'.';
+ }else{
+  text={down:'I’d like a tree taken down.',trim:'I’d like a tree trimmed or pruned.',storm:'I have a tree with storm damage.'}[job];
+  text+=' The tree is about '+h+' feet tall. ';
+  text+=hit.length?cap(list(hit.map(function(k){return names[k]})))+(hit.length>1?' are':' is')+' within its reach. ':'Nothing I marked is within its reach. ';
+  text+=straight.checked?'It stands about straight.':'It leans toward '+to+'.';
+ }
+ ht.disabled=straight.disabled=stump;dial.style.opacity=stump?.35:1;dial.setAttribute('aria-disabled',stump);
+ clearTimeout(timer);
+ if(!say.textContent)say.textContent=text;else timer=setTimeout(function(){say.textContent=text},250);
+}
+function move(x,y){
+ x=Math.round(Math.max(3,Math.min(137,x)));y=Math.round(Math.max(3,Math.min(102,y)));
+ var inside=['house','garage','shed','neighbor'].some(function(k){var r=rects[k];return x>r[0]-2&&x<r[2]+2&&y>r[1]-2&&y<r[3]+2});
+ if(!inside){T.x=x;T.y=y;update()}
+}
+function pt(e){var p=lot.createSVGPoint();p.x=e.clientX;p.y=e.clientY;return p.matrixTransform(lot.getScreenCTM().inverse())}
+var drag=false;
+tree.addEventListener('pointerdown',function(e){drag=true;tree.setPointerCapture(e.pointerId);e.preventDefault();tree.focus({preventScroll:true})});
+tree.addEventListener('pointermove',function(e){if(drag){var p=pt(e);move(p.x,p.y)}});
+['pointerup','pointercancel','lostpointercapture'].forEach(function(n){tree.addEventListener(n,function(){drag=false})});
+lot.addEventListener('click',function(e){if(!tree.contains(e.target)){var p=pt(e);move(p.x,p.y)}});
+tree.addEventListener('keydown',function(e){
+ var s=e.shiftKey?10:2,v={ArrowLeft:[-s,0],ArrowRight:[s,0],ArrowUp:[0,-s],ArrowDown:[0,s]}[e.key];
+ if(!v)return;e.preventDefault();
+ /* step over a building instead of stopping at its wall */
+ var x0=T.x,y0=T.y;for(var i=1;i<30&&T.x===x0&&T.y===y0;i++)move(x0+v[0]*i,y0+v[1]*i);
+});
+function setAng(a){if(dial.getAttribute('aria-disabled')==='true')return;ang=((Math.round(a)%360)+360)%360;straight.checked=false;update()}
+var turning=false;
+function turn(e){var r=dial.getBoundingClientRect();setAng(Math.atan2(e.clientX-r.left-r.width/2,-(e.clientY-r.top-r.height/2))*180/Math.PI)}
+dial.addEventListener('pointerdown',function(e){turning=true;dial.setPointerCapture(e.pointerId);e.preventDefault();turn(e)});
+dial.addEventListener('pointermove',function(e){if(turning)turn(e)});
+['pointerup','pointercancel','lostpointercapture'].forEach(function(n){dial.addEventListener(n,function(){turning=false})});
+dial.addEventListener('keydown',function(e){
+ var d={ArrowLeft:-15,ArrowDown:-15,ArrowRight:15,ArrowUp:15}[e.key];
+ if(d){e.preventDefault();setAng(ang+d)}
+});
+ht.addEventListener('input',update);straight.addEventListener('change',update);
+[].forEach.call(document.querySelectorAll('input[name=job]'),function(r){r.addEventListener('change',update)});
+update();
+})();
+</script>
+</body>
+</html>
