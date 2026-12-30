@@ -13,6 +13,10 @@
 - Dec 29 scheduled run (~7 PM CT): CCP-401 v3 shipped, 0 credits (the Sample revision email landed seconds after v2 went out, so it was built as v3). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-411 (Dec 30 8:06 AM CT, scheduled run)
+in progress — CCP-413 (Dec 30 8:06 AM CT, scheduled run)
+in progress — CCP-414 (Dec 30 8:06 AM CT, scheduled run)
+in progress — CCP-415 (Dec 30 8:06 AM CT, scheduled run)
 done — CCP-401 v3 (Dec 29 ~7 PM CT scheduled run; 0 credits; ready1a2c480d3b66e8b1 SENT to Tyler only; Google bathroom photo, caption and fallback removed; drawn sunny living room in the doorway; page is now photo-free; intro on HOLD per the revision email, Facebook-only)
 done — CCP-401 v2 (Dec 29 ~6 PM CT scheduled run; 0 credits; ready1a2c4463b402436b SENT to Tyler only; from Tyler's reply on the APPROVE email; doorway widened so the whole photo shows, door swung clear; photo still hotlinked unseen, drawn entry hall offered instead)
 done — CCP-400 v1 (Dec 29 ~2 PM CT scheduled run; 0 credits; ready1a2c37137b05daff SENT to Tyler only; photo-free, A B C pipework hero, "Look it up, A to Z" primer + 32-town call line; no email so call/schedule only; logo i0.wp.com unseen)
