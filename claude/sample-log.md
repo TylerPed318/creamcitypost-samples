@@ -8,13 +8,13 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 30 scheduled run (~8 AM CT): CCP-411, 413, 414 and 415 v1 shipped, 0 credits (Sonnet helpers; logos and photos hotlinked unseen; live pages confirmed with WebFetch). 414 phone needs Tyler's pick. Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 30 scheduled run (~11 AM CT): CCP-415 v2 shipped, 0 credits (logo and larger photos, hotlinked unseen). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 30 scheduled run (~2 PM CT): CCP-416, 417, 418 and 419 v1 shipped, 0 credits (Sonnet helpers; logos and photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 30 scheduled run (~5 PM CT): CCP-416 and 417 v2 shipped, 0 credits (copy fix; logo plate and photo swap). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-416 v2 (Dec 30 5:05 PM CT, scheduled run)
-in progress — CCP-417 v2 (Dec 30 5:05 PM CT, scheduled run)
+done — CCP-416 v2 (Dec 30 ~5 PM CT scheduled run; 0 credits; ready1a2c9363df05491c SENT to Tyler only; evenings-and-weekends line replaced with their own minimal-disruption wording; photos still unseen)
+done — CCP-417 v2 (Dec 30 ~5 PM CT scheduled run; 0 credits; ready1a2c9363fa66028f SENT to Tyler only; logo on a blue #2062af plate, 600px commercial photo swapped in; logo and photo hotlinked unseen, dark WISCONSIN on blue to confirm; intro on HOLD, no public email)
 done — CCP-416 v1 (Dec 30 ~2 PM CT scheduled run; 0 credits; ready1a2c898ebf855d35 SENT to Tyler only; wall-of-drops hero, "Paint or paper?" 4 places x 4 surfaces to mailto; office@ email vs schema email to confirm; logo and 5 photos i0.wp.com unseen)
 done — CCP-417 v1 (Dec 30 ~2 PM CT scheduled run; 0 credits; ready1a2c898edbb8c9b2 SENT to Tyler only; drawn garage chip floor, "Broadcast your floor" 25 colors to call note + open-now; no email; chip colors approximate; logo and 3 photos hotlinked unseen)
 done — CCP-418 v1 (Dec 30 ~2 PM CT scheduled run; 0 credits; ready1a2c898efbda1f3c SENT to Tyler only; photo-free felling-notch trunk, "Will it reach?" draggable tree lot plan to call note + open-now; no email; site unreadable (expired SSL) so facts from brief; typeset name)
@@ -248,8 +248,8 @@ CCP-411 brief1a2c7149aee0cf05 handled; v1 ready1a2c74d8d85fafa5 SENT, 0 credits.
 CCP-413 brief1a2c714b4e8ccf0f handled; v1 ready1a2c74d8e1107acd SENT, 0 credits.
 CCP-414 brief1a2c714c68bf5003 handled; v1 ready1a2c74d8eb257745 SENT, 0 credits.
 CCP-415 brief1a2c714d67017217 handled; v1 ready1a2c74d90e6fb7c3 SENT, 0 credits. Revision1a2c7bb4fceecb4b handled; v2 ready1a2c7eb4696854ac SENT, 0 credits.
-CCP-416 brief1a2c85c7e7519227 handled; v1 ready1a2c898ebf855d35 SENT, 0 credits.
-CCP-417 brief1a2c85c97ef86319 handled; v1 ready1a2c898edbb8c9b2 SENT, 0 credits.
+CCP-416 brief1a2c85c7e7519227 handled; v1 ready1a2c898ebf855d35 SENT, 0 credits. Revision1a2c909a2034b039 handled; v2 ready1a2c9363df05491c SENT, 0 credits.
+CCP-417 brief1a2c85c97ef86319 handled; v1 ready1a2c898edbb8c9b2 SENT, 0 credits. Revision1a2c909a95eead88 handled; v2 ready1a2c9363fa66028f SENT, 0 credits.
 CCP-418 brief1a2c85ca5933022b handled; v1 ready1a2c898efbda1f3c SENT, 0 credits.
 CCP-419 brief1a2c85cb3f7a7e9f handled; v1 ready1a2c898f040f658e SENT, 0 credits.
 CCP-333 brief1a28e6fddc93dcc7 handled; v1 ready1a28ea42bee8f5c5 SENT, 0 credits.
@@ -562,8 +562,8 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-413 | The Mosquito Guy | Mosquito control, Waukesha | brief 1a2c714b4e8ccf0f | v1 | the-mosquito-guy/ | Ready emailed Dec 30; photo-free dusk backyard poster, "Plan your summer" spray and party dates to call script, 0 credits |
 | CCP-414 | Smoke Stacks Inc. | Chimney, Brookfield | brief 1a2c714c68bf5003 | v1 | smoke-stacks/ | Ready emailed Dec 30; chimney photo frame, "Look up from the lawn" binoculars + 39 towns, 0 credits |
 | CCP-415 | Culver's Painting | Painting, Brookfield | brief 1a2c714d67017217 | v2 | culvers-painting/ | v2 ready emailed Dec 30 (logo and larger photos); "Peel the tape" slider with 3 real pairs + 3-office call button, 0 credits |
-| CCP-416 | Quality Pro Painting | Painting/wallpaper, Brookfield | brief 1a2c85c7e7519227 | v1 | quality-pro-painting/ | Ready emailed Dec 30; wall-of-drops hero, "Paint or paper?" 4 places x 4 surfaces to mailto, 0 credits |
-| CCP-417 | Wisconsin Concrete Coatings | Floor coatings, Oconomowoc | brief 1a2c85c97ef86319 | v1 | wisconsin-concrete-coatings/ | Ready emailed Dec 30; drawn garage chip floor, "Broadcast your floor" 25 colors to call note + open-now, 0 credits |
+| CCP-416 | Quality Pro Painting | Painting/wallpaper, Brookfield | brief 1a2c85c7e7519227 | v2 | quality-pro-painting/ | v2 ready emailed Dec 30 (scheduling claim removed); wall-of-drops hero, "Paint or paper?" 4 places x 4 surfaces to mailto, 0 credits |
+| CCP-417 | Wisconsin Concrete Coatings | Floor coatings, Oconomowoc | brief 1a2c85c97ef86319 | v2 | wisconsin-concrete-coatings/ | v2 ready emailed Dec 30 (logo plate, new commercial photo); drawn garage chip floor, "Broadcast your floor" 25 colors to call note + open-now, 0 credits |
 | CCP-418 | Waukesha Tree Service (Waukesha Tree Removal) | Tree service, Waukesha | brief 1a2c85ca5933022b | v1 | waukesha-tree-service/ | Ready emailed Dec 30; photo-free felling-notch trunk, "Will it reach?" draggable tree lot plan to call note + open-now, 0 credits |
 | CCP-419 | Green Jacket Lawn Care | Lawn care, Hartland | brief 1a2c85cb3f7a7e9f | v1 | green-jacket-lawn-care/ | Ready emailed Dec 30; jacket-lapel hero, "The fitting" 3 properties x 10 services to mailto, 0 credits |
 | CCP-325 | Urban's Plumbing | Plumbing, Menomonee Falls | brief 1a2842389edb63c1 | v1 | urbans-plumbing/ | Ready emailed Dec 17; service finder + county check, photo-free, 0 credits |
