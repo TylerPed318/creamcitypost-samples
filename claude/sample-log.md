@@ -13,6 +13,8 @@
 - Dec 30 scheduled run (~2 PM CT): CCP-416, 417, 418 and 419 v1 shipped, 0 credits (Sonnet helpers; logos and photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-416 v2 (Dec 30 5:05 PM CT, scheduled run)
+in progress — CCP-417 v2 (Dec 30 5:05 PM CT, scheduled run)
 done — CCP-416 v1 (Dec 30 ~2 PM CT scheduled run; 0 credits; ready1a2c898ebf855d35 SENT to Tyler only; wall-of-drops hero, "Paint or paper?" 4 places x 4 surfaces to mailto; office@ email vs schema email to confirm; logo and 5 photos i0.wp.com unseen)
 done — CCP-417 v1 (Dec 30 ~2 PM CT scheduled run; 0 credits; ready1a2c898edbb8c9b2 SENT to Tyler only; drawn garage chip floor, "Broadcast your floor" 25 colors to call note + open-now; no email; chip colors approximate; logo and 3 photos hotlinked unseen)
 done — CCP-418 v1 (Dec 30 ~2 PM CT scheduled run; 0 credits; ready1a2c898efbda1f3c SENT to Tyler only; photo-free felling-notch trunk, "Will it reach?" draggable tree lot plan to call note + open-now; no email; site unreadable (expired SSL) so facts from brief; typeset name)
