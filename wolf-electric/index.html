@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Wolf Electric LLC — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23061a4d'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23f5c542' stroke-width='3'/%3E%3Cpath d='M13 3v26M19 3v26' stroke='%23f5c542' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Saira+Extra+Condensed:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#061a4d;--blue:#1d5fa8;--bolt:#f5c542;--white:#fff;--paper:#fbfcfe;--ink:#0b1b45;--pale:#cfe0f7;--line:rgba(160,196,240,.55);
+--disp:'Saira Extra Condensed','Arial Narrow',sans-serif;--body:'IBM Plex Sans',system-ui,sans-serif;
+--gut:max(8px,calc((100% - 1200px)/2 + 10px))}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--body);color:var(--ink);background:var(--deep);line-height:1.55;font-size:17px}
+a{color:inherit}
+.wrap{max-width:1200px;margin-inline:auto;padding-left:32px;padding-right:32px}
+h1,h2,h3{font-family:var(--disp);font-weight:800;line-height:.95;text-transform:uppercase}
+h2{font-size:clamp(2.6rem,5.5vw,4.4rem)}
+:focus-visible{outline:3px solid var(--bolt);outline-offset:3px}
+.paper :focus-visible{outline-color:var(--blue)}
+
+header{position:sticky;top:0;z-index:20;background:var(--deep);color:var(--white);border-bottom:2px solid var(--white)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.name{font-family:var(--disp);font-weight:800;font-size:1.85rem;letter-spacing:.02em;text-transform:uppercase;text-decoration:none;white-space:nowrap;min-height:44px;display:flex;align-items:center;gap:6px}
+.name small{font-size:.9rem;border:1.5px solid var(--white);padding:0 5px;line-height:1.3}
+nav{display:flex;gap:4px}
+nav a{min-height:44px;min-width:44px;display:flex;align-items:center;justify-content:center;padding:0 10px;text-decoration:none;font-weight:500;font-size:.95rem}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--bolt);text-decoration-thickness:3px;text-underline-offset:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 20px;font:600 1rem var(--body);text-decoration:none;border:2px solid transparent;cursor:pointer;white-space:nowrap}
+.solid{background:var(--bolt);color:var(--deep)}
+.solid:hover{background:#ffd966}
+.ghost{border-color:currentColor}
+.ghost:hover{background:rgba(127,165,220,.2)}
+
+main{position:relative}
+.sheet{position:relative;padding-block:76px}
+.blue{background-color:var(--deep);color:var(--white);background-image:linear-gradient(rgba(255,255,255,.085) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.085) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+.paper{background-color:var(--paper);background-image:linear-gradient(rgba(29,95,168,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(29,95,168,.09) 1px,transparent 1px);background-size:24px 24px}
+/* live conductor thread */
+.thread::before{content:"";position:absolute;left:var(--gut);top:0;bottom:0;width:4px;background:var(--bolt);z-index:2}
+.paper.thread::before{box-shadow:0 0 0 1px var(--deep)}
+.thread::after{content:"";position:absolute;left:calc(var(--gut) - 4px);top:-6px;width:12px;height:12px;border-radius:50%;background:var(--bolt);border:2px solid var(--deep);z-index:3}
+
+.hero{padding-block:52px 84px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:56px;align-items:center}
+.hgrid>*{min-width:0}
+h1{font-size:clamp(3.3rem,7.4vw,6.6rem);line-height:.9}
+h1 .live{display:inline-block;color:var(--bolt)}
+.lede{margin-top:26px;font-size:1.15rem;color:var(--pale);max-width:30em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.emg{margin-top:16px;font-weight:500}
+.emg a{display:inline-flex;min-height:44px;align-items:center;gap:6px;flex-wrap:wrap}
+.draw{width:100%;height:auto;display:block}
+.draw text{font-family:var(--disp);font-weight:600;letter-spacing:.06em;fill:var(--white)}
+#wire{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:2}
+#wire path{fill:none;stroke:var(--bolt);stroke-width:4;stroke-linejoin:round}
+.run{stroke-dasharray:1;stroke-dashoffset:1;animation:run 1.1s ease forwards}
+@keyframes run{to{stroke-dashoffset:0}}
+
+.sched{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:2px solid var(--ink);background:var(--white)}
+.sched>div{min-width:0;padding:18px 20px;border-right:1px solid var(--ink)}
+.sched>div:last-child{border:0}
+.sched b{display:block;font-family:var(--disp);font-size:2.05rem;line-height:1;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
+.sched p{font-size:.95rem}
+.sched a{white-space:nowrap;display:inline-flex;min-height:44px;align-items:center;font-weight:600;color:var(--blue)}
+.strip{padding-block:44px}
+
+.intro{max-width:36em;margin-top:12px;color:var(--pale)}
+.tabs{display:flex;margin-top:28px;border-bottom:2px solid var(--white)}
+.tabs button{font:800 1.5rem var(--disp);text-transform:uppercase;letter-spacing:.04em;min-height:52px;padding:4px 30px;background:transparent;color:var(--white);border:2px solid var(--line);border-bottom:0;margin-right:6px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--white);color:var(--deep);border-color:var(--white)}
+.work{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:20px;margin-top:20px;align-items:start}
+.work>*{min-width:0}
+.plan{border:2px solid var(--white);background:rgba(6,26,77,.85);padding:8px}
+.plan svg{width:100%;height:auto;display:block}
+.plan text{font-family:var(--disp);font-weight:600;letter-spacing:.05em}
+.legend{list-style:none;display:grid;gap:6px}
+.legend button{width:100%;display:flex;align-items:center;gap:12px;min-height:50px;padding:5px 10px;text-align:left;font:500 .95rem/1.25 var(--body);color:var(--white);background:rgba(29,95,168,.28);border:1.5px solid var(--line);cursor:pointer}
+.legend button:hover{border-color:var(--white)}
+.legend button[aria-pressed=true]{background:var(--bolt);color:var(--deep);border-color:var(--bolt);font-weight:600}
+.legend svg{width:34px;height:34px;flex:none}
+.legend span{flex:1;min-width:0}
+.legend i{font-style:normal;font-weight:600;font-size:1.3rem;width:16px;text-align:center}
+.tblock{margin-top:20px;background:var(--white);color:var(--ink);border:2px solid var(--white);outline:1px solid var(--ink);outline-offset:-6px;padding:6px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+.tblock>div{min-width:0;padding:18px 20px}
+.tblock>div+div{border-left:1.5px solid var(--ink)}
+.tblock h3{font-size:2rem;color:var(--blue)}
+.tblock .meta{font-size:.88rem;font-weight:500;margin-bottom:8px}
+.tblock ol{padding-left:22px;font-weight:500}
+.tblock label{display:flex;gap:12px;align-items:center;min-height:44px;cursor:pointer}
+.tblock input{width:22px;height:22px;accent-color:var(--blue);flex:none}
+.tblock .cta{margin-top:12px}
+.tblock .solid{background:var(--deep);color:var(--white)}
+.tblock .ghost{color:var(--deep)}
+.tblock :focus-visible{outline-color:var(--blue)}
+.note{font-size:.88rem;margin-top:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0}
+.two>div{min-width:0;padding:4px 40px}
+.two>div:first-child{padding-left:0}
+.two>div+div{border-left:3px double var(--ink);padding-right:0}
+.two p{margin-top:14px;max-width:30em}
+.two .btn{margin-top:20px}
+.paper .solid{background:var(--deep);color:var(--white)}
+.paper .ghost{color:var(--deep)}
+
+.cgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;margin-top:8px}
+.cgrid>*{min-width:0}
+.big{display:flex;align-items:center;min-height:64px;margin-top:20px;font:800 clamp(3.2rem,8vw,6rem)/1 var(--disp);color:var(--bolt);text-decoration:none;white-space:nowrap}
+dl{border:2px solid var(--white);background:rgba(6,26,77,.9)}
+dl>div{display:grid;grid-template-columns:110px minmax(0,1fr);border-bottom:1px solid var(--line)}
+dl>div:last-child{border:0}
+dt,dd{padding:14px 16px;min-width:0}
+dt{font:600 1.15rem var(--disp);text-transform:uppercase;letter-spacing:.06em;color:var(--pale);border-right:1px solid var(--line)}
+dd a{display:inline-flex;min-height:44px;align-items:center;overflow-wrap:anywhere}
+
+.closer{padding-block:48px;text-align:left}
+.closer .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.closer h2{font-size:clamp(2.2rem,4vw,3.2rem)}
+footer{background:var(--deep);color:var(--pale);font-size:.9rem;padding-block:28px;border-top:2px solid var(--white)}
+.mbar{display:none}
+
+@media(max-width:1023px){nav a{padding:0 5px;font-size:.9rem}.name{font-size:1.6rem}.bar .btn{padding:8px 12px}
+ .hgrid{gap:36px}h1{font-size:clamp(3.3rem,7.6vw,4.6rem)}
+ .work{grid-template-columns:minmax(0,1fr)}.legend{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sched{grid-template-columns:repeat(2,minmax(0,1fr))}.sched>div:nth-child(2){border-right:0}.sched>div:nth-child(-n+2){border-bottom:1px solid var(--ink)}}
+@media(max-width:767px){nav{display:none}.hgrid,.cgrid,.two,.tblock{grid-template-columns:minmax(0,1fr)}
+ .two>div{padding:0}.two>div+div{border:0;border-top:3px double var(--ink);padding-top:28px;margin-top:32px}
+ .tblock>div+div{border-left:0;border-top:1.5px solid var(--ink)}}
+@media(max-width:600px){
+ body{padding-bottom:76px}
+ .wrap{padding-left:22px;padding-right:18px}
+ .bar{min-height:60px}
+ .sheet{padding-block:52px}
+ .hero{padding-block:22px 56px}
+ .hgrid{gap:12px}
+ h1{font-size:clamp(3rem,14vw,3.6rem)}
+ .lede{margin-top:16px;font-size:1rem;line-height:1.45}
+ .cta{gap:8px;margin-top:14px}
+ .hero .cta .btn{flex:1;padding:8px 10px;font-size:.95rem}
+ .hero .emg{display:none}
+ .strip{padding-block:32px}
+ .sched>div{padding:14px 12px}.sched b{font-size:1.6rem}
+ .tabs button{flex:1;padding:4px 6px;margin-right:4px}.tabs button:last-child{margin:0}
+ .legend{gap:6px}.legend button{gap:6px;padding:4px 6px;font-size:.82rem;min-height:56px}.legend svg{width:28px;height:28px}.legend i{display:none}
+ .tblock>div{padding:14px 12px}
+ .tblock .cta .btn{flex:1 1 100%}
+ dl>div{grid-template-columns:minmax(0,1fr)}dt{border:0;padding-bottom:0}dd{padding-top:4px}
+ .mbar{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--deep);border-top:2px solid var(--white);padding:10px;color:var(--white)}
+ .mbar .btn{padding:8px 6px;font-size:.95rem}
+ header .btn{min-height:44px}
+}
+@media(max-width:420px){header .num{display:none}}
+@media(max-width:600px){.sched a{font-size:.85rem}}
+@media(max-width:360px){.name{font-size:1.35rem}.name small{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.run{animation:none;stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <a class="name" href="#top">Wolf Electric <small>LLC</small></a>
+  <nav aria-label="Main">
+   <a href="https://wolfelectricllc.com/#welcome">About</a>
+   <a href="https://wolfelectricllc.com/#services">Services</a>
+   <a href="https://wolfelectricllc.com/news/">News</a>
+   <a href="https://wolfelectricllc.com/#contact">Contact</a>
+  </nav>
+  <a class="btn solid" href="tel:+14148993608" aria-label="Call 414-899-3608">Call<span class="num">&nbsp;414-899-3608</span></a>
+ </div>
+</header>
+
+<main id="top">
+<section class="sheet blue hero" id="hero">
+ <svg id="wire" aria-hidden="true"></svg>
+ <div class="wrap hgrid">
+  <div>
+   <h1>House.<br>Storefront.<br>Plant. <span class="live" id="live">Wired.</span></h1>
+   <p class="lede">Residential, commercial and industrial electrical work across Southeast Wisconsin, including remodeling, repair and service.</p>
+   <div class="cta">
+    <a class="btn solid" href="tel:+14148993608">Call 414-899-3608</a>
+    <a class="btn ghost" href="#plan">Mark up the plan</a>
+   </div>
+   <p class="emg"><a href="tel:+14148993608"><strong>24 Hour Emergency Service</strong> by phone: 414-899-3608</a></p>
+  </div>
+  <div>
+   <svg class="draw" id="oneline" viewBox="0 0 560 470" role="img" aria-label="One-line electrical drawing: utility to meter to panel, feeding a house, a storefront and a plant">
+    <g fill="none" stroke="#fff" stroke-width="2.5">
+     <circle cx="70" cy="60" r="30"/><path d="M70 42v36M55 49h30M58 58h24"/>
+     <circle cx="240" cy="60" r="30"/><rect x="224" y="50" width="32" height="13"/>
+     <rect x="390" y="28" width="84" height="64"/><path d="M390 92 474 28"/>
+     <!-- house -->
+     <path d="M45 300V245l55-45 55 45v55ZM85 300v-32h30v32M62 255h20v18H62z"/>
+     <!-- storefront -->
+     <path d="M220 300V215h124v85ZM214 215h136l-8 26H222ZM246 241l-4-26M282 241v-26M318 241l4-26M234 258h60v30h-60zM308 300v-44h24v44"/>
+     <!-- plant -->
+     <path d="M405 300V240l35-22v22l35-22v22l35-22v82ZM510 218v-30h16v112h-16M418 262h18v16h-18zM450 262h18v16h-18zM482 262h18v16h-18z"/>
+     <path d="M25 300h520" stroke-dasharray="10 6" opacity=".6"/>
+    </g>
+    <path class="run" pathLength="1" fill="none" stroke="#f5c542" stroke-width="5" d="M0 60H40M100 60H210M270 60H390"/>
+    <path class="run" pathLength="1" fill="none" stroke="#f5c542" stroke-width="5" stroke-linejoin="round" d="M432 92V160H100V200M282 160V215M432 160H466V229M100 160H8V470"/>
+    <g fill="#f5c542"><circle cx="100" cy="160" r="6"/><circle cx="282" cy="160" r="6"/><circle cx="432" cy="160" r="6"/></g>
+    <g font-size="21" text-anchor="middle">
+     <text x="70" y="119">UTILITY</text><text x="240" y="119">METER</text><text x="432" y="119" dx="50">PANEL</text>
+     <text x="100" y="329">HOUSE</text><text x="282" y="329">STOREFRONT</text><text x="466" y="329">PLANT</text>
+    </g>
+    <g fill="none" stroke="#fff" stroke-width="2">
+     <circle cx="100" cy="355" r="12"/><path d="M95 338v34M105 338v34"/>
+     <rect x="266" y="344" width="32" height="22"/>
+     <circle cx="466" cy="355" r="14"/>
+     <path d="M40 390h505v70H40zM330 390v70M330 425h215"/>
+    </g>
+    <text x="282" y="361" font-size="14" text-anchor="middle">EXIT</text>
+    <text x="466" y="362" font-size="18" text-anchor="middle">M</text>
+    <text x="56" y="420" font-size="30">WOLF ELECTRIC LLC</text>
+    <text x="56" y="445" font-size="18">MERTON, WISCONSIN</text>
+    <text x="344" y="414" font-size="17">ONE-LINE DIAGRAM</text>
+    <text x="344" y="449" font-size="17">SOUTHEAST WISCONSIN</text>
+   </svg>
+  </div>
+ </div>
+</section>
+
+<section class="sheet paper thread strip" aria-label="At a glance">
+ <div class="wrap">
+  <div class="sched">
+   <div><b>24 Hour Emergency Service</b><a href="tel:+14148993608">Call 414-899-3608</a></div>
+   <div><b>Mon to Fri<br>7am to 5pm</b><p>Office hours</p></div>
+   <div><b>4 counties</b><p>Milwaukee, Waukesha, Ozaukee and Washington</p></div>
+   <div><b>3 kinds of work</b><p>Residential, commercial and industrial</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet blue thread" id="plan">
+ <div class="wrap">
+  <h2>Mark up the plan</h2>
+  <p class="intro">Pick your kind of building, then tap the work you want. Each mark gets a run back to the panel and a line in your work list.</p>
+  <div class="tabs" role="tablist" aria-label="Building type">
+   <button role="tab" id="t-house" data-k="house" aria-controls="panel" aria-selected="true">House</button>
+   <button role="tab" id="t-biz" data-k="biz" aria-controls="panel" aria-selected="false" tabindex="-1">Business</button>
+   <button role="tab" id="t-plant" data-k="plant" aria-controls="panel" aria-selected="false" tabindex="-1">Plant</button>
+  </div>
+  <div id="panel" role="tabpanel" aria-labelledby="t-house">
+   <div class="work">
+    <div class="plan"><svg id="floor" viewBox="0 0 600 440" role="img"></svg></div>
+    <ul class="legend" id="legend" aria-label="Legend: tap to mark or remove"></ul>
+   </div>
+   <div class="tblock">
+    <div>
+     <h3>Work wanted</h3>
+     <p class="meta" id="meta"></p>
+     <ol id="list"></ol>
+     <p class="sr" id="status" aria-live="polite"></p>
+    </div>
+    <div>
+     <label><input type="checkbox" id="maint"> Ask about a maintenance contract</label>
+     <label><input type="checkbox" id="second"> This is a second estimate</label>
+     <div class="cta">
+      <a class="btn solid" id="mail" href="mailto:info@wolfelectricllc.com">Email this list</a>
+      <a class="btn ghost" href="tel:+14148993608">Call 414-899-3608</a>
+     </div>
+     <p class="note">The email opens with your list filled in. Add your address before you send it.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sheet paper thread">
+ <div class="wrap two">
+  <div>
+   <h2>Maintenance contracts</h2>
+   <p>Electrical maintenance contracts are available for most of the services we provide, so upkeep has a plan behind it.</p>
+   <a class="btn solid" href="mailto:info@wolfelectricllc.com?subject=Maintenance%20contract&amp;body=Hello%2C%0A%0AI%27d%20like%20to%20ask%20about%20an%20electrical%20maintenance%20contract.%0A%0AMy%20name%3A%0AMy%20address%3A%0AMy%20phone%3A%0A">Ask about a contract</a>
+  </div>
+  <div>
+   <h2>Second estimate?</h2>
+   <p>Please consider us for your next project or second estimate. Remodeling, repair and service work are all welcome.</p>
+   <a class="btn ghost" href="tel:+14148993608">Call 414-899-3608</a>
+  </div>
+ </div>
+</section>
+
+<section class="sheet blue thread" id="contact">
+ <div class="wrap cgrid">
+  <div>
+   <h2>Get us on the line</h2>
+   <a class="big" href="tel:+14148993608">414-899-3608</a>
+   <p><strong>24 Hour Emergency Service</strong> at this number.</p>
+  </div>
+  <dl>
+   <div><dt>Area</dt><dd>Southeast Wisconsin: Milwaukee, Waukesha, Ozaukee and Washington Counties</dd></div>
+   <div><dt>Office</dt><dd>Monday to Friday, 7am to 5pm</dd></div>
+   <div><dt>Email</dt><dd><a href="mailto:info@wolfelectricllc.com">info@wolfelectricllc.com</a></dd></div>
+   <div><dt>Mail</dt><dd>PO Box 574, Merton, WI 53056</dd></div>
+  </dl>
+ </div>
+</section>
+
+<section class="sheet paper thread closer">
+ <div class="wrap">
+  <h2>A first look at your new site</h2>
+  <a class="btn solid" href="tel:+14148993608">Call 414-899-3608</a>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Wolf Electric LLC site. Services, hours, area and contact details from wolfelectricllc.com.</div></footer>
+
+<div class="mbar">
+ <a class="btn solid" href="tel:+14148993608">Call 414-899-3608</a>
+ <a class="btn ghost" href="#plan">Mark up plan</a>
+</div>
+
+<script>
+(function(){
+/* ---- symbols, drawn around 0,0 ---- */
+var T=function(t,s,y){return '<text y="'+(y||6)+'" text-anchor="middle" font-size="'+(s||18)+'" fill="currentColor" stroke="none">'+t+'</text>'};
+var C='<circle r="14"/>',B='<rect x="-14" y="-14" width="28" height="28"/>';
+var S={
+ light:C+'<path d="M-10-10 10 10M10-10-10 10"/>',
+ panel:'<rect x="-17" y="-11" width="34" height="22"/><path d="M-17 11 17-11V11Z" fill="currentColor"/>',
+ recep:'<circle r="11"/><path d="M-4-17v34M4-17v34"/>',
+ gfi:'<circle cy="-5" r="9"/><path d="M-3-17v24M3-17v24"/>'+T('GFI',13,17),
+ gen:C+T('G'),
+ land:'<circle r="7"/><path d="M0-10v-7M-9-6l-7-5M9-6l7-5M-14 14h28"/>',
+ sec:'<circle cy="-5" r="8"/><path d="M-6 6l-6 10M0 7v11M6 6l6 10"/>',
+ surge:B+T('SP',16),
+ exit:'<rect x="-19" y="-11" width="38" height="22"/>'+T('EXIT',14,5),
+ fire:B+T('F'),
+ ctrl:T('S',30,9)+T('<tspan dx="15">C</tspan>',14,13),
+ data:'<path d="M0-15 15 12H-15Z"/>',
+ find:C+T('?',20,7),
+ motor:C+T('M'),
+ mach:B+'<path d="M-14 0h28M0-14v28"/><circle r="6"/>',
+ under:'<path d="M-17-4h7M-4-4h8M10-4h7M-17 10h34" />'+T('UG',11,6)
+};
+var P={
+ house:{label:'House',place:'my house',panel:[470,70],start:'gen',
+  walls:'<path d="M40 40H540V330H40ZM230 40V190M40 190H360M360 40V330M360 190H540M230 190"/><path d="M120 190h40M270 190h44M360 236v44M420 190h44" stroke="#061a4d" stroke-width="7"/>',
+  extra:'<path d="M60 56h110v30H60zM60 86v44h30V86M250 60h90v70h-90zM254 66h36v20h-36zM298 66h36v20h-36zM395 220h112v96H395zM412 236h78v26h-78z"/><path d="M15 385q14-22 28 0 14-22 28 0M520 385q14-22 28 0 14-22 28 0"/>',
+  rooms:[['KITCHEN',135,166],['BEDROOM',295,166],['LIVING ROOM',200,314],['UTILITY',450,166],['GARAGE',450,214],['YARD',300,426]],
+  items:[['light','Fixture Replacements',200,252],['panel','Service Upgrades',500,120],['recep','New Circuits',135,115],['gfi','Ground Fault Receptacles',200,70],['gen','Generator Sales & Service',570,70],['land','Landscape Lighting',120,378],['sec','Security Lighting',450,356],['surge','Surge Suppressors',408,70]]},
+ biz:{label:'Business',place:'my business',panel:[500,70],start:'exit',
+  walls:'<path d="M40 40H560V370H40ZM380 40V250M380 150H560M380 250H560"/><path d="M160 370h220M424 250h44M424 150h44M380 190v40" stroke="#061a4d" stroke-width="7"/><path d="M160 370h220" stroke-dasharray="4 4"/>',
+  extra:'<path d="M80 90h220v26H80zM80 160h220v26H80zM300 260h56v70h-56zM410 290h100v40H410z"/>',
+  rooms:[['SALES FLOOR',190,240],['STOCKROOM',470,135],['OFFICE',480,235],['COUNTER',460,356],['FRONT ENTRY',270,400]],
+  items:[['light','Lighting Renovation',190,138],['exit','Exit / Emergency Lighting',270,338],['fire','Fire Alarm Systems',350,70],['ctrl','Lighting Controls',90,338],['data','Voice & Data Networks',420,190],['recep','New Circuits',190,66],['panel','Service Upgrades',420,70],['find','Troubleshooting',520,290]]},
+ plant:{label:'Plant',place:'our plant',panel:[75,75],start:'motor',
+  walls:'<path d="M40 40H470V370H40ZM40 130H150V40M470 250H560V370H470"/><path d="M80 130h40M470 280v60" stroke="#061a4d" stroke-width="7"/>',
+  extra:'<path d="M110 190h90v60h-90zM250 190h90v60h-90zM390 190h50v60h-50zM110 300h230v30H110zM485 265h60v30h-60zM485 320h60v30h-60z"/><path d="M175 40v330M320 40v330" stroke-dasharray="3 9" opacity=".6"/>',
+  rooms:[['OFFICE',95,120],['PRODUCTION FLOOR',255,168],['CONVEYOR',225,355],['DOCK',505,240],['YARD',300,426]],
+  items:[['motor','Motor Controls',155,276],['mach','Machine Wiring',295,276],['panel','Service Upgrades',75,165],['fire','Fire Alarm Systems',425,75],['data','Voice & Data Networks',124,75],['exit','Exit / Emergency Lighting',435,340],['under','Underground Wiring',535,402],['light','Lighting Renovation',270,85]]}
+};
+var on={},cur='house';
+for(var k in P){P[k].items.forEach(function(it){if(it[0]===P[k].start){on[k]=[it[1]]}})}
+var $=function(i){return document.getElementById(i)};
+function icon(id,sw){return '<g fill="none" stroke="currentColor" stroke-width="'+(sw||2.4)+'">'+S[id]+'</g>'}
+/* runs travel along a trunk near the top wall (or left of items), orthogonally */
+function route(p,x,y){var a=p.panel[0],b=p.panel[1],ty=46+6;return 'M'+a+' '+b+'V'+ty+'H'+x+'V'+y}
+function draw(fresh){
+ var p=P[cur],sel=on[cur];
+ var h='<g fill="none" stroke="#fff" stroke-width="4">'+p.walls+'</g><g fill="none" stroke="#9fc0ea" stroke-width="1.6">'+p.extra+'</g>';
+ p.items.forEach(function(it){if(sel.indexOf(it[1])>-1)h+='<path'+(fresh===it[1]?' class="run"':'')+' pathLength="1" d="'+route(p,it[2],it[3])+'" fill="none" stroke="#f5c542" stroke-width="3.5"/>'});
+ h+=p.rooms.map(function(r){return '<text x="'+r[1]+'" y="'+r[2]+'" text-anchor="middle" font-size="20" fill="#cfe0f7" stroke="#061a4d" stroke-width="6" paint-order="stroke">'+r[0]+'</text>'}).join('');
+ h+='<g transform="translate('+p.panel+')" color="#f5c542"><rect x="-22" y="-17" width="44" height="34" fill="#061a4d"/>'+icon('panel')+'</g>';
+ h+='<text x="'+p.panel[0]+'" y="24" text-anchor="middle" font-size="19" fill="#f5c542">PANEL</text>';
+ p.items.forEach(function(it){if(sel.indexOf(it[1])>-1)h+='<g transform="translate('+it[2]+' '+it[3]+')" color="#061a4d"><circle r="25" fill="#f5c542"/>'+icon(it[0])+'</g>'});
+ $('floor').innerHTML=h;
+ $('floor').setAttribute('aria-label',p.label+' floor plan. Marked: '+(sel.join(', ')||'nothing yet'));
+}
+function out(){
+ var p=P[cur],sel=on[cur],m=$('maint').checked,s=$('second').checked;
+ $('meta').textContent='Sheet: '+p.label+' · '+sel.length+(sel.length===1?' item':' items');
+ $('list').innerHTML=sel.length?sel.map(function(n){return '<li>'+n.replace('&','&amp;')+'</li>'}).join(''):'<li>Nothing marked yet. Tap the legend to add work.</li>';
+ var body='Hello,\n\nI\'d like to talk about electrical work at '+p.place.replace('our','my')+'.\n\nWork wanted:\n'+(sel.length?sel.map(function(n){return '- '+n}).join('\n'):'- ')+'\n';
+ if(m)body+='\nI\'d also like to ask about a maintenance contract.';
+ if(s)body+='\nThis is a second estimate for me.';
+ body+='\n\nMy name:\nMy address:\nMy phone:\n';
+ $('mail').href='mailto:info@wolfelectricllc.com?subject='+encodeURIComponent('Work wanted: '+p.label)+'&body='+encodeURIComponent(body.replace(/\n/g,'\r\n'));
+}
+function legend(){
+ var ul=$('legend');ul.innerHTML='';
+ P[cur].items.forEach(function(it){
+  var li=document.createElement('li'),b=document.createElement('button'),act=on[cur].indexOf(it[1])>-1;
+  b.type='button';b.setAttribute('aria-pressed',act);
+  b.innerHTML='<svg viewBox="-21 -21 42 42" aria-hidden="true">'+icon(it[0])+'</svg><span></span><i aria-hidden="true">'+(act?'✓':'+')+'</i>';
+  b.querySelector('span').textContent=it[1];
+  b.onclick=function(){
+   var a=on[cur],i=a.indexOf(it[1]),add=i<0;
+   add?a.push(it[1]):a.splice(i,1);
+   b.setAttribute('aria-pressed',add);b.querySelector('i').textContent=add?'✓':'+';
+   draw(add?it[1]:null);out();
+   $('status').textContent=it[1]+(add?' added to':' removed from')+' your work list.';
+  };
+  li.appendChild(b);ul.appendChild(li);
+ });
+}
+var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+function pick(t){
+ cur=t.dataset.k;
+ tabs.forEach(function(x){x.setAttribute('aria-selected',x===t);x.tabIndex=x===t?0:-1});
+ $('panel').setAttribute('aria-labelledby',t.id);
+ legend();draw();out();
+}
+tabs.forEach(function(t,i){
+ t.onclick=function(){pick(t)};
+ t.onkeydown=function(e){
+  var n={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:tabs.length-1}[e.key];
+  if(n===undefined)return;e.preventDefault();
+  var x=tabs[(n+tabs.length)%tabs.length];pick(x);x.focus();
+ };
+});
+$('maint').onchange=$('second').onchange=out;
+pick(tabs[0]);
+
+/* ---- hero live conductor: headline -> drawing -> thread ---- */
+function wire(){
+ var hero=$('hero').getBoundingClientRect(),w=$('live').getBoundingClientRect(),d=$('oneline').getBoundingClientRect();
+ var g=Math.max(8,(hero.width-1200)/2+10)+2;
+ var k=d.width/560,ey=d.top-hero.top+60*k,ex=d.left-hero.left;
+ var uy=w.bottom-hero.top+2,l=w.left-hero.left,r=w.right-hero.left,a;
+ if(innerWidth>=768){a='M'+l+' '+uy+'H'+(ex-22)+'V'+ey+'H'+(ex+2)}
+ else{a='M'+r+' '+uy+'H'+(hero.width-7)+'V'+ey+'H'+(ex+d.width-2)}
+ var col=document.querySelector('.hgrid>div').getBoundingClientRect().bottom;
+ var bx=ex+8*k,by=d.bottom-hero.top,low=Math.max(d.bottom,col),my=low-hero.top+(hero.bottom-low)/2;
+ var z='M'+bx+' '+(by-1)+'V'+my+'H'+g+'V'+hero.height;
+ if(innerWidth<768){
+  /* enter from the right edge: run across the top of the drawing to the utility symbol */
+  var top=d.top-hero.top+10*k;
+  a='M'+r+' '+uy+'H'+(hero.width-7)+'V'+top+'H'+(ex+70*k)+'V'+(d.top-hero.top+30*k);
+ }
+ $('wire').innerHTML='<path d="'+a+'"/><path d="'+z+'"/>';
+ $('oneline').querySelector('.run').setAttribute('d',innerWidth<768?'M100 60H210M270 60H390':'M0 60H40M100 60H210M270 60H390');
+}
+wire();addEventListener('resize',wire);
+if(document.fonts)document.fonts.ready.then(wire);
+if(window.ResizeObserver)new ResizeObserver(wire).observe($('hero'));
+})();
+</script>
+</body>
+</html>
