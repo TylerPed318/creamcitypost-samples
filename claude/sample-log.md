@@ -13,6 +13,10 @@
 - Dec 30 scheduled run (~11 AM CT): CCP-415 v2 shipped, 0 credits (logo and larger photos, hotlinked unseen). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-416 (Dec 30 ~2:05 PM CT, scheduled run)
+in progress — CCP-417 (Dec 30 ~2:05 PM CT, scheduled run)
+in progress — CCP-418 (Dec 30 ~2:05 PM CT, scheduled run)
+in progress — CCP-419 (Dec 30 ~2:05 PM CT, scheduled run)
 done — CCP-415 v2 (Dec 30 ~11 AM CT scheduled run; 0 credits; ready1a2c7eb4696854ac SENT to Tyler only; white-and-gold header logo, full-size crew and before/after photos per the revision email; images hotlinked unseen; intro on HOLD, no public email)
 done — CCP-411 v1 (Dec 30 ~8 AM CT scheduled run; 0 credits; ready1a2c74d8d85fafa5 SENT to Tyler only; photo-free, drawing-set look, "Mark up the plan" 3 floor plans to mailto; typeset name; 24 Hour Emergency Service wording to confirm)
 done — CCP-413 v1 (Dec 30 ~8 AM CT scheduled run; 0 credits; ready1a2c74d8e1107acd SENT to Tyler only; photo-free dusk backyard poster, "Plan your summer" spray and party dates to call script; family photo skipped; logo hotlinked unseen)
