@@ -269,3 +269,4 @@ Old handoff and "done" lines moved out of `sample-log.md` on Dec 2, 2026 so each
 - Dec 27 scheduled run (~2 PM CT): CCP-390, 391, 392 and 393 v1 shipped, 0 credits (Sonnet helpers; 393 photo-free, other photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 27 scheduled run (~5 PM CT): CCP-392 v2 shipped (founding-year copy fix), 0 credits. Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 28 scheduled run (~8 AM CT): CCP-394 and 395 v1 shipped, 0 credits (Sonnet helpers; 394 photo-free, 395 photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 28 scheduled run (~2 PM CT): CCP-396 v1 shipped, 0 credits (Sonnet helper; photos hotlinked unseen; live page confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
