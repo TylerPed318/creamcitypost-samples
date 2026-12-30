@@ -272,3 +272,5 @@ Old handoff and "done" lines moved out of `sample-log.md` on Dec 2, 2026 so each
 - Dec 28 scheduled run (~2 PM CT): CCP-396 v1 shipped, 0 credits (Sonnet helper; photos hotlinked unseen; live page confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 29 scheduled run (~2 PM CT): CCP-400, 401, 402 and 410 v1 shipped, 0 credits (Sonnet helpers; 401 photo and the other three logos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 29 scheduled run (~6 PM CT): CCP-401 v2 shipped, 0 credits (Tyler's change request was a reply on the "APPROVE: CCP-401" email, not a Sample revision email). CCP-400 approved by reply. Queue empty; CCP-219/228/264 v2 still blocked.
+
+- Dec 29 scheduled run (~7 PM CT): CCP-401 v3 shipped, 0 credits (the Sample revision email landed seconds after v2 went out, so it was built as v3). Queue empty; CCP-219/228/264 v2 still blocked.
