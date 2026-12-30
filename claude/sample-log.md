@@ -8,12 +8,12 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 28 scheduled run (~8 AM CT): CCP-394 and 395 v1 shipped, 0 credits (Sonnet helpers; 394 photo-free, 395 photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 28 scheduled run (~2 PM CT): CCP-396 v1 shipped, 0 credits (Sonnet helper; photos hotlinked unseen; live page confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 29 scheduled run (~2 PM CT): CCP-400, 401, 402 and 410 v1 shipped, 0 credits (Sonnet helpers; 401 photo and the other three logos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 29 scheduled run (~6 PM CT): CCP-401 v2 shipped, 0 credits (Tyler's change request was a reply on the "APPROVE: CCP-401" email, not a Sample revision email). CCP-400 approved by reply. Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-401 v2 (Dec 29 ~6 PM CT, scheduled run)
+done — CCP-401 v2 (Dec 29 ~6 PM CT scheduled run; 0 credits; ready1a2c4463b402436b SENT to Tyler only; from Tyler's reply on the APPROVE email; doorway widened so the whole photo shows, door swung clear; photo still hotlinked unseen, drawn entry hall offered instead)
 done — CCP-400 v1 (Dec 29 ~2 PM CT scheduled run; 0 credits; ready1a2c37137b05daff SENT to Tyler only; photo-free, A B C pipework hero, "Look it up, A to Z" primer + 32-town call line; no email so call/schedule only; logo i0.wp.com unseen)
 done — CCP-401 v1 (Dec 29 ~2 PM CT scheduled run; 0 credits; ready1a2c371383d2ec43 SENT to Tyler only; Facebook-only; open front door hero, "Leave a note on the counter" to mailto; 1 Google photo hotlinked unseen, link may expire; typeset name)
 done — CCP-402 v1 (Dec 29 ~2 PM CT scheduled run; 0 credits; ready1a2c3713890f4c56 SENT to Tyler only; photo-free, fruit-crate peach hero, "Peel back the dust" 3-stage room with job list to mailto + open-now; 15+ years left out vs founded 2025; insured to confirm; logo i0.wp.com unseen)
@@ -229,7 +229,7 @@ CCP-394 brief1a2bcc881cad217d handled; v1 ready1a2bd00a0c44417f SENT, 0 credits.
 CCP-395 brief1a2bcc8ae54d57df handled; v1 ready1a2bd00a3c19b617 SENT, 0 credits.
 CCP-396 brief1a2be0d9a1b49bfe handled; v1 ready1a2be49af6715b15 SENT, 0 credits.
 CCP-400 brief1a2c331df79bab42 handled; v1 ready1a2c37137b05daff SENT, 0 credits.
-CCP-401 brief1a2c3341be1a5472 handled; v1 ready1a2c371383d2ec43 SENT, 0 credits.
+CCP-401 brief1a2c3341be1a5472 handled; v1 ready1a2c371383d2ec43 SENT, 0 credits. revision reply 1a2c420aeaf75d19 handled; v2 ready1a2c4463b402436b SENT, 0 credits.
 CCP-402 brief1a2c334d03fa7a03 handled; v1 ready1a2c3713890f4c56 SENT, 0 credits.
 CCP-410 brief1a2c33579321543c handled; v1 ready1a2c3713c7b832ab SENT, 0 credits.
 CCP-333 brief1a28e6fddc93dcc7 handled; v1 ready1a28ea42bee8f5c5 SENT, 0 credits.
@@ -535,7 +535,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-395 | Limbwalkers Tree Service | Tree service, Muskego | brief 1a2bcc8ae54d57df | v1 | limbwalkers-tree-service/ | Ready emailed Dec 28; Walk the limb climber, 0 credits |
 | CCP-396 | Trusted Electric | Electrical, Pewaukee | brief 1a2be0d9a1b49bfe | v1 | trusted-electric/ | Ready emailed Dec 28; photo-quote shot list, photos unseen, 0 credits |
 | CCP-400 | ABC Sewer and Drain Cleaning | Sewer and drain, Milwaukee | brief 1a2c331df79bab42 | v1 | abc-sewer-drain-cleaning/ | Ready emailed Dec 29; 0 credits |
-| CCP-401 | Safe Home Cleaning | Cleaning, Pewaukee/Milwaukee | brief 1a2c3341be1a5472 | v1 | safe-home-cleaning/ | Ready emailed Dec 29; 0 credits |
+| CCP-401 | Safe Home Cleaning | Cleaning, Pewaukee/Milwaukee | brief 1a2c3341be1a5472 | v2 | safe-home-cleaning/ | v2 ready emailed Dec 29; 0 credits |
 | CCP-402 | Peachy Clean | Cleaning, Milwaukee | brief 1a2c334d03fa7a03 | v1 | peachy-clean/ | Ready emailed Dec 29; 0 credits |
 | CCP-410 | Best Sewer and Drain Cleaning | Sewer and drain, Milwaukee/Waukesha | brief 1a2c33579321543c | v1 | best-sewer-drain-cleaning/ | Ready emailed Dec 29; 0 credits |
 | CCP-325 | Urban's Plumbing | Plumbing, Menomonee Falls | brief 1a2842389edb63c1 | v1 | urbans-plumbing/ | Ready emailed Dec 17; service finder + county check, photo-free, 0 credits |
