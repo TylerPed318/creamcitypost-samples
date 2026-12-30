@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Culver's Painting — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23011735'/%3E%3Ctext x='16' y='24' font-family='Georgia,serif' font-size='24' text-anchor='middle' fill='%23e9c572'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#011735;--gold:#e9c572;--orange:#e58a55;--white:#fff;--paper:#f6f4ef;--ink:#33425c;--line:#d8d5cc;--serif:Gloock,Georgia,serif;--tape:repeating-linear-gradient(94deg,rgba(255,255,255,.16) 0 2px,transparent 2px 7px,rgba(1,23,53,.04) 7px 9px,transparent 9px 13px),var(--gold)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.55 "Instrument Sans",system-ui,sans-serif;color:var(--navy);background:var(--white);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+[hidden]{display:none!important}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.6vw,3.6rem)}
+.wrap{max-width:1248px;margin-inline:auto;padding-left:24px;padding-right:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 22px;font-weight:700;text-decoration:none;border:2px solid transparent;line-height:1.2;text-align:center}
+.gold{background:var(--gold);color:var(--navy)} .gold:hover{background:#f3d590}
+.line{border-color:currentColor} .line:hover{background:rgba(127,140,165,.2)}
+
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:var(--white);border-bottom:1px solid rgba(255,255,255,.14)}
+.bar{display:flex;align-items:center;gap:20px;min-height:74px}
+.logo{display:flex;align-items:center;min-height:48px;text-decoration:none;margin-right:auto;flex:none}
+.logo img{max-height:54px;width:auto;max-width:190px}
+.logo b{font:400 1.35rem/1 var(--serif);white-space:nowrap} .logo b em{font-style:normal;color:var(--gold)}
+nav{display:flex;gap:2px}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 9px;text-decoration:none;font-size:.95rem;font-weight:500;white-space:nowrap}
+nav a:hover{color:var(--gold)}
+header .btn{min-height:46px;padding:8px 16px;white-space:nowrap;flex:none}
+.short{display:none}
+
+.hero{background:var(--navy);color:var(--white);position:relative}
+.hero-top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:end;padding-top:clamp(28px,5vw,64px);padding-bottom:64px}
+h1{font-size:clamp(2.9rem,7.6vw,6.6rem);line-height:.98;letter-spacing:-.01em}
+h1 span{display:block;color:var(--gold)}
+.hero p{font-size:1.1rem;color:#dbe1ec;max-width:30em;margin-bottom:20px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.cut{position:relative;padding-top:60px}
+.frame{position:relative;max-width:1200px;margin-left:auto;margin-right:auto}
+.frame figure{margin:0;background:#8a949c}
+.frame img{width:100%;aspect-ratio:2.2/1;object-fit:cover}
+.mask{position:absolute;left:-60px;bottom:38px;width:250px;height:54px;background:var(--tape);transform:rotate(38deg);clip-path:polygon(0 0,100% 0,98% 20%,100% 42%,97.5% 64%,100% 82%,98% 100%,0 100%,2% 78%,0 55%,2.5% 34%,0 16%);box-shadow:0 2px 10px rgba(1,23,53,.25)}
+/* peeling strip on the cut line */
+.peel{position:absolute;top:-22px;left:34%;right:0;height:44px;pointer-events:none;z-index:3}
+.peel .flat{position:absolute;inset:0 0 0 92px;background:var(--tape);box-shadow:0 3px 6px rgba(1,23,53,.28)}
+.peel svg{position:absolute;left:0;bottom:0;overflow:visible;filter:drop-shadow(-4px 8px 6px rgba(1,23,53,.4))}
+.cut .wrap{position:relative}
+
+.proof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;margin-top:34px;border-block:2px solid var(--navy)}
+.proof li{padding:16px 18px;font:400 clamp(1.2rem,2.2vw,1.7rem)/1.15 var(--serif);border-left:1px solid var(--line)}
+.proof li:first-child{border-left:0;padding-left:0}
+
+section.pad{padding-block:clamp(64px,8vw,112px)}
+.paper{background:var(--paper)}
+.lede{color:var(--ink);max-width:34em;margin-top:14px}
+.peelgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:clamp(32px,6vw,88px);align-items:start}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 20px}
+.tabs button{font:600 .98rem/1.2 "Instrument Sans",sans-serif;min-height:46px;padding:8px 16px;background:var(--white);border:2px solid var(--navy);color:var(--navy);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--navy);color:var(--gold)}
+.detail{border-left:8px solid var(--gold);padding-left:18px}
+.detail a,.textlink{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:5px;text-decoration-color:var(--orange);text-decoration-thickness:2px}
+.note{font-size:.9rem;color:var(--ink);margin-top:8px}
+.viewer{width:100%;max-width:520px;justify-self:center}
+.stage{position:relative;aspect-ratio:4/3;background:#8a949c;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none;--p:50%;margin-bottom:16px}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.stage .before{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.tag{position:absolute;top:12px;padding:5px 12px;background:var(--navy);color:var(--white);font-weight:700;font-size:.9rem;z-index:3}
+.tag.b{left:12px} .tag.a{right:12px;background:var(--gold);color:var(--navy)}
+.strip{position:absolute;top:-10px;bottom:-4px;left:var(--p);width:26px;margin-left:-13px;background:var(--tape);box-shadow:0 0 8px rgba(1,23,53,.45);z-index:2;clip-path:polygon(0 3px,20% 0,40% 4px,60% 1px,80% 4px,100% 0,100% 100%,0 100%)}
+.curl{position:absolute;left:var(--p);bottom:-18px;margin-left:-13px;z-index:2;filter:drop-shadow(0 4px 4px rgba(1,23,53,.4));pointer-events:none}
+.grip{position:absolute;left:var(--p);top:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;z-index:3;font-weight:700;border:2px solid var(--gold)}
+input[type=range]{width:100%;height:44px;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:6px;background:var(--navy)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:40px;margin-top:-17px;background:var(--gold);border:2px solid var(--navy)}
+input[type=range]::-moz-range-track{height:6px;background:var(--navy)}
+input[type=range]::-moz-range-thumb{width:28px;height:38px;background:var(--gold);border:2px solid var(--navy);border-radius:0}
+.prep{margin-top:56px;background:var(--navy);color:var(--white);padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px 40px;align-items:end}
+.prep h3{font-size:1.8rem;margin-bottom:8px}
+.prep fieldset{border:0;min-width:0}
+.prep legend{font-weight:600;margin-bottom:8px}
+.offs{display:flex;flex-wrap:wrap;gap:8px}
+.offs label{position:relative;display:block}
+.offs input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.offs span{display:flex;align-items:center;min-height:46px;padding:8px 16px;border:2px solid #8fa0bd;font-weight:600}
+.offs input:checked+span{background:var(--white);color:var(--navy);border-color:var(--white)}
+.offs input:focus-visible+span{outline:3px solid var(--orange);outline-offset:3px}
+.say{margin-top:16px;color:#dbe1ec;max-width:36em}
+.prep .btn{min-width:290px}
+
+.svc{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,6vw,96px);align-items:start}
+.svc ul{list-style:none;border-top:2px solid var(--navy)}
+.svc li a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:58px;padding:10px 4px;border-bottom:1px solid var(--line);text-decoration:none;font:400 clamp(1.35rem,2.4vw,2rem)/1.15 var(--serif)}
+.svc li a:hover{background:linear-gradient(transparent 62%,var(--gold) 62%)}
+.svc li a i{font-style:normal;font-family:sans-serif;font-size:1.1rem}
+.row{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:24px;align-items:end;margin-top:64px}
+.row figure{margin:0;background:#8a949c;justify-self:start;width:100%}
+.row figure:first-child{max-width:900px} .row figure:last-child{max-width:500px}
+.row img{width:100%;object-fit:cover}
+.row figure:first-child img{aspect-ratio:16/9} .row figure:last-child img{aspect-ratio:4/3}
+
+.steps{background:var(--gold);padding-block:30px}
+.steps ol{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:18px;font:400 clamp(1.3rem,2.5vw,2.1rem)/1.15 var(--serif)}
+.steps li{display:flex;align-items:center;gap:12px}
+.steps b{font:700 1rem/1 "Instrument Sans",sans-serif;background:var(--navy);color:var(--white);width:32px;height:32px;display:grid;place-items:center;flex:none}
+.steps .rule{flex:1;height:2px;background:var(--navy)}
+
+.voices{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(36px,7vw,110px)}
+blockquote{margin-top:36px}
+blockquote p{font:400 clamp(1.5rem,2.7vw,2.2rem)/1.25 var(--serif)}
+blockquote footer{margin-top:12px;color:var(--ink);font-weight:600}
+blockquote+blockquote{margin-left:clamp(0px,5vw,72px);border-top:2px solid var(--line);padding-top:28px}
+.offices{list-style:none;background:var(--navy);color:var(--white);padding:10px 28px}
+.offices li{padding:22px 0;border-top:1px solid rgba(255,255,255,.2)} .offices li:first-child{border:0}
+.offices h3{font-size:1.7rem;color:var(--gold);margin-bottom:6px}
+.offices address{font-style:normal;color:#dbe1ec}
+.offices .tel{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:1.15rem}
+
+.closer{background:var(--navy);color:var(--white);padding-block:72px;position:relative}
+.closer::before{content:"";position:absolute;top:-16px;left:0;width:62%;height:32px;background:var(--tape);clip-path:polygon(0 0,100% 0,99% 25%,100% 50%,98.7% 75%,100% 100%,0 100%)}
+.closer .wrap{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:24px}
+.site-foot{background:var(--paper);font-size:.9rem;color:var(--ink);padding-block:26px}
+.callbar{display:none}
+
+@media(max-width:1060px){nav{display:none}}
+@media(max-width:900px){
+.hero-top,.peelgrid,.svc,.voices,.prep{grid-template-columns:minmax(0,1fr)}
+.hero-top{gap:20px}
+.row{grid-template-columns:minmax(0,1fr)}
+.proof{grid-template-columns:repeat(2,minmax(0,1fr))}
+.proof li:nth-child(3){border-left:0;padding-left:0} .proof li:nth-child(n+3){border-top:1px solid var(--line)}
+.steps ol{flex-direction:column;align-items:flex-start;gap:14px} .steps .rule{display:none}
+.viewer{justify-self:start}
+}
+@media(max-width:600px){
+body{padding-bottom:78px;font-size:16px}
+.wrap{padding-left:18px;padding-right:18px}
+.bar{min-height:64px;gap:12px} .logo img{max-height:46px;max-width:170px}
+.long{display:none} .short{display:inline}
+.hero-top{padding-top:22px;padding-bottom:46px;gap:14px}
+h1{font-size:clamp(2.6rem,12.4vw,3.4rem)}
+.hero p{font-size:1rem;margin-bottom:14px}
+.hero .btns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px} .hero .btn{padding:8px;font-size:.94rem;gap:6px}
+.cut{padding-top:34px}
+.cut>.wrap{padding-left:0;padding-right:0}
+.frame img{aspect-ratio:4/3}
+.peel{top:-13px;height:26px;left:38%} .peel svg{width:66px;height:52px} .peel .flat{left:64px}
+.mask{width:170px;height:38px;left:-44px;bottom:24px}
+.proof{margin:24px 18px 0}
+.prep .btn{min-width:0;width:100%}
+.offices{padding:6px 20px}
+.callbar{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--navy);color:var(--white);padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:3px solid var(--gold)}
+.callbar .btn{padding:8px;font-size:.95rem}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap bar">
+<a class="logo" href="#top" aria-label="Culver's Painting, top of page"><img src="https://culverspainting.com/wp-content/uploads/2021/12/CulversLogo_Secondary_RGB-04.png" alt="Culver's Painting" onerror="this.outerHTML='&lt;b&gt;Culver\'s &lt;em&gt;Painting&lt;/em&gt;&lt;/b&gt;'"></a>
+<nav aria-label="Main"><a href="https://culverspainting.com/services/kitchen-cabinet-painting/">Cabinets</a><a href="https://culverspainting.com/gallery/">Gallery</a><a href="https://culverspainting.com/about-us/">About</a><a href="https://culverspainting.com/testimonials/">Testimonials</a><a href="https://culverspainting.com/contact-us/">Contact</a></nav>
+<a class="btn gold" href="tel:+12627246837" aria-label="Call Culver's Painting at (262) 724-6837"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1v3.5c0 .6-.4 1-1 1C10.700 21.100 2.900 13.300 2.900 3.900c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .8-.2 1.100z"/></svg><span class="long">(262) 724-6837</span><span class="short">Call</span></a>
+</div>
+</header>
+<main id="top">
+<div class="hero">
+<div class="wrap hero-top">
+<h1>Clean lines, <span>start to finish.</span></h1>
+<div>
+<p>Interior and exterior painting for homes and businesses across Greater Milwaukee. Locally owned, founded by Josh Culver in 2009.</p>
+<div class="btns"><a class="btn gold" href="tel:+12627246837">Call (262) 724-6837</a><a class="btn line" href="https://culverspainting.com/schedule">Free estimate</a></div>
+</div>
+</div>
+</div>
+<div class="cut">
+<div class="peel" aria-hidden="true"><span class="flat"></span>
+<svg width="94" height="74" viewBox="0 0 94 74"><path d="M94 30 C66 30 56 24 40 10 C28 0 8 2 4 16 L14 22 C20 14 30 14 38 24 C54 46 68 74 94 74 Z" fill="#e9c572"/><path d="M4 16 C8 2 28 0 40 10 C46 16 52 21 58 24 C44 26 34 16 26 16 C20 16 17 19 14 22 Z" fill="#f7e3ae"/></svg></div>
+<div class="wrap">
+<div class="frame">
+<figure><img src="https://culverspainting.com/wp-content/uploads/2022/09/Day-02-BMPC6k-A-SELECTS.00_00_54_10.Still001-2048x1152.jpg" width="2048" height="1152" alt="Culver's painter carefully finishing trim" fetchpriority="high" onerror="this.closest('.frame').hidden=true"></figure>
+<span class="mask" aria-hidden="true"></span>
+</div>
+</div>
+<div class="wrap"><ul class="proof"><li>Founded 2009</li><li>Locally owned</li><li>3 offices</li><li>Free estimates</li></ul></div>
+</div>
+
+<section class="pad" id="peel" aria-labelledby="peel-h">
+<div class="wrap">
+<div class="peelgrid">
+<div>
+<h2 id="peel-h">Peel the tape.</h2>
+<p class="lede">Pick a project, then drag the gold strip to compare before and after.</p>
+<div class="tabs" role="tablist" aria-label="Project">
+<button role="tab" id="t0" aria-controls="detail" aria-selected="true">Kitchen cabinets</button>
+<button role="tab" id="t1" aria-controls="detail" aria-selected="false" tabindex="-1">Tan to black</button>
+<button role="tab" id="t2" aria-controls="detail" aria-selected="false" tabindex="-1">Blue house</button>
+</div>
+<div class="detail" id="detail" role="tabpanel" aria-labelledby="t0" aria-live="polite">
+<p id="d-text"></p>
+<a id="d-link" href="https://culverspainting.com/services/kitchen-cabinet-painting/">Kitchen cabinet painting</a>
+</div>
+</div>
+<div class="viewer">
+<div id="compare">
+<div class="stage" id="stage">
+<img id="after" width="1280" height="960" alt="After: kitchen cabinets" src="https://culverspainting.com/wp-content/uploads/2021/12/culvers-after4.jpeg">
+<img id="before" class="before" width="800" height="600" alt="Before: kitchen cabinets" src="https://culverspainting.com/wp-content/uploads/2021/12/culvers-before4.jpeg">
+<span class="tag b">Before</span><span class="tag a">After</span>
+<span class="strip" aria-hidden="true"></span>
+<svg class="curl" aria-hidden="true" width="52" height="34" viewBox="0 0 52 34"><path d="M0 0H26C26 14 32 18 42 16C52 14 54 30 40 33C18 37 0 24 0 0Z" fill="#e9c572"/><path d="M26 6C27 16 34 19 42 16C52 14 53 27 44 31C45 22 38 22 32 22C27 21 26 14 26 6Z" fill="#f7e3ae"/></svg>
+<span class="grip" aria-hidden="true">&#8596;</span>
+</div>
+<input type="range" id="range" min="0" max="100" value="50" aria-label="Before and after divider position" aria-valuetext="50% before showing">
+</div>
+<p class="note" id="nophoto" hidden>These photos did not load. <a class="textlink" href="https://culverspainting.com/gallery/">See the gallery</a></p>
+<p class="note">Photos were taken from slightly different spots.</p>
+</div>
+</div>
+<div class="prep">
+<div>
+<h3>Ready for your estimate?</h3>
+<fieldset><legend>Your project is picked above. Now choose your nearest office.</legend>
+<div class="offs">
+<label><input type="radio" name="office" value="0" checked><span>Brookfield</span></label>
+<label><input type="radio" name="office" value="1"><span>Mequon</span></label>
+<label><input type="radio" name="office" value="2"><span>Lake Geneva</span></label>
+</div></fieldset>
+<p class="say" id="say" aria-live="polite"></p>
+</div>
+<a class="btn gold" id="callbtn" href="tel:+12627246837">Call Brookfield: (262) 724-6837</a>
+</div>
+</div>
+</section>
+
+<section class="pad paper" aria-labelledby="svc-h">
+<div class="wrap">
+<div class="svc">
+<div><h2 id="svc-h">Walls, trim, cabinets and the outside too.</h2><p class="lede">Residential and commercial work, from a color consultation to a Victorian exterior.</p></div>
+<ul><li><a href="https://culverspainting.com/services/residential-painting/"><span>Interior painting</span><i aria-hidden="true">&#8599;</i></a></li><li><a href="https://culverspainting.com/services/residential-painting/"><span>Exterior painting</span><i aria-hidden="true">&#8599;</i></a></li><li><a href="https://culverspainting.com/services/kitchen-cabinet-painting/"><span>Kitchen cabinet painting</span><i aria-hidden="true">&#8599;</i></a></li><li><a href="https://culverspainting.com/services/commercial-painting/"><span>Commercial painting</span><i aria-hidden="true">&#8599;</i></a></li><li><a href="https://culverspainting.com/services/carpentry/"><span>Carpentry</span><i aria-hidden="true">&#8599;</i></a></li><li><a href="https://culverspainting.com/services/wallpaper-installation/"><span>Wallpaper installation and removal</span><i aria-hidden="true">&#8599;</i></a></li><li><a href="https://culverspainting.com/victorian-home-painting-services/"><span>Victorian home painting</span><i aria-hidden="true">&#8599;</i></a></li><li><a href="https://culverspainting.com/services/color-consultation/"><span>Color consultations</span><i aria-hidden="true">&#8599;</i></a></li><li><a href="https://culverspainting.com/professional-power-washing-services/"><span>Power washing</span><i aria-hidden="true">&#8599;</i></a></li></ul>
+</div>
+<div class="row">
+<figure><img src="https://culverspainting.com/wp-content/uploads/2022/09/Day-01-BMPC-6K-REEL.00_38_30_19.Still006-scaled.jpg" width="2560" height="1440" alt="Painter taping a wall" loading="lazy" onerror="this.closest('figure').hidden=true"></figure>
+<figure><img src="https://culverspainting.com/wp-content/uploads/2022/09/elliot-pointing-small-768x432.jpeg" width="768" height="432" alt="Painters looking over a house" loading="lazy" onerror="this.closest('figure').hidden=true"></figure>
+</div>
+</div>
+</section>
+
+<div class="steps"><div class="wrap"><ol aria-label="How it works">
+<li><b>1</b>Request an estimate</li><li class="rule" aria-hidden="true"></li><li><b>2</b>Review the quote</li><li class="rule" aria-hidden="true"></li><li><b>3</b>Schedule and relax</li>
+</ol></div></div>
+
+<section class="pad" aria-labelledby="rev-h">
+<div class="wrap voices">
+<div>
+<h2 id="rev-h">From our customers</h2>
+<blockquote><p>"They did a fantastic job painting my kitchen, living room and stairwell."</p><footer>Christine M., West Bend, WI</footer></blockquote>
+<blockquote><p>"They were quick and gave a great appointment time and very professional estimate."</p><footer>Peter B., New Berlin, WI</footer></blockquote>
+</div>
+<ul class="offices" aria-label="Offices"><li><h3>Brookfield</h3><address>4475 N 124th St Suite D<br>Brookfield, WI 53005</address><a class="tel" href="tel:+12627246837">(262) 724-6837</a></li><li><h3>Mequon</h3><address>1017 W Glen Oaks Lane Ste 172<br>Mequon, WI 53092</address><a class="tel" href="tel:+12622661405">(262) 266-1405</a></li><li><h3>Lake Geneva</h3><address>772 Main St Unit #5<br>Lake Geneva, WI 53147</address><a class="tel" href="tel:+12622162652">(262) 216-2652</a></li></ul>
+</div>
+</section>
+
+<section class="closer" aria-labelledby="close-h">
+<div class="wrap">
+<div><h2 id="close-h">A first look at your new site</h2></div>
+<div class="btns"><a class="btn gold" href="tel:+12627246837">Call (262) 724-6837</a><a class="btn line" href="https://culverspainting.com/schedule">Request a free estimate</a></div>
+</div>
+</section>
+</main>
+<footer class="site-foot"><div class="wrap">Website by Cream City Post · Independent website concept, not the official Culver's Painting site. Logo, photos, testimonials, services and offices from culverspainting.com.</div></footer>
+<div class="callbar"><a class="btn gold" href="tel:+12627246837"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1v3.5c0 .6-.4 1-1 1C10.700 21.100 2.900 13.300 2.900 3.900c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.4 0 .8-.2 1.100z"/></svg>Call (262) 724-6837</a><a class="btn line" href="https://culverspainting.com/schedule">Free estimate</a></div>
+<script>
+(function(){
+var U="https://culverspainting.com/wp-content/uploads/",B="https://culverspainting.com";
+var P=[
+{b:"2021/12/culvers-before4.jpeg",a:"2021/12/culvers-after4.jpeg",n:"kitchen cabinets",t:"Doors and drawers go to our shop to be cleaned, degreased, sanded, primed and sprayed, not brushed. Trim is done at your home. Plan on about one to two weeks, depending on kitchen size and coats.",l:"Kitchen cabinet painting",h:"/services/kitchen-cabinet-painting/",s:"my kitchen cabinets"},
+{b:"2022/09/black-before-768x512.jpg",a:"2022/09/black-after-768x576.jpg",n:"house repainted from tan to black",t:"A full color change on the outside of a home: tan before, black after.",l:"Residential painting",h:"/services/residential-painting/",s:"a new color on the outside of my house"},
+{b:"2022/09/A6E6F7B9-CA4B-4B81-8B11-8807000A58F3-2-768x576.jpg",a:"2022/09/6899BFB1-16A3-43A3-9497-87825910B830-768x577.jpg",n:"blue house",t:"A blue house repaint. Our painters are still at work in the after photo.",l:"Residential painting",h:"/services/residential-painting/",s:"painting the outside of my house"}];
+var O=[["Brookfield","(262) 724-6837","+12627246837"],["Mequon","(262) 266-1405","+12622661405"],["Lake Geneva","(262) 216-2652","+12622162652"]];
+var $=function(i){return document.getElementById(i)};
+var stage=$("stage"),range=$("range"),bi=$("before"),ai=$("after"),cur=0,off=0;
+function set(v){v=Math.max(0,Math.min(100,Math.round(v)));range.value=v;stage.style.setProperty("--p",v+"%");range.setAttribute("aria-valuetext",v+"% before showing");
+stage.querySelector(".tag.b").style.visibility=v<22?"hidden":"";stage.querySelector(".tag.a").style.visibility=v>78?"hidden":""}
+range.addEventListener("input",function(){set(+range.value)});
+function fail(){$("compare").hidden=true;$("nophoto").hidden=false}
+bi.addEventListener("error",fail);ai.addEventListener("error",fail);
+if((bi.complete&&!bi.naturalWidth)||(ai.complete&&!ai.naturalWidth))fail();
+var start=null,drag=false;
+function at(e){var r=stage.getBoundingClientRect();set((e.clientX-r.left)/r.width*100)}
+stage.addEventListener("pointerdown",function(e){if(e.button)return;start={x:e.clientX,y:e.clientY};drag=e.pointerType==="mouse";if(drag){stage.setPointerCapture(e.pointerId);at(e);e.preventDefault()}});
+stage.addEventListener("pointermove",function(e){if(!start)return;if(!drag){var x=Math.abs(e.clientX-start.x),y=Math.abs(e.clientY-start.y);if(x>5&&x>y){drag=true;stage.setPointerCapture(e.pointerId)}}if(drag)at(e)});
+stage.addEventListener("pointerup",function(e){if(start&&!drag)at(e);start=null;drag=false});
+stage.addEventListener("pointercancel",function(){start=null;drag=false});
+function prep(){var o=O[off];$("say").textContent='When you call, you can say: "I\'d like a free estimate for '+P[cur].s+'. I\'m closest to your '+o[0]+' office."';
+var c=$("callbtn");c.href="tel:"+o[2];c.textContent="Call "+o[0]+": "+o[1]}
+var tabs=[].slice.call(document.querySelectorAll("[role=tab]"));
+function pick(i){cur=i;var p=P[i];tabs.forEach(function(t,j){t.setAttribute("aria-selected",j===i);t.tabIndex=j===i?0:-1});
+$("detail").setAttribute("aria-labelledby","t"+i);$("d-text").textContent=p.t;var l=$("d-link");l.textContent=p.l;l.href=B+p.h;
+if(bi.getAttribute("src")!==U+p.b){$("compare").hidden=false;$("nophoto").hidden=true;bi.src=U+p.b;ai.src=U+p.a}
+bi.alt="Before: "+p.n;ai.alt="After: "+p.n;set(50);prep()}
+tabs.forEach(function(t,i){t.addEventListener("click",function(){pick(i)});t.addEventListener("keydown",function(e){var k=e.key,n=k==="ArrowRight"?(i+1)%3:k==="ArrowLeft"?(i+2)%3:k==="Home"?0:k==="End"?2:-1;if(n<0)return;e.preventDefault();pick(n);tabs[n].focus()})});
+[].forEach.call(document.querySelectorAll("input[name=office]"),function(r){r.addEventListener("change",function(){off=+r.value;prep()})});
+pick(0);
+})();
+</script>
+</body>
+</html>
