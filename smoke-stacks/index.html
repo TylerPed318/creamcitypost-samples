@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Smoke Stacks, Inc. — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23212427'/%3E%3Cpath fill='%239c0000' d='M10 14h12v18H10z'/%3E%3Cpath fill='%23faf8f4' d='M7 9h18v4H7zM12 4h8v3h-8z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Zilla+Slab:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#9c0000;--char:#212427;--white:#faf8f4;--soot:#15171a;--line:#ddd6cb;--ink2:#474b50;--chim:clamp(210px,29vw,390px)}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--white);color:var(--char);font:400 17px/1.55 'Public Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:'Zilla Slab',Rockwell,Georgia,serif;font-weight:700;line-height:1.04;margin:0;text-wrap:balance}
+a{color:var(--red)}
+:focus-visible{outline:3px solid #e2a21b;outline-offset:3px}
+.wrap{width:100%;max-width:1220px;margin-inline:auto;padding-inline:24px}
+header{position:sticky;top:-46px;z-index:10;background:var(--white);border-bottom:3px solid var(--char)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) var(--chim);column-gap:40px}
+nav{grid-column:1;display:flex;justify-content:space-between;max-width:620px;height:46px;border-bottom:1px solid var(--line)}
+nav a{display:flex;align-items:center;min-height:44px;color:var(--char);text-decoration:none;font-size:14px;font-weight:600;white-space:nowrap}
+nav a:hover{color:var(--red);text-decoration:underline}
+.top{grid-column:1;display:flex;align-items:center;justify-content:space-between;gap:14px;height:78px}
+.brand{display:flex;align-items:center;min-height:54px;text-decoration:none;color:var(--char)}
+.brand img{max-height:54px;width:auto;max-width:200px;height:auto}
+.wordmark{font:700 29px/1 'Zilla Slab',Georgia,serif;color:var(--red);white-space:nowrap}
+.wordmark small{font:600 13px 'Public Sans',sans-serif;color:var(--char);margin-left:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 22px;background:var(--red);color:#fff;border:2px solid var(--red);font-weight:700;text-decoration:none;white-space:nowrap}
+.btn:hover{background:#7c0000;border-color:#7c0000}
+.btn.alt{background:transparent;color:var(--char);border-color:var(--char)}
+.btn.alt:hover{background:var(--char);color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) var(--chim);column-gap:40px;align-items:start}
+.hero>*{min-width:0}
+.copy{padding-block:clamp(36px,6vw,88px) 40px}
+h1{font-size:clamp(42px,6.4vw,94px);letter-spacing:-.015em}
+h1 em{font-style:normal;color:var(--red)}
+.lead{font-size:clamp(17px,1.6vw,20px);max-width:33em;color:var(--ink2);margin:22px 0 26px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.stack{margin:-112px 0 0;position:relative;z-index:11}
+.scrolled .stack{z-index:1}
+.corbel i{display:block;height:15px;margin-bottom:3px;background:repeating-linear-gradient(90deg,var(--red) 0 42px,var(--white) 42px 45px)}
+.corbel .flue{width:30%;height:24px;margin-inline:auto;background:var(--char)}
+.corbel .c2{margin-inline:11px;background-position:22px 0}.corbel .c3{margin-inline:22px}
+.shaft{margin:0 32px;border:11px solid var(--red);border-top-width:6px;background:var(--char);height:clamp(520px,78vh,660px)}
+.shaft img{display:block;width:100%;height:100%;object-fit:cover}
+.row .nophoto{display:none}.stack.nophoto img{display:none}
+.proof{background:var(--red);color:#fff}
+.proof ul{list-style:none;margin-block:0;padding-block:20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.proof li{min-width:0;font:600 20px/1.2 'Zilla Slab',Georgia,serif;border-left:3px solid #fff;padding-left:14px}
+.look{background:var(--soot);color:var(--white);padding-block:clamp(48px,6vw,86px)}
+h2{font-size:clamp(36px,4.6vw,62px)}
+.look>.wrap>p{color:#c9cdd1;max-width:36em;margin:12px 0 30px}
+.lgrid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:36px;align-items:start}
+.lgrid>*{min-width:0}
+.scene{position:relative;border:8px solid #2e3237;line-height:0}
+.scene svg{width:100%;height:auto;display:block;cursor:pointer}
+.grip{position:absolute;width:33.33%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;touch-action:none;cursor:grab}
+.grip:active{cursor:grabbing}
+.count{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin:12px 0 0;font-size:14px;color:#c9cdd1}
+.count b{font:700 20px 'Zilla Slab',Georgia,serif;color:#fff}
+.picks{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.picks button{min-height:46px;padding:8px 15px;background:transparent;color:var(--white);border:1px solid #737980;font:600 15px 'Public Sans',sans-serif;cursor:pointer}
+.picks button:hover{border-color:#fff}
+.picks button[aria-pressed=true]{background:var(--white);color:var(--soot);border-color:var(--white)}
+.picks button.seen::after{content:" ✓"}
+.panel{background:var(--white);color:var(--char);padding:26px;border-top:10px solid var(--red)}
+.panel h3{font-size:34px}
+.panel p{margin:10px 0 0}
+.indoor{font-weight:700;color:var(--red)}
+.say{border-left:4px solid var(--red);padding-left:14px;font:600 21px/1.3 'Zilla Slab',Georgia,serif}
+.panel .say{margin:6px 0 18px}
+.small{font-size:14px;color:var(--ink2);font-weight:700}
+.also{margin:24px 0 0;color:#c9cdd1;font-size:15px}
+.shots{padding-block:clamp(48px,6vw,80px) 0}
+.row{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:end;margin-top:26px}
+.row figure{margin:0;min-width:0}
+.row img{display:block;width:100%;height:340px;object-fit:cover;background:var(--line)}
+figcaption{font-size:14px;color:var(--ink2);margin-top:8px}
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;padding-block:clamp(48px,6vw,86px);align-items:start}
+.about>*{min-width:0}
+.about .story p{font-size:19px;max-width:32em}
+.card{background:#fff;border:2px solid var(--char);box-shadow:12px 12px 0 var(--red);padding:28px}
+.card h3{font-size:30px}
+.card label{display:block;font-weight:700;margin:20px 0 6px}
+select{width:100%;min-height:50px;font:400 17px 'Public Sans',sans-serif;padding:8px 10px;border:2px solid var(--char);background:var(--white);color:var(--char)}
+#townout{min-height:54px;margin:10px 0 16px}
+.card .btn{width:100%}
+.closer{background:var(--char);color:var(--white);padding-block:46px}
+.closer h2{font-size:clamp(30px,3.4vw,44px)}
+.closer p{margin:8px 0 0;color:#c9cdd1}
+footer{background:var(--soot);color:#b9bec3;font-size:14px;padding-block:26px}
+footer p{margin-block:0}
+.bar{display:none}
+@media(max-width:900px){.lgrid,.about{grid-template-columns:minmax(0,1fr)}.scene-col{max-width:600px}.proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:repeat(2,minmax(0,1fr))}.row figure:first-child{grid-column:1/-1}.row img{height:300px}
+ .hero,.hgrid{column-gap:20px}.shaft{margin:0 22px;height:600px}}
+@media(min-width:601px) and (max-width:900px){:root{--chim:230px}h1{font-size:50px}.btn{padding-inline:16px}.top .btn{font-size:15px}.brand img{max-width:160px}nav{gap:6px}nav a{font-size:13px}.acts .btn{width:100%}}
+@media(max-width:600px){
+ body{padding-bottom:78px}html{scroll-padding-top:74px}
+ .wrap{padding-inline:16px}
+ header{top:0}nav{display:none}.hgrid,.hero{grid-template-columns:minmax(0,1fr)}.top{height:66px}
+ .brand img{max-width:140px}.wordmark{font-size:23px}.wordmark small{display:none}.top .btn{min-height:46px;padding:6px 12px;font-size:15px}
+ .copy{padding-block:18px 10px}h1{font-size:clamp(36px,10.4vw,48px)}.lead{font-size:16px;line-height:1.45;margin:10px 0 14px}
+ .acts{flex-wrap:nowrap;gap:8px}.acts .btn{flex:1;padding-inline:8px;font-size:15px}
+ .stack,.scrolled .stack{margin:0 0 30px;z-index:auto}.corbel i{height:11px}.corbel .flue{height:12px}.shaft{margin:0 22px;height:440px}
+ .proof li{font-size:17px}.panel{padding:20px}.row{gap:12px}.row img{height:220px}
+ .bar{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px;position:fixed;bottom:0;left:0;right:0;z-index:20;background:var(--soot);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+ .bar .btn{padding-inline:8px}.bar .alt{color:#fff;border-color:#fff}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<header>
+<div class="wrap hgrid">
+<nav aria-label="Main"><a href="https://smokestacks.net/chimney-sweeping/">Cleaning</a><a href="https://smokestacks.net/chimney-repairs/">Repairs</a><a href="https://smokestacks.net/fireplace-stove-installation/">Fireplaces &amp; stoves</a><a href="https://smokestacks.net/projects/">Projects</a><a href="https://smokestacks.net/about/">About</a><a href="https://smokestacks.net/contact-us/">Contact</a></nav>
+<div class="top"><a class="brand" href="#top"><img src="https://smokestacks.net/wp-content/themes/smokestacks-2025/img/logo.svg" width="180" height="54" alt="Smoke Stacks, Inc." onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="wordmark" hidden>Smoke Stacks<small>Inc.</small></span></a><a class="btn" href="tel:+12627978181">Call (262) 797-8181</a></div>
+</div>
+</header>
+<main>
+<section class="wrap hero">
+<div class="copy">
+<h1>Honest, certified <em>chimney sweeps</em> serving the Milwaukee area</h1>
+<p class="lead">Chimney cleaning, inspections and repairs from a family-owned company in the Brookfield area.</p>
+<div class="acts"><a class="btn" href="tel:+12627978181">Call (262) 797-8181</a><a class="btn alt" href="#lookup">Look up from the lawn</a></div>
+</div>
+<figure class="stack"><div class="corbel" aria-hidden="true"><i class="flue"></i><i class="c1"></i><i class="c2"></i><i class="c3"></i></div><div class="shaft"><img src="https://smokestacks.net/wp-content/uploads/2025/08/slide-4.jpg" width="1920" height="1280" alt="Smoke Stacks project photo" fetchpriority="high" onerror="this.closest('figure').classList.add('nophoto')"></div></figure>
+</section>
+<section class="proof" aria-label="About the company"><ul class="wrap"><li>Over 30 years of experience</li><li>Family-owned and operated</li><li>CSIA Chimney Technician on the crew</li><li>Mon to Fri, 9am to 5pm</li></ul></section>
+
+<section class="look" id="lookup">
+<div class="wrap">
+<h2>Look up from the lawn</h2>
+<p>Drag the binocular view over this drawn chimney and see what to watch for on yours. Or pick a problem.</p>
+<div class="lgrid">
+<div class="scene-col">
+<div class="scene">
+<svg viewBox="0 0 600 720" aria-hidden="true" focusable="false">
+<defs><g id="scene">
+<rect width="600" height="720" fill="#a9c3d4"/>
+<g fill="#dce8ef"><ellipse cx="90" cy="150" rx="80" ry="22"/><ellipse cx="135" cy="132" rx="45" ry="24"/><ellipse cx="505" cy="265" rx="75" ry="19"/><ellipse cx="478" cy="250" rx="40" ry="20"/></g>
+<rect x="200" y="190" width="200" height="420" fill="#8d3427"/><rect x="201.5" y="191.5" width="49" height="17" fill="#9a3a2b"/><rect x="253.5" y="191.5" width="49" height="17" fill="#9a3a2b"/><rect x="305.5" y="191.5" width="49" height="17" fill="#9a3a2b"/><rect x="357.5" y="191.5" width="41" height="17" fill="#9a3a2b"/><rect x="201.5" y="211.5" width="23" height="17" fill="#8a3023"/><rect x="227.5" y="211.5" width="49" height="17" fill="#8a3023"/><rect x="279.5" y="211.5" width="49" height="17" fill="#8a3023"/><rect x="331.5" y="211.5" width="49" height="17" fill="#8a3023"/><rect x="383.5" y="211.5" width="15" height="17" fill="#8a3023"/><rect x="201.5" y="231.5" width="49" height="17" fill="#a2432f"/><rect x="253.5" y="231.5" width="49" height="17" fill="#a2432f"/><rect x="305.5" y="231.5" width="49" height="17" fill="#a2432f"/><rect x="357.5" y="231.5" width="41" height="17" fill="#a2432f"/><rect x="201.5" y="251.5" width="23" height="17" fill="#913528"/><rect x="227.5" y="251.5" width="49" height="17" fill="#913528"/><rect x="279.5" y="251.5" width="49" height="17" fill="#913528"/><rect x="331.5" y="251.5" width="49" height="17" fill="#913528"/><rect x="383.5" y="251.5" width="15" height="17" fill="#913528"/><rect x="201.5" y="271.5" width="49" height="17" fill="#9a3a2b"/><rect x="253.5" y="271.5" width="49" height="17" fill="#9a3a2b"/><rect x="305.5" y="271.5" width="49" height="17" fill="#9a3a2b"/><rect x="357.5" y="271.5" width="41" height="17" fill="#9a3a2b"/><rect x="201.5" y="291.5" width="23" height="17" fill="#8a3023"/><rect x="227.5" y="291.5" width="49" height="17" fill="#8a3023"/><rect x="279.5" y="291.5" width="49" height="17" fill="#8a3023"/><rect x="331.5" y="291.5" width="49" height="17" fill="#8a3023"/><rect x="383.5" y="291.5" width="15" height="17" fill="#8a3023"/><rect x="201.5" y="311.5" width="49" height="17" fill="#a2432f"/><rect x="253.5" y="311.5" width="49" height="17" fill="#a2432f"/><rect x="305.5" y="311.5" width="49" height="17" fill="#a2432f"/><rect x="357.5" y="311.5" width="41" height="17" fill="#a2432f"/><rect x="201.5" y="331.5" width="23" height="17" fill="#913528"/><rect x="227.5" y="331.5" width="49" height="17" fill="#913528"/><rect x="279.5" y="331.5" width="49" height="17" fill="#913528"/><rect x="331.5" y="331.5" width="49" height="17" fill="#913528"/><rect x="383.5" y="331.5" width="15" height="17" fill="#913528"/><rect x="201.5" y="351.5" width="49" height="17" fill="#9a3a2b"/><rect x="253.5" y="351.5" width="49" height="17" fill="#9a3a2b"/><rect x="305.5" y="351.5" width="49" height="17" fill="#9a3a2b"/><rect x="357.5" y="351.5" width="41" height="17" fill="#9a3a2b"/><rect x="201.5" y="371.5" width="23" height="17" fill="#8a3023"/><rect x="227.5" y="371.5" width="49" height="17" fill="#8a3023"/><rect x="279.5" y="371.5" width="49" height="17" fill="#8a3023"/><rect x="331.5" y="371.5" width="49" height="17" fill="#8a3023"/><rect x="383.5" y="371.5" width="15" height="17" fill="#8a3023"/><rect x="201.5" y="391.5" width="49" height="17" fill="#a2432f"/><rect x="253.5" y="391.5" width="49" height="17" fill="#a2432f"/><rect x="305.5" y="391.5" width="49" height="17" fill="#a2432f"/><rect x="357.5" y="391.5" width="41" height="17" fill="#a2432f"/><rect x="201.5" y="411.5" width="23" height="17" fill="#913528"/><rect x="227.5" y="411.5" width="49" height="17" fill="#913528"/><rect x="279.5" y="411.5" width="49" height="17" fill="#913528"/><rect x="331.5" y="411.5" width="49" height="17" fill="#913528"/><rect x="383.5" y="411.5" width="15" height="17" fill="#913528"/><rect x="201.5" y="431.5" width="49" height="17" fill="#9a3a2b"/><rect x="253.5" y="431.5" width="49" height="17" fill="#9a3a2b"/><rect x="305.5" y="431.5" width="49" height="17" fill="#9a3a2b"/><rect x="357.5" y="431.5" width="41" height="17" fill="#9a3a2b"/><rect x="201.5" y="451.5" width="23" height="17" fill="#8a3023"/><rect x="227.5" y="451.5" width="49" height="17" fill="#8a3023"/><rect x="279.5" y="451.5" width="49" height="17" fill="#8a3023"/><rect x="331.5" y="451.5" width="49" height="17" fill="#8a3023"/><rect x="383.5" y="451.5" width="15" height="17" fill="#8a3023"/><rect x="201.5" y="471.5" width="49" height="17" fill="#a2432f"/><rect x="253.5" y="471.5" width="49" height="17" fill="#a2432f"/><rect x="305.5" y="471.5" width="49" height="17" fill="#a2432f"/><rect x="357.5" y="471.5" width="41" height="17" fill="#a2432f"/><rect x="201.5" y="491.5" width="23" height="17" fill="#913528"/><rect x="227.5" y="491.5" width="49" height="17" fill="#913528"/><rect x="279.5" y="491.5" width="49" height="17" fill="#913528"/><rect x="331.5" y="491.5" width="49" height="17" fill="#913528"/><rect x="383.5" y="491.5" width="15" height="17" fill="#913528"/><rect x="201.5" y="511.5" width="49" height="17" fill="#9a3a2b"/><rect x="253.5" y="511.5" width="49" height="17" fill="#9a3a2b"/><rect x="305.5" y="511.5" width="49" height="17" fill="#9a3a2b"/><rect x="357.5" y="511.5" width="41" height="17" fill="#9a3a2b"/><rect x="201.5" y="531.5" width="23" height="17" fill="#8a3023"/><rect x="227.5" y="531.5" width="49" height="17" fill="#8a3023"/><rect x="279.5" y="531.5" width="49" height="17" fill="#8a3023"/><rect x="331.5" y="531.5" width="49" height="17" fill="#8a3023"/><rect x="383.5" y="531.5" width="15" height="17" fill="#8a3023"/><rect x="201.5" y="551.5" width="49" height="17" fill="#a2432f"/><rect x="253.5" y="551.5" width="49" height="17" fill="#a2432f"/><rect x="305.5" y="551.5" width="49" height="17" fill="#a2432f"/><rect x="357.5" y="551.5" width="41" height="17" fill="#a2432f"/><rect x="201.5" y="571.5" width="23" height="17" fill="#913528"/><rect x="227.5" y="571.5" width="49" height="17" fill="#913528"/><rect x="279.5" y="571.5" width="49" height="17" fill="#913528"/><rect x="331.5" y="571.5" width="49" height="17" fill="#913528"/><rect x="383.5" y="571.5" width="15" height="17" fill="#913528"/><rect x="201.5" y="591.5" width="49" height="17" fill="#9a3a2b"/><rect x="253.5" y="591.5" width="49" height="17" fill="#9a3a2b"/><rect x="305.5" y="591.5" width="49" height="17" fill="#9a3a2b"/><rect x="357.5" y="591.5" width="41" height="17" fill="#9a3a2b"/>
+<g class="efflor" fill="#f4f1ea"><ellipse cx="240" cy="262" rx="20" ry="11" opacity=".75"/><ellipse cx="256" cy="276" rx="16" ry="13" opacity=".65"/><ellipse cx="232" cy="283" rx="9" ry="14" opacity=".55"/><g opacity=".95"><circle cx="227" cy="255" r="3"/><circle cx="262" cy="263" r="4"/><circle cx="247" cy="292" r="3"/><circle cx="270" cy="285" r="2.500"/><circle cx="220" cy="270" r="2"/><circle cx="248" cy="250" r="2.500"/></g></g>
+<g><path d="M330 331h50v19h-27v20h-25v-21h2z" fill="#3b1712"/><path d="M334 345l12-6 4 8z M362 348l14-9v10z M333 368l9-11 9 11z" fill="#b9a893"/><path d="M356 355l26 6-4 15-27-7z" fill="#a2432f" stroke="#3b1712" stroke-width="1.500"/><path d="M386 300l-9 14 8 9-7 17" stroke="#2a0f0b" stroke-width="2.500" fill="none"/></g>
+<g fill="#c4661c"><path d="M232 372q14-6 28 0l-4 30 3 36-8 30-5-34-7 14-2-38z" opacity=".85"/><path d="M243 372l8 0-2 70-3 14z" fill="#8a3f0c"/></g>
+<path d="M0 665L600 455V720H0z" fill="#4a5056"/>
+<clipPath id="roofc"><path d="M0 665L600 455V720H0z"/></clipPath><g clip-path="url(#roofc)" opacity=".7"><path d="M-46 560v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M0 560v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M46 560v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M92 560v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M138 560v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M184 560v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M230 560v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M276 560v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M322 560v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M368 560v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M414 560v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M460 560v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M506 560v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M552 560v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M598 560v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M644 560v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M690 560v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M-20 560H640" stroke="#2b2f33" stroke-width="3"/><path d="M-23 586v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M23 586v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M69 586v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M115 586v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M161 586v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M207 586v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M253 586v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M299 586v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M345 586v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M391 586v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M437 586v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M483 586v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M529 586v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M575 586v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M621 586v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M667 586v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M713 586v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M-20 586H640" stroke="#2b2f33" stroke-width="3"/><path d="M-46 612v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M0 612v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M46 612v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M92 612v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M138 612v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M184 612v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M230 612v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M276 612v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M322 612v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M368 612v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M414 612v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M460 612v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M506 612v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M552 612v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M598 612v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M644 612v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M690 612v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M-20 612H640" stroke="#2b2f33" stroke-width="3"/><path d="M-23 638v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M23 638v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M69 638v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M115 638v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M161 638v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M207 638v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M253 638v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M299 638v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M345 638v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M391 638v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M437 638v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M483 638v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M529 638v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M575 638v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M621 638v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M667 638v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M713 638v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M-20 638H640" stroke="#2b2f33" stroke-width="3"/><path d="M-46 664v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M0 664v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M46 664v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M92 664v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M138 664v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M184 664v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M230 664v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M276 664v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M322 664v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M368 664v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M414 664v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M460 664v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M506 664v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M552 664v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M598 664v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M644 664v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M690 664v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M-20 664H640" stroke="#2b2f33" stroke-width="3"/><path d="M-23 690v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M23 690v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M69 690v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M115 690v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M161 690v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M207 690v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M253 690v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M299 690v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M345 690v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M391 690v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M437 690v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M483 690v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M529 690v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M575 690v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M621 690v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M667 690v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M713 690v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M-20 690H640" stroke="#2b2f33" stroke-width="3"/><path d="M-46 716v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M0 716v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M46 716v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M92 716v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M138 716v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M184 716v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M230 716v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M276 716v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M322 716v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M368 716v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M414 716v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M460 716v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M506 716v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M552 716v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M598 716v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M644 716v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M690 716v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M-20 716H640" stroke="#2b2f33" stroke-width="3"/><path d="M-23 742v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M23 742v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M69 742v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M115 742v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M161 742v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M207 742v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M253 742v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M299 742v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M345 742v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M391 742v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M437 742v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M483 742v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M529 742v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M575 742v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M621 742v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M667 742v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M713 742v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M-20 742H640" stroke="#2b2f33" stroke-width="3"/><path d="M-46 768v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M0 768v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M46 768v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M92 768v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M138 768v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M184 768v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M230 768v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M276 768v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M322 768v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M368 768v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M414 768v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M460 768v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M506 768v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M552 768v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M598 768v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M644 768v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M690 768v24" stroke="#2b2f33" stroke-width="2.5"/><path d="M-20 768H640" stroke="#2b2f33" stroke-width="3"/></g>
+<path d="M0 665L600 455" stroke="#2b2f33" stroke-width="9"/>
+<path d="M196 596.6L404 523.8v18L196 614.6z" fill="#b9c0c4" stroke="#62696e" stroke-width="2"/>
+<g><path d="M352 542L392 528l14-25-42 15z" fill="#dde2e4" stroke="#3d4347" stroke-width="2.500"/><path d="M352 542l40-14 2 9-38 13z" fill="#1d1f21"/><circle cx="374" cy="523" r="2.500" fill="#8a3f0c"/></g>
+<rect x="186" y="164" width="228" height="30" fill="#b8b3aa"/><rect x="186" y="188" width="228" height="6" fill="#8e8980"/>
+<path d="M352 164l10 9-5 6 14 7-2 8M362 173l13-2 9 8M371 186l14-3" stroke="#26211d" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<rect x="268" y="126" width="64" height="38" fill="#a65b3c"/><rect x="262" y="120" width="76" height="10" fill="#7d412a"/>
+<g stroke="#34383b" stroke-width="5"><path d="M272 122V92M328 122V92M300 122V92"/></g>
+<path d="M244 94L268 68h64l24 26z" fill="#4d5357" stroke="#25282a" stroke-width="3"/>
+<g fill="#b4561a"><path d="M266 72l24-2-6 14-20 4z"/><circle cx="318" cy="83" r="9"/><circle cx="332" cy="88" r="5"/><path d="M296 94h12l-4 12z"/></g><circle cx="320" cy="82" r="4" fill="#2a1408"/>
+</g><clipPath id="lensc"><circle class="lc" cx="368" cy="178" r="100"/></clipPath></defs>
+<use href="#scene"/>
+<rect width="600" height="720" fill="#0b0f16" opacity=".58"/>
+<g clip-path="url(#lensc)"><g id="zoom"><use href="#scene"/></g></g>
+<g id="ring" fill="none"><circle r="101" stroke="#0d0e10" stroke-width="13"/><circle r="108" stroke="#faf8f4" stroke-width="2"/><path d="M-95 0h22M73 0h22M0-95v22M0 73v22" stroke="#0d0e10" stroke-width="3"/></g>
+</svg>
+<div class="grip" tabindex="0" role="application" aria-label="Binocular view. Use the arrow keys to move it over the chimney."></div>
+</div>
+<p class="count"><b id="count" aria-live="polite">1 of 6 spotted</b><span>Drag, tap or use arrow keys</span></p>
+</div>
+<div>
+<div class="picks" role="group" aria-label="Move the view to a problem"><button type="button" data-k="white" aria-pressed="false">White residue</button><button type="button" data-k="brick" aria-pressed="false">Broken brick</button><button type="button" data-k="cap" aria-pressed="false">Damaged cap</button><button type="button" data-k="crown" aria-pressed="false">Cracked crown</button><button type="button" data-k="rust" aria-pressed="false">Rust stains</button><button type="button" data-k="flash" aria-pressed="false">Flashing leak</button><button type="button" data-k="odor" aria-pressed="false">Fireplace odor</button></div>
+<div class="panel" aria-live="polite">
+<h3 id="pname">Cracked crown</h3>
+<p class="indoor" id="indoor" hidden>You smell this one indoors. The view is pointed at the top of the flue.</p>
+<p id="ptext">Cracks in the crown, the slab on top, let water and pests into the chimney.</p>
+<div id="pact">
+<p class="small">When you call, you can say:</p>
+<p class="say" id="psay">“I can see cracks in the crown on my chimney.”</p>
+<div class="acts"><a class="btn" href="tel:+12627978181">Call (262) 797-8181</a><a class="btn alt" id="plink" href="https://smokestacks.net/chimney-crown-repair/">See this repair</a></div>
+</div>
+</div>
+<p class="also">Also from Smoke Stacks: relining with stainless steel liners, chimney rebuilding, leak repair, and fireplaces, inserts and stoves.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="wrap shots">
+<h2>Project photos</h2>
+<div class="row">
+<figure><img src="https://smokestacks.net/wp-content/uploads/2026/11/IMG_5051.jpg" width="1200" height="600" alt="Smoke Stacks project photo" loading="lazy" onerror="this.closest('figure').classList.add('nophoto')"><figcaption>From the Smoke Stacks project photos</figcaption></figure>
+<figure><img src="https://smokestacks.net/wp-content/uploads/2026/11/IMG_4927.jpg" width="420" height="520" alt="Smoke Stacks project photo" loading="lazy" data-max="420" onerror="this.closest('figure').classList.add('nophoto')"><figcaption>From the Smoke Stacks project photos</figcaption></figure>
+<figure><img src="https://smokestacks.net/wp-content/uploads/2026/11/IMG_4992.jpg" width="420" height="520" alt="Smoke Stacks project photo" loading="lazy" data-max="420" onerror="this.closest('figure').classList.add('nophoto')"><figcaption>From the Smoke Stacks project photos</figcaption></figure>
+</div>
+</section>
+
+<section class="wrap about">
+<div class="story">
+<h2>Kurt started it. Eric and Jeremy carry it on.</h2>
+<p>Kurt founded Smoke Stacks. Eric Yanasak, who grew up in Brookfield, started at 15 loading bricks and mixing mortar and learned the trade from Kurt; Jeremy Abrahamson, who grew up in Nekoosa, joined at 20 as a laborer.</p>
+<p>In 2022 they became co-owners, Eric as President and Jeremy as Vice President. Romell Mitchell is a CSIA Chimney Technician.</p>
+</div>
+<div class="card">
+<h3>Schedule an inspection</h3>
+<p>Monday to Friday, 9am to 5pm<br>Closed Saturday and Sunday<br>Brookfield area, serving greater Milwaukee</p>
+<label for="town">Is your town on the list?</label>
+<select id="town"><option value="">Choose your town</option><option>Bayside</option><option>Brookfield</option><option>Brown Deer</option><option>Cedarburg</option><option>Colgate</option><option>Delafield</option><option>Dousman</option><option>Eagle</option><option>Fox Point</option><option>Franklin</option><option>Germantown</option><option>Glendale</option><option>Grafton</option><option>Greendale</option><option>Greenfield</option><option>Hales Corners</option><option>Hartland</option><option>Lannon</option><option>Menomonee Falls</option><option>Mequon</option><option>Merton</option><option>Mukwonago</option><option>Muskego</option><option>Nashotah</option><option>New Berlin</option><option>Oak Creek</option><option>Oconomowoc</option><option>Okauchee</option><option>Pewaukee</option><option>Richfield</option><option>River Hills</option><option>Shorewood</option><option>Sussex</option><option>Wales</option><option>Waukesha</option><option>Wauwatosa</option><option>West Allis</option><option>West Milwaukee</option><option>Whitefish Bay</option></select>
+<p id="townout" aria-live="polite">39 towns around greater Milwaukee.</p>
+<a class="btn" href="tel:+12627978181">Call (262) 797-8181</a>
+<p><a href="https://smokestacks.net/contact-us/" style="display:inline-flex;align-items:center;min-height:44px">Contact page</a></p>
+</div>
+</section>
+<section class="closer"><div class="wrap"><h2>A first look at your new site</h2></div></section>
+</main>
+<footer><p class="wrap">Website by Cream City Post · Independent website concept, not the official Smoke Stacks, Inc. site. Logo, photos, services, hours and towns from smokestacks.net.</p></footer>
+<div class="bar"><a class="btn" href="tel:+12627978181">Call (262) 797-8181</a><a class="btn alt" href="#lookup">Look up</a></div>
+<script>
+(function(){
+var F={"white": {"x": 248, "y": 270, "btn": "White residue", "name": "Efflorescence", "text": "White, powdery residue on the brick. The brick is absorbing moisture, and minerals are left behind as it dries.", "page": "/chimney-masonry/", "say": "I can see white powdery residue on my chimney."}, "brick": {"x": 356, "y": 350, "btn": "Broken brick", "name": "Masonry damage", "text": "Bricks that crack, flake or fall off. Rain and snow erode the mortar.", "page": "/tuckpointing/", "say": "I can see cracked or missing brick on my chimney."}, "cap": {"x": 300, "y": 88, "btn": "Damaged cap", "name": "Damaged cap", "text": "A cap that is damaged, rusted or missing can cause blockages that restrict airflow.", "page": "/custom-chimney-caps/", "say": "I can see a rusty or damaged cap on my chimney."}, "crown": {"x": 368, "y": 178, "btn": "Cracked crown", "name": "Cracked crown", "text": "Cracks in the crown, the slab on top, let water and pests into the chimney.", "page": "/chimney-crown-repair/", "say": "I can see cracks in the crown on my chimney."}, "rust": {"x": 246, "y": 412, "btn": "Rust stains", "name": "Rust stains", "text": "Rust streaks on the masonry point to corroding metal, such as the cap or chase cover.", "page": "/chimney-tops/", "say": "I can see rust streaks on my chimney."}, "flash": {"x": 378, "y": 528, "btn": "Flashing leak", "name": "Flashing leaks", "text": "Flashing that is rusting, warped or badly installed can put water in the attic, ceiling or walls near the fireplace.", "page": "/chimney-flashing/", "say": "I can see lifted flashing on my chimney."}, "odor": {"x": 300, "y": 132, "btn": "Fireplace odor", "name": "Fireplace odors", "text": "Creosote, decaying organic matter, mold or moisture can all cause a smell. An inspection and cleaning is recommended.", "page": "/smelly-chimney/", "say": "I can smell an odor coming from my fireplace."}},B="https://smokestacks.net",R=100,Z=2.1,cur={x:368,y:178},key="crown",seen={crown:1},timer,drag=null;
+var $=function(s){return document.querySelector(s)},svg=$('.scene svg'),grip=$('.grip'),picks=[].slice.call(document.querySelectorAll('.picks button'));
+function place(x,y){
+ cur.x=Math.max(20,Math.min(580,x));cur.y=Math.max(20,Math.min(700,y));
+ $('.lc').setAttribute('cx',cur.x);$('.lc').setAttribute('cy',cur.y);
+ $('#zoom').setAttribute('transform','translate('+cur.x+' '+cur.y+') scale('+Z+') translate('+(-cur.x)+' '+(-cur.y)+')');
+ $('#ring').setAttribute('transform','translate('+cur.x+' '+cur.y+')');
+ grip.style.left=cur.x/6+'%';grip.style.top=cur.y/7.2+'%';
+}
+function show(k){
+ if(k&&k!=='odor')seen[k]=1;
+ $('#count').textContent=Object.keys(seen).length+' of 6 spotted';
+ picks.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.k===k);b.classList.toggle('seen',!!seen[b.dataset.k])});
+ if(k===key)return;key=k;
+ var f=F[k];
+ $('#indoor').hidden=k!=='odor';$('#pact').hidden=!f;
+ $('#pname').textContent=f?f.name:'Keep looking';
+ $('#ptext').textContent=f?f.text:'Nothing flagged here. Try the top of the chimney, the brickwork or where it meets the roof.';
+ if(f){$('#psay').textContent='“'+f.say+'”';$('#plink').href=B+f.page}
+}
+function settle(){
+ var best=null,d=52;
+ for(var k in F){if(k==='odor')continue;var n=Math.hypot(F[k].x-cur.x,F[k].y-cur.y);if(n<d){d=n;best=k}}
+ show(best);
+}
+function later(){clearTimeout(timer);timer=setTimeout(settle,220)}
+function pt(e){var r=svg.getBoundingClientRect();return{x:(e.clientX-r.left)*600/r.width,y:(e.clientY-r.top)*720/r.height}}
+grip.addEventListener('pointerdown',function(e){var p=pt(e);drag={dx:cur.x-p.x,dy:cur.y-p.y};grip.setPointerCapture(e.pointerId);e.preventDefault();grip.focus({preventScroll:true})});
+grip.addEventListener('pointermove',function(e){if(!drag)return;var p=pt(e);place(p.x+drag.dx,p.y+drag.dy);later()});
+function end(){if(drag){drag=null;clearTimeout(timer);settle()}}
+grip.addEventListener('pointerup',end);grip.addEventListener('pointercancel',end);
+svg.addEventListener('click',function(e){var p=pt(e);place(p.x,p.y);settle()});
+grip.addEventListener('keydown',function(e){
+ var m={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(!m)return;
+ e.preventDefault();var s=e.shiftKey?40:16;place(cur.x+m[0]*s,cur.y+m[1]*s);later();
+});
+picks.forEach(function(b){b.addEventListener('click',function(){
+ var k=b.dataset.k;clearTimeout(timer);place(F[k].x,F[k].y);show(k);
+ if(window.innerWidth<=900){var r=$('.scene').getBoundingClientRect();if(r.bottom<200||r.top>innerHeight-200)$('.scene').scrollIntoView({block:'center'})}
+})});
+place(cur.x,cur.y);show('crown');
+$('#town').addEventListener('change',function(){$('#townout').textContent=this.value?'Yes, Smoke Stacks serves '+this.value+'. Call to schedule an inspection.':'39 towns around greater Milwaukee.'});
+function sc(){document.body.classList.toggle('scrolled',scrollY>4)}addEventListener('scroll',sc,{passive:true});sc();
+[].forEach.call(document.querySelectorAll('img[data-max]'),function(i){
+ function fit(){if(!i.naturalWidth)return;i.style.height='';var h=i.clientHeight,m=i.dataset.max*i.naturalHeight/i.naturalWidth;if(m<h&&i.clientWidth<=i.dataset.max)i.style.height=m+'px';i.style.maxWidth=i.dataset.max+'px'}
+ i.complete?fit():i.addEventListener('load',fit);addEventListener('resize',fit);
+});
+})();
+</script>
+</body>
+</html>
