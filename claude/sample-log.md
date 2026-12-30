@@ -8,12 +8,12 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 29 scheduled run (~6 PM CT): CCP-401 v2 shipped, 0 credits (Tyler's change request was a reply on the "APPROVE: CCP-401" email, not a Sample revision email). CCP-400 approved by reply. Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 29 scheduled run (~7 PM CT): CCP-401 v3 shipped, 0 credits (the Sample revision email landed seconds after v2 went out, so it was built as v3). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 30 scheduled run (~8 AM CT): CCP-411, 413, 414 and 415 v1 shipped, 0 credits (Sonnet helpers; logos and photos hotlinked unseen; live pages confirmed with WebFetch). 414 phone needs Tyler's pick. Queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 30 scheduled run (~11 AM CT): CCP-415 v2 shipped, 0 credits (logo and larger photos, hotlinked unseen). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-415 v2 (Dec 30 11:05 AM CT, scheduled run)
+done — CCP-415 v2 (Dec 30 ~11 AM CT scheduled run; 0 credits; ready1a2c7eb4696854ac SENT to Tyler only; white-and-gold header logo, full-size crew and before/after photos per the revision email; images hotlinked unseen; intro on HOLD, no public email)
 done — CCP-411 v1 (Dec 30 ~8 AM CT scheduled run; 0 credits; ready1a2c74d8d85fafa5 SENT to Tyler only; photo-free, drawing-set look, "Mark up the plan" 3 floor plans to mailto; typeset name; 24 Hour Emergency Service wording to confirm)
 done — CCP-413 v1 (Dec 30 ~8 AM CT scheduled run; 0 credits; ready1a2c74d8e1107acd SENT to Tyler only; photo-free dusk backyard poster, "Plan your summer" spray and party dates to call script; family photo skipped; logo hotlinked unseen)
 done — CCP-414 v1 (Dec 30 ~8 AM CT scheduled run; 0 credits; ready1a2c74d8eb257745 SENT to Tyler only; chimney photo frame, "Look up from the lawn" binoculars + 39 towns; 797-8181 used vs 400-3566 in lead list, flagged; logo and 4 photos hotlinked unseen)
@@ -241,7 +241,7 @@ CCP-410 brief1a2c33579321543c handled; v1 ready1a2c3713c7b832ab SENT, 0 credits.
 CCP-411 brief1a2c7149aee0cf05 handled; v1 ready1a2c74d8d85fafa5 SENT, 0 credits.
 CCP-413 brief1a2c714b4e8ccf0f handled; v1 ready1a2c74d8e1107acd SENT, 0 credits.
 CCP-414 brief1a2c714c68bf5003 handled; v1 ready1a2c74d8eb257745 SENT, 0 credits.
-CCP-415 brief1a2c714d67017217 handled; v1 ready1a2c74d90e6fb7c3 SENT, 0 credits.
+CCP-415 brief1a2c714d67017217 handled; v1 ready1a2c74d90e6fb7c3 SENT, 0 credits. Revision1a2c7bb4fceecb4b handled; v2 ready1a2c7eb4696854ac SENT, 0 credits.
 CCP-333 brief1a28e6fddc93dcc7 handled; v1 ready1a28ea42bee8f5c5 SENT, 0 credits.
 CCP-335 brief1a28e7004cd5ad3e handled; v1 ready1a28ea42bd227d7f SENT, 0 credits.
 CCP-345 brief1a28e702ac415d90 handled; v1 ready1a28ea42d1a06487 SENT, 0 credits.
@@ -551,7 +551,7 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-411 | Wolf Electric LLC | Electrical, Merton | brief 1a2c7149aee0cf05 | v1 | wolf-electric/ | Ready emailed Dec 30; photo-free, drawing-set look, "Mark up the plan" 3 floor plans to mailto, 0 credits |
 | CCP-413 | The Mosquito Guy | Mosquito control, Waukesha | brief 1a2c714b4e8ccf0f | v1 | the-mosquito-guy/ | Ready emailed Dec 30; photo-free dusk backyard poster, "Plan your summer" spray and party dates to call script, 0 credits |
 | CCP-414 | Smoke Stacks Inc. | Chimney, Brookfield | brief 1a2c714c68bf5003 | v1 | smoke-stacks/ | Ready emailed Dec 30; chimney photo frame, "Look up from the lawn" binoculars + 39 towns, 0 credits |
-| CCP-415 | Culver's Painting | Painting, Brookfield | brief 1a2c714d67017217 | v1 | culvers-painting/ | Ready emailed Dec 30; "Peel the tape" slider with 3 real pairs + 3-office call button, 0 credits |
+| CCP-415 | Culver's Painting | Painting, Brookfield | brief 1a2c714d67017217 | v2 | culvers-painting/ | v2 ready emailed Dec 30 (logo and larger photos); "Peel the tape" slider with 3 real pairs + 3-office call button, 0 credits |
 | CCP-325 | Urban's Plumbing | Plumbing, Menomonee Falls | brief 1a2842389edb63c1 | v1 | urbans-plumbing/ | Ready emailed Dec 17; service finder + county check, photo-free, 0 credits |
 | CCP-322 | Zombor Home Repair | Handyman, Pewaukee (Facebook only) | brief 1a284235fd9195c5 | v2 | zombor-home-repair/ | v2 ready emailed Dec 17 (builder note removed); pick-a-door quote, photo-free, 0 credits |
 | CCP-321 | Zapata painting LLC | Painting, Waukesha (Facebook only) | brief 1a2842329b0392a1 | v2 | zapata-painting/ | v2 ready emailed Dec 17 (builder note removed); project planner, photo-free, 0 credits |
