@@ -13,6 +13,7 @@
 - Dec 29 scheduled run (~2 PM CT): CCP-400, 401, 402 and 410 v1 shipped, 0 credits (Sonnet helpers; 401 photo and the other three logos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-401 v2 (Dec 29 ~6 PM CT, scheduled run)
 done — CCP-400 v1 (Dec 29 ~2 PM CT scheduled run; 0 credits; ready1a2c37137b05daff SENT to Tyler only; photo-free, A B C pipework hero, "Look it up, A to Z" primer + 32-town call line; no email so call/schedule only; logo i0.wp.com unseen)
 done — CCP-401 v1 (Dec 29 ~2 PM CT scheduled run; 0 credits; ready1a2c371383d2ec43 SENT to Tyler only; Facebook-only; open front door hero, "Leave a note on the counter" to mailto; 1 Google photo hotlinked unseen, link may expire; typeset name)
 done — CCP-402 v1 (Dec 29 ~2 PM CT scheduled run; 0 credits; ready1a2c3713890f4c56 SENT to Tyler only; photo-free, fruit-crate peach hero, "Peel back the dust" 3-stage room with job list to mailto + open-now; 15+ years left out vs founded 2025; insured to confirm; logo i0.wp.com unseen)
