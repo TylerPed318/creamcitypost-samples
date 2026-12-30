@@ -13,6 +13,7 @@
 - Dec 29 scheduled run (~6 PM CT): CCP-401 v2 shipped, 0 credits (Tyler's change request was a reply on the "APPROVE: CCP-401" email, not a Sample revision email). CCP-400 approved by reply. Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-401 v3 (Dec 29 ~7:07 PM CT, scheduled run)
 done — CCP-401 v2 (Dec 29 ~6 PM CT scheduled run; 0 credits; ready1a2c4463b402436b SENT to Tyler only; from Tyler's reply on the APPROVE email; doorway widened so the whole photo shows, door swung clear; photo still hotlinked unseen, drawn entry hall offered instead)
 done — CCP-400 v1 (Dec 29 ~2 PM CT scheduled run; 0 credits; ready1a2c37137b05daff SENT to Tyler only; photo-free, A B C pipework hero, "Look it up, A to Z" primer + 32-town call line; no email so call/schedule only; logo i0.wp.com unseen)
 done — CCP-401 v1 (Dec 29 ~2 PM CT scheduled run; 0 credits; ready1a2c371383d2ec43 SENT to Tyler only; Facebook-only; open front door hero, "Leave a note on the counter" to mailto; 1 Google photo hotlinked unseen, link may expire; typeset name)
