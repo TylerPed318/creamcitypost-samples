@@ -13,6 +13,7 @@
 - Dec 30 scheduled run (~8 AM CT): CCP-411, 413, 414 and 415 v1 shipped, 0 credits (Sonnet helpers; logos and photos hotlinked unseen; live pages confirmed with WebFetch). 414 phone needs Tyler's pick. Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-415 v2 (Dec 30 11:05 AM CT, scheduled run)
 done — CCP-411 v1 (Dec 30 ~8 AM CT scheduled run; 0 credits; ready1a2c74d8d85fafa5 SENT to Tyler only; photo-free, drawing-set look, "Mark up the plan" 3 floor plans to mailto; typeset name; 24 Hour Emergency Service wording to confirm)
 done — CCP-413 v1 (Dec 30 ~8 AM CT scheduled run; 0 credits; ready1a2c74d8e1107acd SENT to Tyler only; photo-free dusk backyard poster, "Plan your summer" spray and party dates to call script; family photo skipped; logo hotlinked unseen)
 done — CCP-414 v1 (Dec 30 ~8 AM CT scheduled run; 0 credits; ready1a2c74d8eb257745 SENT to Tyler only; chimney photo frame, "Look up from the lawn" binoculars + 39 towns; 797-8181 used vs 400-3566 in lead list, flagged; logo and 4 photos hotlinked unseen)
