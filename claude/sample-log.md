@@ -8,15 +8,15 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 30 scheduled run (~2 PM CT): CCP-416, 417, 418 and 419 v1 shipped, 0 credits (Sonnet helpers; logos and photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 30 scheduled run (~5 PM CT): CCP-416 and 417 v2 shipped, 0 credits (copy fix; logo plate and photo swap). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 31 scheduled run (~8 AM CT): CCP-420, 422, 423 and 425 v1 shipped, 0 credits (Sonnet helpers; logos and photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 31 scheduled run (~2 PM CT): CCP-426, 427, 428 and 429 v1 shipped, 0 credits (Sonnet helpers; logos and photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-426 (Dec 31 2:07 PM CT, scheduled run)
-in progress — CCP-427 (Dec 31 2:07 PM CT, scheduled run)
-in progress — CCP-428 (Dec 31 2:07 PM CT, scheduled run)
-in progress — CCP-429 (Dec 31 2:07 PM CT, scheduled run)
+done — CCP-426 v1 (Dec 31 ~2 PM CT scheduled run; 0 credits; ready1a2cdbf06a967ee1 SENT to Tyler only; river-ribbon hero, "Lake to septic" 11-stop cutaway home to call note; no email; insured vs registered wording to confirm; logo and 3 photos i0.wp.com unseen)
+done — CCP-427 v1 (Dec 31 ~2 PM CT scheduled run; 0 credits; ready1a2cdbf09489bbca SENT to Tyler only; night garage-door hero, "The meter" emergency labor slider + standard/emergency hours line; photo-free; $135 rate and $70 spring to confirm; standard-hours prices unread (image); logo hotlinked unseen)
+done — CCP-428 v1 (Dec 31 ~2 PM CT scheduled run; 0 credits; ready1a2cdbf0a494fdcd SENT to Tyler only; 1968 and nested-gable hero, "Ask for a house near you" marked-up house to mailto; site names no services, so none claimed; typeset name; 3 photos hotlinked unseen)
+done — CCP-429 v1 (Dec 31 ~2 PM CT scheduled run; 0 credits; ready1a2cdbf0abc86139 SENT to Tyler only; message-bubble hero, "Text us what's wrong" symptoms to sms/mailto + office-open line; family photo skipped (children); logo and team photo hotlinked unseen)
 done — CCP-420 v1 (Dec 31 ~8 AM CT scheduled run; 0 credits; ready1a2cc758031bdd28 SENT to Tyler only; cut-line mower hero, "Get the yard ready for mow day" tap-to-clear backyard + estimate mailto; typeset name; 2 garden photos and truck graphic hotlinked unseen)
 done — CCP-422 v1 (Dec 31 ~8 AM CT scheduled run; 0 credits; ready1a2cc75805ccc9d9 SENT to Tyler only; window-frame hero, "How high is your glass?" 24-floor tower or home to sms/mailto; insured line and swing stage drawing to confirm; logo and 6 photos i0.wp.com unseen)
 done — CCP-423 v1 (Dec 31 ~8 AM CT scheduled run; 0 credits; ready1a2cc7582cf89984 SENT to Tyler only; inside-the-duct hero, "Follow the air" cutaway house to package match + call note; no email; package contents to confirm; typeset name; 3 photos hotlinked unseen)
@@ -264,6 +264,10 @@ CCP-420 brief1a2cc3794e179efc handled; v1 ready1a2cc758031bdd28 SENT, 0 credits.
 CCP-422 brief1a2cc37a8079535b handled; v1 ready1a2cc75805ccc9d9 SENT, 0 credits.
 CCP-423 brief1a2cc37f417e0ae0 handled; v1 ready1a2cc7582cf89984 SENT, 0 credits.
 CCP-425 brief1a2cc3806ead3b47 handled; v1 ready1a2cc75854dc7048 SENT, 0 credits.
+CCP-426 brief1a2cd7e07343e7c2 handled; v1 ready1a2cdbf06a967ee1 SENT, 0 credits.
+CCP-427 brief1a2cd7e24e51bcd4 handled; v1 ready1a2cdbf09489bbca SENT, 0 credits.
+CCP-428 brief1a2cd7e33adca89d handled; v1 ready1a2cdbf0a494fdcd SENT, 0 credits.
+CCP-429 brief1a2cd7e42c6a2cdc handled; v1 ready1a2cdbf0abc86139 SENT, 0 credits.
 CCP-333 brief1a28e6fddc93dcc7 handled; v1 ready1a28ea42bee8f5c5 SENT, 0 credits.
 CCP-335 brief1a28e7004cd5ad3e handled; v1 ready1a28ea42bd227d7f SENT, 0 credits.
 CCP-345 brief1a28e702ac415d90 handled; v1 ready1a28ea42d1a06487 SENT, 0 credits.
@@ -582,6 +586,10 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-422 | Honest & Integral Services LLC | Window cleaning, Milwaukee | brief 1a2cc37a8079535b | v1 | honest-integral-services/ | Ready emailed Dec 31; window-frame hero, "How high is your glass?" 24-floor tower or home to sms/mailto, 0 credits |
 | CCP-423 | Lowe's Cleaning Services (Lowe's Air Duct Cleaning) | Air duct cleaning, Milwaukee | brief 1a2cc37f417e0ae0 | v1 | lowes-air-duct-cleaning/ | Ready emailed Dec 31; inside-the-duct hero, "Follow the air" cutaway house to package match + call note, 0 credits |
 | CCP-425 | Sherman Plumbing Heating & Air | HVAC/plumbing, Hartland | brief 1a2cc3806ead3b47 | v1 | sherman-plumbing-heating-air/ | Ready emailed Dec 31; sheet-metal hero, "Open the trailer" 4 bays to text work order + fold-a-duct, 0 credits |
+| CCP-426 | Riverside Plumbing LLC | Plumbing/HVAC, Nashotah | brief 1a2cd7e07343e7c2 | v1 | riverside-plumbing/ | Ready emailed Dec 31; river-ribbon hero, "Lake to septic" 11-stop cutaway home to call note, 0 credits |
+| CCP-427 | Immediate Garage Door Repair (Mukwonago Garage Door) | Garage doors, Mukwonago | brief 1a2cd7e24e51bcd4 | v1 | mukwonago-garage-door/ | Ready emailed Dec 31; night garage-door hero, "The meter" emergency labor slider + standard/emergency hours line, 0 credits |
+| CCP-428 | Gurgul Brothers Home Improvements LLC | Exterior remodeling, New Berlin | brief 1a2cd7e33adca89d | v1 | gurgul-brothers/ | Ready emailed Dec 31; 1968 and nested-gable hero, "Ask for a house near you" marked-up house to mailto, 0 credits |
+| CCP-429 | Erspamer Plumbing, Inc. | Plumbing, Waukesha | brief 1a2cd7e42c6a2cdc | v1 | erspamer-plumbing/ | Ready emailed Dec 31; message-bubble hero, "Text us what's wrong" symptoms to sms/mailto + office-open line, 0 credits |
 | CCP-325 | Urban's Plumbing | Plumbing, Menomonee Falls | brief 1a2842389edb63c1 | v1 | urbans-plumbing/ | Ready emailed Dec 17; service finder + county check, photo-free, 0 credits |
 | CCP-322 | Zombor Home Repair | Handyman, Pewaukee (Facebook only) | brief 1a284235fd9195c5 | v2 | zombor-home-repair/ | v2 ready emailed Dec 17 (builder note removed); pick-a-door quote, photo-free, 0 credits |
 | CCP-321 | Zapata painting LLC | Painting, Waukesha (Facebook only) | brief 1a2842329b0392a1 | v2 | zapata-painting/ | v2 ready emailed Dec 17 (builder note removed); project planner, photo-free, 0 credits |
