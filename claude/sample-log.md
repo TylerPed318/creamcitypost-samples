@@ -13,6 +13,10 @@
 - Dec 31 scheduled run (~8 AM CT): CCP-420, 422, 423 and 425 v1 shipped, 0 credits (Sonnet helpers; logos and photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-426 (Dec 31 2:07 PM CT, scheduled run)
+in progress — CCP-427 (Dec 31 2:07 PM CT, scheduled run)
+in progress — CCP-428 (Dec 31 2:07 PM CT, scheduled run)
+in progress — CCP-429 (Dec 31 2:07 PM CT, scheduled run)
 done — CCP-420 v1 (Dec 31 ~8 AM CT scheduled run; 0 credits; ready1a2cc758031bdd28 SENT to Tyler only; cut-line mower hero, "Get the yard ready for mow day" tap-to-clear backyard + estimate mailto; typeset name; 2 garden photos and truck graphic hotlinked unseen)
 done — CCP-422 v1 (Dec 31 ~8 AM CT scheduled run; 0 credits; ready1a2cc75805ccc9d9 SENT to Tyler only; window-frame hero, "How high is your glass?" 24-floor tower or home to sms/mailto; insured line and swing stage drawing to confirm; logo and 6 photos i0.wp.com unseen)
 done — CCP-423 v1 (Dec 31 ~8 AM CT scheduled run; 0 credits; ready1a2cc7582cf89984 SENT to Tyler only; inside-the-duct hero, "Follow the air" cutaway house to package match + call note; no email; package contents to confirm; typeset name; 3 photos hotlinked unseen)
