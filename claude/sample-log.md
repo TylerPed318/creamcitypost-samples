@@ -13,6 +13,10 @@
 - Dec 30 scheduled run (~5 PM CT): CCP-416 and 417 v2 shipped, 0 credits (copy fix; logo plate and photo swap). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-420 (Dec 31 8:07 AM CT, scheduled run)
+in progress — CCP-422 (Dec 31 8:07 AM CT, scheduled run)
+in progress — CCP-423 (Dec 31 8:07 AM CT, scheduled run)
+in progress — CCP-425 (Dec 31 8:07 AM CT, scheduled run)
 done — CCP-416 v2 (Dec 30 ~5 PM CT scheduled run; 0 credits; ready1a2c9363df05491c SENT to Tyler only; evenings-and-weekends line replaced with their own minimal-disruption wording; photos still unseen)
 done — CCP-417 v2 (Dec 30 ~5 PM CT scheduled run; 0 credits; ready1a2c9363fa66028f SENT to Tyler only; logo on a blue #2062af plate, 600px commercial photo swapped in; logo and photo hotlinked unseen, dark WISCONSIN on blue to confirm; intro on HOLD, no public email)
 done — CCP-416 v1 (Dec 30 ~2 PM CT scheduled run; 0 credits; ready1a2c898ebf855d35 SENT to Tyler only; wall-of-drops hero, "Paint or paper?" 4 places x 4 surfaces to mailto; office@ email vs schema email to confirm; logo and 5 photos i0.wp.com unseen)
