@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Mukwonago Garage Door — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23222'/%3E%3Cpath d='M4 6h24v5H4zM4 13h24v5H4z' fill='%23fec629'/%3E%3Cpath d='M4 20h24v8H4z' fill='%23fec629' opacity='.35'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Saira+Condensed:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--yellow:#fec629;--charcoal:#222222;--black:#000000;--white:#ffffff;--panel:#2b2b2b;--edge:#444444;--mute:#c9c9c9;--paper:#f2f0ea;--steel:#777777;
+--head:'Saira Condensed','Arial Narrow',sans-serif;--body:'Barlow',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--black);color:var(--white);line-height:1.5;font-size:18px}
+img,svg{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.light :focus-visible,.light:focus-visible{outline-color:var(--black)}
+.wrap{width:100%;max-width:1200px;margin-inline:auto;padding-inline:20px}
+h1,h2,h3,.head{font-family:var(--head);font-weight:900;text-transform:uppercase;line-height:.92}
+h2{font-size:clamp(2.8rem,7vw,5.6rem)}
+h3{font-size:2rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 22px;font:800 1.35rem/1.1 var(--head);text-transform:uppercase;letter-spacing:.02em;text-decoration:none;border:3px solid var(--yellow);text-align:center}
+.btn-y{background:var(--yellow);color:var(--black)}
+.btn-y:hover{background:var(--white);border-color:var(--white)}
+.btn-o{color:var(--white);background:var(--black)}
+.btn-o:hover{background:var(--yellow);color:var(--black)}
+.btn-k{background:var(--black);color:var(--yellow);border-color:var(--black)}
+.btn-k:hover{background:var(--charcoal);color:var(--white)}
+
+header{position:sticky;top:0;z-index:20;background:var(--charcoal);border-bottom:4px solid var(--yellow)}
+header .wrap{display:flex;align-items:center;gap:16px;justify-content:space-between;min-height:72px;max-width:1280px}
+.logo{display:flex;align-items:center;background:var(--white);padding:4px 8px;min-height:52px;text-decoration:none;color:var(--black);min-width:0}
+.logo img{display:block;width:auto;height:auto;max-width:min(220px,40vw);max-height:48px}
+.logo span{font:900 1.3rem/1 var(--head);text-transform:uppercase;max-width:200px}
+nav{display:flex;gap:4px}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 9px;font-weight:600;text-decoration:none;font-size:1rem}
+nav a:hover{color:var(--yellow)}
+header .btn{min-height:48px;padding:4px 14px;white-space:nowrap}
+.subnav{display:none}
+
+/* hero */
+.hero{background:var(--black);overflow:hidden}
+.eyebrow{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:10px;font:700 1.15rem/1.2 var(--head);text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+.eyebrow b{color:var(--yellow)}
+.frame{max-width:1360px;margin:0 auto;border:clamp(8px,1.6vw,22px) solid var(--charcoal);border-bottom:0;position:relative;background:var(--yellow)}
+.door{position:relative;background:var(--panel);z-index:1;animation:lift 1.3s .2s cubic-bezier(.3,.8,.3,1) both}
+@keyframes lift{from{transform:translateY(clamp(70px,13vh,140px))}to{transform:none}}
+.frame{overflow:hidden}
+.panel{display:block;border-bottom:5px solid var(--black);box-shadow:inset 0 3px 0 var(--edge);position:relative;text-align:center;white-space:nowrap;padding:.06em 8px .1em}
+h1{font-size:max(2.9rem,min(12.6vw,15.5vh,168px));line-height:.93;letter-spacing:.005em}
+h1 .panel:last-child{color:var(--yellow)}
+.windows{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,3vw,44px);padding:clamp(10px,2vh,18px) clamp(14px,5vw,70px)}
+.windows i{height:clamp(22px,5vh,48px);background:var(--yellow);border:4px solid var(--black);background-image:linear-gradient(90deg,transparent calc(50% - 2px),var(--black) calc(50% - 2px),var(--black) calc(50% + 2px),transparent calc(50% + 2px))}
+.door:after{content:"";display:block;height:18px;background:var(--black)}
+.handle{position:absolute;left:50%;bottom:3px;width:74px;height:10px;margin-left:-37px;background:var(--steel);border-radius:6px}
+.opening{height:clamp(44px,9vh,100px);background:linear-gradient(var(--yellow),#ffe08a)}
+.drive{position:relative;padding:26px 0 56px;isolation:isolate}
+.drive:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(254,198,41,.5),rgba(254,198,41,.04) 90%);clip-path:polygon(9% 0,91% 0,100% 100%,0 100%)}
+.drive .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:center;max-width:1100px}
+.drive p{font-size:1.25rem;font-weight:600;text-shadow:0 1px 6px var(--black)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
+
+.proof{background:var(--yellow);color:var(--black)}
+.proof ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none}
+.proof li{padding:22px 16px;border-left:3px solid var(--black);font-weight:600;line-height:1.3;font-size:1rem}
+.proof strong{display:block;font:900 1.9rem/1 var(--head);text-transform:uppercase;margin-bottom:6px}
+
+section.block{padding:84px 0}
+.lead{max-width:40rem;margin-top:14px;color:var(--mute)}
+/* meter */
+.meter{background:var(--charcoal)}
+.meter-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:44px;margin-top:36px;align-items:start}
+.meter-grid>*{min-width:0}
+.bay{border:12px solid var(--black);border-bottom-width:6px;height:420px;position:relative;overflow:hidden;background:linear-gradient(var(--yellow),#ffe59a);color:var(--black)}
+.shutter{position:absolute;left:0;right:0;top:0;height:100%;background:repeating-linear-gradient(var(--panel) 0 62px,var(--edge) 62px 65px,var(--black) 65px 70px);border-bottom:14px solid var(--black);transform:translateY(-50%);transition:transform .35s ease}
+.shutter b{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:var(--white);font:800 1.4rem var(--head);text-transform:uppercase;letter-spacing:.05em}
+.readout{position:absolute;left:0;right:0;bottom:0;text-align:center;padding:0 12px 14px}
+.price{display:block;font:900 clamp(4.4rem,11vw,7.4rem)/.95 var(--head)}
+.readout .what{font:800 1.3rem/1.1 var(--head);text-transform:uppercase}
+.readout .parts{font-size:.95rem;font-weight:600;line-height:1.3;margin-top:4px}
+.control{background:var(--black);padding:16px 18px 18px}
+.control label.t{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font:800 1.35rem var(--head);text-transform:uppercase}
+.control label.t output{color:var(--yellow)}
+input[type=range]{width:100%;height:52px;accent-color:var(--yellow);cursor:pointer;background:transparent}
+.ends{display:flex;justify-content:space-between;font-size:.9rem;color:var(--mute)}
+.check{display:flex;gap:12px;align-items:center;min-height:48px;margin-top:10px;font-weight:600;cursor:pointer;line-height:1.3}
+.check input{width:26px;height:26px;accent-color:var(--yellow);flex:none}
+.math{margin-top:8px;font-size:1rem;color:var(--mute)}
+.now{border-left:10px solid var(--yellow);background:var(--black);padding:16px 18px}
+.now p:first-child{font:800 1.8rem/1.08 var(--head);text-transform:uppercase}
+.now p+p{font-size:.95rem;color:var(--mute);margin-top:6px}
+table{width:100%;border-collapse:collapse;margin-top:26px;font-size:1rem}
+caption{text-align:left;font:900 2rem var(--head);text-transform:uppercase;padding-bottom:8px;color:var(--yellow)}
+th,td{text-align:left;vertical-align:top;padding:11px 0;border-top:1px solid var(--edge)}
+th{width:40%;padding-right:12px;font-weight:700}
+.fine{font-size:.95rem;color:var(--mute);margin:12px 0 18px}
+
+/* repair */
+.repair{background:var(--paper);color:var(--black)}
+.repair .lead{color:var(--charcoal)}
+.rgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;align-items:center;margin-top:30px}
+.rgrid>*{min-width:0}
+.rgrid svg{display:block;width:100%;height:auto}
+.parts-list{list-style:none;counter-reset:p}
+.parts-list li{counter-increment:p;display:flex;gap:14px;align-items:center;padding:9px 0;border-bottom:2px solid var(--black);font:800 1.45rem/1.1 var(--head);text-transform:uppercase}
+.parts-list li:before{content:counter(p);flex:none;width:34px;height:34px;border-radius:50%;background:var(--yellow);border:2px solid var(--black);display:grid;place-items:center;font-size:1.15rem}
+.parts-list small{font:500 .95rem var(--body);text-transform:none;display:block}
+
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.side{padding:72px max(20px,4vw);min-width:0}
+.side.res{background:var(--yellow);color:var(--black)}
+.side.com{background:var(--charcoal)}
+.side ul{list-style:none;margin:22px 0 26px}
+.side li{padding:8px 0;border-top:2px solid;font-weight:600}
+.com li{border-color:var(--edge)}
+.art{height:170px;margin-bottom:28px;max-width:420px;border:8px solid var(--black)}
+.carriage{background:var(--charcoal)}
+.carriage svg{display:block;width:100%;height:100%}
+.rolling{background:repeating-linear-gradient(#9b9b9b 0 11px,#5d5d5d 11px 15px);border-top-width:28px}
+
+.contact{background:var(--black)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;align-items:start}
+.cgrid>*{min-width:0}
+.counties{list-style:none;margin-top:24px}
+.counties li{font:900 clamp(3rem,8vw,6.4rem)/1 var(--head);text-transform:uppercase;border-bottom:4px solid var(--charcoal)}
+.counties li:nth-child(odd){color:var(--yellow)}
+.card{background:var(--paper);color:var(--black);padding:28px 24px;border-top:14px solid var(--yellow)}
+.card .num{display:flex;align-items:center;min-height:64px;font:900 clamp(2.6rem,5vw,3.8rem)/1 var(--head);text-decoration:none;white-space:nowrap}
+.card dl{margin:16px 0 22px}
+.card dt{font-weight:700;margin-top:12px}
+.card .btn{width:100%;margin-top:10px}
+
+.closer{background:var(--yellow);border-block:14px solid var(--black);box-shadow:inset 0 14px 0 var(--yellow),inset 0 18px 0 var(--black),inset 0 -14px 0 var(--yellow),inset 0 -18px 0 var(--black);color:var(--black);text-align:center;padding:64px 0}
+.closer p{font-weight:600;margin:12px 0 24px;font-size:1.2rem}
+footer{padding:28px 0 36px;font-size:.92rem;color:var(--mute)}
+.callbar{display:none}
+
+@media (max-width:1023px){
+ header nav{display:none}
+ .subnav{display:flex;justify-content:space-between;flex-wrap:wrap;background:var(--charcoal);padding:0 8px}
+ .subnav a{padding:0 6px;font-size:.95rem}
+}
+@media (max-width:860px){
+ .meter-grid,.rgrid,.cgrid,.drive .wrap{grid-template-columns:minmax(0,1fr)}
+ .actions{justify-content:flex-start}
+ .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:600px){
+ body{padding-bottom:76px;font-size:17px}
+ .subnav{flex-wrap:nowrap;justify-content:space-between;padding:0 6px}
+ .subnav a{padding:0 3px;font-size:.88rem;justify-content:center;min-width:44px}
+ header .btn{font-size:1.15rem;padding:4px 10px}
+ header .wrap{padding-inline:12px;gap:8px}
+ .eyebrow{font-size:.82rem;padding:8px 12px;gap:6px;letter-spacing:.03em}
+ h1{font-size:min(17vw,90px)}
+ .windows{gap:8px;padding:10px 14px}
+ .drive{padding:18px 0 40px}
+ .drive p{font-size:1.08rem}
+ .actions .btn{flex:1 1 100%}
+ .split{grid-template-columns:minmax(0,1fr)}
+ section.block{padding:56px 0}
+ .side{padding:52px 20px}
+ .proof li{padding:16px 12px;font-size:.95rem}
+ .proof strong{font-size:1.5rem}
+ .bay{height:370px}
+ .callbar{display:grid;grid-template-columns:1.5fr 1fr;gap:8px;position:fixed;bottom:0;left:0;right:0;z-index:30;background:var(--black);padding:10px;border-top:3px solid var(--yellow)}
+ .callbar .btn{min-height:50px;padding:4px;font-size:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="Mukwonago Garage Door, top of page"><img src="https://www.mukwonagodoor.com/uploads/1/9/5/4/19546487/8670996_orig.png" alt="Mukwonago Garage Door logo" onerror="var s=document.createElement('span');s.textContent='Mukwonago Garage Door';this.replaceWith(s)"></a>
+  <nav aria-label="Pages"></nav>
+  <a class="btn btn-y" href="tel:+12623138166">Call 262-313-8166</a>
+ </div>
+</header>
+<nav class="subnav" aria-label="Pages"></nav>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap eyebrow"><span>Immediate Garage Door Repair</span><b>Mukwonago, Wisconsin</b></div>
+ <div class="frame" data-hero-visual>
+  <div class="door">
+   <div class="windows" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+   <h1><span class="panel">Garage door </span><span class="panel">stuck shut? </span><span class="panel">We fix it.</span></h1>
+   <span class="handle" aria-hidden="true"></span>
+  </div>
+  <div class="opening" aria-hidden="true"></div>
+ </div>
+ <div class="drive">
+  <div class="wrap">
+   <p>We service all makes and models of garage doors and openers in Milwaukee, Waukesha, Walworth, Racine and Kenosha counties.</p>
+   <div class="actions">
+    <a class="btn btn-y" href="tel:+12623138166">Call 262-313-8166</a>
+    <a class="btn btn-o" href="https://www.mukwonagodoor.com/contact-us.html">Send a message</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="proof">
+ <ul class="wrap">
+  <li><strong>Same day</strong>Service Monday through Friday, with parts on hand</li>
+  <li><strong>24 hours</strong>24-hour emergency service</li>
+  <li><strong>Experience</strong>Almost two decades of garage door installation and repair experience</li>
+  <li><strong>New doors</strong>Free, no-pressure estimates by phone</li>
+ </ul>
+</div>
+
+<section class="block meter" aria-labelledby="mh">
+ <div class="wrap">
+  <h2 id="mh">The meter</h2>
+  <p class="lead">Raise the door to set the time on the job and see the emergency labor charge.</p>
+  <div class="meter-grid">
+   <div>
+    <div class="bay">
+     <div class="readout" aria-live="polite">
+      <span class="what" id="what">Emergency labor</span>
+      <span class="price" id="price">$135</span>
+      <p class="parts" id="parts">Plus parts, same price as standard hours.</p>
+     </div>
+     <div class="shutter" id="shutter" aria-hidden="true"><b>▲ Slide to raise</b></div>
+    </div>
+    <div class="control">
+     <label class="t" for="time">Time on the job <output id="dur" for="time">15 minutes</output></label>
+     <input type="range" id="time" min="15" max="180" step="15" value="15" aria-valuetext="15 minutes">
+     <div class="ends" aria-hidden="true"><span>15 min</span><span>3 hours</span></div>
+     <label class="check"><input type="checkbox" id="spring">Add the broken spring example ($70 spring)</label>
+     <p class="math" id="math"></p>
+    </div>
+   </div>
+   <div>
+    <div class="now">
+     <p id="now">Emergency hours are 6pm to 6am weekdays and all weekend.</p>
+     <p>Holidays may differ. Call to confirm.</p>
+    </div>
+    <table>
+     <caption>Emergency pricing</caption>
+     <tbody>
+      <tr><th scope="row">Emergency hours</th><td>6pm to 6am Monday through Friday, and all day Saturday and Sunday</td></tr>
+      <tr><th scope="row">Up to one hour</th><td>$135, plus any parts</td></tr>
+      <tr><th scope="row">Extra time</th><td>$135 per hour, billed in quarter hours ($33.75 per 15 minutes)</td></tr>
+      <tr><th scope="row">Parts</th><td>Same cost as in standard hours</td></tr>
+      <tr><th scope="row">Example: broken spring</th><td>$135 + $70 spring = $205</td></tr>
+      <tr><th scope="row">Standard-hours repairs</th><td>Call for standard-hours pricing</td></tr>
+     </tbody>
+    </table>
+    <p class="fine">Most calls require one hour or less. These are estimates. Your actual total depends on the job.</p>
+    <a class="btn btn-y" href="tel:+12623138166">Call 262-313-8166</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="block repair light" aria-labelledby="rh">
+ <div class="wrap">
+  <h2 id="rh">What we repair</h2>
+  <p class="lead">Your door, taken apart. Tell us which piece is giving you trouble.</p>
+  <div class="rgrid">
+   <svg viewBox="0 0 600 560" role="img" aria-label="Exploded drawing of a garage door with numbered parts matching the list">
+    <g stroke="#000" stroke-width="4" fill="none" stroke-linejoin="round">
+     <!-- spring shaft -->
+     <path d="M80 62H520"/><path d="M150 48l10 28 10-28 10 28 10-28 10 28 10-28 10 28 10-28 10 28M350 48l10 28 10-28 10 28 10-28 10 28 10-28 10 28 10-28 10 28" stroke-width="5"/>
+     <circle cx="92" cy="62" r="18" fill="#777"/><circle cx="508" cy="62" r="18" fill="#777"/>
+     <!-- cables -->
+     <path d="M92 80V470M508 80V470" stroke-dasharray="3 7"/>
+     <!-- tracks -->
+     <path d="M52 500V130q0-30 30-34M68 500V134q0-22 18-24M548 500V130q0-30-30-34M532 500V134q0-22-18-24"/>
+     <!-- opener -->
+     <path d="M300 88v40" stroke-dasharray="6 6"/><rect x="255" y="100" width="90" height="34" rx="6" fill="#222"/><circle cx="325" cy="117" r="6" fill="#fec629" stroke="none"/>
+     <!-- sections -->
+     <g fill="#fec629"><path d="M130 150H470V212H130z"/><path d="M130 232H470V294H130z"/><path d="M130 314H470V376H130z"/><path d="M130 396H470V458H130z"/></g>
+     <path d="M146 165h92v32h-92zM254 165h92v32h-92zM362 165h92v32h-92zM146 247h144v32H146zM310 247h144v32H310zM146 329h144v32H146zM310 329h144v32H310zM146 411h144v32H146zM310 411h144v32H310z" stroke-width="2"/>
+     <!-- weatherstrip -->
+     <path d="M130 490H470" stroke-width="14"/>
+     <!-- sensors -->
+     <g fill="#222"><rect x="72" y="478" width="24" height="24"/><rect x="504" y="478" width="24" height="24"/></g>
+     <path d="M96 490h30M504 490h-30" stroke="#c00" stroke-dasharray="4 4"/>
+     <!-- keypad -->
+     <rect x="12" y="250" width="30" height="52" rx="4" fill="#fff"/><path d="M20 262h3m8 0h3M20 274h3m8 0h3M20 286h3m8 0h3" stroke-width="5"/>
+     <!-- remote -->
+     <rect x="557" y="250" width="34" height="56" rx="12" fill="#222"/><circle cx="574" cy="268" r="6" fill="#fec629" stroke="none"/>
+    </g>
+    <g font-family="Saira Condensed,Arial Narrow,sans-serif" font-weight="900" font-size="26" text-anchor="middle">
+     <g fill="#fff" stroke="#000" stroke-width="3"><circle cx="190" cy="24" r="20"/><circle cx="92" cy="180" r="20"/><circle cx="52" cy="390" r="20"/><circle cx="300" cy="304" r="20"/><circle cx="380" cy="117" r="20"/><circle cx="27" cy="224" r="20"/><circle cx="84" cy="535" r="20"/><circle cx="574" cy="224" r="20"/><circle cx="300" cy="530" r="20"/></g>
+     <g fill="#000"><text x="190" y="33">1</text><text x="92" y="189">2</text><text x="52" y="399">3</text><text x="300" y="313">4</text><text x="380" y="126">5</text><text x="27" y="233">6</text><text x="84" y="544">7</text><text x="574" y="233">8</text><text x="300" y="539">9</text></g>
+    </g>
+   </svg>
+   <div>
+    <ol class="parts-list">
+     <li>Broken springs</li>
+     <li>Cables</li>
+     <li>Tracks</li>
+     <li>Replacement sections</li>
+     <li>Opener repairs and tune-ups</li>
+     <li>Keypads</li>
+     <li>Safety sensors</li>
+     <li>Transmitters</li>
+     <li><span>Weatherstripping<small>Bottom and perimeter of the door</small></span></li>
+    </ol>
+    <p style="margin-top:18px;font-weight:600">Ask us about maintenance programs.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="split" aria-label="Residential and commercial">
+ <div class="side res light">
+  <div class="art carriage" aria-hidden="true"><svg viewBox="0 0 404 154" preserveAspectRatio="none"><g fill="none" stroke="#fff" stroke-width="5"><path d="M12 154V14H196V154M208 154V14H392V154M12 68H196M208 68H392"/><path d="M14 70L194 154M194 70L14 154M210 70L390 154M390 70L210 154" stroke-width="4"/></g><g fill="#fec629" stroke="#000" stroke-width="4"><path d="M28 56V38Q104 14 180 34V56zM224 56V34Q300 14 376 38V56z"/></g><path d="M66 31V56M104 27V56M142 28V56M262 28V56M300 27V56M338 31V56" stroke="#000" stroke-width="4"/><g fill="#000"><rect x="180" y="84" width="8" height="30"/><rect x="216" y="84" width="8" height="30"/></g></svg></div>
+  <h2>At home</h2>
+  <ul><li>Modern style doors</li><li>Traditional style doors</li><li>Carriage style doors</li><li>Door windows</li><li>Openers</li></ul>
+  <a class="btn btn-k" href="https://www.mukwonagodoor.com/residential.html">Residential doors</a>
+ </div>
+ <div class="side com">
+  <div class="art rolling" aria-hidden="true"></div>
+  <h2>At work</h2>
+  <ul><li>Haas commercial line</li><li>Rolling steel and rolling steel fire doors</li><li>Dock doors and counter shutters</li><li>Strip curtains and hollow metal doors</li><li>Commercial openers</li></ul>
+  <a class="btn btn-y" href="https://www.mukwonagodoor.com/commercial.html">Commercial doors</a>
+ </div>
+</section>
+
+<section class="block contact" aria-labelledby="ch">
+ <div class="wrap cgrid">
+  <div>
+   <h2 id="ch">Where we work</h2>
+   <ul class="counties"><li>Milwaukee</li><li>Waukesha</li><li>Walworth</li><li>Racine</li><li>Kenosha</li></ul>
+   <p class="lead">Five southeast Wisconsin counties, from Mukwonago.</p>
+  </div>
+  <div class="card light">
+   <h3>Talk to us</h3>
+   <a class="num" href="tel:+12623138166">262-313-8166</a>
+   <dl>
+    <dt>Same-day service</dt><dd>Monday through Friday, parts on hand</dd>
+    <dt>Emergency rate hours</dt><dd>6pm to 6am Monday through Friday, all day Saturday and Sunday</dd>
+    <dt>Based in</dt><dd>Mukwonago, Wisconsin</dd>
+   </dl>
+   <a class="btn btn-k" href="tel:+12623138166">Call 262-313-8166</a>
+   <a class="btn btn-y" style="border-color:var(--black)" href="https://www.mukwonagodoor.com/contact-us.html">Send a message</a>
+  </div>
+ </div>
+</section>
+
+<section class="closer light">
+ <div class="wrap">
+  <h2>A first look at your new site</h2>
+  <p>Mukwonago Garage Door: repairs, new doors and openers.</p>
+  <a class="btn btn-k" href="tel:+12623138166">Call 262-313-8166</a>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Mukwonago Garage Door site. Logo, services and pricing from mukwonagodoor.com.</div></footer>
+
+<div class="callbar" data-callbar>
+ <a class="btn btn-y" href="tel:+12623138166">Call 262-313-8166</a>
+ <a class="btn btn-o" href="https://www.mukwonagodoor.com/contact-us.html">Message</a>
+</div>
+
+<script>
+(function(){
+var u='https://www.mukwonagodoor.com/';
+var links=[['Residential','residential'],['Commercial','commercial'],['Repair','repair'],['Emergency','emergency'],['Contact','contact-us']].map(function(l){return '<a href="'+u+l[1]+'.html">'+l[0]+'</a>'}).join('');
+document.querySelectorAll('nav').forEach(function(n){n.innerHTML=links});
+
+var $=function(i){return document.getElementById(i)};
+var money=function(n){return '$'+(n%1?n.toFixed(2):n)};
+function dur(m){var h=Math.floor(m/60),r=m%60,a=[];if(h)a.push(h+(h>1?' hours':' hour'));if(r)a.push(r+' minutes');return a.join(' ')}
+function draw(){
+ var m=+$('time').value,extra=Math.max(0,(m-60)/15),labor=135+extra*33.75,sp=$('spring').checked;
+ $('dur').textContent=dur(m);$('time').setAttribute('aria-valuetext',dur(m));
+ $('what').textContent=sp?'Emergency labor + $70 spring':'Emergency labor';
+ $('price').textContent=money(labor+(sp?70:0));
+ $('parts').textContent=sp?'Any other parts extra, same price as standard hours.':'Plus parts, same price as standard hours.';
+ $('math').textContent=(extra?'$135 for the first hour + '+extra+' × $33.75 for extra quarter hours = '+money(labor)+' labor.':'$135 covers work up to one hour.')+(sp?' Add the $70 spring: '+money(labor+70)+'.':'')+' Estimate only.';
+ var open=.5+(m-15)/165*.4;
+ $('shutter').style.transform='translateY(-'+(open*100).toFixed(1)+'%)';
+ $('shutter').firstElementChild.style.opacity=open>.8?0:1;
+}
+$('time').addEventListener('input',draw);$('spring').addEventListener('change',draw);draw();
+
+function clock(){
+ var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'long',hour:'numeric',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+ var h=+p.hour%24,std=p.weekday!=='Saturday'&&p.weekday!=='Sunday'&&h>=6&&h<18;
+ $('now').textContent="It's "+p.weekday+' '+(h%12||12)+':'+p.minute+(h<12?' am':' pm')+': '+(std?'standard hours, ask for same-day service.':'emergency hours, the emergency rate applies.');
+}
+clock();setInterval(clock,30000);
+})();
+</script>
+</body>
+</html>
