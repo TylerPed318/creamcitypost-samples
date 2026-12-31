@@ -8,15 +8,15 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 30 scheduled run (~11 AM CT): CCP-415 v2 shipped, 0 credits (logo and larger photos, hotlinked unseen). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 30 scheduled run (~2 PM CT): CCP-416, 417, 418 and 419 v1 shipped, 0 credits (Sonnet helpers; logos and photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Dec 30 scheduled run (~5 PM CT): CCP-416 and 417 v2 shipped, 0 credits (copy fix; logo plate and photo swap). Queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 31 scheduled run (~8 AM CT): CCP-420, 422, 423 and 425 v1 shipped, 0 credits (Sonnet helpers; logos and photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-420 (Dec 31 8:07 AM CT, scheduled run)
-in progress — CCP-422 (Dec 31 8:07 AM CT, scheduled run)
-in progress — CCP-423 (Dec 31 8:07 AM CT, scheduled run)
-in progress — CCP-425 (Dec 31 8:07 AM CT, scheduled run)
+done — CCP-420 v1 (Dec 31 ~8 AM CT scheduled run; 0 credits; ready1a2cc758031bdd28 SENT to Tyler only; cut-line mower hero, "Get the yard ready for mow day" tap-to-clear backyard + estimate mailto; typeset name; 2 garden photos and truck graphic hotlinked unseen)
+done — CCP-422 v1 (Dec 31 ~8 AM CT scheduled run; 0 credits; ready1a2cc75805ccc9d9 SENT to Tyler only; window-frame hero, "How high is your glass?" 24-floor tower or home to sms/mailto; insured line and swing stage drawing to confirm; logo and 6 photos i0.wp.com unseen)
+done — CCP-423 v1 (Dec 31 ~8 AM CT scheduled run; 0 credits; ready1a2cc7582cf89984 SENT to Tyler only; inside-the-duct hero, "Follow the air" cutaway house to package match + call note; no email; package contents to confirm; typeset name; 3 photos hotlinked unseen)
+done — CCP-425 v1 (Dec 31 ~8 AM CT scheduled run; 0 credits; ready1a2cc75854dc7048 SENT to Tyler only; sheet-metal hero, "Open the trailer" 4 bays to text work order + fold-a-duct; no email; which photo shows the trailer unknown; logo and 3 photos i0.wp.com unseen)
 done — CCP-416 v2 (Dec 30 ~5 PM CT scheduled run; 0 credits; ready1a2c9363df05491c SENT to Tyler only; evenings-and-weekends line replaced with their own minimal-disruption wording; photos still unseen)
 done — CCP-417 v2 (Dec 30 ~5 PM CT scheduled run; 0 credits; ready1a2c9363fa66028f SENT to Tyler only; logo on a blue #2062af plate, 600px commercial photo swapped in; logo and photo hotlinked unseen, dark WISCONSIN on blue to confirm; intro on HOLD, no public email)
 done — CCP-416 v1 (Dec 30 ~2 PM CT scheduled run; 0 credits; ready1a2c898ebf855d35 SENT to Tyler only; wall-of-drops hero, "Paint or paper?" 4 places x 4 surfaces to mailto; office@ email vs schema email to confirm; logo and 5 photos i0.wp.com unseen)
@@ -256,6 +256,10 @@ CCP-416 brief1a2c85c7e7519227 handled; v1 ready1a2c898ebf855d35 SENT, 0 credits.
 CCP-417 brief1a2c85c97ef86319 handled; v1 ready1a2c898edbb8c9b2 SENT, 0 credits. Revision1a2c909a95eead88 handled; v2 ready1a2c9363fa66028f SENT, 0 credits.
 CCP-418 brief1a2c85ca5933022b handled; v1 ready1a2c898efbda1f3c SENT, 0 credits.
 CCP-419 brief1a2c85cb3f7a7e9f handled; v1 ready1a2c898f040f658e SENT, 0 credits.
+CCP-420 brief1a2cc3794e179efc handled; v1 ready1a2cc758031bdd28 SENT, 0 credits.
+CCP-422 brief1a2cc37a8079535b handled; v1 ready1a2cc75805ccc9d9 SENT, 0 credits.
+CCP-423 brief1a2cc37f417e0ae0 handled; v1 ready1a2cc7582cf89984 SENT, 0 credits.
+CCP-425 brief1a2cc3806ead3b47 handled; v1 ready1a2cc75854dc7048 SENT, 0 credits.
 CCP-333 brief1a28e6fddc93dcc7 handled; v1 ready1a28ea42bee8f5c5 SENT, 0 credits.
 CCP-335 brief1a28e7004cd5ad3e handled; v1 ready1a28ea42bd227d7f SENT, 0 credits.
 CCP-345 brief1a28e702ac415d90 handled; v1 ready1a28ea42d1a06487 SENT, 0 credits.
@@ -570,6 +574,10 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-417 | Wisconsin Concrete Coatings | Floor coatings, Oconomowoc | brief 1a2c85c97ef86319 | v2 | wisconsin-concrete-coatings/ | v2 ready emailed Dec 30 (logo plate, new commercial photo); drawn garage chip floor, "Broadcast your floor" 25 colors to call note + open-now, 0 credits |
 | CCP-418 | Waukesha Tree Service (Waukesha Tree Removal) | Tree service, Waukesha | brief 1a2c85ca5933022b | v1 | waukesha-tree-service/ | Ready emailed Dec 30; photo-free felling-notch trunk, "Will it reach?" draggable tree lot plan to call note + open-now, 0 credits |
 | CCP-419 | Green Jacket Lawn Care | Lawn care, Hartland | brief 1a2c85cb3f7a7e9f | v1 | green-jacket-lawn-care/ | Ready emailed Dec 30; jacket-lapel hero, "The fitting" 3 properties x 10 services to mailto, 0 credits |
+| CCP-420 | Top Cut Lawn Care Service | Lawn care, Delafield | brief 1a2cc3794e179efc | v1 | top-cut-lawn-care/ | Ready emailed Dec 31; cut-line mower hero, "Get the yard ready for mow day" tap-to-clear backyard + estimate mailto, 0 credits |
+| CCP-422 | Honest & Integral Services LLC | Window cleaning, Milwaukee | brief 1a2cc37a8079535b | v1 | honest-integral-services/ | Ready emailed Dec 31; window-frame hero, "How high is your glass?" 24-floor tower or home to sms/mailto, 0 credits |
+| CCP-423 | Lowe's Cleaning Services (Lowe's Air Duct Cleaning) | Air duct cleaning, Milwaukee | brief 1a2cc37f417e0ae0 | v1 | lowes-air-duct-cleaning/ | Ready emailed Dec 31; inside-the-duct hero, "Follow the air" cutaway house to package match + call note, 0 credits |
+| CCP-425 | Sherman Plumbing Heating & Air | HVAC/plumbing, Hartland | brief 1a2cc3806ead3b47 | v1 | sherman-plumbing-heating-air/ | Ready emailed Dec 31; sheet-metal hero, "Open the trailer" 4 bays to text work order + fold-a-duct, 0 credits |
 | CCP-325 | Urban's Plumbing | Plumbing, Menomonee Falls | brief 1a2842389edb63c1 | v1 | urbans-plumbing/ | Ready emailed Dec 17; service finder + county check, photo-free, 0 credits |
 | CCP-322 | Zombor Home Repair | Handyman, Pewaukee (Facebook only) | brief 1a284235fd9195c5 | v2 | zombor-home-repair/ | v2 ready emailed Dec 17 (builder note removed); pick-a-door quote, photo-free, 0 credits |
 | CCP-321 | Zapata painting LLC | Painting, Waukesha (Facebook only) | brief 1a2842329b0392a1 | v2 | zapata-painting/ | v2 ready emailed Dec 17 (builder note removed); project planner, photo-free, 0 credits |

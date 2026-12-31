@@ -276,3 +276,4 @@ Old handoff and "done" lines moved out of `sample-log.md` on Dec 2, 2026 so each
 - Dec 29 scheduled run (~7 PM CT): CCP-401 v3 shipped, 0 credits (the Sample revision email landed seconds after v2 went out, so it was built as v3). Queue empty; CCP-219/228/264 v2 still blocked.
 
 - Dec 30 scheduled run (~8 AM CT): CCP-411, 413, 414 and 415 v1 shipped, 0 credits (Sonnet helpers; logos and photos hotlinked unseen; live pages confirmed with WebFetch). 414 phone needs Tyler's pick. Queue empty; CCP-219/228/264 v2 still blocked.
+- Dec 30 scheduled run (~11 AM CT): CCP-415 v2 shipped, 0 credits (logo and larger photos, hotlinked unseen). Queue empty; CCP-219/228/264 v2 still blocked.
