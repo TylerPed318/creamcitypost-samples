@@ -13,6 +13,10 @@
 - Jan 1 scheduled run (~9 AM CT): CCP-433 v2 shipped (name fix, dead images removed), 0 credits. Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-434 (Jan 1 1:12 PM CT, scheduled run)
+in progress — CCP-435 (Jan 1 1:12 PM CT, scheduled run)
+in progress — CCP-440 (Jan 1 1:12 PM CT, scheduled run)
+in progress — CCP-444 (Jan 1 1:12 PM CT, scheduled run)
 done — CCP-433 v2 (Jan 1 ~9 AM CT scheduled run; 0 credits; ready1a2d1ca562fbc182 SENT to Tyler only; renamed to Beaver Tree Services, dead Google Sites images removed; footer still says "photos from" per the spec, flagged)
 done — CCP-430 v1 (Jan 1 ~7 AM CT scheduled run; 0 credits; ready1a2d1642747ecd1d SENT to Tyler only; yellow-key hero, "See a rekey happen" pin-tumbler cutaway + rekey mailto; 15-20 minute arrival used vs 15 or less; typeset name; van and office photos i0.wp.com unseen)
 done — CCP-431 v1 (Jan 1 ~7 AM CT scheduled run; 0 credits; ready1a2d1642811af836 SENT to Tyler only; peeking-raccoon field guide, "Take the flashlight" 8-spot night house to call script/mailto; Sunday hours conflict left off; their header tel link is wrong; logo and 2 photos i0.wp.com unseen, content unknown)
