@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Beaver Tree &amp; Landscaping — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2324452f'/%3E%3Cpath d='M18 6H46C45 20 36 26 36 32S45 44 46 58H18C19 44 28 38 28 32S19 20 18 6Z' fill='%23dac8a8'/%3E%3Cpath d='M28 27q4 3 8 0M27 33q5 3 10 0M28 38q4 2 8 0' stroke='%23674847' stroke-width='2.5' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;800&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#24452f;--brown:#674847;--tan:#dac8a8;--white:#fff;--ink:#1d211a;--paper:#f3ead8;--leaf:#5d8a4a;--tooth:#e8912d;--water:#6f9a93}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 Mulish,system-ui,sans-serif}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+a{color:inherit}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--tooth);outline-offset:3px}
+.wrap{width:100%;max-width:1200px;margin-left:auto;margin-right:auto;padding-left:20px;padding-right:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:10px 22px;border:2.5px solid var(--ink);border-radius:8px;font:800 16px/1.2 Mulish,sans-serif;text-decoration:none;white-space:nowrap;box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s;cursor:pointer}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.solid{background:var(--forest);color:var(--white)}
+.light{background:var(--white);color:var(--ink)}
+header{background:var(--white);border-bottom:3px solid var(--ink);position:sticky;top:0;z-index:20}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.name{font:400 clamp(17px,2.3vw,27px)/1.1 "Young Serif",serif;color:var(--forest);text-decoration:none;display:flex;align-items:center;min-height:44px}
+nav{display:flex;gap:4px;margin-left:auto}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 10px;font-weight:800;font-size:15px;text-decoration:none;border-bottom:3px solid transparent}
+nav a:hover{border-color:var(--brown)}
+header .btn{min-height:46px;padding:8px 14px;box-shadow:3px 3px 0 var(--ink)}
+.bite{position:relative}
+.bite::after{content:"";position:absolute;left:0;right:0;top:-19px;height:20px;background:var(--edge) repeat-x;pointer-events:none;z-index:2}
+.hero{overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:36px;align-items:end;padding-top:48px}
+.copy{padding-bottom:76px;align-self:center}
+h1{font-size:clamp(34px,4.3vw,54px);color:var(--forest);letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--brown);display:block;text-wrap:balance}
+.sub{font-size:clamp(16px,1.5vw,20px);max-width:32em;margin:18px 0 26px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.art{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;height:520px;min-width:0}
+.photo{margin:0;position:relative;overflow:hidden;background:var(--forest) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' fill='none' stroke='%23dac8a8' stroke-opacity='.4' stroke-width='3'%3E%3Ccircle cx='60' cy='60' r='12'/%3E%3Ccircle cx='60' cy='60' r='26'/%3E%3Ccircle cx='60' cy='60' r='42'/%3E%3Ccircle cx='60' cy='60' r='58'/%3E%3C/svg%3E")}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.art .photo{height:470px;margin-bottom:46px;border:3px solid var(--ink);border-radius:200px 200px 10px 10px;box-shadow:8px 8px 0 var(--brown)}
+.art>svg{width:100%;height:100%;display:block}
+.chip{animation:fly .9s cubic-bezier(.2,.8,.3,1) both}
+@keyframes fly{from{opacity:0;transform:translate(-14px,18px)}}
+.strip{background:var(--forest);color:var(--white);--edge:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='20'%3E%3Cpath d='M0 20V2C2 15 19 18 22 8C25 18 42 15 44 2V20Z' fill='%2324452f'/%3E%3C/svg%3E")}
+.strip ul{list-style:none;margin-top:0;margin-bottom:0;display:grid;grid-template-columns:repeat(4,minmax(0,auto));justify-content:space-between;gap:18px;padding-top:20px;padding-bottom:26px}
+.strip li{min-width:0}
+.strip b{display:block;font:400 21px/1.2 "Young Serif",serif;color:var(--tan)}
+.strip span{font-size:14px}
+.creek{background:var(--tan);padding:70px 0 90px;--edge:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='20'%3E%3Cpath d='M0 20V2C2 15 19 18 22 8C25 18 42 15 44 2V20Z' fill='%23dac8a8'/%3E%3C/svg%3E")}
+.creek h2{font-size:clamp(36px,5.5vw,70px);color:var(--forest)}
+.lead{margin:12px 0 30px;max-width:36em}
+.game{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:28px;align-items:start}
+.game>*{min-width:0}
+.scene{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:var(--paper);box-shadow:8px 8px 0 var(--forest)}
+.scene svg{display:block;width:100%;height:auto}
+.scene figcaption{border-top:3px solid var(--ink);background:var(--white);padding:12px 16px;font-weight:800;min-height:74px;display:flex;align-items:center}
+.piece{transition:transform .55s cubic-bezier(.3,1.4,.5,1),opacity .3s}
+#water{transition:transform .8s ease}
+.ripple{animation:drift 5s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(22px)}}
+#pal.hop{animation:hop .55s ease}
+@keyframes hop{40%{transform:translateY(-18px)}}
+.awake,.nap,.cheer{display:none}
+#pal[data-mood="nap"] .nap,#pal:not([data-mood="nap"]) .awake,#pal[data-mood="cheer"] .cheer,.art .awake{display:inline}
+.controls{display:grid;gap:10px}
+.step{display:grid;grid-template-columns:56px minmax(0,1fr) auto;align-items:center;gap:10px;background:var(--white);border:2.5px solid var(--ink);border-radius:10px;padding:8px 10px}
+.step>svg{width:56px;height:34px;display:block}
+.step .lab{font-weight:800;line-height:1.25}
+.pm{display:flex;align-items:center;gap:4px}
+.pm button{width:46px;height:46px;border-radius:50%;border:2.5px solid var(--ink);background:var(--forest);color:var(--white);font:800 24px/1 Mulish,sans-serif;cursor:pointer;padding:0}
+.pm button[aria-disabled="true"]{background:var(--paper);color:var(--brown);border-style:dashed;cursor:default}
+.pm output{width:28px;text-align:center;font:400 24px "Young Serif",serif}
+.pm .yn{width:52px;border-radius:8px;font-size:15px;background:var(--white);color:var(--ink)}
+.pm .yn[aria-pressed="true"]{background:var(--brown);color:var(--white)}
+label.town{font-weight:800;display:grid;gap:4px;margin-top:6px}
+select{width:100%;min-height:50px;border:2.5px solid var(--ink);border-radius:10px;background:var(--white);font:600 16px Mulish,sans-serif;color:var(--ink);padding:0 12px}
+.out{margin-top:28px;background:var(--forest);color:var(--white);border:3px solid var(--ink);border-radius:14px;padding:24px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.out p{margin:0;font:400 clamp(20px,2.2vw,27px)/1.35 "Young Serif",serif;flex:1 1 380px;min-width:0}
+.out .cta .btn{box-shadow:4px 4px 0 var(--tan)}
+.out .btn.solid{background:var(--tan);color:var(--ink)}
+.story{padding:80px 0 90px;background:var(--paper)}
+.story .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr);gap:56px;align-items:center}
+.story .wrap>*{min-width:0}
+.year{font:400 clamp(112px,21vw,268px)/.86 "Young Serif",serif;color:var(--brown);margin:0 0 20px;letter-spacing:-.03em;background:repeating-radial-gradient(ellipse 60% 90% at 38% 62%,var(--brown) 0 9px,#8b6458 9px 12px);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.story h2{font-size:clamp(28px,3.2vw,42px);color:var(--forest);margin-bottom:14px}
+.story p{max-width:34em}
+.story .photo{width:100%;max-width:390px;aspect-ratio:4/5;justify-self:center;border:12px solid var(--white);outline:3px solid var(--ink);box-shadow:12px 12px 0 var(--forest);transform:rotate(2deg)}
+.contact{background:var(--brown);color:var(--white);padding:64px 0 76px;--edge:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='20'%3E%3Cpath d='M0 20V2C2 15 19 18 22 8C25 18 42 15 44 2V20Z' fill='%23674847'/%3E%3C/svg%3E")}
+.contact .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+.contact .wrap>*{min-width:0}
+.contact h2{font-size:clamp(32px,4vw,50px);margin-bottom:14px}
+.phone{display:inline-flex;align-items:center;min-height:60px;font:400 clamp(36px,5vw,62px)/1 "Young Serif",serif;color:var(--tan);text-decoration:none;white-space:nowrap}
+.links a{display:flex;align-items:center;min-height:44px;font-weight:800;overflow-wrap:anywhere}
+.hours{border:2px dashed var(--tan);border-radius:10px;padding:14px 18px;margin:18px 0 0}
+.hours b{display:block;color:var(--tan)}
+.towns{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+.towns li{border-bottom:1.5px solid rgba(218,200,168,.5);padding:9px 0;font:400 19px "Young Serif",serif}
+.closer{background:var(--forest);color:var(--white);text-align:center;padding:64px 0 70px;--edge:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='20'%3E%3Cpath d='M0 20V2C2 15 19 18 22 8C25 18 42 15 44 2V20Z' fill='%2324452f'/%3E%3C/svg%3E")}
+.closer h2{font-size:clamp(30px,4.6vw,56px);margin-bottom:24px}
+.closer .btn{background:var(--tan);color:var(--ink)}
+footer{background:var(--ink);color:var(--paper);font-size:14px;padding:24px 0}
+.mbar{display:none}
+@media(max-width:900px){
+.hero .wrap,.game,.story .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+.copy{padding-bottom:0}
+.hero .wrap{gap:24px;padding-top:28px}
+.art{height:440px}.art .photo{height:390px;margin-bottom:38px}
+.strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+.bar{flex-wrap:wrap;row-gap:0;padding-top:8px}
+nav{order:3;width:100%;justify-content:space-between;margin:0}
+}
+@media(max-width:600px){
+body{padding-bottom:74px}
+header{position:static}
+.bar{min-height:0}
+nav a{padding:0 2px;font-size:14px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px}
+nav{grid-column:1/-1}
+.name{font-size:17px}
+.cw{display:none}
+.hero .wrap{padding-top:18px;gap:16px;padding-left:16px;padding-right:16px}
+h1{font-size:clamp(31px,9vw,44px)}
+.sub{margin:10px 0 16px;font-size:16px;line-height:1.45}
+.cta{gap:10px}
+.copy .cta{flex-wrap:nowrap}
+.copy .btn{padding:8px 11px;font-size:14.5px;min-height:48px}
+.art{height:320px}
+.art .photo{height:280px;margin-bottom:30px;box-shadow:5px 5px 0 var(--brown)}
+.strip b{font-size:18px}
+.creek{padding:48px 0 64px}
+.scene{box-shadow:4px 4px 0 var(--forest)}
+.out{padding:18px}
+.out p{flex-basis:100%}
+.out .cta,.out .btn{width:100%}
+.out .btn{white-space:normal;text-align:center}
+.story{padding:56px 0 70px}
+.story .photo{max-width:300px}
+.mbar{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;padding:8px 10px;background:var(--white);border-top:3px solid var(--ink);z-index:30}
+.mbar .btn{box-shadow:none;min-height:48px;padding:6px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap bar">
+<a class="name" href="#top">Beaver Tree &amp; Landscaping</a>
+<nav aria-label="Main"><a href="https://www.beavertreellc.com/home">Home</a><a href="https://www.beavertreellc.com/get-to-know-us">Get to know us</a><a href="https://www.beavertreellc.com/contact">Contact</a></nav>
+<a class="btn solid" href="tel:+12625441426" aria-label="Call 262-544-1426"><span class="cw">Call&nbsp;</span>262-544-1426</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<div class="copy">
+<h1>Waukesha County’s tree work, <em>chewed down to size.</em></h1>
+<p class="sub">Tree removal, pruning, stump removal and emergency tree removal from a family-owned company, established in 1976.</p>
+<div class="cta"><a class="btn solid" href="tel:+12625441426">Call 262-544-1426</a><a class="btn light" href="#stack">Stack up your list</a></div>
+</div>
+<div class="art" data-hero>
+<figure class="photo"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQd81ou7jt1r_sstxQBemZppKuNIW3bjYNN7d25jZeWGXQKxX6eq-2IZ1BckeNeMv6AfPcBqtLWV4h7iJWxBfiu5wDblpl3wYQ6x64mu7BOUXMOOSx_qRMRxM_MNQSDJSbEMZVjlc4_hjQcWkxB5hTmGCvcUzDj3k7owapHztykqN2tC292f86l9xvI3GgZrMyLgYQuIWAvjQm8mQi-ixktl7cpkOUnUyyi9ga0m=w1280" alt="Beaver Tree Services at work" width="1000" height="1250" referrerpolicy="no-referrer" onerror="this.style.display='none'"></figure>
+<svg viewBox="0 0 300 462" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Drawing of a beaver gnawing a tree trunk down to a narrow waist, wood chips flying">
+<ellipse cx="150" cy="428" rx="146" ry="14" fill="#24452f"/>
+<g stroke="#1d211a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M52 4H164C162 90 160 170 150 214L119 282H101L66 214C56 170 56 90 52 4Z" fill="#674847"/>
+<path d="M101 298H119L150 358C160 385 160 405 188 428L140 422L116 434L94 422L66 434L52 422L22 430C50 405 55 385 66 358Z" fill="#674847"/>
+<path d="M66 214Q80 226 88 218Q94 232 106 228Q116 236 126 224Q138 228 150 214C132 250 117 262 116 280V300C118 320 134 332 150 358Q140 346 128 352Q120 338 108 345Q98 336 88 350Q78 344 66 358C82 332 102 320 104 300V280C102 262 84 250 66 214Z" fill="#dac8a8"/>
+<path d="M104 282q8 6 12-1M103 292q7 5 14 0" fill="none" stroke-width="3"/>
+<g fill="none" stroke-width="2.5"><path d="M82 236q8 7 15 2M104 242q8 7 16 0M122 238q7 4 13-3M94 256q7 6 13 2M111 262q7 4 11-3M95 318q7-6 13-1M111 320q8-5 14 2M84 332q7-7 14-2M106 332q8-6 14 0M126 338q6-3 11 3"/></g>
+<g fill="none" stroke="#dac8a8" stroke-width="3"><path d="M70 12C73 60 68 110 76 180M90 8C88 50 95 90 91 130M88 150q6 30 6 48M112 10C116 80 108 140 114 196M134 8c-3 40 3 70 0 98M134 126q4 30-5 66M150 20c-2 50 0 100-8 150M72 370c-4 22-10 36-24 48M96 372q2 20-6 40M120 370q-2 24 8 42M142 376q4 22 22 40"/></g>
+<path d="M60 60C30 52 22 32 24 18" fill="none" stroke="#674847" stroke-width="9"/>
+</g>
+<g stroke="#1d211a" stroke-width="3" fill="#5d8a4a"><path d="M24 22C2 24-2 6 4 0C22 0 28 10 24 22ZM26 22C30 4 46 0 52 6C48 20 40 24 26 22ZM30 40C16 52 2 46 2 38C12 28 24 30 30 40Z"/></g>
+<g fill="#dac8a8" stroke="#1d211a" stroke-width="3" stroke-linejoin="round">
+<path class="chip" d="M40 262l20-8 5 12-18 7Z"/><path class="chip" style="animation-delay:.15s" d="M22 300l13 3-5 14-11-5Z"/><path class="chip" style="animation-delay:.3s" d="M46 326l17 9-9 7Z"/><path class="chip" style="animation-delay:.1s" d="M172 214l8-18 10 8-6 15Z"/><path class="chip" style="animation-delay:.25s" d="M194 248l19-4-6 12Z"/><path class="chip" style="animation-delay:.4s" d="M30 228l10-12 8 9-7 9Z"/><path d="M12 418l24-8 7 10-22 8ZM54 436l18-6 8 8-16 5ZM250 432l17-7 9 9-18 5Z"/>
+</g>
+<g transform="translate(111 238)"><g id="beaver" stroke="#1d211a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M122 168C140 148 178 150 186 170C192 188 165 196 122 186Z" fill="#3b2c28"/>
+<path d="M136 161l34 29M152 154l29 25M128 176l16 13M134 187l36-32M150 193l34-30M126 172l22-20" stroke="#dac8a8" stroke-width="1.8" fill="none"/>
+<path d="M58 182C40 150 46 104 74 88C104 72 140 88 151 124C163 160 150 186 122 188H70Z" fill="#8a5a42"/>
+<path d="M62 180C50 152 56 122 74 108C96 122 100 158 88 186H70Z" fill="#dac8a8"/>
+<path d="M112 96q10 5 14 14M124 114q8 7 10 17M108 118q8 6 11 15M134 140q4 9 3 18M116 142q5 8 5 18M66 132q6 3 12 1M66 148q7 4 14 1M70 164q6 3 12 1" fill="none" stroke-width="2.5"/>
+<ellipse cx="118" cy="168" rx="27" ry="21" fill="#8a5a42"/>
+<path d="M88 188q4-12 22-10q16 2 16 10Z" fill="#3b2c28"/>
+<circle cx="95" cy="36" r="11" fill="#8a5a42"/><circle cx="95" cy="37" r="4" fill="#3b2c28" stroke="none"/>
+<path d="M34 84l-1 17h9l1-15M43 86l1 16h9l0-18" fill="#e8912d" stroke-width="3"/>
+<path d="M104 60C104 34 80 26 62 32C46 36 36 44 24 54C14 66 18 82 32 86C48 90 58 98 76 100C98 100 106 82 104 60Z" fill="#8a5a42"/>
+<path d="M22 70C30 62 46 66 54 76C50 88 38 88 30 85C24 82 21 76 22 70Z" fill="#dac8a8" stroke-width="3"/>
+<path d="M17 60C18 51 32 50 36 57C36 66 24 70 20 68Z" fill="#1d211a"/>
+<path d="M44 76L14 82M45 80L20 95M42 72L12 70" stroke-width="1.8" fill="none"/>
+<path d="M70 34q14 0 22 12M86 62q8 8 6 20M72 82q6 5 14 4" stroke-width="2.2" fill="none"/>
+<g class="awake"><circle cx="60" cy="53" r="6" fill="#1d211a" stroke="none"/><circle cx="58" cy="51" r="2" fill="#fff" stroke="none"/><path d="M51 43q8-5 16-1" fill="none" stroke-width="3"/></g>
+<path class="nap" d="M52 53q8 7 16 0" fill="none" stroke-width="3.5"/>
+<path d="M82 112C68 132 48 134 30 122C26 112 34 106 42 110C52 116 64 112 70 100" fill="#8a5a42"/>
+<path d="M31 121l-9-2M30 115l-10-5M35 110l-7-7" fill="none" stroke-width="3"/>
+</g></g>
+</svg>
+</div>
+</div>
+</section>
+
+<section class="strip bite" aria-label="At a glance">
+<ul class="wrap">
+<li><b>Since 1976</b><span>Over four decades of tree work</span></li>
+<li><b>Family-owned</b><span>Grown largely by word of mouth</span></li>
+<li><b>Waukesha County</b><span>Waukesha, Mukwonago, Delafield and more</span></li>
+<li><b>Emergencies</b><span>Monday through Saturday (24 Hour Emergency Calls)</span></li>
+</ul>
+</section>
+
+<section class="creek bite" id="stack">
+<div class="wrap">
+<h2>Stack up your list</h2>
+<p class="lead">Every job on your to-do list is another piece of the beaver’s dam. Add what you need, watch the creek rise, then send us the list.</p>
+<div class="game">
+<figure class="scene">
+<svg viewBox="0 0 800 480" role="img" aria-labelledby="sceneT"><title id="sceneT">A creek where a beaver dam grows with each job you add</title>
+<rect width="800" height="480" fill="#f3ead8"/>
+<circle cx="130" cy="78" r="38" fill="#e8912d" stroke="#1d211a" stroke-width="3"/>
+<path d="M190 70h150M220 86h90M420 50h120M450 66h130" stroke="#674847" stroke-width="3" stroke-linecap="round"/>
+<g fill="#24452f"><path id="pines" d="M0 270V170L20 190 14 160 40 118 66 160 58 158 84 200 70 196 92 228 110 206 102 204 128 162 122 164 150 124 178 164 170 162 196 204 182 200 200 232 226 216 216 214 244 176 238 178 262 146 286 180 278 178 304 216 292 214 310 238 340 214 332 214 356 180 350 182 374 150 398 184 390 182 416 220 404 216 424 236 452 210 444 210 470 170 464 172 490 132 516 174 508 172 534 212 522 210 544 236 572 214 564 214 590 178 616 214 608 212 640 240 800 200V480H0Z"/></g>
+<path d="M0 262Q400 236 800 262V480H0Z" fill="#674847"/>
+<path d="M40 300q60-8 110 0M230 280q80-10 150 0M470 290q70-9 140 2M120 340q90-8 170 0M420 345q100-10 220 0M200 395q120-8 210 0" fill="none" stroke="#dac8a8" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+<g id="water"><path d="M0 0q25-9 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0V300H0Z" fill="#6f9a93" stroke="#1d211a" stroke-width="3"/>
+<g class="ripple" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"><path d="M80 18q14-6 28 0t28 0M300 24q14-6 28 0t28 0M520 16q14-6 28 0t28 0M180 52h60M420 60h80M640 44h50"/></g></g>
+<g id="dam"></g>
+<g stroke="#1d211a" stroke-width="3"><path d="M0 424q50-10 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0V480H0Z" fill="#55827c"/><path class="ripple" d="M60 446h70M190 462h110M360 444h80M470 466h90M610 448h80" stroke="#fff" fill="none" stroke-linecap="round"/>
+<path d="M0 250Q60 244 72 270C92 320 60 380 96 480H0Z" fill="#24452f"/>
+<path d="M800 226Q690 214 652 244C676 262 720 270 724 320C730 380 706 420 718 480H800Z" fill="#24452f"/>
+<path d="M14 250l-4-22M24 250l4-28M36 252l10-20M770 224l-6-24M782 224l6-30M30 300q14 20 6 44M752 300q-12 30 4 56M40 400q16 18 12 44" fill="none" stroke="#5d8a4a" stroke-width="5" stroke-linecap="round"/></g>
+<g transform="translate(638 66) scale(.88)"><g id="pal" data-mood="nap" style="transform-box:fill-box"></g></g>
+</svg>
+<figcaption id="beaverSays">Your creek is clear and the beaver is napping. Tap a + to drop in the first piece.</figcaption>
+</figure>
+<div class="controls">
+<div class="step" data-k="down"><svg viewBox="-64 -34 128 68" aria-hidden="true"></svg><span class="lab" id="l-down">Trees to take down</span><span class="pm" role="group" aria-labelledby="l-down"><button type="button" data-d="-1" aria-label="One fewer tree to take down">−</button><output>0</output><button type="button" data-d="1" aria-label="One more tree to take down">+</button></span></div>
+<div class="step" data-k="prune"><svg viewBox="-64 -34 128 68" aria-hidden="true"></svg><span class="lab" id="l-prune">Trees to prune</span><span class="pm" role="group" aria-labelledby="l-prune"><button type="button" data-d="-1" aria-label="One fewer tree to prune">−</button><output>0</output><button type="button" data-d="1" aria-label="One more tree to prune">+</button></span></div>
+<div class="step" data-k="stump"><svg viewBox="-64 -34 128 68" aria-hidden="true"></svg><span class="lab" id="l-stump">Stumps to remove</span><span class="pm" role="group" aria-labelledby="l-stump"><button type="button" data-d="-1" aria-label="One fewer stump to remove">−</button><output>0</output><button type="button" data-d="1" aria-label="One more stump to remove">+</button></span></div>
+<div class="step" data-k="storm"><svg viewBox="-64 -34 128 68" aria-hidden="true"></svg><span class="lab" id="l-storm">Storm damage?</span><span class="pm" role="group" aria-labelledby="l-storm"><button type="button" class="yn" data-s="0" aria-pressed="true">No</button><button type="button" class="yn" data-s="1" aria-pressed="false">Yes</button></span></div>
+<label class="town">Your town<select id="town"><option value="">Choose your town</option><option>Waukesha</option><option>Mukwonago</option><option>Delafield</option><option>North Prairie</option><option>Wales</option><option>New Berlin</option><option>Pewaukee</option><option>Oconomowoc</option><option>Muskego</option><option>Brookfield</option></select></label>
+</div>
+</div>
+<div class="out">
+<p id="sum" aria-live="polite">Nothing on your list yet. Add a tree, a stump or storm damage above.</p>
+<div class="cta"><a class="btn solid" id="call" href="tel:+12625441426">Call 262-544-1426</a><a class="btn light" id="mail" href="mailto:info@beavertreellc.com">Email us</a></div>
+</div>
+</div>
+</section>
+
+<section class="story">
+<div class="wrap">
+<div>
+<p class="year">1976</p>
+<h2>It started with one man’s passion for trees.</h2>
+<p>Bill Spellman established the business in 1976 and turned his passion for trees into a thriving business. He had a hands-on approach, worked with his children, and became well known and respected in the community. Much of the company’s growth came by word of mouth.</p>
+<p>Bill has since passed away. The family-owned company he started, known as Beaver Tree Services, continues to uphold his high standards.</p>
+</div>
+<figure class="photo"><img src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQd2FJ47Ib4yTs9VuL0T0lNq3QSouHgw3gWpqgfwGAHcwFeM7QPjVp6EwcamJ-LbdkAcntFsv6ib5DOfL1TkdnXaIbTM4q4eW_v8LuMcfAfujie2JzfY5LJR0BxpHoGPt6oDPsC5LORBgvBlD_GwlnH9H8PCTTzFl_yfvqtGQEUtfCGvE_0FdeY-85CCZ9FF2G5GSEYDjs8Uw2-IQ_j6wAuXg7Dq9qwL9nUjo6JKuRw=w1600" alt="Beaver Tree Services at work" width="600" height="750" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></figure>
+</div>
+</section>
+
+<section class="contact bite">
+<div class="wrap">
+<div>
+<h2>Talk trees with us</h2>
+<a class="phone" href="tel:+12625441426">262-544-1426</a>
+<div class="links"><a href="mailto:info@beavertreellc.com?subject=Estimate%20request">info@beavertreellc.com</a><a href="https://www.facebook.com/profile.php?id=100094769347847">Find us on Facebook</a></div>
+<p class="hours"><b>Hours</b>Monday through Saturday (24 Hour Emergency Calls)</p>
+</div>
+<div>
+<h2>Around Waukesha County</h2>
+<ul class="towns"><li>Waukesha</li><li>Mukwonago</li><li>Delafield</li><li>North Prairie</li><li>Wales</li><li>New Berlin</li><li>Pewaukee</li><li>Oconomowoc</li><li>Muskego</li><li>Brookfield</li></ul>
+</div>
+</div>
+</section>
+
+<section class="closer bite">
+<div class="wrap">
+<h2>A first look at your new site</h2>
+<a class="btn" href="tel:+12625441426">Call 262-544-1426</a>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Beaver Tree &amp; Landscaping site. Services, hours, history and photos from beavertreellc.com.</div></footer>
+
+<div class="mbar"><a class="btn solid" href="tel:+12625441426">Call 262-544-1426</a><a class="btn light" href="#stack">Your list</a></div>
+
+<script>
+(function(){
+var NS='http://www.w3.org/2000/svg';
+var INK=' stroke="#1d211a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"';
+var ART={
+down:'<g'+INK+'><rect x="-50" y="-23" width="110" height="46" rx="12" fill="#8a5a42"/><path d="M-20-12h34M22-12h24M-26 2h18M0 4h46M-16 14h40M34 14h14" fill="none" stroke="#dac8a8" stroke-width="2.5"/><ellipse cx="-46" cy="0" rx="15" ry="23" fill="#dac8a8"/><ellipse cx="-46" cy="0" rx="9" ry="15" fill="none" stroke-width="2"/><ellipse cx="-46" cy="1" rx="3.5" ry="6" fill="none" stroke-width="2"/></g>',
+prune:'<g'+INK+'><path d="M-58 14Q-10 8 56-8M-22 10L-2-14M12 4L34 20" fill="none" stroke-width="10"/><path d="M-58 14Q-10 8 56-8M-22 10L-2-14M12 4L34 20" fill="none" stroke="#8a5a42" stroke-width="5"/><g fill="#5d8a4a" stroke-width="2.5"><path d="M-6-12q-4-20 18-20q2 18-18 20ZM-4-12q-22 2-24-16q20-6 24 16ZM52-8q-2-22 12-20q8 16-12 20ZM54-7q10 20-8 24q-10-14 8-24ZM34 20q18-8 24 8q-16 10-24-8ZM32 20q4 18-14 12q-2-14 14-12ZM-38 12q-20-2-20-18q20-4 20 18ZM-32 12q4 20-16 20q-4-18 16-20ZM18 0q-2-24 18-22q2 20-18 22Z"/></g></g>',
+stump:'<g'+INK+'><path d="M-34-12V14Q-36 24-54 30L-30 28-18 32-2 27 16 32 30 27 54 30Q36 24 34 14V-12Z" fill="#674847"/><path d="M-22 2v18M-6 8v14M10 2v20M24 6v14" fill="none" stroke="#dac8a8" stroke-width="2.5"/><ellipse cx="0" cy="-12" rx="34" ry="15" fill="#dac8a8"/><ellipse cx="0" cy="-12" rx="22" ry="9" fill="none" stroke-width="2"/><ellipse cx="2" cy="-12" rx="9" ry="3.5" fill="none" stroke-width="2"/></g>',
+storm:'<g'+INK+'><path d="M-58 2L-46-2-56-10-40-9-42-17-28-12 6-13 16-30 28-26 22-11 44-8 58-16 51-3 62 2 48 5 55 16 38 11-24 14-36 22-40 13-55 15-46 7Z" fill="#dac8a8"/><path d="M-30-11L32-7 38 10-28 12Z" fill="#674847"/><path d="M-18-3h18M8 3h20M-16 6h10" fill="none" stroke="#dac8a8" stroke-width="2.5"/><path d="M6-34L-4-22h9L-3-9" fill="none" stroke="#e8912d" stroke-width="5"/></g>'
+};
+document.querySelectorAll('.step').forEach(function(s){s.querySelector('svg').innerHTML=ART[s.dataset.k]});
+var pal=document.getElementById('pal');
+var clone=document.getElementById('beaver').cloneNode(true);clone.removeAttribute('id');pal.appendChild(clone);
+pal.insertAdjacentHTML('beforeend','<g class="nap" fill="#1d211a" style="font:32px \'Young Serif\',serif"><text x="8" y="34">z</text><text x="-20" y="6" font-size="24">z</text></g><g class="cheer" stroke="#e8912d" stroke-width="6" stroke-linecap="round" fill="none"><path d="M40 16L30-4M70 12V-12M108 18l14-18"/></g>');
+
+/* pyramid slots, filled from the middle out */
+var slots=[];
+[[400,[348,452,244,556,140,660]],[352,[400,296,504,192,608]],[306,[348,452,244,556]],[258,[400]]].forEach(function(r,i){var y=[400,356,312,268][i];r[1].forEach(function(x){slots.push([x,y])})});
+var dam=document.getElementById('dam'),pieces=[],n={down:0,prune:0,stump:0,storm:0},MAX=5,lastTotal=0;
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function place(p,i){var s=slots[i];p.el.style.transform='translate('+s[0]+'px,'+s[1]+'px) rotate('+[-3,2,-1,4,-2][i%5]+'deg)'}
+function add(k){var g=document.createElementNS(NS,'g');g.setAttribute('class','piece');g.innerHTML=ART[k];var p={k:k,el:g};pieces.push(p);
+  var s=slots[pieces.length-1];if(!reduce){g.style.transform='translate('+s[0]+'px,-60px)'}dam.appendChild(g);g.getBoundingClientRect();place(p,pieces.length-1)}
+function remove(k){for(var i=pieces.length-1;i>=0;i--)if(pieces[i].k===k){pieces[i].el.remove();pieces.splice(i,1);break}pieces.forEach(place)}
+function plural(c,one,many){return c+' '+(c===1?one:many)}
+function items(){var a=[];if(n.down)a.push(plural(n.down,'tree','trees')+' to take down');if(n.prune)a.push(plural(n.prune,'tree','trees')+' to prune');if(n.stump)a.push(plural(n.stump,'stump','stumps')+' to remove');return a}
+function join(a){return a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1]}
+function render(){
+  var total=pieces.length,town=document.getElementById('town').value,a=items(),where=town?' in '+town:'';
+  document.querySelectorAll('.step').forEach(function(s){var k=s.dataset.k;
+    if(k==='storm'){s.querySelectorAll('.yn').forEach(function(b){b.setAttribute('aria-pressed',String(+b.dataset.s===n.storm))});return}
+    s.querySelector('output').textContent=n[k];
+    s.querySelectorAll('button').forEach(function(b){var d=+b.dataset.d;b.setAttribute('aria-disabled',String(d<0?n[k]===0:n[k]===MAX))})});
+  var level=total?392-total*10:404;
+  document.getElementById('water').style.transform='translateY('+level+'px)';
+  var mood=!total?'nap':total>=9?'cheer':'up';pal.setAttribute('data-mood',mood);
+  var say=!total?'Your creek is clear and the beaver is napping. Tap a + to drop in the first piece.':
+    total===1?'One piece in. The beaver is wide awake.':
+    total<5?total+' pieces in. The beaver is paying attention.':
+    total<9?total+' pieces in. The water is rising and the beaver approves.':
+    total<16?total+' pieces in. That is a serious dam, and the beaver is cheering.':'All 16 pieces in. The beaver has never been prouder.';
+  document.getElementById('beaverSays').textContent=say;
+  if(total!==lastTotal&&total>lastTotal){pal.classList.remove('hop');pal.getBoundingClientRect();pal.classList.add('hop')}
+  lastTotal=total;
+  var sum;
+  if(!total)sum=town?'Nothing on your list yet for '+town+'. Add a tree, a stump or storm damage above.':'Nothing on your list yet. Add a tree, a stump or storm damage above.';
+  else if(!a.length)sum='Your list: storm damage'+where+'.';
+  else sum='Your list: '+join(a)+(n.storm?', plus storm damage':'')+where+'.';
+  document.getElementById('sum').textContent=sum;
+  var call=document.getElementById('call');
+  call.innerHTML=n.storm?'<span>24 Hour Emergency Calls<br>262-544-1426</span>':'Call 262-544-1426';
+  var lines=a.slice();if(n.storm)lines.push('Storm damage');
+  var body='Hello,\n\n'+(total?'I would like to request an estimate. Here is my list:\n- '+lines.join('\n- '):'I would like to request an estimate for tree work.')+'\n\n'+(town?'My town: '+town:'My town: ')+'\nMy name: \nMy phone number: \n\nThank you';
+  var subject=(n.storm?'Storm damage':'Estimate request')+(town?' in '+town:'');
+  var mail=document.getElementById('mail');
+  mail.textContent=total?'Email my list':'Email us';
+  mail.href='mailto:info@beavertreellc.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+}
+document.querySelector('.controls').addEventListener('click',function(e){
+  var b=e.target.closest('button');if(!b)return;var k=b.closest('.step').dataset.k;
+  if(k==='storm'){var v=+b.dataset.s;if(v===n.storm)return;n.storm=v;v?add('storm'):remove('storm')}
+  else{var d=+b.dataset.d,nv=n[k]+d;if(nv<0||nv>MAX)return;n[k]=nv;d>0?add(k):remove(k)}
+  render()});
+document.getElementById('town').addEventListener('change',render);
+render();
+})();
+</script>
+</body>
+</html>

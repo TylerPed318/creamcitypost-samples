@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>YM Locksmith — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f214d'/%3E%3Ccircle cx='20' cy='32' r='13' fill='%23f5c518'/%3E%3Ccircle cx='16' cy='32' r='4' fill='%230f214d'/%3E%3Cpath d='M30 27h28l3 5-3 5h-5l-4-5-4 5h-4l-3-4-3 4h-5z' fill='%23f5c518'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@900&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0f214d;--blue:#193d6d;--yellow:#f5c518;--white:#fff;--mist:#eef2f8;--line:#cfd8e8;--ink:#1a2440;--red:#c4271b;--green:#137a43;--brass:#d9b25a;--steel:#b9c4d6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:400 17px/1.55 "Red Hat Text",system-ui,sans-serif;color:var(--ink);background:var(--white)}
+h1,h2,h3,.brand,.disp{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:900;line-height:1.02;color:var(--navy);letter-spacing:-.015em}
+h2{font-size:clamp(34px,5vw,60px)}
+.wrap{width:100%;max-width:1180px;margin-inline:auto;padding-inline:24px}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+header{position:sticky;top:0;z-index:30;background:var(--white);border-bottom:3px solid var(--navy)}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:70px}
+.brand{font-size:clamp(21px,2.6vw,29px);text-decoration:none;white-space:nowrap;margin-right:auto;display:flex;align-items:center;min-height:44px}
+.brand b{background:var(--yellow);padding:2px 7px 4px;border-radius:5px;margin-right:7px}
+nav{display:flex;gap:6px}
+nav a{min-height:44px;display:flex;align-items:center;padding:0 12px;font-weight:700;text-decoration:none;color:var(--navy)}
+nav a:hover{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--yellow)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 22px;border:3px solid var(--navy);border-radius:10px;font:700 17px "Red Hat Text",system-ui,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;background:var(--white);color:var(--navy);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 5px 0 var(--navy)}
+.btn.y{background:var(--yellow);color:var(--navy)}
+.btn.n{background:var(--navy);color:var(--white)}
+.btn.n:hover{box-shadow:0 5px 0 var(--yellow)}
+header .btn{min-height:46px;padding:0 16px}
+/* hero */
+.hero{overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:40px;padding-top:52px;padding-bottom:150px;align-items:start}
+.hero .wrap>*{min-width:0}
+h1{font-size:clamp(44px,5.7vw,76px);line-height:.98}
+h1 span{display:block}
+h1 .u{background:linear-gradient(transparent 66%,var(--yellow) 66% 93%,transparent 93%);display:inline}
+.sub{margin-top:20px;font-size:19px;max-width:30em}
+.sub strong{color:var(--navy)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.stage{position:relative;isolation:isolate;margin-top:70px}
+.frame{position:relative;z-index:2;border:10px solid var(--white);border-radius:18px;box-shadow:0 0 0 3px var(--navy),18px 22px 0 3px var(--blue);aspect-ratio:4/3;overflow:hidden;background:var(--blue);max-width:600px;margin-left:auto}
+.frame img,.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.frame svg.fb,.shot svg.fb{position:absolute;inset:0;width:100%;height:100%}
+.bigkey{position:absolute;z-index:1;width:230%;right:-10%;top:calc(100% - 95px);pointer-events:none;filter:drop-shadow(0 8px 0 rgba(15,33,77,.14))}
+/* proof */
+.cutedge{display:block;width:100%;height:54px;margin-bottom:-1px}
+.proof{background:var(--yellow);padding:18px 0 34px}
+.proof ul{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.proof li{color:var(--navy);font-weight:500;font-size:15px;border-top:4px solid var(--navy);padding-top:12px}
+.proof li b{display:block;font:900 clamp(20px,2.3vw,27px)/1.1 "Red Hat Display",system-ui,sans-serif;margin-bottom:4px}
+/* lock section */
+.demo{padding:76px 0 84px;background:var(--white)}
+.sos{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;border:4px solid var(--navy);border-radius:16px;padding:20px 24px;margin-bottom:64px;box-shadow:10px 10px 0 var(--yellow)}
+.sos h3{font-size:clamp(25px,3vw,34px)}
+.sos p{max-width:34em}
+.demo .lead{font-size:19px;max-width:38em;margin-top:14px}
+.bench{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:28px;margin-top:34px;align-items:start}
+.bench>*{min-width:0}
+.rig{background:var(--navy);border-radius:22px;padding:22px;color:var(--white)}
+.keys{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.keys button{display:flex;flex-direction:column;align-items:center;gap:4px;min-height:74px;padding:10px;border-radius:12px;border:3px solid #7e92bd;background:transparent;color:var(--white);font:700 17px "Red Hat Text",system-ui,sans-serif;cursor:pointer}
+.keys button svg{width:min(150px,100%);height:30px}
+.keys button[aria-pressed=true]{background:var(--white);color:var(--navy);border-color:var(--yellow);box-shadow:0 0 0 2px var(--yellow)}
+.keys button:focus-visible,.rig :focus-visible{outline-color:var(--yellow)}
+.view{background:var(--mist);border-radius:14px;margin-top:14px;padding:6px;touch-action:pan-y;cursor:ew-resize;user-select:none}
+.view svg{display:block;width:100%;height:auto}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin-top:10px;list-style:none}
+.legend li{display:flex;align-items:center;gap:7px}
+.legend i{width:14px;height:14px;border-radius:3px;display:inline-block}
+.slide{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;margin-top:14px}
+.slide label{font-size:14px;font-weight:700;display:block}
+input[type=range]{width:100%;height:44px;accent-color:var(--yellow);cursor:pointer}
+.rig .btn{border-color:var(--yellow)}
+.rig .btn:hover{box-shadow:0 5px 0 #7a6210}
+.out{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;align-items:center;background:var(--white);color:var(--ink);border-radius:14px;padding:14px 16px;margin-top:16px;border-left:10px solid var(--blue);min-height:138px}
+.out.open{border-left-color:var(--green)}.out.jam{border-left-color:var(--red)}
+.out svg{width:92px;height:92px}
+.out b{display:block;font:900 25px/1.1 "Red Hat Display",system-ui,sans-serif;color:var(--navy)}
+.out.open b{color:var(--green)}.out.jam b{color:var(--red)}
+.cyl{transform-origin:46px 46px;transition:transform .55s cubic-bezier(.5,0,.2,1.3)}
+.open .cyl{transform:rotate(90deg)}
+.jam .cyl{animation:rattle .45s}
+@keyframes rattle{20%,60%{transform:rotate(9deg)}40%,80%{transform:rotate(-3deg)}}
+.rekeyrow{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:16px}
+.rekeyrow p{font-size:15px;flex:1 1 220px}
+.why{border:3px solid var(--navy);border-radius:22px;padding:22px}
+.why h3{font-size:29px}
+fieldset{border:0;margin-top:16px;min-width:0}
+legend{font-weight:700;margin-bottom:8px;color:var(--navy)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;display:flex}
+.chips input{position:absolute;opacity:0;width:100%;height:100%;cursor:pointer}
+.chips span{display:flex;align-items:center;min-height:46px;padding:0 15px;border:2px solid var(--blue);border-radius:30px;font-weight:700;font-size:15px;color:var(--navy)}
+.chips input:checked+span{background:var(--navy);border-color:var(--navy);color:var(--white)}
+.chips input:focus-visible+span{outline:3px solid var(--blue);outline-offset:3px}
+.why label.t{display:block;font-weight:700;color:var(--navy);margin:16px 0 8px}
+select{width:100%;min-height:48px;font:500 16px "Red Hat Text",system-ui,sans-serif;color:var(--navy);border:2px solid var(--blue);border-radius:10px;padding:0 12px;background:var(--white)}
+.mail{white-space:pre-line;background:var(--mist);border-radius:12px;padding:14px;margin-top:16px;font-size:15px;overflow-wrap:anywhere}
+.why .btn{width:100%;margin-top:12px}
+.note{font-size:14px;margin-top:12px}
+.svc{margin-top:64px}
+.svc h3{font-size:clamp(28px,3vw,38px);margin-bottom:16px}
+.svc dl{border-top:4px solid var(--navy)}
+.svc dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:6px 24px;padding:16px 0;border-bottom:1px solid var(--line)}
+.svc dt{font:900 20px/1.2 "Red Hat Display",system-ui,sans-serif;color:var(--navy)}
+/* story */
+.story{background:var(--mist);padding:84px 0}
+.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.story .wrap>*{min-width:0}
+.shot{position:relative;aspect-ratio:4/3;max-width:600px;width:100%;background:var(--blue);border-radius:180px 180px 16px 16px;overflow:hidden;border:10px solid var(--white);box-shadow:0 0 0 3px var(--navy)}
+.story p{margin-top:16px;max-width:34em}
+.eta{margin-top:24px;border-left:8px solid var(--yellow);padding-left:18px}
+.eta b{display:block;font:900 clamp(30px,3.6vw,44px)/1.05 "Red Hat Display",system-ui,sans-serif;color:var(--navy)}
+/* contact */
+.contact{padding:84px 0;background:var(--navy);color:var(--white)}
+.contact h2,.contact h3{color:var(--white)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px}
+.contact .wrap>*{min-width:0}
+.tel{display:inline-block;font:900 clamp(38px,6.4vw,80px)/1.1 "Red Hat Display",system-ui,sans-serif;color:var(--yellow);text-decoration:none;white-space:nowrap;margin:18px 0;min-height:48px}
+.towns{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.towns li{border:2px solid #6f84b3;border-radius:30px;padding:5px 13px;font-size:15px}
+.card{background:var(--white);color:var(--ink);border-radius:18px;padding:26px;border-top:12px solid var(--yellow)}
+.card h3{color:var(--navy);font-size:26px}
+.card p{margin-top:14px;overflow-wrap:anywhere}
+.card a.row{display:flex;align-items:center;min-height:44px;font-weight:700}
+.card .btn{margin-top:14px;width:100%}
+.closer{background:var(--yellow);padding:64px 0;text-align:center}
+.closer h2{font-size:clamp(32px,5vw,56px)}
+.closer .cta{justify-content:center}
+footer{padding:28px 0;font-size:14px;background:var(--white)}
+.bar{display:none}
+@media(max-width:960px){
+ .hero .wrap,.bench,.story .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .hero .wrap{gap:36px;padding-top:36px;padding-bottom:84px}
+ .stage{margin-top:0}
+ .bigkey{width:128%;right:-14%;top:auto;bottom:-70px}
+ .frame{margin:0 auto}
+ .shot{margin:0 auto}
+ .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+ body{padding-bottom:76px}
+ .wrap{padding-inline:16px}
+ nav{display:none}
+ header .wrap{gap:10px;min-height:64px}
+ .brand{font-size:19px}
+ header .btn{padding:0 12px;font-size:15px}
+ .hero .wrap{padding-top:20px;gap:18px}
+ h1{font-size:clamp(38px,11.3vw,56px)}
+ .sub{font-size:16px;margin-top:12px;line-height:1.45}
+ .cta{flex-wrap:nowrap;gap:8px;margin-top:16px}
+ .cta .btn{font-size:15px;padding:0 12px;min-width:0}
+ .cta .btn.y{flex:1}
+ .frame{border-width:6px;box-shadow:0 0 0 3px var(--navy),8px 10px 0 3px var(--blue);width:calc(100% - 10px);margin-left:2px}
+ .bigkey{width:112%;right:-7%;bottom:-54px}
+ .cutedge{height:32px}
+ .hero .wrap{padding-bottom:70px}
+ .demo,.story,.contact{padding:56px 0}
+ .sos{margin-bottom:44px;padding:18px}
+ .sos .btn{width:100%}
+ .rig{padding:14px;margin-inline:-6px}
+ .why{padding:18px}
+ .out{grid-template-columns:62px minmax(0,1fr);gap:12px;padding:12px;min-height:150px;font-size:15px}
+ .out svg{width:62px;height:62px}
+ .out b{font-size:21px}
+ .svc dl div{grid-template-columns:minmax(0,1fr)}
+ .shot{border-radius:110px 110px 14px 14px}
+ .bar{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--navy);padding:10px 12px}
+ .bar .btn{min-height:48px;border-color:var(--yellow);font-size:16px}
+}
+@media(max-width:360px){.brand{font-size:17px}header .btn{font-size:13px;padding:0 8px}.cta .btn{font-size:13px;padding:0 8px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="brand" href="https://ymlocksmith.com/"><b>YM</b>Locksmith</a>
+ <nav aria-label="Main"><a href="https://ymlocksmith.com/">Home</a><a href="https://ymlocksmith.com/?page_id=191">Contact / Book</a></nav>
+ <a class="btn y" href="tel:+12626995565" aria-label="Call YM Locksmith at (262) 699-5565">(262) 699-5565</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+ <div>
+  <h1><span>Locked out?</span> <span class="u">We come to you.</span></h1>
+  <p class="sub">Emergency lockouts for homes, businesses and vehicles from a locally owned mobile locksmith in Brookfield. <strong>Service is available 24 hours a day, 7 days a week.</strong></p>
+  <div class="cta"><a class="btn y" href="tel:+12626995565">Call (262) 699-5565</a><a class="btn" href="https://ymlocksmith.com/?page_id=191">Book a visit</a></div>
+ </div>
+ <div class="stage" data-hero>
+  <div class="frame">
+   <svg class="fb" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#193d6d"/><g fill="none" stroke="#f5c518" stroke-width="10"><circle cx="200" cy="130" r="62"/><path d="M200 112a16 16 0 0 1 9 29l8 35h-34l8-35a16 16 0 0 1 9-29z" fill="#f5c518" stroke="none"/></g><path d="M0 262h60v-18l18 18h40l24-24h22l22 22h50v-16h30l16 16h118v40H0z" fill="#0f214d"/></svg>
+   <img src="https://i0.wp.com/ymlocksmith.com/wp-content/uploads/2025/03/YM-Locksmith-Locksmith-in-Brookfield-WI.jpg?w=1400" width="1400" height="1050" alt="YM Locksmith service vehicle" referrerpolicy="no-referrer" onerror="this.style.display='none'">
+  </div>
+  <svg class="bigkey" viewBox="0 0 1000 190" aria-hidden="true">
+   <path fill="#f5c518" stroke="#0f214d" stroke-width="5" stroke-linejoin="round" d="M60 8H170L226 52V66H262V62L285 62L303 90H327L345 72L362 72L392 116H416L446 66H470L500 96H524L542 78H560L602 132H626L668 74H690L716 102H740L764 78L790 66H900L978 108L946 146H262V140H226V138L170 182H60L10 132V58ZM62 70a25 25 0 1 0 .1 0z" fill-rule="evenodd"/>
+   <path d="M270 122H915" stroke="#c99c06" stroke-width="9" stroke-linecap="round"/><path d="M270 134H925" stroke="#fff3bd" stroke-width="4" stroke-linecap="round"/>
+   <path d="M92 30h68l42 34v62l-42 34H92" fill="none" stroke="#c99c06" stroke-width="5" stroke-linejoin="round"/>
+   <path d="M226 52v86" stroke="#0f214d" stroke-width="5"/>
+  </svg>
+ </div>
+</div></section>
+
+<svg class="cutedge" viewBox="0 0 1200 54" preserveAspectRatio="none" aria-hidden="true"><path fill="#f5c518" d="M0 54V20H60L84 44H112L136 20H170L186 36H214L246 4H290L336 50H362L398 14H440L458 32H486L504 14H560L598 52H624L662 14H700L716 30H746L772 4H820L854 38H882L906 14H960L1000 54H1024L1058 20H1100L1120 40H1146L1166 20H1200V54Z"/></svg>
+<section class="proof" aria-label="At a glance"><div class="wrap"><ul>
+ <li><b>24 hours, 7 days</b>Service is available day and night.</li>
+ <li><b>Licensed &amp; insured</b>Fully licensed, insured and trained.</li>
+ <li><b>Cost upfront</b>Know what it will cost before the work.</li>
+ <li><b>No-damage entry</b>Cars opened without damage.</li>
+</ul></div></section>
+
+<section class="demo" id="rekey"><div class="wrap">
+ <div class="sos">
+  <div><h3>Locked out right now?</h3><p>Skip the reading and call. Home, business or vehicle, we come to you.</p></div>
+  <a class="btn y" href="tel:+12626995565">Call (262) 699-5565</a>
+ </div>
+
+ <h2>See a rekey happen.</h2>
+ <p class="lead">Rekeying changes the pins inside your lock so old keys stop working, and it costs less than replacing the locks. Slide a key in, then rekey the lock and try again.</p>
+
+ <div class="bench">
+  <div class="rig">
+   <div class="keys" role="group" aria-label="Choose a key">
+    <button type="button" data-k="old" aria-pressed="true">Old key<svg viewBox="0 0 150 30" aria-hidden="true"><path fill="#f5c518" d="M14 2l12 8h4v-2h8l6 7h8l5-7h9l8 12h8l8-12h8l5 4h9l5-4h10l13 9-9 7H30v-2h-4l-12 6L3 21V9z"/><circle cx="12" cy="15" r="4" fill="#0f214d"/></svg></button>
+    <button type="button" data-k="new" aria-pressed="false">New key<svg viewBox="0 0 150 30" aria-hidden="true"><path fill="#b9c4d6" d="M14 2l12 8h4l8 10h8l8-10h8l5 5h9l8 9h8l9-14h9l4 4h8l5-4h13l13 9-9 7H30v-2h-4l-12 6L3 21V9z"/><circle cx="12" cy="15" r="4" fill="#0f214d"/></svg></button>
+   </div>
+   <div class="view" id="view">
+    <svg id="lock" viewBox="72 30 596 338" role="img" aria-label="Cutaway of a pin tumbler lock with five pin stacks">
+     <rect x="190" y="34" width="462" height="332" rx="22" fill="#b9c4d6" stroke="#0f214d" stroke-width="4"/>
+     <rect x="190" y="170" width="450" height="176" fill="#d9b25a"/>
+     <rect x="190" y="244" width="450" height="70" fill="#5b4a1f"/>
+     <g id="chambers"></g>
+     <g id="key"><path id="keyShape" stroke="#0f214d" stroke-width="3" stroke-linejoin="round"/><path id="groove" stroke="#0f214d" stroke-opacity=".35" stroke-width="4"/></g>
+     <g id="pins"></g>
+     <path id="shear" d="M182 170H660" stroke="#0f214d" stroke-width="3" stroke-dasharray="10 7"/>
+     <path d="M190 170V346" stroke="#0f214d" stroke-width="5" stroke-dasharray="74 70 60"/>
+     <g id="marks"></g>
+    </svg>
+   </div>
+   <ul class="legend"><li><i style="background:#f5c518"></i>Key pins</li><li><i style="background:#5d7fc4"></i>Driver pins</li><li><i style="background:#eef2f8"></i>Springs</li><li><i style="background:#d9b25a"></i>Plug (the part that turns)</li><li><i style="border-top:3px dashed #fff;height:3px;border-radius:0"></i>Shear line</li></ul>
+   <div class="slide">
+    <div><label for="pos">Slide the key (or drag on the lock)</label><input id="pos" type="range" min="0" max="100" value="58"></div>
+    <button type="button" class="btn y" id="go">Slide it in</button>
+   </div>
+   <div class="out" id="out">
+    <svg viewBox="0 0 92 92" aria-hidden="true"><circle cx="46" cy="46" r="43" fill="#b9c4d6" stroke="#0f214d" stroke-width="4"/><g class="cyl"><circle cx="46" cy="46" r="29" fill="#d9b25a" stroke="#0f214d" stroke-width="4"/><path d="M42 24h8v14l-4 5 4 5v20h-8V54l4-5-4-5z" fill="#0f214d"/></g></svg>
+    <div aria-live="polite"><b id="head"></b><span id="msg"></span></div>
+   </div>
+   <div class="rekeyrow"><button type="button" class="btn y" id="rekeyBtn">Rekey this lock</button><p id="pinned" aria-live="polite">This lock is pinned for the old key.</p></div>
+  </div>
+
+  <form class="why" onsubmit="return false">
+   <h3>Why are you rekeying?</h3>
+   <fieldset><legend>What happened</legend><div class="chips">
+    <label><input type="radio" name="why" value="I just moved in" checked><span>I just moved in</span></label>
+    <label><input type="radio" name="why" value="A tenant moved out"><span>A tenant moved out</span></label>
+    <label><input type="radio" name="why" value="I lost a key"><span>I lost a key</span></label>
+   </div></fieldset>
+   <fieldset><legend>Where</legend><div class="chips">
+    <label><input type="radio" name="place" value="home" checked><span>My home</span></label>
+    <label><input type="radio" name="place" value="business"><span>My business</span></label>
+   </div></fieldset>
+   <label class="t" for="town">Town</label>
+   <select id="town"><option>Brookfield</option><option>Wauwatosa</option><option>West Allis</option><option>New Berlin</option><option>Elm Grove</option><option>Menomonee Falls</option><option>Greenfield</option><option>Waukesha</option><option value="">Somewhere nearby</option></select>
+   <p class="mail" id="preview" aria-live="polite"></p>
+   <a class="btn n" id="mailto" href="mailto:office@ymlocksmith.com">Email this request</a>
+   <a class="btn y" href="tel:+12626995565">Call (262) 699-5565</a>
+  </form>
+ </div>
+
+ <div class="svc">
+  <h3>What we come out for</h3>
+  <dl>
+   <div><dt>Emergency lockouts</dt><dd><p>Homes, businesses and vehicles. <a href="tel:+12626995565">Call (262) 699-5565</a>.</p></dd></div>
+   <div><dt>Car lockouts and car keys</dt><dd>Keys that are missing, stolen, locked inside or broken.</dd></div>
+   <div><dt>Home locks and rekeying</dt><dd>Residential locks, rekeying and heavy-duty deadbolts.</dd></div>
+   <div><dt>Commercial locks</dt><dd>Master key systems and high-security locks.</dd></div>
+   <div><dt>Lock installation and repair</dt><dd>For locks that are broken, sticking or outdated.</dd></div>
+   <div><dt>Safe opening</dt><dd>A forgotten combination or a lock that won't work.</dd></div>
+  </dl>
+ </div>
+</div></section>
+
+<section class="story"><div class="wrap">
+ <div class="shot">
+  <svg class="fb" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#193d6d"/><g fill="#f5c518"><g id="k"><circle cx="90" cy="110" r="28"/><path d="M82 130h16v110l-8 12-8-12v-22l10-8-10-8v-12l10-8-10-8z"/><circle cx="90" cy="106" r="9" fill="#193d6d"/></g><use href="#k" x="110"/><use href="#k" x="220"/></g><path d="M30 70h340" stroke="#fff" stroke-width="8" stroke-linecap="round"/></svg>
+  <img src="https://i0.wp.com/ymlocksmith.com/wp-content/uploads/2025/03/Locksmith-Shop-Brookfield-Wi-.jpg?w=1400" width="1400" height="1050" loading="lazy" alt="Locks on display at the YM Locksmith office in Brookfield" referrerpolicy="no-referrer" onerror="this.style.display='none'">
+ </div>
+ <div>
+  <h2>Locally owned. Mobile by design.</h2>
+  <p>YM Locksmith comes to your door, your business or your parking spot. The office is on N. Barker Road in Brookfield.</p>
+  <div class="eta"><b>About 15–20 minutes</b>Our usual time to Brookfield, depending on traffic and location.</div>
+  <p><strong>Pay your way:</strong> cash, credit, debit, Zelle, Venmo or Cash App.</p>
+ </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+ <div>
+  <h2>Call, and tell us where you are.</h2>
+  <a class="tel" href="tel:+12626995565">(262) 699-5565</a>
+  <p>Service is available 24 hours a day, 7 days a week.</p>
+  <ul class="towns" aria-label="Service area"><li>Brookfield</li><li>Wauwatosa</li><li>West Allis</li><li>New Berlin</li><li>Elm Grove</li><li>Menomonee Falls</li><li>Greenfield</li><li>Waukesha</li><li>and nearby</li></ul>
+ </div>
+ <div class="card">
+  <h3>YM Locksmith</h3>
+  <p>1305 N. Barker Rd, Suite 2A<br>Brookfield, WI 53045</p>
+  <a class="row" href="mailto:office@ymlocksmith.com">office@ymlocksmith.com</a>
+  <a class="row" href="https://ymlocksmith.com/">Home</a>
+  <a class="btn n" href="https://ymlocksmith.com/?page_id=191">Contact / book</a>
+ </div>
+</div></section>
+
+<section class="closer"><div class="wrap"><h2>A first look at your new site</h2><div class="cta"><a class="btn n" href="tel:+12626995565">Call (262) 699-5565</a></div></div></section>
+</main>
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official YM Locksmith site. Services, service area, contact details and photos from ymlocksmith.com.</div></footer>
+<div class="bar"><a class="btn y" href="tel:+12626995565">Call (262) 699-5565</a><a class="btn" href="https://ymlocksmith.com/?page_id=191">Book</a></div>
+
+<script>
+(()=>{
+const $=id=>document.getElementById(id);
+/* Geometry: shear line SL, blade bottom KB. A cut's height is KB - (BT + depth).
+   Key pin length = (KB - SL) - cut height, so the matching key puts every split on SL. */
+const SL=170,BT=250,KB=312,REST=302,TOP=50,DRIVER=44,FACE=190,LEN=450,TRAVEL=470;
+const U=[60,140,220,300,380], CUTS={old:[10,30,0,40,20],new:[30,10,40,10,0]};
+const lenFor=d=>(KB-SL)-(KB-(BT+d));
+let key='old',pinned='old',p=.58,anim=0,shown=[...CUTS.old].map(lenFor);
+const depth=(u,k)=>{let d=0;CUTS[k].forEach((c,i)=>d=Math.max(d,c-Math.max(0,Math.abs(u-U[i])-10)));return Math.max(d,(u-402)*1.05)};
+const NS='http://www.w3.org/2000/svg';
+const el=(g,n,a)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);g.appendChild(e);return e};
+const stacks=U.map(u=>{const x=FACE+u;
+ el($('chambers'),'rect',{x:x-16,y:TOP-4,width:32,height:248-TOP+4,fill:'#33456f'});
+ el($('chambers'),'rect',{x:x-19,y:TOP-10,width:38,height:8,rx:3,fill:'#0f214d'});
+ return{x,spring:el($('pins'),'path',{fill:'none',stroke:'#eef2f8','stroke-width':3.5,'stroke-linejoin':'round'}),
+  drv:el($('pins'),'rect',{x:x-13,width:26,height:DRIVER,rx:4,fill:'#5d7fc4',stroke:'#0f214d','stroke-width':3}),
+  pin:el($('pins'),'path',{fill:'#f5c518',stroke:'#0f214d','stroke-width':3,'stroke-linejoin':'round'})}});
+function keyPath(k){
+ let d=`M${-8} ${BT-8}H0V${BT}`;
+ for(let u=2;u<=LEN;u+=2)d+=`L${u} ${Math.min(BT+depth(u,k),301)}`;
+ d+=`L${LEN-14} ${KB}H0V${KB+10}H-8L-40 ${KB+36}H-96L-120 ${KB+6}V${BT-14}L-96 ${BT-38}H-40L-8 ${BT-8}Z`;
+ d+=`M-92 ${(BT+KB)/2}a14 14 0 1 0 28 0a14 14 0 1 0-28 0Z`;
+ return d}
+function draw(){
+ const sx=FACE-(1-p)*TRAVEL;
+ $('key').setAttribute('transform',`translate(${sx} 0)`);
+ $('keyShape').setAttribute('d',keyPath(key));$('keyShape').setAttribute('fill',key=='old'?'#f5c518':'#e4eaf4');$('keyShape').setAttribute('fill-rule','evenodd');
+ $('groove').setAttribute('d',`M8 ${KB-9}H${LEN-40}`);
+ $('marks').textContent='';
+ const bad=[];
+ stacks.forEach((s,i)=>{
+  const u=s.x-sx, bottom=(u>=0&&u<=LEN)?Math.min(REST,BT+depth(u,key)):REST;
+  const top=bottom-shown[i], dTop=top-DRIVER;
+  const target=bottom-lenFor(CUTS[pinned][i]);
+  const off=p>=1&&Math.abs(target-SL)>.5;
+  if(off)bad.push(i+1);
+  s.pin.setAttribute('d',`M${s.x-13} ${top+3}q0-3 3-3h20q3 0 3 3V${bottom-10}L${s.x+4} ${bottom}h-8L${s.x-13} ${bottom-10}Z`);
+  s.drv.setAttribute('y',dTop);
+  let d=`M${s.x} ${TOP-2}`;const h=(dTop-TOP)/7;
+  for(let j=1;j<7;j++)d+=`L${s.x+(j%2?10:-10)} ${TOP+h*j}`;
+  s.spring.setAttribute('d',d+`L${s.x} ${dTop}`);
+  if(off){el($('marks'),'rect',{x:s.x-21,y:SL-16,width:42,height:32,rx:7,fill:'none',stroke:'#c4271b','stroke-width':6})}
+ });
+ const open=p>=1&&!bad.length;
+ $('shear').setAttribute('stroke',open?'#137a43':'#0f214d');$('shear').setAttribute('stroke-width',open?7:3);$('shear').setAttribute('stroke-dasharray',open?'none':'10 7');
+ return bad}
+const list=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
+let last='';
+function render(){
+ const bad=draw();let cls='',h,m;
+ if(p<=0){h='Key is out';m=`Slide the ${key} key in to try the lock.`}
+ else if(p<1){h='Keep sliding';m=`The pins ride up and down over the ${key} key's cuts.`}
+ else if(!bad.length){cls='open';h='It opens.';m=`Every pin stack splits right at the shear line, so the plug turns with the ${key} key.`}
+ else{cls='jam';h='Jammed.';m=`With the ${key} key, ${bad.length>1?'pins':'pin'} ${list(bad)} (counting from the front) ${bad.length>1?'cross':'crosses'} the shear line, so the plug can't turn.`}
+ const sig=h+m;if(sig!==last){last=sig;$('out').className='out '+cls;$('head').textContent=h;$('msg').textContent=m}
+ $('pos').value=Math.round(p*100);$('pos').setAttribute('aria-valuetext',p>=1?'Key all the way in':p<=0?'Key out':Math.round(p*100)+' percent in');
+ $('go').textContent=p>=1?'Pull it out':'Slide it in'}
+const still=matchMedia('(prefers-reduced-motion: reduce)');
+function tween(ms,step){cancelAnimationFrame(anim);if(still.matches){step(1);return}
+ let t0;const f=t=>{t0??=t;const k=Math.min(1,(t-t0)/ms);step(k);if(k<1)anim=requestAnimationFrame(f)};anim=requestAnimationFrame(f)}
+const settle=()=>{shown=CUTS[pinned].map(lenFor)};
+function slideTo(to,from=p){settle();tween(1300*Math.abs(to-from)+1,k=>{p=k>=1?to:from+(to-from)*k;render()})}
+document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{
+ key=b.dataset.k;document.querySelectorAll('[data-k]').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ p=0;render();slideTo(1,0)});
+$('go').onclick=()=>slideTo(p>=1?0:1);
+$('pos').oninput=e=>{cancelAnimationFrame(anim);settle();p=e.target.value/100;render()};
+let drag=null;const v=$('view');
+v.onpointerdown=e=>{cancelAnimationFrame(anim);settle();drag={x:e.clientX,p};v.setPointerCapture(e.pointerId)};
+v.onpointermove=e=>{if(!drag)return;p=Math.max(0,Math.min(1,drag.p+(e.clientX-drag.x)/(v.clientWidth*.7)));if(p>.97)p=1;render()};
+v.onpointerup=v.onpointercancel=()=>drag=null;
+$('rekeyBtn').onclick=()=>{
+ settle();const from=[...shown];pinned=pinned=='old'?'new':'old';const to=CUTS[pinned].map(lenFor);
+ $('rekeyBtn').textContent=pinned=='new'?'Pin it back':'Rekey this lock';
+ $('pinned').textContent=pinned=='new'?'Rekeyed: new key pins are in. The new key works and the old key doesn\'t.':'This lock is pinned for the old key.';
+ tween(700,k=>{shown=from.map((a,i)=>a+(to[i]-a)*k);render()})};
+function mail(){
+ const why=document.querySelector('[name=why]:checked').value,place=document.querySelector('[name=place]:checked').value,town=$('town').value;
+ const where=town?`in ${town}`:'near Brookfield';
+ const line=`${why}, and I'd like to have the locks at my ${place} ${where} rekeyed. Please tell me the cost and when you can come out.`;
+ $('preview').textContent=`Hello YM Locksmith,\n\n${line}\n\nThank you`;
+ $('mailto').href='mailto:office@ymlocksmith.com?subject='+encodeURIComponent(`Rekey request, my ${place} ${where}`)+'&body='+encodeURIComponent(`Hello YM Locksmith,\n\n${line}\n\nThank you`)}
+document.querySelector('.why').addEventListener('change',mail);
+mail();render();
+})();
+</script>
+</body>
+</html>

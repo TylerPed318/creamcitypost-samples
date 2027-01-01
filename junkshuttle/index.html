@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Junkshuttle — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230e2038'/%3E%3Cpath d='M38 10v28c0 10-6 15-14 15-6 0-10-3-12-7' fill='none' stroke='%23ffee00' stroke-width='11'/%3E%3Ccircle cx='52' cy='50' r='7' fill='%23e3261e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&family=Passion+One:wght@700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0e2038;--navy2:#172c4a;--yellow:#ffee00;--red:#e3261e;--red2:#b8140d;--white:#fff;--paper:#fffdf0;--mute:#c5d0e0;
+--disp:"Passion One",Impact,sans-serif;--body:"Figtree",system-ui,sans-serif;--mono:"Share Tech Mono",ui-monospace,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--yellow);color:var(--navy);font:500 17px/1.5 var(--body)}
+a{color:inherit}
+h1,h2,h3{font-family:var(--disp);text-transform:uppercase;line-height:.92;margin:0;font-weight:900}
+h2{font-size:clamp(2.7rem,7vw,5rem)}
+p{margin:0}
+.wrap{width:100%;max-width:1200px;margin-left:auto;margin-right:auto;padding-left:18px;padding-right:18px}
+:focus-visible{outline:4px solid var(--red);outline-offset:3px}
+.dark :focus-visible{outline-color:var(--yellow)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:var(--white);border-bottom:6px solid var(--red)}
+header .wrap{display:flex;align-items:center;gap:14px;justify-content:space-between;min-height:68px}
+.logo{display:flex;align-items:center;min-height:44px;text-decoration:none;font:900 clamp(1.75rem,3.2vw,2.5rem)/1 var(--disp);text-transform:uppercase;white-space:nowrap}
+.logo span{color:var(--yellow)}
+nav{display:flex;gap:2px}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 9px;text-decoration:none;font-weight:700;font-size:.93rem;white-space:nowrap}
+nav a:hover{color:var(--yellow);text-decoration:underline;text-underline-offset:5px}
+.hcall{display:flex;align-items:center;min-height:46px;padding:0 14px;background:var(--yellow);color:var(--navy);font-weight:800;text-decoration:none;border-radius:4px;white-space:nowrap;font-size:.98rem}
+.hcall:hover{background:var(--white)}
+.mnav{display:none}
+.dark :focus-visible,header :focus-visible{outline-color:var(--yellow)}
+header .hcall:focus-visible{outline-color:var(--white)}
+
+/* hero */
+.hero{position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:44px;align-items:center;padding-top:54px;padding-bottom:64px}
+.hero .wrap>*{min-width:0}
+.tag{display:inline-flex;align-items:center;gap:10px;font:400 .95rem/1.2 var(--mono);text-transform:uppercase;letter-spacing:.06em;margin-bottom:18px}
+.tag b{background:var(--red);color:var(--white);font:900 1.05rem/1 var(--disp);padding:6px 9px 5px;border-radius:3px;letter-spacing:.04em;white-space:nowrap}
+h1{font-size:clamp(3rem,8.5vw,7rem);line-height:.9}
+h1 em{display:block;font-style:normal;color:var(--red);white-space:nowrap}
+h1 i{font-style:normal;display:block;white-space:nowrap}
+h1 em span{display:block}
+@media(max-width:940px){h1{font-size:clamp(2.6rem,12vw,6.5rem)}h1 em span{display:inline}}
+.lead{font-size:clamp(1.02rem,1.6vw,1.25rem);max-width:31em;margin-top:20px;font-weight:500}
+.btns{display:flex;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 24px;border-radius:4px;border:3px solid var(--navy);font-weight:800;text-decoration:none;white-space:nowrap;font-size:1.05rem}
+.btn.red{background:var(--red);border-color:var(--red);color:var(--white)}
+.btn.red:hover{background:var(--red2);border-color:var(--red2)}
+.btn.line:hover{background:var(--navy);color:var(--yellow)}
+.sign{margin:0;background:var(--navy);color:var(--white);border-radius:14px;padding:10px;box-shadow:14px 14px 0 var(--red);max-width:620px;width:100%;justify-self:end}
+.signtop{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:2px 6px 10px;font:900 clamp(1.3rem,2.4vw,1.9rem)/1 var(--disp);text-transform:uppercase}
+.signtop .plat{display:flex;align-items:center;gap:9px}
+.num{display:inline-grid;place-items:center;width:1.35em;height:1.35em;border-radius:50%;background:var(--yellow);color:var(--navy);flex:none}
+.signtop svg{width:54px;height:22px;flex:none}
+.shot{position:relative;aspect-ratio:1200/630;background:#ffee00;border-radius:6px;overflow:hidden}
+.shot svg,.shot img{position:absolute;inset:0;width:100%;height:100%}
+.shot img{object-fit:cover;display:block}
+figcaption{display:flex;justify-content:space-between;gap:10px;padding:10px 6px 1px;font:400 .88rem/1.3 var(--mono);text-transform:uppercase}
+figcaption span:last-child{color:var(--yellow);white-space:nowrap}
+
+/* proof */
+.proof{background:var(--navy);color:var(--white);border-top:6px solid var(--red)}
+.proof ul{list-style:none;margin-top:0;margin-bottom:0;padding-top:20px;padding-bottom:20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.proof li{border-left:5px solid var(--yellow);padding-left:12px;font-size:.93rem;color:var(--mute);line-height:1.3}
+.proof strong{display:block;font:900 clamp(1.6rem,2.8vw,2.3rem)/1 var(--disp);text-transform:uppercase;color:var(--white);margin-bottom:3px}
+
+/* departures */
+.dep{background:var(--navy);color:var(--white);padding:64px 0 76px;border-top:2px dashed #ffffff40}
+.dephead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 40px;margin-bottom:28px}
+.dephead h2{color:var(--yellow)}
+.dephead p{max-width:28em;color:var(--mute)}
+.console{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:24px;align-items:start}
+.console>*{min-width:0}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend,.lab{display:block;font:900 1.55rem/1 var(--disp);text-transform:uppercase;padding:0;margin-bottom:10px}
+.loads{display:grid;gap:8px}
+.load{display:grid;grid-template-columns:54px minmax(0,1fr);gap:12px;align-items:center;width:100%;min-height:66px;padding:9px 12px 9px 9px;text-align:left;font:inherit;color:var(--white);background:var(--navy2);border:2px solid #ffffff38;border-radius:8px;cursor:pointer}
+.load:hover{border-color:var(--yellow)}
+.load[aria-pressed=true]{background:var(--yellow);border-color:var(--yellow);color:var(--navy)}
+.load b{display:block;font-weight:800;line-height:1.2}
+.load small{display:block;font-size:.86rem;line-height:1.3;opacity:.92;margin-top:2px}
+.gauge{height:40px;border:2px solid currentColor;border-radius:3px;display:flex;align-items:flex-end;padding:2px}
+.gauge i{display:block;width:100%;background:currentColor;border-radius:1px}
+label.lab{margin-top:22px}
+select{width:100%;min-height:54px;font:700 1.08rem var(--body);color:var(--navy);background:var(--white);border:3px solid var(--yellow);border-radius:8px;padding:0 12px}
+.board{background:#02060d;border-radius:16px;padding:18px 18px 12px;border:3px solid #3a4c6b;box-shadow:0 22px 0 -8px #00000055}
+.bhead{display:flex;justify-content:space-between;align-items:center;gap:10px;font:900 clamp(1.5rem,3vw,2.1rem)/1 var(--disp);text-transform:uppercase;color:var(--yellow);padding-bottom:12px;border-bottom:3px solid var(--red)}
+.bhead span:last-child{font:400 .85rem/1 var(--mono);color:var(--mute)}
+.row{padding:12px 0 13px;border-bottom:1px solid #ffffff22}
+.row .k{display:block;font:400 .82rem/1 var(--mono);letter-spacing:.14em;color:#93a6c4;margin-bottom:7px}
+.flaps{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:3px;max-width:calc(var(--n)*46px);perspective:300px}
+.c{position:relative;aspect-ratio:5/8;background:linear-gradient(#17253d 0 50%,#0f1b30 50%);border-radius:3px;display:grid;place-items:center;font:400 1.5rem/1 var(--mono);color:var(--white);container-type:inline-size;overflow:hidden}
+.c span{font-size:115cqw;line-height:1}
+.c::after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:#02060dcc}
+.c.f span{animation:flip .07s linear}
+@keyframes flip{from{transform:rotateX(-85deg);opacity:.4}to{transform:rotateX(0)}}
+.rate .c{color:var(--yellow)}
+.rate .flaps{max-width:calc(var(--n)*70px)}
+.trio{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.6fr) minmax(0,1.1fr);gap:16px;align-items:end}
+.trio>*{min-width:0}
+.trio .row{border:0}
+.bfoot{font:400 .85rem/1.4 var(--mono);color:var(--mute);border-top:1px solid #ffffff22;padding-top:10px}
+.pass{margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) 150px;background:var(--paper);color:var(--navy);border-radius:12px;overflow:hidden}
+.pass>*{min-width:0}
+.pmain{padding:20px 22px 22px}
+.pmain h3{font-size:1.7rem;color:var(--red);margin-bottom:8px}
+.sum{font-size:1.2rem;font-weight:800;line-height:1.35}
+.cav{margin-top:8px;font-size:.95rem}
+.say{margin-top:14px;padding:12px 14px;background:#0e203810;border-left:5px solid var(--red);border-radius:0 6px 6px 0;font-size:.97rem}
+.say b{display:block;font:400 .8rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+.pass .btns{margin-top:16px;flex-wrap:wrap}
+.stub{border-left:3px dashed var(--navy);background:var(--red);color:var(--white);padding:18px 12px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;gap:14px}
+.stub .big{font:900 3.6rem/1 var(--disp)}
+.stub small{font:400 .8rem/1.3 var(--mono);text-transform:uppercase;display:block}
+.bars{width:100%;height:44px;background:repeating-linear-gradient(90deg,var(--white) 0 3px,transparent 3px 5px,var(--white) 5px 6px,transparent 6px 11px,var(--white) 11px 16px,transparent 16px 18px)}
+.gate{margin-top:52px;padding-top:32px;border-top:3px dashed #ffffff45}
+.gate h3{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:6px}
+.gate>p{color:var(--mute);margin-bottom:18px}
+.items{display:flex;flex-wrap:wrap;gap:9px}
+.items button{min-height:48px;padding:0 17px;font:800 1rem var(--body);color:var(--white);background:var(--navy2);border:2px solid #ffffff45;border-radius:40px;cursor:pointer}
+.items button:hover{border-color:var(--yellow)}
+.items button[aria-pressed=true]{background:var(--white);color:var(--navy);border-color:var(--white)}
+.verdict{margin-top:20px;display:grid;grid-template-columns:330px minmax(0,1fr);gap:28px;align-items:center;background:var(--paper);color:var(--navy);border-radius:12px;padding:20px 24px;min-height:128px}
+.verdict>*{min-width:0}
+.stamp{justify-self:center;text-align:center;font:900 2.4rem/.95 var(--disp);text-transform:uppercase;border:5px double currentColor;border-radius:8px;padding:12px 16px 10px;transform:rotate(-4deg)}
+.stamp.go{color:#0a6b33}.stamp.no{color:var(--red2)}.stamp.bin,.stamp.quote{color:var(--navy)}
+.stamp.hit{animation:hit .28s ease-out}
+@keyframes hit{from{transform:rotate(-4deg) scale(1.5);opacity:0}}
+.verdict a{display:inline-flex;align-items:center;min-height:44px;font-weight:800}
+
+/* route */
+.route{padding:76px 0 72px}
+.route h2 span{color:var(--red)}
+.route .intro{max-width:36em;margin-top:14px;font-size:1.1rem}
+.stops{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;position:relative}
+.stops::before{content:"";position:absolute;left:30px;right:30px;top:24px;height:14px;background:var(--red);border-radius:8px}
+.stops li{position:relative;min-width:0}
+.stops .num{width:62px;height:62px;background:var(--white);border:9px solid var(--navy);font:900 1.6rem/1 var(--disp);position:relative}
+.stops h3{font-size:2rem;margin:16px 0 8px}
+.sort{margin-top:52px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:30px;align-items:center;background:var(--navy);color:var(--white);border-radius:14px;padding:26px 32px}
+.sort>*{min-width:0}
+.sort .pct{font:900 clamp(4.5rem,11vw,8rem)/.85 var(--disp);color:var(--yellow);white-space:nowrap}
+.sort .pct small{font-size:.35em;text-transform:uppercase;color:var(--white)}
+.sort p{font-size:1.08rem;max-width:34em}
+
+/* contact */
+.contact{background:var(--white);padding:72px 0;border-top:6px solid var(--navy)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:48px;align-items:start}
+.contact .wrap>*{min-width:0}
+.lines{list-style:none;margin:28px 0 0;padding:0}
+.lines li{--l:var(--red);position:relative;padding:0 0 18px 34px;font-size:.98rem}
+.lines li:nth-child(even){--l:var(--navy)}
+.lines li::before{content:"";position:absolute;left:6px;top:0;bottom:0;width:8px;background:var(--l)}
+.lines li::after{content:"";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:var(--white);border:5px solid var(--navy)}
+.lines li:last-child::before{bottom:auto;height:12px}
+.lines h3{font-size:1.5rem;line-height:1.05;margin-bottom:3px}
+.card{background:var(--yellow);border:4px solid var(--navy);border-radius:14px;padding:26px 24px;box-shadow:12px 12px 0 var(--navy)}
+.card h3{font-size:2.2rem}
+.tel{display:flex;align-items:center;min-height:56px;font:900 clamp(2.5rem,4.2vw,3.2rem)/1 var(--disp);text-decoration:none;white-space:nowrap}
+.card dl{margin:10px 0 18px}
+.card dt{font:400 .8rem/1 var(--mono);text-transform:uppercase;letter-spacing:.12em;margin-top:16px}
+.card dd{margin:5px 0 0;font-weight:700}
+.card .btn{width:100%}
+.themes{margin-top:34px}
+.themes p{font:400 .85rem/1 var(--mono);text-transform:uppercase;letter-spacing:.1em;margin-bottom:12px}
+.themes ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.themes li{font:900 1.9rem/1.05 var(--disp);text-transform:uppercase;border-bottom:3px dashed var(--navy);padding-bottom:8px}
+
+.close{background:var(--red);color:var(--white);padding:62px 0;text-align:center}
+.close h2{max-width:12em;margin:0 auto}
+.close .btns{justify-content:center}
+.close .btn.red{background:var(--yellow);border-color:var(--yellow);color:var(--navy)}
+.close .btn.line{border-color:var(--white)}
+.close .btn.line:hover{background:var(--white);color:var(--navy)}
+.close :focus-visible{outline-color:var(--yellow)}
+footer{background:var(--navy);color:var(--mute);padding:28px 0;font-size:.88rem}
+.bar{display:none}
+
+@media(max-width:1120px){header nav{display:none}.mnav{display:flex;overflow-x:auto;background:var(--white);border-bottom:2px solid var(--navy);justify-content:safe center;padding:0 8px}.mnav a{color:var(--navy)}.mnav a:hover{color:var(--red2)}.mnav :focus-visible{outline-offset:-4px}}
+@media(max-width:940px){
+.hero .wrap,.console,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+.sign{justify-self:center}
+.proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+.stops{grid-template-columns:minmax(0,1fr)}
+.stops::before{left:24px;right:auto;top:20px;bottom:40px;width:14px;height:auto}
+.stops li{display:grid;grid-template-columns:62px minmax(0,1fr);gap:0 18px;align-items:start}
+.stops li .num{grid-row:span 2}
+.stops h3{margin:4px 0 6px}
+.verdict{grid-template-columns:minmax(0,1fr);gap:14px;text-align:center}
+}
+@media(max-width:600px){
+body{padding-bottom:70px}
+header .wrap{padding-left:14px;padding-right:14px;gap:8px;min-height:64px}
+.logo{font-size:1.7rem}
+.hcall{font-size:.9rem;padding:0 10px}
+.mnav{justify-content:flex-start}
+.hero .wrap{padding-top:16px;padding-bottom:40px;gap:20px}
+.tag{font-size:.75rem;margin-bottom:12px;gap:8px}
+h1{font-size:clamp(2.6rem,13.2vw,5.4rem)}
+.lead{margin-top:12px;line-height:1.4}
+.btns{margin-top:16px;gap:8px}
+.hero .btn{padding:0 14px;font-size:.98rem}
+.sign{box-shadow:7px 7px 0 var(--red);padding:8px}
+.dep{padding:48px 0 56px}
+.dep .wrap{padding-left:14px;padding-right:14px}
+.board{padding:14px 10px 10px}
+.flaps{gap:2px}
+.trio{grid-template-columns:minmax(0,1.3fr) minmax(0,.6fr) minmax(0,1.1fr);gap:10px}
+.pass{grid-template-columns:minmax(0,1fr)}
+.stub{border-left:0;border-top:3px dashed var(--navy);flex-direction:row;flex-wrap:wrap;justify-content:space-between;padding:14px 18px}
+.stub .bars{height:28px}
+.pmain{padding:18px 16px}
+.pass .btn{flex:1 1 100%}
+.sort{grid-template-columns:minmax(0,1fr);gap:10px;padding:22px 20px}
+.route,.contact{padding:52px 0}
+.card{box-shadow:7px 7px 0 var(--navy);padding:22px 18px}
+.close .btn{padding:0 14px;font-size:.98rem}
+.bar{display:grid;grid-template-columns:1.5fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:8px 10px;background:var(--navy);border-top:4px solid var(--yellow)}
+.bar a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:4px;font-weight:800;text-decoration:none;white-space:nowrap;background:var(--yellow);color:var(--navy)}
+.bar a+a{background:var(--white)}
+.bar :focus-visible{outline-color:var(--red);outline-offset:-5px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Junk<span>shuttle</span></a>
+    <nav aria-label="Main">
+      <a href="https://junkshuttle.com/junk-removal-service.php">Junk removal</a><a href="https://junkshuttle.com/dumpster-rental-service.php">Dumpster rental</a><a href="https://junkshuttle.com/pricing.php">Pricing</a><a href="https://junkshuttle.com/locations.php">Service areas</a><a href="https://junkshuttle.com/faq.php">FAQ</a><a href="https://junkshuttle.com/contact.php">Contact</a>
+    </nav>
+    <a class="hcall" href="tel:+12625445865" aria-label="Call Junkshuttle at (262) 544-5865">(262) 544-5865</a>
+  </div>
+</header>
+<nav class="mnav" aria-label="Pages">
+  <a href="https://junkshuttle.com/junk-removal-service.php">Junk removal</a><a href="https://junkshuttle.com/dumpster-rental-service.php">Dumpster rental</a><a href="https://junkshuttle.com/pricing.php">Pricing</a><a href="https://junkshuttle.com/locations.php">Service areas</a><a href="https://junkshuttle.com/faq.php">FAQ</a><a href="https://junkshuttle.com/contact.php">Contact</a>
+</nav>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="tag"><b>544-JUNK</b> Waukesha, Wisconsin</p>
+      <h1><i>Your junk</i> <em><span>departs </span><span>here.</span></em></h1>
+      <p class="lead">Junk removal and dumpster rental from Waukesha. Flat rates by truck space, with labor and disposal included.</p>
+      <div class="btns">
+        <a class="btn red" href="tel:+12625445865">Call (262) 544-5865</a>
+        <a class="btn line" href="https://junkshuttle.com/contact.php">Get a quote</a>
+      </div>
+    </div>
+    <figure class="sign" data-hero>
+      <div class="signtop"><span class="plat"><span class="num">1</span>Now boarding</span>
+        <svg viewBox="0 0 54 22" aria-hidden="true"><path d="M0 11h40" stroke="#ffee00" stroke-width="7"/><path d="M34 0l20 11-20 11z" fill="#ffee00"/></svg></div>
+      <div class="shot">
+        <svg viewBox="0 0 600 315" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="315" fill="#ffee00"/>
+          <circle cx="505" cy="62" r="40" fill="#fff"/><path d="M505 36v26h20" fill="none" stroke="#0e2038" stroke-width="6"/>
+          <path d="M20 70h110M48 96h128M10 122h90" stroke="#0e2038" stroke-width="8" stroke-linecap="round"/>
+          <rect y="254" width="600" height="61" fill="#0e2038"/><path d="M0 284h600" stroke="#ffee00" stroke-width="7" stroke-dasharray="34 22"/>
+          <path d="M92 108h270l-20 108H116z" fill="#e3261e" stroke="#0e2038" stroke-width="7" stroke-linejoin="round"/>
+          <path d="M84 108h286M146 118l8 88M202 118l4 88M258 118v88M314 118l-6 88" stroke="#0e2038" stroke-width="7"/>
+          <path d="M108 108l26-28 34 14 30-30 42 24 30-16 44 36z" fill="#fff" stroke="#0e2038" stroke-width="6" stroke-linejoin="round"/>
+          <rect x="96" y="216" width="390" height="18" fill="#0e2038"/>
+          <path d="M378 216V124h66l44 44 14 6v42z" fill="#fff" stroke="#0e2038" stroke-width="7" stroke-linejoin="round"/>
+          <path d="M396 140h42l32 34h-74z" fill="#0e2038"/>
+          <g fill="#0e2038" stroke="#fff" stroke-width="6"><circle cx="160" cy="241" r="30"/><circle cx="232" cy="241" r="30"/><circle cx="446" cy="241" r="30"/></g>
+          <g fill="#ffee00"><circle cx="160" cy="241" r="8"/><circle cx="232" cy="241" r="8"/><circle cx="446" cy="241" r="8"/></g>
+        </svg>
+        <img src="https://junkshuttle.com/images/junkshuttle-dumpster-rental-truck-og-1200x630.jpg" width="1200" height="630" alt="Junkshuttle roll-off dumpster truck" referrerpolicy="no-referrer" fetchpriority="high" onerror="this.style.display='none'">
+      </div>
+      <figcaption><span>Our roll-off truck</span><span>Since 1999</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="proof dark" aria-label="About Junkshuttle">
+  <ul class="wrap">
+    <li><strong>Since 1999</strong>Serving Wisconsin</li>
+    <li><strong>A+</strong>BBB rating</li>
+    <li><strong>Insured</strong>Licensed and insured</li>
+    <li><strong>Crew of 2</strong>Uniformed two-person crew</li>
+  </ul>
+</section>
+
+<section class="dep dark" id="departures" aria-labelledby="dh">
+  <div class="wrap">
+    <div class="dephead"><h2 id="dh">Departures</h2><p>Pick what's leaving and where it's leaving from. The board shows your flat rate, labor and disposal included.</p></div>
+    <div class="console">
+      <div>
+        <fieldset>
+          <legend>What's leaving?</legend>
+          <div class="loads" id="loads"></div>
+        </fieldset>
+        <label class="lab" for="town">Pickup town</label>
+        <select id="town"></select>
+      </div>
+      <div>
+        <div class="board">
+          <div class="bhead"><span>Junk departures</span><span>544-JUNK</span></div>
+          <div class="row"><span class="k">FROM</span><div class="flaps" data-f="from" style="--n:15" aria-hidden="true"></div><span class="sr" data-s="from"></span></div>
+          <div class="row"><span class="k">LOAD</span><div class="flaps" data-f="load" style="--n:10" aria-hidden="true"></div><span class="sr" data-s="load"></span></div>
+          <div class="trio">
+            <div class="row rate"><span class="k">FLAT RATE</span><div class="flaps" data-f="rate" style="--n:4" aria-hidden="true"></div><span class="sr" data-s="rate"></span></div>
+            <div class="row"><span class="k">CREW</span><div class="flaps" data-f="crew" style="--n:1;max-width:37px" aria-hidden="true"></div><span class="sr" data-s="crew"></span></div>
+            <div class="row"><span class="k">WINDOW</span><div class="flaps" data-f="win" style="--n:4;max-width:160px" aria-hidden="true"></div><span class="sr" data-s="win"></span></div>
+          </div>
+          <p class="bfoot">Load size is an estimate. The crew confirms it on site.</p>
+        </div>
+        <div class="pass">
+          <div class="pmain">
+            <h3>Your boarding pass</h3>
+            <div aria-live="polite" aria-atomic="true">
+              <p class="sum" id="sum"></p>
+              <p class="cav">The crew confirms the load size on site and gives you a firm price before loading. If you decline, there's no obligation. Dense materials such as concrete, tile and gravel are quoted separately.</p>
+              <div class="say"><b>What to say when you call</b><span id="say"></span></div>
+            </div>
+            <div class="btns">
+              <a class="btn red" href="tel:+12625445865">Call (262) 544-5865</a>
+              <a class="btn line" href="https://junkshuttle.com/contact.php">Get a quote</a>
+            </div>
+          </div>
+          <div class="stub" aria-hidden="true">
+            <div><small>Flat rate</small><div class="big" id="srate"></div></div>
+            <div><small id="sload"></small><small>Crew of 2</small></div>
+            <div class="bars"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gate">
+      <h3>Can it board?</h3>
+      <p>Tap an item to check it at the gate.</p>
+      <div class="items" id="items"></div>
+      <div class="verdict" aria-live="polite" aria-atomic="true">
+        <div class="stamp go" id="stamp">Boards</div>
+        <div><p id="why">Yes. We take sofas and other furniture.</p><span id="more"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="route" aria-labelledby="rh">
+  <div class="wrap">
+    <h2 id="rh">Three stops, <span>then it's gone.</span></h2>
+    <p class="intro">We get items from anywhere in your home, including basements, attics and upper floors.</p>
+    <ol class="stops">
+      <li><span class="num">1</span><h3>You call</h3><p>Tell us about the junk: furniture, appliances, mattresses, a hot tub, a shed, or a whole garage, basement, estate or warehouse.</p></li>
+      <li><span class="num">2</span><h3>We arrive</h3><p>Our uniformed two-person crew arrives within a two-hour window and gives you a firm price before anything is loaded.</p></li>
+      <li><span class="num">3</span><h3>It departs</h3><p>We load it and sort it for recycling, donation or disposal.</p></li>
+    </ol>
+    <div class="sort">
+      <div class="pct"><small>About</small> 60%</div>
+      <p>About 60% of a typical load is recycled or donated. For construction, remodeling and roofing debris, <a href="https://junkshuttle.com/dumpster-rental-service.php">ask about dumpster rental</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" aria-labelledby="ch">
+  <div class="wrap">
+    <div>
+      <h2 id="ch">Six county lines</h2>
+      <ul class="lines">
+        <li><h3>Milwaukee County</h3>Milwaukee, West Allis, Wauwatosa, Oak Creek, Franklin, Greendale, Hales Corners, Cudahy, South Milwaukee, St. Francis</li>
+        <li><h3>Waukesha County</h3>Waukesha, Brookfield, Elm Grove, New Berlin, Menomonee Falls, Muskego, Mukwonago, Oconomowoc, Delafield, Hartland, Sussex</li>
+        <li><h3>Ozaukee County</h3>Mequon, Cedarburg, Grafton, Port Washington, Saukville</li>
+        <li><h3>Washington County</h3>West Bend, Germantown, Hartford, Slinger, Jackson, Richfield</li>
+        <li><h3>Walworth County</h3>Elkhorn, Lake Geneva, Delavan, Whitewater, East Troy</li>
+        <li><h3>Jefferson County</h3>Watertown, Fort Atkinson, Jefferson, Johnson Creek, Lake Mills</li>
+      </ul>
+    </div>
+    <div>
+      <div class="card">
+        <h3>Ticket window</h3>
+        <a class="tel" href="tel:+12625445865">(262) 544-5865</a>
+        <dl>
+          <dt>Hours</dt><dd>Mon–Fri 8AM–5PM</dd>
+          <dt>Address</dt><dd>2236 W Bluemound Rd, Suite E<br>Waukesha, WI 53186</dd>
+        </dl>
+        <a class="btn red" href="https://junkshuttle.com/contact.php">Get a quote</a>
+      </div>
+      <div class="themes">
+        <p>What reviewers mention</p>
+        <ul><li>Great communication</li><li>Prompt, courteous crew</li><li>Affordable</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <h2>A first look at your new site</h2>
+    <div class="btns">
+      <a class="btn red" href="tel:+12625445865">Call (262) 544-5865</a>
+      <a class="btn line" href="https://junkshuttle.com/contact.php">Get a quote</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Junkshuttle site. Name typeset; services, rates, hours, service area and photo from junkshuttle.com.</div></footer>
+<div class="bar"><a href="tel:+12625445865">Call (262) 544-5865</a><a href="https://junkshuttle.com/contact.php">Get a quote</a></div>
+
+<script>
+(function(){
+var LOADS=[
+ {t:"A few things",d:"Chair, appliance, small boxes",f:12.5,b:"1/8 TRUCK",r:"$150",s:"A one-eighth truck load",p:"about an eighth of a truck",m:"I have a few items to haul, like a chair, an appliance or small boxes."},
+ {t:"Several big pieces",d:"Couch, table, furniture pieces",f:25,b:"1/4 TRUCK",r:"$230",s:"A quarter-truck load",p:"about a quarter of a truck",m:"I have several items to haul, like a couch, a table or other furniture."},
+ {t:"A room's worth",d:"Furniture, appliances, household junk",f:50,b:"1/2 TRUCK",r:"$350",s:"A half-truck load",p:"about half a truck",m:"I have a room to clean out, with things like furniture, appliances and household junk."},
+ {t:"Garage or basement",d:"Large or multi-room cleanout",f:75,b:"3/4 TRUCK",r:"$470",s:"A three-quarter truck load",p:"about three quarters of a truck",m:"I have a large cleanout, such as a garage, a basement or several rooms."},
+ {t:"The whole place",d:"Estate or whole-property cleanout",f:100,b:"FULL TRUCK",r:"$590",s:"A full truck load",p:"about a full truck",m:"I have an estate or whole-property cleanout."}];
+var TOWNS={"Milwaukee":"Milwaukee,West Allis,Wauwatosa,Oak Creek,Franklin,Greendale,Hales Corners,Cudahy,South Milwaukee,St. Francis","Waukesha":"Waukesha,Brookfield,Elm Grove,New Berlin,Menomonee Falls,Muskego,Mukwonago,Oconomowoc,Delafield,Hartland,Sussex","Ozaukee":"Mequon,Cedarburg,Grafton,Port Washington,Saukville","Washington":"West Bend,Germantown,Hartford,Slinger,Jackson,Richfield","Walworth":"Elkhorn,Lake Geneva,Delavan,Whitewater,East Troy","Jefferson":"Watertown,Fort Atkinson,Jefferson,Johnson Creek,Lake Mills"};
+var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+var $=function(q){return document.querySelector(q)};
+var sel=$("#town"),box=$("#loads"),cur=1;
+Object.keys(TOWNS).forEach(function(c){var g=document.createElement("optgroup");g.label=c+" County";TOWNS[c].split(",").forEach(function(t){var o=new Option(t,t);if(t==="Waukesha")o.defaultSelected=o.selected=true;g.appendChild(o)});sel.appendChild(g)});
+LOADS.forEach(function(l,i){var b=document.createElement("button");b.type="button";b.className="load";b.setAttribute("aria-pressed",i===cur);
+ b.innerHTML='<span class="gauge" aria-hidden="true"><i style="height:'+l.f+'%"></i></span><span><b>'+l.t+'</b><small>'+l.d+'</small></span>';
+ b.onclick=function(){cur=i;[].forEach.call(box.children,function(x,j){x.setAttribute("aria-pressed",j===i)});render()};box.appendChild(b)});
+var timers=[],CH="ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789$/";
+[].forEach.call(document.querySelectorAll("[data-f]"),function(el){var n=+el.style.getPropertyValue("--n");for(var i=0;i<n;i++){var c=document.createElement("div");c.className="c";c.appendChild(document.createElement("span"));el.appendChild(c)}});
+function flap(key,text){
+ var cells=document.querySelector('[data-f="'+key+'"]').children,up=text.toUpperCase();
+ document.querySelector('[data-s="'+key+'"]').textContent=text;
+ [].forEach.call(cells,function(c,i){
+  var s=c.firstChild,want=up[i]||" ";
+  clearTimeout(c._t);
+  if(reduce||c.dataset.v===want){c.dataset.v=want;s.textContent=want;return}
+  c.dataset.v=want;var left=4+i%7+(key==="rate"?5:0);
+  (function step(){c.classList.remove("f");void c.offsetWidth;c.classList.add("f");
+   s.textContent=left?CH[Math.floor(Math.random()*CH.length)]:want;
+   if(left--)c._t=setTimeout(step,70)})();
+ });
+}
+function render(){
+ var l=LOADS[cur],town=sel.value;
+ flap("from",town);flap("load",l.b);flap("rate",l.r);flap("crew","2");flap("win","2 HR");
+ $("#sum").textContent=l.s+" from "+town+" is a flat "+l.r+", labor and disposal included.";
+ $("#say").textContent="“Hi, my pickup is in "+town+". "+l.m+" I think it's "+l.p+". Can I set up a pickup?”";
+ $("#srate").textContent=l.r;$("#sload").textContent=l.b;
+}
+sel.onchange=render;render();
+
+var ITEMS=[
+ ["Sofa","go","Boards","Yes. We take sofas and other furniture."],
+ ["Mattress","go","Boards","Yes. We take mattresses."],
+ ["Hot tub","go","Boards","Yes. We take hot tubs."],
+ ["Shed","go","Boards","Yes. We take sheds, and play sets too."],
+ ["Paint","no","Can't board","We can't take anything liquid or anything the state classifies as hazardous, including paint."],
+ ["Asbestos","no","Can't board","We can't take asbestos or anything else the state classifies as hazardous."],
+ ["Roofing debris","bin","Takes a dumpster","Construction, remodeling and roofing debris goes in a rental dumpster.",["https://junkshuttle.com/dumpster-rental-service.php","See dumpster rental"]],
+ ["Concrete","quote","Quoted separately","Dense materials such as concrete, tile and gravel are quoted separately.",["tel:+12625445865","Call (262) 544-5865"]]];
+var items=$("#items"),stamp=$("#stamp");
+ITEMS.forEach(function(it,i){var b=document.createElement("button");b.type="button";b.textContent=it[0];b.setAttribute("aria-pressed",i===0);
+ b.onclick=function(){[].forEach.call(items.children,function(x){x.setAttribute("aria-pressed",x===b)});
+  stamp.className="stamp "+it[1];stamp.textContent=it[2];void stamp.offsetWidth;stamp.classList.add("hit");
+  $("#why").textContent=it[3];var m=$("#more");m.textContent="";
+  if(it[4]){var a=document.createElement("a");a.href=it[4][0];a.textContent=it[4][1];m.appendChild(a)}};
+ items.appendChild(b)});
+})();
+</script>
+</body>
+</html>

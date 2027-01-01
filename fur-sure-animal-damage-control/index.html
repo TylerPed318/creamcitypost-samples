@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Fur Sure Animal Damage Control — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231e1f26'/%3E%3Ccircle cx='10' cy='16' r='5' fill='%23ff8c5f'/%3E%3Ccircle cx='22' cy='16' r='5' fill='%23ff8c5f'/%3E%3Cellipse cx='10' cy='16' rx='1.6' ry='4' fill='%231e1f26'/%3E%3Cellipse cx='22' cy='16' rx='1.6' ry='4' fill='%231e1f26'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Zilla+Slab:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--rust:#c94530;--rust-deep:#a93622;--coral:#ff8c5f;--char:#1e1f26;--char-2:#2b2d38;--cream:#faf6ef;--paper:#fffdf9;--sand:#efe4d2;--ink-soft:#4d4e58;--glow:#ffd25a;--night-text:#d9d6df;--white:#fff;
+--slab:'Zilla Slab',Rockwell,Georgia,serif;--body:'Hind',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--cream);color:var(--char);font:400 17px/1.55 var(--body);overflow-x:hidden}
+h1,h2,h3{font-family:var(--slab);font-weight:700;line-height:1.02;margin:0}
+p{margin:0}
+img{max-width:100%}
+a{color:var(--rust-deep)}
+.wrap{width:100%;max-width:1200px;margin-left:auto;margin-right:auto;padding-left:24px;padding-right:24px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.night :focus-visible{outline-color:var(--glow)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:10px 22px;border-radius:8px;border:2px solid var(--char);font:700 17px/1.1 var(--body);text-decoration:none;white-space:nowrap;cursor:pointer;background:transparent;color:var(--char);transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--char)}
+.btn-rust{background:var(--rust);border-color:var(--rust);color:var(--white)}
+.btn-rust:hover{background:var(--rust-deep)}
+.btn svg{width:18px;height:18px;flex:none}
+
+header{position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:3px solid var(--char)}
+.bar{display:flex;align-items:center;gap:16px;min-height:72px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--char);min-height:52px;margin-right:auto;min-width:0}
+.brand img{width:52px;height:52px;border-radius:10px;flex:none;object-fit:cover}
+.brand b{display:block;font:700 25px/1 var(--slab)}
+.brand span{display:block;font:600 12.5px/1.25 var(--body);color:var(--ink-soft)}
+nav{display:flex;gap:2px}
+nav a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 11px;color:var(--char);text-decoration:none;font-weight:600;font-size:16px}
+nav a:hover{color:var(--rust-deep);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:3px}
+.subnav{display:none}
+.head-call{min-height:46px;padding:8px 16px}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:52px;align-items:center;padding-top:60px;padding-bottom:64px}
+.hero>*{min-width:0}
+.kicker{font-weight:700;color:var(--rust-deep);font-size:17px;margin-bottom:14px}
+h1{font-size:clamp(46px,7.3vw,100px);line-height:.94;letter-spacing:-.015em}
+h1 .up{position:relative;display:inline-block;color:var(--rust)}
+.sub{font-size:20px;color:var(--ink-soft);max-width:33em;margin-top:22px}
+.cta{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.framed{position:relative;margin:34px 14px 14px 0}
+.photo{position:relative;z-index:2;aspect-ratio:3/2;border-radius:6px;overflow:hidden;border:3px solid var(--char);background:var(--char-2)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2}
+.photo .fb{position:absolute;inset:0;width:100%;height:100%}
+.framed::after{content:"";position:absolute;inset:16px -16px -16px 16px;background:var(--rust);border-radius:6px;z-index:1}
+.peek{position:absolute;display:block;pointer-events:none}
+.framed .peek{width:150px;right:34px;top:-66px;z-index:0}
+.lids{transform-box:fill-box;transform-origin:center;animation:blink 5.2s infinite}
+.peek.slow .lids{animation-duration:7.3s;animation-delay:1.4s}
+@keyframes blink{0%,91%,97%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}}
+
+.proof{background:var(--rust);color:var(--white)}
+.proof ul{list-style:none;margin-top:0;margin-bottom:0;padding-top:18px;padding-bottom:18px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.proof li{font:700 20px/1.15 var(--slab)}
+.proof li small{display:block;font:500 15px/1.35 var(--body);margin-top:4px}
+
+.night{background:var(--char);color:var(--cream);padding-top:72px;padding-bottom:80px;position:relative}
+.night h2{font-size:clamp(44px,6.4vw,86px)}
+.night h2 span{color:var(--coral)}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end;margin-bottom:28px}
+.intro p{color:var(--night-text);font-size:19px;max-width:30em}
+.deskwrap{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:20px;align-items:start}
+.deskwrap>*{min-width:0}
+.stage{position:relative;border:2px solid #4a4d5e;border-radius:14px;overflow:hidden;background:#0c0d14;touch-action:none;cursor:crosshair}
+.stage svg{display:block;width:100%;height:auto;user-select:none;-webkit-user-select:none}
+.stage:focus-visible{outline:3px solid var(--glow);outline-offset:3px}
+.eyes .pair{transition:opacity .3s}
+.eyes .blink{transform-box:fill-box;transform-origin:center;animation:blink 4.6s infinite}
+.spots{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;margin-top:12px}
+.spots button{min-height:48px;padding:4px 2px;border-radius:8px;border:2px solid #565a6e;background:var(--char-2);color:var(--cream);font:600 15px/1.15 var(--body);cursor:pointer}
+.spots button:hover{border-color:var(--coral)}
+.spots button.found{border-color:var(--glow)}
+.spots button[aria-pressed=true]{background:var(--glow);border-color:var(--glow);color:var(--char)}
+.tools{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:10px;color:var(--night-text);font-size:15px}
+.tools button{display:none;min-height:44px;padding:6px 14px;border-radius:8px;border:2px solid #565a6e;background:transparent;color:var(--cream);font:600 15px var(--body);cursor:pointer;white-space:nowrap}
+.note{background:var(--cream);color:var(--char);border-radius:6px;padding:18px 18px 14px 42px;position:relative;box-shadow:8px 8px 0 #0c0d14}
+.note::before{content:"";position:absolute;left:13px;top:18px;bottom:18px;width:14px;background:radial-gradient(circle at 7px 7px,var(--char) 5px,transparent 6px) 0 0/14px 38px}
+.note h3{font-size:26px;display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding-bottom:8px;border-bottom:3px solid var(--rust)}
+.note h3 span{font:700 15px var(--body);color:var(--rust-deep);white-space:nowrap}
+.note ol{list-style:none;margin:0;padding:0}
+.note li{padding:7px 0;border-bottom:1px solid #d5cab6;font-size:15px;line-height:1.35;min-height:52px}
+.note li b{font:700 17px/1.2 var(--slab);display:block}
+.note li.todo{color:#6d6a66}
+.note li i{display:block;font-style:normal;color:var(--rust-deep);font-weight:600}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.yours{margin-top:56px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:start}
+.yours>*{min-width:0}
+.yours h3{font-size:38px;margin-bottom:18px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend,.lab{font-weight:700;font-size:18px;margin-bottom:10px;display:block;padding:0}
+.chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.chips label{position:relative;display:block}
+.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips span{display:flex;align-items:center;justify-content:center;min-height:48px;border:2px solid #565a6e;border-radius:8px;font-weight:600;font-size:15px}
+.chips input:checked+span{background:var(--coral);border-color:var(--coral);color:var(--char)}
+.chips input:focus-visible+span{outline:3px solid var(--glow);outline-offset:3px}
+.lab{margin-top:24px}
+select{width:100%;min-height:52px;font:600 17px var(--body);border-radius:8px;border:2px solid #565a6e;background:var(--char-2);color:var(--cream);padding:0 12px}
+.fine{font-size:15px;color:var(--night-text);margin-top:10px}
+.script{background:var(--paper);color:var(--char);border-radius:14px;padding:26px;border-top:10px solid var(--rust)}
+.script h4{margin:0 0 8px;font:700 24px var(--slab)}
+.say{font:700 clamp(21px,2.4vw,28px)/1.28 var(--slab);background:var(--sand);border-radius:10px;padding:16px 18px}
+.script .cta{margin-top:14px}
+.steps{list-style:none;margin:24px 0 0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:0 0 14px 50px;color:var(--ink-soft);font-size:16px;line-height:1.45}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--char);color:var(--glow);font:700 18px/34px var(--slab);text-align:center}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:16px;top:38px;bottom:4px;border-left:2px dashed #b9ad98}
+.steps b{display:block;color:var(--char);font-size:18px;font-family:var(--slab)}
+
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:60px;padding-top:84px;padding-bottom:84px;align-items:start}
+.story>*{min-width:0}
+.story h2{font-size:clamp(40px,5vw,66px);margin-bottom:20px}
+.story p{margin-bottom:16px}
+.story .framed{margin:0 14px 30px 0}
+.pledge{font:700 clamp(26px,3vw,36px)/1.15 var(--slab);color:var(--rust-deep);margin:26px 0 0}
+.badges{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:3px solid var(--char)}
+.badges li{padding:12px 10px 12px 0;border-bottom:1px solid #cfc2ab;font-weight:600;line-height:1.35}
+.extra{background:var(--sand);border-radius:12px;padding:18px 20px;margin-top:24px}
+.extra b{font:700 21px var(--slab);display:block}
+
+.contact{background:var(--sand);padding-top:72px;padding-bottom:72px}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:start}
+.cgrid>*{min-width:0}
+.contact h2{font-size:clamp(36px,4.4vw,56px);margin-bottom:22px}
+.themes{list-style:none;margin:0 0 22px;padding:0}
+.themes li{font:700 clamp(24px,2.6vw,32px)/1.2 var(--slab);padding:14px 0;border-bottom:2px solid #cdbd9f}
+.card{background:var(--char);color:var(--cream);border-radius:14px;padding:32px;box-shadow:12px 12px 0 var(--rust)}
+.card a{color:var(--coral)}
+.card .tel{display:flex;align-items:center;min-height:56px;font:700 clamp(34px,4.6vw,54px)/1 var(--slab);text-decoration:none;white-space:nowrap}
+.card .mail{display:flex;align-items:center;min-height:44px;font-size:20px;font-weight:600;overflow-wrap:anywhere}
+.card dl{margin:18px 0 0}
+.card dt{font-weight:700;color:var(--glow);margin-top:14px}
+.card dd{margin:0}
+.social{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.card .social .btn{color:var(--cream);border-color:var(--cream)}
+.card .social .btn:hover{box-shadow:4px 4px 0 var(--coral)}
+
+.closer{text-align:center;padding-top:76px;padding-bottom:70px}
+.closer .peek{position:static;width:120px;margin:0 auto -2px}
+.closer h2{font-size:clamp(40px,6vw,76px);border-top:4px solid var(--char);padding-top:24px}
+.closer p{font-size:19px;color:var(--ink-soft);margin-top:12px}
+.closer .cta{justify-content:center}
+footer{background:var(--char);color:var(--night-text);font-size:14.5px;padding-top:28px;padding-bottom:28px}
+.mobile-bar{display:none}
+
+@media(max-width:1060px){
+ header nav.top{display:none}
+ .subnav{display:flex;justify-content:space-between;background:var(--paper);border-bottom:1px solid #ddd0ba;padding:0 4px}
+ .deskwrap{grid-template-columns:minmax(0,1fr)}
+ .note ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px}
+ .spots{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:860px){
+ .hero,.intro,.yours,.story,.cgrid{grid-template-columns:minmax(0,1fr)}
+ .hero{gap:20px;padding-top:30px}
+ .intro{gap:14px}
+ .proof ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+ body{padding-bottom:76px}
+ .wrap{padding-left:16px;padding-right:16px}
+ .bar{min-height:66px;gap:8px}
+ .brand img{width:46px;height:46px}
+ .brand b{font-size:22px}
+ .brand span{font-size:11.5px}
+ .head-call{padding:8px 13px;font-size:16px}
+ .subnav a{padding:0 7px;font-size:15px}
+ .hero{padding-top:16px;padding-bottom:40px;gap:0}
+ .kicker{font-size:14.5px;margin-bottom:8px}
+ h1{font-size:clamp(42px,12.4vw,60px)}
+ .sub{font-size:16.5px;line-height:1.45;margin-top:12px}
+ .cta{gap:10px;margin-top:16px;flex-wrap:nowrap}
+ .cta .btn{padding:10px 12px;font-size:16px}
+ .hero .cta .btn svg{display:none}
+ .hero .cta .btn{flex:1 1 auto}
+ .framed{margin:40px 10px 10px 0}
+ .framed::after{inset:10px -10px -10px 10px}
+ .framed .peek{width:100px;top:-44px;right:20px}
+ .proof li{font-size:17px}
+ .proof li small{font-size:14px}
+ .night{padding-top:50px;padding-bottom:56px}
+ .stagebleed{margin:0 -16px}
+ .stage{border-radius:0;border-width:2px 0}
+ .tools button{display:block}
+ .spots{gap:6px}
+ .spots button{font-size:13.5px}
+ .note ol{grid-template-columns:minmax(0,1fr)}
+ .note li{min-height:0}
+ .chips{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .script{padding:20px 16px}
+ .script .cta,.closer .cta{flex-wrap:wrap}
+ .script .cta .btn{flex:1 1 100%}
+ .story{gap:40px;padding-top:54px;padding-bottom:54px}
+ .badges{grid-template-columns:minmax(0,1fr)}
+ .contact{padding-top:50px;padding-bottom:56px}
+ .card{padding:22px 18px;box-shadow:6px 6px 0 var(--rust)}
+ .mobile-bar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--char)}
+ .mobile-bar .btn{min-height:50px}
+ .mobile-bar .btn-rust{flex:1}
+ .mobile-bar .alt{border-color:var(--cream);color:var(--cream)}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="peeker" viewBox="0 0 150 80"><circle cx="34" cy="17" r="14" fill="#3a3b45"/><circle cx="116" cy="17" r="14" fill="#3a3b45"/><circle cx="34" cy="18" r="7" fill="#a9abb3"/><circle cx="116" cy="18" r="7" fill="#a9abb3"/><path d="M12 80C12 34 34 8 75 8s63 26 63 72Z" fill="#8b8d97"/><path d="M75 12l-7 26h14Z" fill="#3a3b45"/><path d="M22 34Q48 12 72 28L78 28Q102 12 128 34Q118 30 104 32Q90 34 75 60Q60 34 46 32Q32 30 22 34Z" fill="#f4efe6"/><path d="M20 50Q30 22 56 24Q72 26 73 42Q64 54 48 54Q34 54 20 62Z" fill="#26272f"/><path d="M130 50Q120 22 94 24Q78 26 77 42Q86 54 102 54Q116 54 130 62Z" fill="#26272f"/><path d="M50 80Q56 54 75 52Q94 54 100 80Z" fill="#f4efe6"/><ellipse cx="75" cy="63" rx="8" ry="5.5" fill="#1e1f26"/></symbol>
+ <symbol id="phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.400 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.3.2 2.500.6 3.600.1.3 0 .7-.2 1z"/></symbol>
+</svg>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top">
+   <img src="https://i0.wp.com/fursureadc.com/wp-content/uploads/2026/03/fursure_696x696.jpg?w=300" alt="" width="52" height="52" referrerpolicy="no-referrer" onerror="this.style.display='none'">
+   <span><b>Fur Sure</b><span>Animal Damage Control</span></span>
+  </a>
+  <nav class="top" aria-label="Main">
+   <a href="https://fursureadc.com/about/">About</a><a href="https://fursureadc.com/services/">Services</a><a href="https://fursureadc.com/gallery/">Gallery</a><a href="https://fursureadc.com/reviews/">Reviews</a><a href="https://fursureadc.com/contact-form/">Contact</a>
+  </nav>
+  <a class="btn btn-rust head-call" href="tel:+12622326912" aria-label="Call (262) 232-6912"><svg aria-hidden="true"><use href="#phone"/></svg>Call</a>
+ </div>
+</header>
+<nav class="subnav" aria-label="Pages">
+ <a href="https://fursureadc.com/about/">About</a><a href="https://fursureadc.com/services/">Services</a><a href="https://fursureadc.com/gallery/">Gallery</a><a href="https://fursureadc.com/reviews/">Reviews</a><a href="https://fursureadc.com/contact-form/">Contact</a>
+</nav>
+
+<main id="top">
+<section class="wrap hero">
+ <div>
+  <p class="kicker">Waukesha County &amp; Lake Country</p>
+  <h1>Hearing something <span class="up">up there?</span></h1>
+  <p class="sub">Animal damage control for homes and businesses, from a husband and wife team based in downtown Oconomowoc.</p>
+  <div class="cta">
+   <a class="btn btn-rust" href="tel:+12622326912"><svg aria-hidden="true"><use href="#phone"/></svg>Call (262) 232-6912</a>
+   <a class="btn" href="#flashlight">Grab a flashlight</a>
+  </div>
+ </div>
+ <div class="framed" data-hero>
+  <svg class="peek" viewBox="0 0 150 80" aria-hidden="true"><use href="#peeker"/><g class="lids"><circle cx="54" cy="36" r="10" fill="#ffd25a"/><circle cx="96" cy="36" r="10" fill="#ffd25a"/><ellipse cx="54" cy="36" rx="3" ry="8" fill="#1e1f26"/><ellipse cx="96" cy="36" rx="3" ry="8" fill="#1e1f26"/></g></svg>
+  <div class="photo">
+   <svg class="fb" viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="200" fill="#1e1f26"/><circle cx="242" cy="42" r="19" fill="#faf6ef"/><path d="M0 160L55 118 90 140 150 78 215 142 250 118 300 150V200H0z" fill="#2b2d38"/><path d="M95 200V132l55-46 55 46v68z" fill="#c94530"/><g class="lids" fill="#ffd25a"><circle cx="139" cy="128" r="6"/><circle cx="161" cy="128" r="6"/></g></svg>
+   <img src="https://i0.wp.com/fursureadc.com/wp-content/uploads/2026/03/530234763_122135877218855356_3892331506859094448_n.jpg?w=1600" alt="Fur Sure Animal Damage Control at work" width="1000" height="667" referrerpolicy="no-referrer" fetchpriority="high" onerror="this.style.display='none'">
+  </div>
+ </div>
+</section>
+
+<div class="proof">
+ <ul class="wrap">
+  <li>Family owned &amp; operated<small>An LLC in downtown Oconomowoc</small></li>
+  <li>DNR licensed<small>Licensed with the state DNR, and insured</small></li>
+  <li>Homes &amp; businesses<small>Waukesha County, Lake Country and surrounding areas</small></li>
+  <li>Humane removal<small>Bat Standards Certified</small></li>
+ </ul>
+</div>
+
+<section class="night" id="flashlight" aria-labelledby="fl-h">
+ <div class="wrap">
+  <div class="intro">
+   <h2 id="fl-h">Take the <span>flashlight.</span></h2>
+   <p>Eight spots, and something is looking back from each one. Move the beam with your mouse, finger or arrow keys, or tap a spot below.</p>
+  </div>
+  <div class="deskwrap">
+   <div>
+    <div class="stagebleed"><div class="stage" id="stage" tabindex="0" role="group" aria-label="Night-time cutaway of a house, lawn and shoreline. Use the arrow keys to move the flashlight.">
+     <svg id="scene" viewBox="0 0 1000 670" aria-hidden="true" focusable="false">
+      <defs>
+       <radialGradient id="hole"><stop offset="0" stop-color="#000"/><stop offset=".62" stop-color="#000"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+       <radialGradient id="warm"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".22"/><stop offset=".7" stop-color="#ffd25a" stop-opacity=".08"/><stop offset="1" stop-color="#ffd25a" stop-opacity="0"/></radialGradient>
+       <radialGradient id="halo"><stop offset="0" stop-color="#ffd25a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd25a" stop-opacity="0"/></radialGradient>
+       <mask id="dark" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="700"><rect width="1000" height="700" fill="#fff"/><g id="kept"></g><circle id="beamHole" r="135" fill="url(#hole)"/></mask>
+       <pattern id="clap" width="40" height="16" patternUnits="userSpaceOnUse"><rect width="40" height="16" fill="#b9c4c9"/><path d="M0 15H40" stroke="#6f7f88" stroke-width="3"/></pattern>
+       <pattern id="shingle" width="28" height="18" patternUnits="userSpaceOnUse"><rect width="28" height="18" fill="#a8452f"/><path d="M0 17H28M7 0V9M21 9V18M0 8H28" stroke="#7a2d1e" stroke-width="1.6"/></pattern>
+       <pattern id="lattice" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 0L18 18M18 0L0 18" stroke="#8a6a48" stroke-width="2.4"/></pattern>
+      </defs>
+
+      <rect width="1000" height="700" fill="#5a6488"/>
+      <circle cx="860" cy="92" r="40" fill="#f6efd8"/><circle cx="846" cy="82" r="8" fill="#ddd3b6"/><circle cx="872" cy="106" r="5" fill="#ddd3b6"/>
+      <g fill="#e8e4f0"><circle cx="70" cy="60" r="2.5"/><circle cx="160" cy="34" r="1.8"/><circle cx="520" cy="46" r="2.2"/><circle cx="640" cy="118" r="1.8"/><circle cx="730" cy="52" r="2.5"/><circle cx="950" cy="200" r="2"/><circle cx="40" cy="190" r="1.8"/><circle cx="600" cy="30" r="1.5"/></g>
+      <g fill="#33524a"><path d="M52 575V520H62V575zM57 270L18 370H36L8 450H30L2 540H112L84 450H106L78 370H96z"/><path d="M745 575L790 455 772 455 805 380 790 380 820 300 850 380 835 380 868 455 850 455 895 575z" opacity=".75"/></g>
+
+      <!-- ground -->
+      <path d="M0 575H868C890 578 902 604 930 622C955 636 980 640 1000 640V700H0z" fill="#6b4d38"/>
+      <path d="M0 575H868" stroke="#6f9a4c" stroke-width="14" fill="none"/>
+      <g fill="#8a6a52"><ellipse cx="80" cy="640" rx="18" ry="9"/><ellipse cx="300" cy="668" rx="26" ry="11"/><ellipse cx="520" cy="628" rx="14" ry="8"/><ellipse cx="700" cy="660" rx="22" ry="10"/><ellipse cx="860" cy="678" rx="16" ry="8"/></g>
+
+      <!-- chimney -->
+      <g><rect x="440" y="98" width="46" height="100" fill="#9a5844"/><path d="M440 118H486M440 138H486M440 158H486M440 178H486M463 98V118M452 118V138M472 138V158M455 158V178" stroke="#6f3b2d" stroke-width="2"/><rect x="434" y="88" width="58" height="12" fill="#55505a"/></g>
+      <!-- attic -->
+      <path d="M120 300L355 118 590 300z" fill="#8a6b50"/>
+      <g stroke="#c9a273" stroke-width="7" fill="none"><path d="M355 125V300M250 207V300M460 207V300M250 207L355 300 460 207"/></g>
+      <path d="M124 298q16-16 32-2 18-18 36 0 18-16 36 0 18-18 38 0 18-14 36 0 18-18 38 0 18-16 36 0 18-18 38 0 18-14 36 0 18-18 38 0 18-16 36 0 18-14 32-2 14-10 26 6z" fill="#e7b9b0"/>
+      <g><rect x="190" y="264" width="44" height="34" fill="#c39459"/><path d="M190 274H234M212 264V274" stroke="#7d5a32" stroke-width="3"/></g>
+      <!-- roof -->
+      <path d="M82 318L355 100 628 318 606 318 355 124 104 318z" fill="url(#shingle)"/>
+      <path d="M82 318L355 100 628 318" stroke="#e5dccd" stroke-width="5" fill="none"/>
+      <!-- roof vent -->
+      <g transform="translate(205 220) rotate(-38.6)"><rect x="-30" y="-34" width="60" height="30" rx="3" fill="#c7ccd4"/><path d="M-22 -27H22M-22 -19H22M-22 -11H22" stroke="#4a505c" stroke-width="3.5"/><path d="M-37 -34H37L28 -45H-28z" fill="#8e95a3"/></g>
+
+      <!-- walls -->
+      <rect x="130" y="300" width="450" height="180" fill="#d8c9ac"/>
+      <rect x="130" y="300" width="450" height="12" fill="#9c7f5e"/>
+      <g><rect x="165" y="335" width="84" height="74" fill="#46557a" stroke="#f3ead8" stroke-width="7"/><path d="M207 335V409M165 372H249" stroke="#f3ead8" stroke-width="4"/></g>
+      <g fill="#a4503e"><rect x="286" y="420" width="130" height="38" rx="10"/><rect x="292" y="394" width="118" height="36" rx="12"/><rect x="276" y="412" width="22" height="50" rx="9"/><rect x="404" y="412" width="22" height="50" rx="9"/></g>
+      <path d="M294 462v18M408 462v18" stroke="#5c3a2c" stroke-width="7"/>
+      <g><path d="M460 480V392" stroke="#5c4a3c" stroke-width="5"/><path d="M438 400L448 370H472L482 400z" fill="#e8b766"/></g>
+      <rect x="320" y="330" width="58" height="42" fill="#7b9a8c" stroke="#6b4d38" stroke-width="5"/>
+      <rect x="506" y="312" width="80" height="168" fill="url(#clap)"/>
+      <rect x="500" y="300" width="7" height="180" fill="#8c6f50"/>
+      <ellipse cx="548" cy="457" rx="23" ry="17" fill="#2a2430"/>
+      <rect x="130" y="300" width="9" height="180" fill="url(#clap)"/>
+
+      <!-- floor & crawlspace -->
+      <rect x="120" y="480" width="470" height="15" fill="#9c7048"/>
+      <rect x="130" y="495" width="450" height="80" fill="#4e4048"/>
+      <g fill="#a77c52"><rect x="160" y="495" width="12" height="14"/><rect x="250" y="495" width="12" height="14"/><rect x="340" y="495" width="12" height="14"/><rect x="430" y="495" width="12" height="14"/><rect x="520" y="495" width="12" height="14"/></g>
+      <g fill="#8f949c"><rect x="130" y="495" width="18" height="80"/><rect x="562" y="495" width="18" height="80"/><rect x="396" y="509" width="16" height="66"/></g>
+      <path d="M130 573q60-10 110 0t120-2 110 0 110-1v5H130z" fill="#7a5c45"/>
+
+      <!-- deck -->
+      <g><rect x="590" y="492" width="184" height="83" fill="#453a42"/>
+      <g fill="url(#lattice)"><rect x="590" y="492" width="44" height="83"/><rect x="748" y="492" width="26" height="83"/></g>
+      <rect x="586" y="478" width="196" height="15" fill="#c79560"/><path d="M616 478V493M648 478V493M680 478V493M712 478V493M744 478V493" stroke="#86603a" stroke-width="2.5"/>
+      <path d="M636 493V575M746 493V575" stroke="#b08254" stroke-width="10"/>
+      <path d="M586 428H778M598 428V478M628 428V478M658 428V478M688 428V478M718 428V478M748 428V478M774 428V478" stroke="#d3a570" stroke-width="6" fill="none"/></g>
+
+      <!-- lawn -->
+      <g stroke="#86b45a" stroke-width="4" fill="none" stroke-linecap="round"><path d="M780 572l-6-18M786 572v-22M792 572l7-16M852 572l-5-20M858 572l2-24M864 572l8-17M20 572l-4-14M28 572l5-16M106 572l4-15M598 572l-4-12M604 572l5-14"/></g>
+      <path d="M838 570q14-22 30 0z" fill="#8a6248"/>
+
+      <!-- shoreline -->
+      <path d="M874 590C892 606 905 614 930 624C955 634 978 636 1000 636V600C970 590 920 588 874 590z" fill="#3f6f94"/>
+      <path d="M874 590C920 586 970 590 1000 598V660C960 658 915 640 874 590z" fill="#3f6f94"/>
+      <g stroke="#a9d2e8" stroke-width="3" fill="none" stroke-linecap="round"><path d="M896 606h28M962 604h24M938 640h30"/></g>
+      <g stroke="#7fa35a" stroke-width="4" fill="none"><path d="M975 612q-4-40 4-72M988 616q2-34 14-58M966 612q-10-30-22-46"/></g>
+      <g fill="#8c5b38"><ellipse cx="980" cy="538" rx="5" ry="15"/><ellipse cx="999" cy="560" rx="5" ry="13"/></g>
+
+      <g id="animals">
+       <!-- attic raccoon -->
+       <g transform="translate(355 298)">
+        <path d="M24 -14C62 -2 88 -22 76 -52C70 -62 56 -56 60 -44C66 -30 50 -24 28 -34z" fill="#8d8a92"/>
+        <path d="M68 -57l10 10M60 -29l19 8M51 -19l10 12" stroke="#2c2a33" stroke-width="7" fill="none"/>
+        <ellipse cx="0" cy="-27" rx="36" ry="28" fill="#9a979f"/><ellipse cx="0" cy="-20" rx="20" ry="19" fill="#c9c6cc"/>
+        <path d="M-33 -84l-5-30 23 15zM33 -84l5-30-23 15z" fill="#9a979f"/><path d="M-30 -92l-3-15 13 9zM30 -92l3-15-13 9z" fill="#4a4751"/>
+        <path d="M-40 -68C-38 -94-20 -103 0 -103S38 -94 40 -68C30 -56 14 -46 0 -44C-14 -46-30 -56-40 -68z" fill="#b7b4bc"/>
+        <path d="M-37 -72C-30 -88-12 -86-4 -74C-10 -62-24 -60-37 -72zM37 -72C30 -88 12 -86 4 -74C10 -62 24 -60 37 -72z" fill="#33303a"/>
+        <ellipse cx="0" cy="-57" rx="13" ry="11" fill="#eeeaf0"/><ellipse cx="0" cy="-61" rx="6" ry="4" fill="#1e1f26"/>
+        <ellipse cx="-16" cy="-2" rx="10" ry="6" fill="#4a4751"/><ellipse cx="16" cy="-2" rx="10" ry="6" fill="#4a4751"/>
+       </g>
+       <!-- roof squirrel -->
+       <g transform="translate(528 236) rotate(8)">
+        <path d="M22 -6C66 2 78 -40 56 -60C38 -76 44 -92 64 -90C50 -112 10 -100 16 -70C20 -50 44 -42 34 -26C28 -18 18 -18 12 -20z" fill="#a9a5ae"/>
+        <path d="M34 -10C62 -18 62 -44 46 -58C32 -72 34 -88 48 -93" stroke="#d6d2da" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <ellipse cx="6" cy="-22" rx="24" ry="21" fill="#8f8b96"/><ellipse cx="-4" cy="-18" rx="11" ry="15" fill="#e4e0e6"/>
+        <path d="M-30 -56l-2-22 15 14zM2 -56l2-22-15 14z" fill="#8f8b96"/>
+        <ellipse cx="-14" cy="-48" rx="22" ry="18" fill="#a29ea8"/><ellipse cx="-14" cy="-40" rx="10" ry="7" fill="#e4e0e6"/><circle cx="-14" cy="-43" r="3" fill="#1e1f26"/>
+        <path d="M-12 -2h16M8 -1h18" stroke="#6d6975" stroke-width="6" stroke-linecap="round"/>
+       </g>
+       <!-- vent bat -->
+       <g transform="translate(193 158)">
+        <path d="M-8 -6C-28 -36-58 -36-80 -20C-66 -18-62 -10-62 2C-52 -8-42 -6-38 6C-30 -4-20 -2-12 10z" fill="#6f5a76"/>
+        <path d="M8 -6C28 -36 58 -36 80 -20C66 -18 62 -10 62 2C52 -8 42 -6 38 6C30 -4 20 -2 12 10z" fill="#6f5a76"/>
+        <path d="M-12 -8Q-40 -26-78 -20M-14 -6L-62 2M-14 -2L-38 6M12 -8Q40 -26 78 -20M14 -6L62 2M14 -2L38 6" stroke="#a48cab" stroke-width="2" fill="none"/>
+        <ellipse cx="0" cy="6" rx="13" ry="20" fill="#86708c"/>
+        <path d="M-15 -14l-5-25 16 13zM15 -14l5-25-16 13z" fill="#86708c"/>
+        <ellipse cx="0" cy="-12" rx="17" ry="15" fill="#9b84a0"/><ellipse cx="0" cy="-5" rx="5" ry="3.5" fill="#3a2c40"/>
+       </g>
+       <!-- siding mouse -->
+       <g transform="translate(548 472)">
+        <path d="M18 -6C40 2 44 -18 30 -22" stroke="#d99a92" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <ellipse cx="4" cy="-12" rx="22" ry="14" fill="#a8907c"/>
+        <circle cx="-21" cy="-34" r="11" fill="#a8907c"/><circle cx="-21" cy="-34" r="6" fill="#e3ada4"/><circle cx="5" cy="-34" r="11" fill="#a8907c"/><circle cx="5" cy="-34" r="6" fill="#e3ada4"/>
+        <path d="M-27 -22C-25 -36 9 -36 11 -22C6 -10-2 -4-8 -2C-15 -4-23 -10-27 -22z" fill="#bca38e"/><circle cx="-8" cy="-6" r="3.5" fill="#d98b84"/>
+        <path d="M-12 -8l-18-3M-12 -5l-17 4M-4 -8l18-3M-4 -5l17 4" stroke="#efe6da" stroke-width="1.2"/>
+       </g>
+       <!-- crawlspace skunk -->
+       <g transform="translate(256 570)">
+        <path d="M30 -18C70 -4 90 -36 72 -58C60 -74 32 -72 30 -56C48 -60 60 -46 48 -34C40 -28 30 -34 24 -30z" fill="#23222b"/>
+        <path d="M36 -20C66 -14 82 -38 68 -55C58 -68 42 -66 34 -60" stroke="#f4f1ea" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <ellipse cx="6" cy="-24" rx="36" ry="21" fill="#23222b"/><path d="M-6 -42C10 -50 30 -44 40 -30" stroke="#f4f1ea" stroke-width="9" fill="none" stroke-linecap="round"/>
+        <path d="M-18 -10v10M0 -8v8M18 -8v8M32 -10v9" stroke="#23222b" stroke-width="9" stroke-linecap="round"/>
+        <circle cx="-43" cy="-50" r="8" fill="#23222b"/><circle cx="-11" cy="-50" r="8" fill="#23222b"/>
+        <path d="M-50 -34C-50 -58-4 -58-4 -34C-10 -18-20 -10-27 -8C-34 -10-44 -18-50 -34z" fill="#2c2b35"/>
+        <path d="M-30 -53h6l1 32h-8z" fill="#f4f1ea"/><ellipse cx="-27" cy="-13" rx="5" ry="3.5" fill="#d99a92"/>
+       </g>
+       <!-- deck groundhog -->
+       <g transform="translate(694 573)">
+        <path d="M26 -12C44 -22 58 -14 60 -6C52 -6 54 0 46 -1C44 4 34 2 26 0z" fill="#6f4d34"/>
+        <path d="M-32 0C-36 -36-14 -50 6 -46C32 -42 40 -20 34 0z" fill="#a37449"/><ellipse cx="-6" cy="-18" rx="17" ry="18" fill="#d2a878"/>
+        <circle cx="-29" cy="-64" r="7" fill="#8a603d"/><circle cx="17" cy="-64" r="7" fill="#8a603d"/>
+        <ellipse cx="-6" cy="-50" rx="28" ry="22" fill="#b38355"/><ellipse cx="-6" cy="-40" rx="17" ry="11" fill="#dcb98e"/><ellipse cx="-6" cy="-45" rx="6" ry="4" fill="#3b2a20"/><path d="M-12 -36q6 5 12 0" stroke="#5d3f2a" stroke-width="2" fill="none"/>
+        <ellipse cx="-22" cy="-2" rx="9" ry="5" fill="#5d3f2a"/><ellipse cx="12" cy="-2" rx="9" ry="5" fill="#5d3f2a"/>
+       </g>
+       <!-- lawn rabbit -->
+       <g transform="translate(818 573)">
+        <circle cx="28" cy="-18" r="9" fill="#f2ede4"/><ellipse cx="6" cy="-21" rx="25" ry="21" fill="#b39a80"/>
+        <path d="M-18 -52C-34 -80-32 -104-22 -102C-12 -100-8 -74-8 -54zM2 -52C6 -82 20 -102 26 -96C32 -88 22 -66 14 -50z" fill="#b39a80"/>
+        <path d="M-17 -60C-26 -80-26 -94-21 -94C-16 -92-13 -74-12 -60zM7 -59C11 -76 18 -90 22 -90C24 -84 17 -70 12 -58z" fill="#e3ada4"/>
+        <ellipse cx="-6" cy="-42" rx="21" ry="18" fill="#c2a98e"/><ellipse cx="-6" cy="-34" rx="11" ry="8" fill="#ece2d3"/><path d="M-9 -38h6l-3 4z" fill="#b96f6a"/>
+        <ellipse cx="-14" cy="-2" rx="9" ry="5" fill="#d8c8b2"/><ellipse cx="6" cy="-2" rx="9" ry="5" fill="#d8c8b2"/>
+       </g>
+       <!-- shoreline muskrat -->
+       <g transform="translate(922 612)">
+        <path d="M30 -4C48 -2 54 -16 68 -12" stroke="#4a3426" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <path d="M-14 4C-10 -30 34 -32 42 4z" fill="#855a3b"/>
+        <circle cx="-31" cy="-29" r="6" fill="#6e4930"/><circle cx="1" cy="-29" r="6" fill="#6e4930"/>
+        <ellipse cx="-15" cy="-15" rx="23" ry="18" fill="#9c6d48"/><ellipse cx="-15" cy="-7" rx="13" ry="9" fill="#caa078"/><ellipse cx="-15" cy="-11" rx="4.5" ry="3" fill="#2e2018"/>
+        <path d="M-20 -6l-18-3M-20 -3l-17 4M-10 -6l18-3M-10 -3l17 4" stroke="#f0e6da" stroke-width="1.2"/>
+        <path d="M-46 4q12-8 24 0t24 0 24 0 24 0" stroke="#bfe0f2" stroke-width="3" fill="none"/>
+       </g>
+      </g>
+
+      <rect id="shade" width="1000" height="700" fill="#090a12" opacity=".9" mask="url(#dark)"/>
+      <circle id="beam" r="140" fill="url(#warm)"/>
+      <circle id="ring" r="122" fill="none" stroke="#ffe9a8" stroke-opacity=".35" stroke-width="2" stroke-dasharray="3 9"/>
+      <g class="eyes" id="eyes"></g>
+     </svg>
+    </div></div>
+    <div class="spots" id="spots" role="group" aria-label="Shine the light on a spot"></div>
+    <div class="tools"><span>Critters are illustrations. Yours may be different.</span><button type="button" id="whole">Whole house</button></div>
+   </div>
+   <div class="note">
+    <h3>Notebook <span id="count"></span></h3>
+    <ol id="log"></ol>
+   </div>
+  </div>
+  <p class="sr" aria-live="polite" id="say-log"></p>
+
+  <div class="yours">
+   <div>
+    <h3>Now, which one is yours?</h3>
+    <fieldset>
+     <legend>Where is the trouble?</legend>
+     <div class="chips" id="chips"></div>
+    </fieldset>
+    <label class="lab" for="animal">What do you think it is?</label>
+    <select id="animal"></select>
+    <p class="fine">Other animals are handled upon consultation. Fur Sure does not handle dogs, cats, birds or snakes.</p>
+   </div>
+   <div class="script">
+    <h4>What to say when you call</h4>
+    <p class="say" id="say" aria-live="polite"></p>
+    <div class="cta">
+     <a class="btn btn-rust" href="tel:+12622326912"><svg aria-hidden="true"><use href="#phone"/></svg>Call (262) 232-6912</a>
+     <a class="btn" id="mail" href="mailto:fursureadc@gmail.com">Email this instead</a>
+    </div>
+    <ol class="steps">
+     <li><b>Your call</b>Expect detailed questions to identify the problem. The aim is to schedule a same-day or next-day appointment.</li>
+     <li><b>Property inspection</b>Attics, crawlspaces, roofs, vents, siding and decks.</li>
+     <li><b>The game plan</b>Baited or unbaited traps and monitoring cameras for an agreed period.</li>
+     <li><b>Restoration and prevention</b><span id="fix"></span></li>
+    </ol>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="wrap story">
+ <div>
+  <h2>Two Fields, one family business.</h2>
+  <p>Reece Field and his wife, Hope, run Fur Sure Animal Damage Control, a family owned and operated LLC in downtown Oconomowoc. Reece brings 15+ years of recreational trapping to the work, and removal is done humanely.</p>
+  <p class="pledge">We “don't walk away from a job unsatisfied.”</p>
+  <div class="extra">
+   <b>Also on the list</b>
+   Sick or wounded wildlife, and carcass or roadkill pickup. Raccoons, groundhogs, bats, muskrats, beavers, coyotes, opossums, skunks, foxes, mice, Norway rats, chipmunks, red and gray squirrels and rabbits, with others upon consultation.
+  </div>
+ </div>
+ <div>
+  <div class="framed">
+   <div class="photo">
+    <svg class="fb" viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="200" fill="#efe4d2"/><circle cx="64" cy="56" r="24" fill="#ff8c5f"/><path d="M0 140Q80 96 160 136T300 120V200H0z" fill="#c94530"/><path d="M0 170Q90 140 180 168T300 160V200H0z" fill="#1e1f26"/><g class="lids" fill="#ffd25a"><circle cx="212" cy="184" r="5"/><circle cx="231" cy="184" r="5"/></g></svg>
+    <img src="https://i0.wp.com/fursureadc.com/wp-content/uploads/2026/09/683563947_122181693284855356_3634242914397274712_n.jpg?w=1600" alt="Fur Sure Animal Damage Control at work" width="1000" height="667" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">
+   </div>
+  </div>
+  <ul class="badges">
+   <li>Licensed with the state DNR</li><li>Insured</li>
+   <li>Bat Standards Certified</li><li>Zoonotic Disease Awareness Certified</li>
+   <li>Waukesha County Director, W.T.A.</li><li>Member of N.W.C.O.A.</li>
+   <li>Oconomowoc Chamber of Commerce member</li><li>Humane removal</li>
+  </ul>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap cgrid">
+  <div>
+   <h2>What neighbors mention</h2>
+   <ul class="themes"><li>Prompt and professional</li><li>Great communication</li><li>Respectful husband-and-wife team</li></ul>
+   <a class="btn" href="https://fursureadc.com/reviews/">Read reviews</a>
+  </div>
+  <div class="card night-card">
+   <h2>Call Fur Sure</h2>
+   <a class="tel" href="tel:+12622326912">(262) 232-6912</a>
+   <a class="mail" href="mailto:fursureadc@gmail.com">fursureadc@gmail.com</a>
+   <dl>
+    <dt>Hours</dt><dd>24 Hours a Day, 6 Days a Week (Monday through Saturday)</dd>
+    <dt>Based in</dt><dd>Downtown Oconomowoc</dd>
+    <dt>Serving</dt><dd>Waukesha County, Lake Country and surrounding areas</dd>
+   </dl>
+   <div class="social">
+    <a class="btn" href="https://www.facebook.com/profile.php?id=61575660688002">Facebook</a>
+    <a class="btn" href="https://www.instagram.com/fursureadc/">Instagram</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="wrap closer">
+ <svg class="peek slow" viewBox="0 0 150 80" aria-hidden="true"><use href="#peeker"/><g class="lids"><circle cx="54" cy="36" r="10" fill="#ffd25a"/><circle cx="96" cy="36" r="10" fill="#ffd25a"/><ellipse cx="54" cy="36" rx="3" ry="8" fill="#1e1f26"/><ellipse cx="96" cy="36" rx="3" ry="8" fill="#1e1f26"/></g></svg>
+ <h2>A first look at your new site</h2>
+ <p>Built for Fur Sure Animal Damage Control.</p>
+ <div class="cta"><a class="btn btn-rust" href="tel:+12622326912">Call (262) 232-6912</a></div>
+</section>
+</main>
+
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Fur Sure Animal Damage Control site. Logo, photos, services and hours from fursureadc.com.</div></footer>
+
+<div class="mobile-bar">
+ <a class="btn btn-rust" href="tel:+12622326912">Call (262) 232-6912</a>
+ <a class="btn alt" href="mailto:fursureadc@gmail.com">Email</a>
+</div>
+
+<script>
+(function(){
+var SPOTS=[
+ {k:'attic',n:'Attic',x:355,y:240,eyes:[[339,226],[371,226]],line:"something's been up there.",a:'a raccoon',mine:'my attic',fix:'Sealing entry points and using exclusion products.'},
+ {k:'roof',n:'Roof',x:526,y:200,eyes:[[505,182],[521,184]],line:"something's been on the shingles.",a:'a gray squirrel',mine:'my roof',fix:'Sealing entry points and using exclusion products.'},
+ {k:'vent',n:'Vent',x:195,y:170,eyes:[[186,145],[200,145]],line:"something's been at the vent.",a:'a bat',mine:'a vent',fix:'Sealing entry points and using exclusion products.'},
+ {k:'siding',n:'Siding',x:546,y:440,eyes:[[533,451],[547,451]],r:.7,line:"something's been behind the siding.",a:'a mouse',mine:'my siding',fix:'Sealing entry points and using exclusion products.'},
+ {k:'crawl',n:'Crawlspace',x:256,y:538,eyes:[[220,534],[238,534]],line:"something's been under the floor.",a:'a skunk',mine:'my crawlspace',fix:'Sealing entry points and using exclusion products.'},
+ {k:'deck',n:'Deck',x:690,y:535,eyes:[[677,518],[699,518]],line:"something's been under the boards.",a:'a groundhog',mine:'my deck',fix:'Sealing entry points and using exclusion products.'},
+ {k:'lawn',n:'Lawn',x:818,y:535,eyes:[[804,529],[820,529]],line:"something's been in the grass.",a:'a rabbit',mine:'my lawn',fix:'Lawn repair and exclusion products.'},
+ {k:'shore',n:'Shoreline',x:915,y:595,eyes:[[899,593],[915,593]],line:"something's been along the water.",a:'a muskrat',mine:'my shoreline',fix:'Shoreline repair and exclusion products.'}
+];
+var ANIMALS=[['',"Not sure"],['a raccoon','Raccoon'],['a groundhog','Groundhog'],['a bat','Bat'],['a muskrat','Muskrat'],['a beaver','Beaver'],['a coyote','Coyote'],['an opossum','Opossum'],['a skunk','Skunk'],['a fox','Fox'],['a mouse','Mouse'],['a Norway rat','Norway rat'],['a chipmunk','Chipmunk'],['a red squirrel','Red squirrel'],['a gray squirrel','Gray squirrel'],['a rabbit','Rabbit'],['other','Something else']];
+var NS='http://www.w3.org/2000/svg',$=function(i){return document.getElementById(i)};
+var svg=$('scene'),stage=$('stage'),hole=$('beamHole'),beam=$('beam'),ring=$('ring');
+var calm=matchMedia('(prefers-reduced-motion: reduce)'),phone=matchMedia('(max-width:600px)');
+var pos={x:355,y:240},view=[0,0,1000,670],found=[],current=null,anim=0;
+function el(tag,attrs,parent){var e=document.createElementNS(NS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);parent.appendChild(e);return e}
+
+SPOTS.forEach(function(s,i){
+ var g=el('g',{'class':'pair'},$('eyes'));s.g=g;
+ var blink=el('g',{'class':'blink'},g);blink.style.animationDelay=(-i*0.63)+'s';
+ var r=s.r||1;
+ s.eyes.forEach(function(p){
+  el('circle',{cx:p[0],cy:p[1],r:14*r,fill:'url(#halo)'},blink);
+  el('circle',{cx:p[0],cy:p[1],r:5.6*r,fill:'#ffd25a'},blink);
+  el('ellipse',{cx:p[0],cy:p[1],rx:1.8*r,ry:4.4*r,fill:'#14141a'},blink);
+ });
+ var b=document.createElement('button');b.type='button';b.textContent=s.n;b.setAttribute('aria-pressed','false');
+ b.onclick=function(){go(s)};$('spots').appendChild(b);s.btn=b;
+ var l=document.createElement('label');
+ l.innerHTML='<input type="radio" name="spot" value="'+s.k+'"'+(i?'':' checked')+'><span>'+s.n+'</span>';
+ l.firstChild.onchange=function(){compose();go(s,true)};$('chips').appendChild(l);
+});
+ANIMALS.forEach(function(a){var o=document.createElement('option');o.value=a[0];o.textContent=a[1];$('animal').appendChild(o)});
+$('animal').onchange=compose;
+
+function draw(){[hole,beam,ring].forEach(function(c){c.setAttribute('cx',pos.x);c.setAttribute('cy',pos.y)})}
+function notebook(){
+ $('log').innerHTML='';
+ SPOTS.forEach(function(s){
+  var li=document.createElement('li'),got=found.indexOf(s)>-1;
+  if(got)li.innerHTML='<b>'+s.n+': '+s.line+'</b><i>Drawn here: '+s.a+'.</i>';
+  else{li.className='todo';li.innerHTML='<b>'+s.n+'</b>Not checked yet.'}
+  $('log').appendChild(li);
+ });
+ $('count').textContent=found.length+' of '+SPOTS.length;
+}
+function check(){
+ var hit=null;
+ SPOTS.forEach(function(s){if(Math.hypot(s.x-pos.x,s.y-pos.y)<55)hit=s});
+ if(hit===current)return;current=hit;
+ SPOTS.forEach(function(s){s.btn.setAttribute('aria-pressed',String(s===hit))});
+ if(hit){
+  if(found.indexOf(hit)<0){found.push(hit);hit.btn.classList.add('found');el('circle',{cx:hit.x,cy:hit.y,r:85,fill:'url(#hole)',opacity:.6},$('kept'));notebook()}
+  $('say-log').textContent=hit.n+': '+hit.line+' Drawn here: '+hit.a+'.';
+ }
+}
+function setView(v){view=v;svg.setAttribute('viewBox',v.join(' '))}
+function move(x,y){pos.x=Math.max(0,Math.min(1000,x));pos.y=Math.max(0,Math.min(670,y));draw();check()}
+function tween(x,y,v){
+ cancelAnimationFrame(anim);
+ if(calm.matches){setView(v);move(x,y);return}
+ var x0=pos.x,y0=pos.y,v0=view.slice(),t0=null;
+ anim=requestAnimationFrame(function step(t){
+  if(t0===null)t0=t;var p=Math.min(1,(t-t0)/450),e=1-Math.pow(1-p,3);
+  setView(v0.map(function(a,i){return a+(v[i]-a)*e}));
+  pos.x=x0+(x-x0)*e;pos.y=y0+(y-y0)*e;draw();
+  if(p<1)anim=requestAnimationFrame(step);else check();
+ });
+}
+function go(s){
+ var v=[0,0,1000,670];
+ if(phone.matches)v=[Math.max(0,Math.min(520,s.x-240)),Math.max(0,Math.min(334,s.y-168)),480,336];
+ tween(s.x,s.y,v);
+}
+$('whole').onclick=function(){tween(pos.x,pos.y,[0,0,1000,670])};
+phone.addEventListener('change',function(){setView([0,0,1000,670])});
+function point(e){
+ var m=svg.getScreenCTM();if(!m)return;
+ var p=new DOMPoint(e.clientX,e.clientY).matrixTransform(m.inverse());
+ cancelAnimationFrame(anim);move(p.x,p.y);
+}
+stage.addEventListener('pointerdown',function(e){stage.setPointerCapture(e.pointerId);point(e)});
+stage.addEventListener('pointermove',function(e){if(e.pointerType==='mouse'||e.buttons)point(e)});
+stage.addEventListener('keydown',function(e){
+ var d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];
+ if(!d)return;e.preventDefault();cancelAnimationFrame(anim);
+ if(view[2]<1000)setView([0,0,1000,670]);
+ move(pos.x+d[0]*30,pos.y+d[1]*30);
+});
+
+function compose(){
+ var k=document.querySelector('input[name=spot]:checked').value,s=SPOTS.filter(function(x){return x.k===k})[0],a=$('animal').value;
+ var guess=a===''?"I'm not sure what animal it is.":a==='other'?"I think it's an animal that isn't on your list.":"I think it's "+a+".";
+ var about=s.mine;
+ $('say').textContent='“Hi, I’m calling about '+about+'. '+guess+' Can I set up an inspection?”';
+ $('fix').textContent=s.fix;
+ $('mail').href='mailto:fursureadc@gmail.com?subject='+encodeURIComponent('Animal problem: '+about)+'&body='+encodeURIComponent("Hi Reece and Hope,\n\nI'm writing about "+about+". "+guess+" Can I set up an inspection?\n\nWhat I've noticed:\nMy name:\nMy phone number:\nMy address:\n");
+}
+compose();notebook();draw();check();
+})();
+</script>
+</body>
+</html>
