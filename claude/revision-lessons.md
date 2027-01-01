@@ -183,3 +183,4 @@ Approved as final so far: CCP-005 v3, CCP-007 v3, CCP-008 v3, CCP-009 v3, CCP-01
 - Dec 30 (CCP-417 v2): same logo problem as CCP-415, reversed: a white logo made for a blue header vanished on our white one. Before using an unseen logo, find the header color it sits on at their site and give it that background (a brand-color plate works). Skip photo files under about 600px, such as -408w renditions, when a larger original exists.
 
 - **Dec 31 (CCP-427, 428):** when a prospect's site names no services, let the visitor mark what they want looked at and never print a service list. When prices are posted as readable text, an interactive that does the owner's own arithmetic works well; if standard prices exist only as an image, say "call" and flag it.
+- **Jan 1 (CCP-431):** a dark peeking head with pointed ears read as a cat, an animal the company doesn't handle. Check that any drawn mascot is clearly one of the company's own listed animals or services.
