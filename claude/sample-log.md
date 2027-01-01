@@ -8,15 +8,15 @@
 
 ## Session handoff (newest 3 only, newest at the bottom)
 
-- Dec 31 scheduled run (~2 PM CT): CCP-426, 427, 428 and 429 v1 shipped, 0 credits (Sonnet helpers; logos and photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Jan 1 scheduled run (~7 AM CT): CCP-430, 431, 432 and 433 v1 shipped, 0 credits (Sonnet helpers; logo and photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 - Jan 1 scheduled run (~9 AM CT): CCP-433 v2 shipped (name fix, dead images removed), 0 credits. Queue empty; CCP-219/228/264 v2 still blocked.
+- Jan 1 scheduled run (~1 PM CT): CCP-434, 435, 440 and 444 v1 shipped, 0 credits (Sonnet helpers; logo and photos hotlinked unseen; live pages confirmed with WebFetch). CCP-440 has an expired-license listing to check before outreach. Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
-in progress — CCP-434 (Jan 1 1:12 PM CT, scheduled run)
-in progress — CCP-435 (Jan 1 1:12 PM CT, scheduled run)
-in progress — CCP-440 (Jan 1 1:12 PM CT, scheduled run)
-in progress — CCP-444 (Jan 1 1:12 PM CT, scheduled run)
+done — CCP-434 v1 (Jan 1 ~1 PM CT scheduled run; 0 credits; ready1a2d2b3b976ab861 SENT to Tyler only; barber-pole torsion spring hero, "What the spring is doing" lift-and-break demo to sms/mailto; email from brief only; typeset name; 2 gallery photos hotlinked unseen)
+done — CCP-435 v1 (Jan 1 ~1 PM CT scheduled run; 0 credits; ready1a2d2b3b8a8d0d09 SENT to Tyler only; five-band lawn cross-section hero, "Peel back a square foot" grub count to mailto; two addresses on site, only West Allis shown; logo and 2 photos hotlinked unseen)
+done — CCP-440 v1 (Jan 1 ~1 PM CT scheduled run; 0 credits; ready1a2d2b3ba9c1154b SENT to Tyler only; one-wire man hero, "Make the connection" problem-to-room wire with call script and 1988 house-year line; photo-free, no email; BuildZoom shows license 1141905 expired 06-30-2025, flagged to check before outreach)
+done — CCP-444 v1 (Jan 1 ~1 PM CT scheduled run; 0 credits; ready1a2d2b3bc57ee271 SENT to Tyler only; red enamel 1949 sign hero, "Ring Fred's" rotary dial with 7 local numbers; page name is Fred's Sanitary Service per their header; no email; 2 photos hotlinked unseen)
 done — CCP-433 v2 (Jan 1 ~9 AM CT scheduled run; 0 credits; ready1a2d1ca562fbc182 SENT to Tyler only; renamed to Beaver Tree Services, dead Google Sites images removed; footer still says "photos from" per the spec, flagged)
 done — CCP-430 v1 (Jan 1 ~7 AM CT scheduled run; 0 credits; ready1a2d1642747ecd1d SENT to Tyler only; yellow-key hero, "See a rekey happen" pin-tumbler cutaway + rekey mailto; 15-20 minute arrival used vs 15 or less; typeset name; van and office photos i0.wp.com unseen)
 done — CCP-431 v1 (Jan 1 ~7 AM CT scheduled run; 0 credits; ready1a2d1642811af836 SENT to Tyler only; peeking-raccoon field guide, "Take the flashlight" 8-spot night house to call script/mailto; Sunday hours conflict left off; their header tel link is wrong; logo and 2 photos i0.wp.com unseen, content unknown)
@@ -282,6 +282,10 @@ CCP-431 brief1a2d15a8ff069372 handled; v1 ready1a2d1642811af836 SENT, 0 credits.
 CCP-432 brief1a2d15aa1df47147 handled; v1 ready1a2d1642b2596c98 SENT, 0 credits.
 CCP-433 brief1a2d15aace7ea603 handled; v1 ready1a2d1642dc1ef005 SENT, 0 credits.
 CCP-433 revision1a2d19884ef4c53f handled; v2 ready1a2d1ca562fbc182 SENT, 0 credits.
+CCP-434 brief1a2d2a43714ae702 handled; v1 ready1a2d2b3b976ab861 SENT, 0 credits.
+CCP-435 brief1a2d2a449ad196d7 handled; v1 ready1a2d2b3b8a8d0d09 SENT, 0 credits.
+CCP-440 brief1a2d2a4540d792e2 handled; v1 ready1a2d2b3ba9c1154b SENT, 0 credits.
+CCP-444 brief1a2d2a46151aa2eb handled; v1 ready1a2d2b3bc57ee271 SENT, 0 credits.
 CCP-333 brief1a28e6fddc93dcc7 handled; v1 ready1a28ea42bee8f5c5 SENT, 0 credits.
 CCP-335 brief1a28e7004cd5ad3e handled; v1 ready1a28ea42bd227d7f SENT, 0 credits.
 CCP-345 brief1a28e702ac415d90 handled; v1 ready1a28ea42d1a06487 SENT, 0 credits.
@@ -608,6 +612,10 @@ CCP-005/007/008/009 revisions & approvals; CCP-018 approval; CCP-020 v1 revision
 | CCP-431 | Fur Sure Animal Damage Control | Wildlife removal, Oconomowoc | brief 1a2d15a8ff069372 | v1 | fur-sure-animal-damage-control/ | Ready emailed Jan 1; peeking-raccoon field guide, "Take the flashlight" 8-spot night house to call script/mailto, 0 credits |
 | CCP-432 | Junkshuttle | Junk removal, Waukesha | brief 1a2d15aa1df47147 | v1 | junkshuttle/ | Ready emailed Jan 1; shuttle-terminal look, split-flap "Departures" board with posted flat rates + "Can it board?", 0 credits |
 | CCP-433 | Beaver Tree & Landscaping | Tree service, Waukesha County | brief 1a2d15aace7ea603 | v2 | beaver-tree-landscaping/ | v2 ready emailed Jan 1 (name now Beaver Tree Services, photo-free); gnawed-trunk hero, "Stack up your list" beaver dam to estimate mailto, 0 credits |
+| CCP-434 | Barber Overhead Door LLC | Garage doors, Ixonia | brief 1a2d2a43714ae702 | v1 | barber-overhead-door/ | Ready emailed Jan 1; barber-pole torsion spring hero, "What the spring is doing" lift-and-break demo to sms/mailto, 0 credits |
+| CCP-435 | ALCS Lawncare | Lawn care, West Allis | brief 1a2d2a449ad196d7 | v1 | alcs-lawncare/ | Ready emailed Jan 1; five-band lawn cross-section hero, "Peel back a square foot" grub count to mailto, 0 credits |
+| CCP-440 | Electric Guy | Electrical, Concord (Facebook only) | brief 1a2d2a4540d792e2 | v1 | electric-guy/ | Ready emailed Jan 1; one-wire man hero, "Make the connection" problem-to-room wire with call script and 1988 house-year line, 0 credits |
+| CCP-444 | Fred's Sanitary Services | Septic, Hartland | brief 1a2d2a46151aa2eb | v1 | freds-sanitary/ | Ready emailed Jan 1; red enamel 1949 sign hero, "Ring Fred's" rotary dial with 7 local numbers, 0 credits |
 | CCP-325 | Urban's Plumbing | Plumbing, Menomonee Falls | brief 1a2842389edb63c1 | v1 | urbans-plumbing/ | Ready emailed Dec 17; service finder + county check, photo-free, 0 credits |
 | CCP-322 | Zombor Home Repair | Handyman, Pewaukee (Facebook only) | brief 1a284235fd9195c5 | v2 | zombor-home-repair/ | v2 ready emailed Dec 17 (builder note removed); pick-a-door quote, photo-free, 0 credits |
 | CCP-321 | Zapata painting LLC | Painting, Waukesha (Facebook only) | brief 1a2842329b0392a1 | v2 | zapata-painting/ | v2 ready emailed Dec 17 (builder note removed); project planner, photo-free, 0 credits |
