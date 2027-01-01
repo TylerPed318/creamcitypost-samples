@@ -13,6 +13,7 @@
 - Jan 1 scheduled run (~7 AM CT): CCP-430, 431, 432 and 433 v1 shipped, 0 credits (Sonnet helpers; logo and photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-433 v2 (Jan 1 9:05 AM CT, scheduled run)
 done — CCP-430 v1 (Jan 1 ~7 AM CT scheduled run; 0 credits; ready1a2d1642747ecd1d SENT to Tyler only; yellow-key hero, "See a rekey happen" pin-tumbler cutaway + rekey mailto; 15-20 minute arrival used vs 15 or less; typeset name; van and office photos i0.wp.com unseen)
 done — CCP-431 v1 (Jan 1 ~7 AM CT scheduled run; 0 credits; ready1a2d1642811af836 SENT to Tyler only; peeking-raccoon field guide, "Take the flashlight" 8-spot night house to call script/mailto; Sunday hours conflict left off; their header tel link is wrong; logo and 2 photos i0.wp.com unseen, content unknown)
 done — CCP-432 v1 (Jan 1 ~7 AM CT scheduled run; 0 credits; ready1a2d1642b2596c98 SENT to Tyler only; shuttle-terminal look, split-flap "Departures" board with posted flat rates + "Can it board?"; no email; Google-credited Larry B. quote left out; typeset name; 1 truck photo hotlinked unseen)
