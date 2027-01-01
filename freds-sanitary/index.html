@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Fred's Sanitary Service — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b83232'/%3E%3Ccircle cx='32' cy='32' r='22' fill='%23111'/%3E%3Cg fill='%23fff'%3E%3Ccircle cx='43' cy='26' r='4'/%3E%3Ccircle cx='38' cy='19' r='4'/%3E%3Ccircle cx='29' cy='18' r='4'/%3E%3Ccircle cx='21' cy='23' r='4'/%3E%3Ccircle cx='19' cy='32' r='4'/%3E%3Ccircle cx='22' cy='41' r='4'/%3E%3Ccircle cx='30' cy='46' r='4'/%3E%3C/g%3E%3Ccircle cx='32' cy='32' r='7' fill='%23b83232'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800;900&family=Oleo+Script:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#b83232;--red-hi:#cf4540;--red-lo:#8c2222;--black:#111111;--white:#ffffff;--paper:#f8f3e9;--line:#e3d9c6;--ink2:#46403a;--chrome:#c9cbce;--chrome-lo:#75787d;
+--script:'Oleo Script',cursive;--sans:'Libre Franklin',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--paper);color:var(--black);font:400 17px/1.55 var(--sans);overflow-x:hidden}
+img,svg{max-width:100%;display:block}
+.wrap{width:100%;max-width:1240px;margin-inline:auto;padding-inline:20px}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--black);outline-offset:3px;box-shadow:0 0 0 7px var(--white)}
+h1,h2,h3{font-weight:900;line-height:1.04;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4.4vw,52px)}
+.script{font-family:var(--script);font-weight:700;letter-spacing:0}
+
+header{position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:3px solid var(--black)}
+.bar{display:flex;align-items:center;gap:12px;min-height:68px}
+.brand{display:flex;flex-direction:column;justify-content:center;text-decoration:none;min-height:48px;margin-right:auto;line-height:1}
+.brand b{font:700 32px/.95 var(--script);color:var(--red)}
+.brand span{font-size:11px;font-weight:900;letter-spacing:.2em;text-transform:uppercase}
+nav.desk{display:flex;gap:4px;align-items:center}
+nav a,.menu a{display:flex;align-items:center;min-height:44px;padding:0 13px;font-weight:800;text-decoration:none;border-radius:8px}
+nav a:hover,.menu a:hover{background:var(--white);color:var(--red)}
+nav a.pay,.menu a.pay{font-weight:600;color:var(--ink2);text-decoration:underline;text-underline-offset:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:10px 22px;border-radius:12px;font-weight:900;text-decoration:none;border:2px solid transparent;text-align:center;line-height:1.2;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-red{background:linear-gradient(var(--red-hi),var(--red) 55%,var(--red-lo));color:var(--white);border-color:var(--black);box-shadow:0 4px 0 var(--black)}
+.btn-white{background:var(--white);color:var(--black);border-color:var(--black);box-shadow:0 4px 0 var(--black)}
+.btn-ghost{color:var(--white);border-color:var(--white)}
+.btn-ghost:hover{background:rgba(0,0,0,.18)}
+header .btn{min-height:46px;padding:8px 16px;box-shadow:0 3px 0 var(--black);white-space:nowrap}
+.menu{display:none;position:relative}
+.hshort{display:none}
+.menu summary{list-style:none;display:flex;align-items:center;min-height:46px;padding:0 13px;border:2px solid var(--black);border-radius:12px;font-weight:800;cursor:pointer}
+.menu summary::-webkit-details-marker{display:none}
+.menu div{position:absolute;right:0;top:54px;width:230px;background:var(--white);border:3px solid var(--black);border-radius:12px;padding:8px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+
+/* enamel */
+.enamel{position:relative;color:var(--white);border-radius:30px;background:
+ linear-gradient(168deg,rgba(255,255,255,.2) 0%,rgba(255,255,255,.07) 24%,rgba(255,255,255,0) 24.4%),
+ radial-gradient(120% 90% at 25% 0%,var(--red-hi),var(--red) 48%,var(--red-lo) 110%);
+ box-shadow:0 0 0 5px var(--black),inset 0 2px 3px rgba(255,255,255,.55),inset 0 -6px 14px rgba(0,0,0,.28),0 18px 34px -8px rgba(60,10,10,.45)}
+.enamel::before{content:"";position:absolute;inset:11px;border:2px solid var(--white);border-radius:20px;pointer-events:none}
+.screw{position:absolute;width:17px;height:17px;border-radius:50%;z-index:2;background:linear-gradient(40deg,transparent 43%,#55575b 44%,#55575b 56%,transparent 57%),radial-gradient(circle at 35% 30%,#fff,var(--chrome) 45%,var(--chrome-lo));box-shadow:0 1px 3px rgba(0,0,0,.55)}
+.s1{top:21px;left:21px}.s2{top:21px;right:21px;rotate:70deg}.s3{bottom:21px;left:21px;rotate:115deg}.s4{bottom:21px;right:21px;rotate:25deg}
+
+.hero{padding-top:28px}
+.sign{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:44px;align-items:center;padding:58px 54px}
+.since{font:700 clamp(56px,7.4vw,104px)/.95 var(--script);text-shadow:0 4px 0 rgba(0,0,0,.3);transform:rotate(-3deg);transform-origin:left;white-space:nowrap}
+h1{font-size:clamp(34px,4.2vw,54px);margin-top:20px;text-wrap:balance}
+.sub{margin-top:14px;font-size:18px;font-weight:600;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+figure.framed{background:var(--white);border:3px solid var(--black);border-radius:16px;padding:10px 10px 0;box-shadow:0 18px 30px rgba(0,0,0,.35);width:100%;max-width:686px;justify-self:center;color:var(--black)}
+.framed img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:var(--line)}
+figcaption{font:400 21px/1.2 var(--script);text-align:center;padding:9px 4px 11px}
+.wallphone{display:none;width:100%;aspect-ratio:16/9;background:var(--paper);border-radius:8px}
+.noimg img{display:none}.noimg .wallphone{display:block}.noimg figcaption{display:none}
+.noimg{padding-bottom:10px}
+
+.proof{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:40px}
+.proof li{padding:6px 22px;border-left:3px solid var(--red);font-size:16px;color:var(--ink2)}
+.proof b{display:block;font-size:21px;font-weight:900;color:var(--black);line-height:1.2;margin-bottom:3px}
+
+section.ring{background:var(--white);border-block:3px solid var(--black);margin-top:52px;padding:64px 0 70px}
+.lead{margin-top:10px;font-size:18px;color:var(--ink2);max-width:36em}
+.ringgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:52px;margin-top:38px;align-items:start}
+.phone{background:radial-gradient(110% 80% at 30% 0%,#3a3a3c,#151516 55%,#0a0a0a);border-radius:34px;padding:26px 24px 24px;box-shadow:inset 0 2px 2px rgba(255,255,255,.22),0 22px 36px -14px rgba(0,0,0,.6);color:var(--white)}
+#dial{width:100%;max-width:470px;margin-inline:auto;height:auto}
+.strip{display:flex;justify-content:center;align-items:flex-start;gap:3px;margin:20px auto 0;background:var(--paper);color:var(--black);border-radius:10px;padding:8px 6px;min-height:68px}
+.strip i{font-style:normal;flex:0 1 32px;text-align:center;font-size:clamp(20px,5.6vw,30px);font-weight:900;font-variant-numeric:tabular-nums;border-bottom:3px solid var(--line);line-height:1.5}
+.strip i.on{border-color:var(--red)}
+.strip i small{display:block;font-size:13px;line-height:1;color:var(--red);font-weight:800;padding-top:3px}
+.strip em{font-style:normal;font-size:22px;font-weight:900;line-height:2;color:var(--chrome-lo)}
+#callbig{width:100%;margin-top:16px;min-height:66px;font-size:clamp(20px,5.4vw,27px);border-color:var(--white);box-shadow:none}
+#callbig svg{width:26px;height:26px}
+#skip{display:block;margin:10px auto 0;min-height:44px;padding:0 18px;background:none;border:0;color:var(--white);font-weight:600;text-decoration:underline;text-underline-offset:4px;visibility:hidden}
+.phone :focus-visible{outline-color:var(--white);box-shadow:0 0 0 7px var(--red)}
+h3{font-size:22px}
+.towns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.towns button{min-height:68px;text-align:left;padding:10px 16px;background:var(--paper);border:2px solid var(--black);border-radius:14px;box-shadow:0 3px 0 var(--black);line-height:1.25;font-weight:900}
+.towns button span{display:block;font-weight:600;font-size:16px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.towns button:hover{background:var(--white)}
+.towns button[aria-pressed=true]{background:var(--red);color:var(--white);box-shadow:0 1px 0 var(--black);transform:translateY(2px)}
+.towns button[aria-pressed=true] span{color:var(--white)}
+.towns button:last-child{grid-column:1/-1}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.about{margin-top:36px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.chips button{min-height:46px;padding:8px 16px;border-radius:99px;border:2px solid var(--black);background:var(--white);font-weight:800}
+.chips button:hover{background:var(--paper)}
+.chips button[aria-pressed=true]{background:var(--black);color:var(--white)}
+#answer:not(:empty){margin-top:16px;border:2px solid var(--black);border-left:10px solid var(--red);border-radius:12px;padding:16px 18px;background:var(--paper)}
+#answer p+p{margin-top:8px}
+
+.story{padding-block:76px 20px}
+.storygrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px;align-items:center}
+.storygrid.solo{grid-template-columns:minmax(0,1fr)}
+.story p{margin-top:16px;max-width:36em}
+.story .big{font:400 clamp(24px,2.6vw,32px)/1.3 var(--script);color:var(--red)}
+.story figure.framed{max-width:506px;rotate:1.5deg}
+.jobs{list-style:none;columns:3;column-gap:40px;margin-top:44px;border-top:3px solid var(--black);padding-top:14px}
+.jobs li{break-inside:avoid;padding:9px 0 9px 22px;position:relative;font-weight:600;border-bottom:1px solid var(--line)}
+.jobs li::before{content:"";position:absolute;left:0;top:17px;width:10px;height:10px;border-radius:50%;background:var(--red)}
+
+.contact{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:center;padding-block:64px 24px}
+blockquote p{font:400 clamp(25px,3vw,38px)/1.3 var(--script)}
+blockquote footer{margin-top:18px;font-weight:900;color:var(--red)}
+.card{padding:44px 40px}
+.card h2{font:700 clamp(34px,3.6vw,44px)/1.05 var(--script);letter-spacing:0}
+.card p{margin-top:12px;font-weight:600}
+.card .btn{width:100%;margin-top:20px;font-size:22px}
+.card .lic{font-size:16px;font-weight:400;border-top:1px solid var(--white);padding-top:12px;margin-top:20px}
+
+.closer{text-align:center;padding-block:56px 20px}
+.closer p{font:700 clamp(28px,3.4vw,40px)/1.2 var(--script);color:var(--red)}
+body>footer{background:var(--black);color:var(--white);margin-top:28px;padding:28px 0;font-size:16px;text-align:center}
+.mbar{display:none}
+
+@media(max-width:1099px){
+ nav.desk{display:none}.menu{display:block}
+ .sign{grid-template-columns:minmax(0,1fr);gap:30px;padding:48px 44px}
+ .ringgrid{grid-template-columns:minmax(0,1fr)}
+ .ringgrid>*{width:100%;max-width:620px;margin-inline:auto}
+ .proof{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}
+ .jobs{columns:2}
+}
+@media(max-width:760px){.storygrid,.contact{grid-template-columns:minmax(0,1fr);gap:36px}}
+@media(max-width:600px){
+ body{padding-bottom:78px}
+ .wrap{padding-inline:16px}
+ .bar{min-height:64px;gap:8px}
+ .brand b{font-size:28px}.brand span{font-size:9.5px;letter-spacing:.14em}
+ header .btn{padding:8px 16px}
+ .hnum{display:none}.hshort{display:inline}
+ .brand span{white-space:nowrap}
+ .menu{position:static}.menu div{right:16px;top:60px}
+ .hero{padding-top:12px}
+ .enamel{border-radius:22px;box-shadow:0 0 0 3px var(--black),inset 0 2px 3px rgba(255,255,255,.55),0 12px 24px -8px rgba(60,10,10,.45)}
+ .enamel::before{inset:7px;border-radius:16px}
+ .screw{width:11px;height:11px}.s1,.s2{top:13px}.s3,.s4{bottom:13px}.s1,.s3{left:13px}.s2,.s4{right:13px}
+ .sign{padding:24px 18px 22px;gap:16px}
+ .since{font-size:clamp(46px,14vw,58px);text-align:center;transform-origin:center}
+ h1{font-size:clamp(28px,8.4vw,34px);margin-top:10px;text-align:center}
+ .sub{font-size:16px;margin-top:8px;text-align:center;line-height:1.4}
+ .cta{display:grid;gap:10px;margin-top:14px}
+ .cta .btn{min-height:46px;padding-block:8px}
+ figure.framed{padding:7px 7px 0;border-radius:12px}
+ .sign .framed img,.sign .wallphone{aspect-ratio:3/2}
+ .sign figcaption{padding:6px 4px 8px;font-size:19px}
+ .proof{margin-top:30px}.proof li{padding:2px 12px}.proof b{font-size:18px}
+ section.ring{padding:44px 0 50px;margin-top:38px}
+ .ringgrid{margin-top:24px;gap:32px}
+ .phone{padding:16px 12px 14px;border-radius:24px}
+ .strip{gap:2px;padding-inline:4px}
+ .towns{gap:10px}.towns button{padding:9px 12px;font-size:16px}
+ .story{padding-top:52px}
+ .jobs{columns:1}
+ .card{padding:34px 26px}
+ .mbar{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--black);padding:10px}
+ .mbar .btn{min-height:52px;padding:6px 8px;border-color:var(--white);box-shadow:none;font-size:16px}
+ .mbar :focus-visible{outline-color:var(--white);box-shadow:0 0 0 6px var(--red)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="hs" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.300 0 .700-.2 1z"/></symbol></svg>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Fred's Sanitary Service, top of page"><b>Fred's</b><span>Sanitary Service</span></a>
+  <nav class="desk" aria-label="Site">
+   <a href="https://www.fredssanitary.com/services">Services</a>
+   <a href="https://www.fredssanitary.com/about-fred-s">About Fred's</a>
+   <a href="https://www.fredssanitary.com/contact-us">Contact</a>
+   <a class="pay" href="https://www.fredssanitary.com/pay-online">Pay bill online</a>
+  </nav>
+  <details class="menu"><summary>Menu</summary><div>
+   <a href="https://www.fredssanitary.com/services">Services</a>
+   <a href="https://www.fredssanitary.com/about-fred-s">About Fred's</a>
+   <a href="https://www.fredssanitary.com/contact-us">Contact</a>
+   <a class="pay" href="https://www.fredssanitary.com/pay-online">Pay bill online</a>
+  </div></details>
+  <a class="btn btn-red" href="tel:+12629669910" aria-label="Call 262-966-9910"><svg aria-hidden="true"><use href="#hs"/></svg><span class="hnum">262-966-9910</span><span class="hshort">Call</span></a>
+ </div>
+</header>
+
+<main id="top">
+<div class="wrap hero">
+ <div class="enamel sign">
+  <i class="screw s1"></i><i class="screw s2"></i><i class="screw s3"></i><i class="screw s4"></i>
+  <div>
+   <p class="since">Since 1949</p>
+   <h1>Septic trouble? Fred's answers.</h1>
+   <p class="sub">Pumping, inspections, jetting and repairs in Waukesha County.</p>
+   <div class="cta">
+    <a class="btn btn-white" href="tel:+12629669910"><svg aria-hidden="true"><use href="#hs"/></svg>Call 262-966-9910</a>
+    <a class="btn btn-ghost" href="#ring">Call your town's number</a>
+   </div>
+  </div>
+  <figure class="framed" data-hero-art>
+   <img src="https://static.wixstatic.com/media/1020bd_4ca3bf503b2d43509f7136ce8ffebd7bf000.jpg" alt="Photo from Fred's Sanitary Service" width="1000" height="563" fetchpriority="high" loading="eager" onerror="this.parentNode.classList.add('noimg')">
+   <svg class="wallphone" viewBox="0 0 320 180" role="img" aria-label="Drawing of a wall telephone">
+    <rect x="112" y="14" width="96" height="152" rx="18" fill="#111"/>
+    <rect x="130" y="24" width="60" height="9" rx="4" fill="#c9cbce"/>
+    <circle cx="160" cy="98" r="39" fill="#fff"/><circle cx="160" cy="98" r="35" fill="#222"/>
+    <g fill="#fff"><circle cx="183" cy="85" r="5.500"/><circle cx="173" cy="75" r="5.500"/><circle cx="160" cy="71" r="5.500"/><circle cx="147" cy="75" r="5.500"/><circle cx="137" cy="85" r="5.500"/><circle cx="133" cy="98" r="5.500"/><circle cx="137" cy="111" r="5.500"/><circle cx="147" cy="121" r="5.500"/><circle cx="160" cy="125" r="5.500"/></g>
+    <circle cx="160" cy="98" r="14" fill="#b83232"/>
+    <path d="M92 42C68 42 68 58 72 72v40c-4 14-4 30 20 30 12 0 14-16 4-22V64c10-6 8-22-4-22z" fill="#b83232" stroke="#111" stroke-width="4"/>
+    <path d="M88 142c0 34 52 40 56 22" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+    <path d="M112 50H96" stroke="#111" stroke-width="7"/>
+   </svg>
+   <figcaption>From Fred's</figcaption>
+  </figure>
+ </div>
+</div>
+
+<div class="wrap">
+ <ul class="proof">
+  <li><b>Since 1949</b>Serving Waukesha County</li>
+  <li><b>Available 24/7</b>to answer your call</li>
+  <li><b>Fully insured</b>with one of the nation's largest insurance carriers</li>
+  <li><b>5th septic license</b>in Wisconsin, held by the original Fred</li>
+ </ul>
+</div>
+
+<section class="ring" id="ring" aria-labelledby="ringh">
+ <div class="wrap">
+  <h2 id="ringh"><span class="script">Ring Fred's</span></h2>
+  <p class="lead">Pick your town and watch its number dial. Or tap Call any time.</p>
+  <div class="ringgrid">
+   <div class="phone">
+    <svg id="dial" viewBox="0 0 400 400" role="img" aria-label="Black rotary telephone dial">
+     <defs>
+      <radialGradient id="gw" cx=".35" cy=".25" r=".9"><stop offset="0" stop-color="#4a4a4d"/><stop offset=".45" stop-color="#1c1c1e"/><stop offset="1" stop-color="#060606"/></radialGradient>
+      <linearGradient id="gc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#b9bcc1"/><stop offset=".6" stop-color="#e9eaec"/><stop offset="1" stop-color="#6d7076"/></linearGradient>
+      <radialGradient id="gr" cx=".35" cy=".25" r=".9"><stop offset="0" stop-color="#d4514b"/><stop offset=".6" stop-color="#b83232"/><stop offset="1" stop-color="#8c2222"/></radialGradient>
+      <mask id="holes" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400"><rect width="400" height="400" fill="#fff"/><g id="maskholes" fill="#000"></g></mask>
+     </defs>
+     <circle cx="200" cy="200" r="197" fill="url(#gc)"/>
+     <circle cx="200" cy="200" r="188" fill="#f8f3e9"/>
+     <g id="nums" font-family="Libre Franklin,sans-serif" font-size="30" font-weight="900" fill="#111" text-anchor="middle"></g>
+     <g id="wheel">
+      <circle cx="200" cy="200" r="174" fill="url(#gw)" mask="url(#holes)"/>
+      <g id="rims" fill="none"></g>
+     </g>
+     <path d="M62 140A150 150 0 0 1 150 58" fill="none" stroke="#fff" stroke-opacity=".13" stroke-width="12" stroke-linecap="round"/>
+     <circle cx="200" cy="200" r="88" fill="url(#gc)"/>
+     <circle cx="200" cy="200" r="81" fill="url(#gr)"/>
+     <circle cx="200" cy="200" r="73" fill="none" stroke="#fff" stroke-width="1.500"/>
+     <g id="card" fill="#fff" text-anchor="middle"></g>
+     <g transform="rotate(130 200 200)">
+      <path d="M191 6Q200 0 209 6L206 82Q200 91 194 82Z" fill="url(#gc)" stroke="#33353a" stroke-width="1.500"/>
+      <circle cx="200" cy="18" r="4.500" fill="#55585e"/>
+     </g>
+    </svg>
+    <div class="strip" id="strip" aria-hidden="true"></div>
+    <a class="btn btn-red" id="callbig" href="tel:+12629669910"><svg aria-hidden="true"><use href="#hs"/></svg><span id="calltext">Call 262-966-9910</span></a>
+    <button type="button" id="skip">Skip the spin</button>
+   </div>
+   <div>
+    <h3>Where are you?</h3>
+    <div class="towns" id="towns" role="group" aria-label="Choose your town">
+     <button type="button" aria-pressed="false" data-n="262-646-3777">Delafield<span>262-646-3777</span></button>
+     <button type="button" aria-pressed="false" data-n="262-363-4340">Eagle / Mukwonago<span>262-363-4340</span></button>
+     <button type="button" aria-pressed="false" data-n="262-367-4466">Hartland<span>262-367-4466</span></button>
+     <button type="button" aria-pressed="false" data-n="262-251-4458">Menomonee Falls<span>262-251-4458</span></button>
+     <button type="button" aria-pressed="false" data-n="262-567-4200">Oconomowoc<span>262-567-4200</span></button>
+     <button type="button" aria-pressed="false" data-n="262-695-3867">Pewaukee<span>262-695-3867</span></button>
+     <button type="button" aria-pressed="false" data-n="888-654-FRED">Anywhere else<span>888-654-FRED</span></button>
+    </div>
+    <p class="sr" id="say" aria-live="polite"></p>
+    <div class="about">
+     <h3>What's it about? <span style="font-weight:400;font-size:16px">(optional)</span></h3>
+     <div class="chips" id="chips" role="group" aria-label="What's it about?">
+      <button type="button" aria-pressed="false">Tank needs pumping</button>
+      <button type="button" aria-pressed="false">Backed up or slow drain</button>
+      <button type="button" aria-pressed="false">Buying or selling a home</button>
+      <button type="button" aria-pressed="false">Well or water</button>
+      <button type="button" aria-pressed="false">Sump pump</button>
+      <button type="button" aria-pressed="false">Not sure</button>
+     </div>
+     <div id="answer" aria-live="polite"></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="wrap story">
+ <div class="storygrid" id="storygrid">
+  <div>
+   <h2>The original Fred started something.</h2>
+   <p>He held the 5th septic license in Wisconsin. Fred's has been serving Waukesha County since 1949.</p>
+   <p class="big">"the Lake Country's go-to for all things septic"</p>
+  </div>
+  <figure class="framed">
+   <img src="https://static.wixstatic.com/media/1020bd_5eb6257d5ac94485a8a67c964e8cc0cf~mv2.png/v1/fill/w_861,h_485,al_c,q_90/photo.png" alt="Second photo from Fred's Sanitary Service" width="861" height="485" loading="lazy" onerror="this.closest('.storygrid').classList.add('solo');this.parentNode.remove()">
+   <figcaption>From Fred's</figcaption>
+  </figure>
+ </div>
+ <ul class="jobs" aria-label="Services">
+  <li>Septic and holding tank pumping and cleaning</li>
+  <li>Septic and well inspections, including real estate</li>
+  <li>Line snaking and jetting</li>
+  <li>Camera lines</li>
+  <li>Pipe locating and replacement</li>
+  <li>Septic repairs and remediation</li>
+  <li>Grinder pumps and sump pumps</li>
+  <li>Well repairs and pressure tanks</li>
+  <li>Water softeners, RO systems and water testing</li>
+ </ul>
+</div>
+
+<div class="wrap contact">
+ <blockquote>
+  <p>"Fred's, thanks for coming out on a Sunday night when I was plugged and couldn't get anybody else to fix our problem, and it was cheaper than I expected."</p>
+  <footer>Randy ~ Delafield</footer>
+ </blockquote>
+ <div class="enamel card">
+  <i class="screw s1"></i><i class="screw s2"></i><i class="screw s3"></i><i class="screw s4"></i>
+  <h2>Give Fred's a ring</h2>
+  <p>Available 24/7 to answer your call.</p>
+  <a class="btn btn-white" href="tel:+12629669910"><svg aria-hidden="true"><use href="#hs"/></svg>Call 262-966-9910</a>
+  <p>W300 N7707 Christine Lane<br>Hartland, WI 53029</p>
+  <p class="lic">License #SY-2221 · Master Plumber 889423 · Pump Installer 3842</p>
+ </div>
+</div>
+
+<div class="wrap closer"><p>A first look at your new site</p></div>
+</main>
+
+<footer><div class="wrap">Website by Cream City Post · Independent website concept, not the official Fred's Sanitary Service site. Services, phone numbers, review and photos from fredssanitary.com.</div></footer>
+
+<div class="mbar">
+ <a class="btn btn-red" href="tel:+12629669910">Call 262-966-9910</a>
+ <a class="btn btn-white" href="#ring">Your town</a>
+</div>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},NS='http://www.w3.org/2000/svg';
+function el(p,t,a,txt){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;p.appendChild(e);return e}
+/* 1 sits upper right, then counterclockwise to 0; angles run clockwise from 12 o'clock */
+var STOP=115,ang=function(d){return 60-30*((d||10)-1)};
+for(var i=1;i<=10;i++){var d=i%10,a=ang(d)*Math.PI/180,x=200+132*Math.sin(a),y=200-132*Math.cos(a);
+ el($('nums'),'text',{x:x,y:y+11,'data-d':d},d);
+ el($('maskholes'),'circle',{cx:x,cy:y,r:27});
+ el($('rims'),'circle',{cx:x,cy:y,r:28.5,stroke:'url(#gc)','stroke-width':3.5});}
+function card(town,num){var c=$('card');c.textContent='';
+ if(!town){el(c,'text',{x:200,y:203,'font-family':'Oleo Script,cursive','font-size':46,'font-weight':700},"Fred's");el(c,'text',{x:200,y:232,'font-family':'Libre Franklin,sans-serif','font-size':15,'font-weight':800},num);return}
+ var lines=town==='Eagle / Mukwonago'?['Eagle /','Mukwonago']:town.split(' ');
+ lines.forEach(function(l,i){el(c,'text',{x:200,y:(lines.length>1?180:195)+i*25,'font-family':'Libre Franklin,sans-serif','font-size':l.length>8?20:23,'font-weight':900},l)});
+ el(c,'text',{x:200,y:238,'font-family':'Libre Franklin,sans-serif','font-size':15,'font-weight':600},num)}
+var KEY={F:3,R:7,E:3,D:3},chars=[],slots=[];
+function build(num){var s=$('strip');s.textContent='';slots=[];chars=[];
+ num.split('').forEach(function(c){if(c==='-'){var e=document.createElement('em');e.textContent='-';s.appendChild(e);return}
+  var b=document.createElement('i');b.innerHTML='&nbsp;';s.appendChild(b);slots.push(b);chars.push(c)})}
+function fill(i){var c=chars[i],b=slots[i];b.textContent=c;b.className='on';if(c in KEY){var s=document.createElement('small');s.textContent=KEY[c];b.appendChild(s)}}
+var rm=window.matchMedia('(prefers-reduced-motion: reduce)'),run=0;
+function turn(a){$('wheel').setAttribute('transform','rotate('+a+' 200 200)')}
+function tween(from,to,ms,id,done){var t0=null;requestAnimationFrame(function f(t){if(id!==run)return;if(t0===null)t0=t;var k=Math.min(1,(t-t0)/ms);turn(from+(to-from)*k);k<1?requestAnimationFrame(f):done()})}
+function finish(){run++;turn(0);chars.forEach(function(_,i){fill(i)});$('skip').style.visibility='hidden'}
+function dial(){var id=++run,i=0;turn(0);if(rm.matches){finish();return}$('skip').style.visibility='visible';
+ (function next(){if(id!==run)return;if(i>=chars.length){$('skip').style.visibility='hidden';return}
+  var c=chars[i],d=c in KEY?KEY[c]:+c,deg=STOP-ang(d);
+  tween(0,deg,80+deg*.55,id,function(){tween(deg,0,70+deg*.6,id,function(){fill(i);i++;next()})})})()}
+$('skip').addEventListener('click',function(){finish();$('callbig').focus({preventScroll:true})});
+var towns=[].slice.call($('towns').querySelectorAll('button'));
+towns.forEach(function(b){b.addEventListener('click',function(){
+ towns.forEach(function(o){o.setAttribute('aria-pressed',o===b)});
+ var town=b.firstChild.textContent,num=b.getAttribute('data-n'),fred=/FRED/.test(num);
+ card(town,num);
+ $('calltext').textContent='Call '+num;
+ $('callbig').href='tel:+1'+num.replace('FRED','3733').replace(/-/g,'');
+ $('say').textContent=town+': call '+num+(fred?', F R E D is 3 7 3 3':'')+'.';
+ build(num);dial();
+ var p=document.querySelector('.phone').getBoundingClientRect();
+ if(window.innerWidth<1100&&(p.top<0||p.top>window.innerHeight*.4))document.querySelector('.phone').scrollIntoView({behavior:rm.matches?'auto':'smooth',block:'start'});
+})});
+card(null,'262-966-9910');build('262-966-9910');chars.forEach(function(_,i){fill(i)});
+var TANK="Your address and, if you know it, where the tank lid is.";
+var A={'Tank needs pumping':["Fred's pumps and cleans septic tanks and holding tanks.",TANK],
+'Backed up or slow drain':["Fred's does line snaking and jetting, runs camera lines and handles septic repairs.","Your address, which drains are slow or backed up, and when it started."],
+'Buying or selling a home':["Fred's does septic and well inspections, including for real estate transactions.","The property address and your closing date, if you have one."],
+'Well or water':["Fred's does well inspections and repairs, pressure tanks, water softeners, RO systems and water testing.","Your address and what you're noticing about your water."],
+'Sump pump':["Fred's works on sump pumps, and grinder pumps too.","Your address and what the pump is doing."],
+'Not sure':["That's fine. Call and describe what you're seeing. Fred's handles septic, drain, well and pump work.",TANK]};
+var chips=[].slice.call($('chips').querySelectorAll('button'));
+chips.forEach(function(b){b.addEventListener('click',function(){
+ var on=b.getAttribute('aria-pressed')!=='true';
+ chips.forEach(function(o){o.setAttribute('aria-pressed',on&&o===b)});
+ var box=$('answer');box.textContent='';if(!on)return;
+ var r=A[b.textContent],p=document.createElement('p'),q=document.createElement('p'),s=document.createElement('strong');
+ p.textContent=r[0];s.textContent='Have ready: ';q.appendChild(s);q.appendChild(document.createTextNode(r[1]));box.appendChild(p);box.appendChild(q);
+})});
+document.addEventListener('click',function(e){var m=document.querySelector('.menu');if(m.open&&!m.contains(e.target))m.open=false});
+})();
+</script>
+</body>
+</html>

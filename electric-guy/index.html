@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Electric Guy — Website concept by Cream City Post</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231c3f46'/%3E%3Cg fill='none' stroke='%234fbf9f' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21c0-3-4-5-4-10a8 8 0 0 1 16 0c0 5-4 7-4 10z'/%3E%3Cpath d='M12.5 25h7M14 29h4'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#1c3f46;--green:#4fbf9f;--black:#101c22;--white:#f1f1f4;--paper:#ffffff;--soft:#c5d5d6;--ink-soft:#3d535a;
+--d:'Syne',system-ui,sans-serif;--b:'Atkinson Hyperlegible',system-ui,sans-serif;--pad:clamp(28px,5vw,64px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--white);color:var(--black);font:400 18px/1.55 var(--b);overflow-x:hidden}
+h1,h2,h3{font-family:var(--d);font-weight:800;margin:0;line-height:1.04;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.light :focus-visible{outline-color:var(--teal)}
+.wrap{max-width:1280px;margin-left:auto;margin-right:auto;padding-left:var(--pad);padding-right:var(--pad)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border:2px solid var(--green);border-radius:999px;background:var(--green);color:var(--black);font:700 18px/1.1 var(--b);text-decoration:none;cursor:pointer;text-align:center}
+.btn:hover{filter:brightness(1.08)}
+.btn.line{background:transparent;color:var(--white)}
+.light .btn.line{color:var(--black);border-color:var(--teal)}
+.skip{position:absolute;left:-999px;min-height:44px}.skip:focus{left:10px;top:10px;z-index:50;background:var(--white);color:var(--black);padding:14px}
+
+header{position:sticky;top:0;z-index:20;background:var(--black);color:var(--white)}
+.bar{display:flex;align-items:center;gap:14px;min-height:72px;position:relative}
+.stub{position:absolute;left:calc(var(--pad)/2 - 2px);top:26px;bottom:0;width:4px;background:var(--green)}
+.stub::before{content:"";position:absolute;left:-4px;top:-8px;width:12px;height:12px;border-radius:50%;background:var(--green)}
+.brand{font:800 24px/1 var(--d);text-decoration:none;display:flex;align-items:center;min-height:48px;margin-right:auto;white-space:nowrap}
+nav{display:flex;gap:6px}
+nav a{display:flex;align-items:center;min-height:48px;min-width:48px;padding:0 14px;text-decoration:none;font-weight:700}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--green);text-underline-offset:6px}
+header .btn{min-height:48px;padding:0 18px;white-space:nowrap}
+.menu{display:none;min-height:48px;min-width:64px;background:transparent;color:var(--white);border:2px solid #56767d;border-radius:999px;font:700 16px var(--b);padding:0 14px;cursor:pointer}
+@media(max-width:1099px){.menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--black);flex-direction:column;padding:8px var(--pad) 14px;border-bottom:3px solid var(--green)}nav.open{display:flex}}
+@media(max-width:600px){.bar{min-height:64px;gap:8px}.stub{top:22px}.brand{font-size:19px}header .btn{padding:0 14px;font-size:16px}header .num{display:none}}
+
+#page{position:relative}
+#wire{position:absolute;left:0;top:0;width:100%;pointer-events:none;z-index:3;overflow:hidden}
+#wire path{fill:none;stroke:var(--green);stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
+
+.hero{background:var(--teal);color:var(--white);overflow:hidden}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:24px;align-items:end;padding-top:56px;padding-bottom:64px}
+.copy{padding-bottom:84px;align-self:center}
+h1 .mark{display:block;font-size:clamp(64px,9vw,132px);line-height:.88;letter-spacing:-.035em}
+h1 .mark span{display:block}
+h1 .sub{display:block;font-size:clamp(23px,2.7vw,38px);line-height:1.15;margin-top:26px;max-width:16em;font-weight:700}
+.van{margin-top:18px;font:800 clamp(15px,1.7vw,21px)/1.3 var(--d);letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.art{position:relative;width:100%;max-width:500px;aspect-ratio:400/520;justify-self:center}
+.glow{position:absolute;left:81.5%;top:14%;width:105%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(241,241,244,.5) 0,rgba(79,191,159,.36) 22%,rgba(79,191,159,.1) 46%,rgba(79,191,159,0) 68%);animation:hum 5s ease-in-out infinite;pointer-events:none}
+@keyframes hum{50%{opacity:.75}}
+@media(min-width:601px) and (max-width:900px){h1 .mark{font-size:12vw}}
+@media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr);padding-top:32px;padding-bottom:44px;gap:18px}.copy{padding-bottom:0}.art{max-width:430px}}
+@media(max-width:600px){.hgrid{padding-top:20px;gap:10px}h1 .mark{font-size:clamp(50px,14.8vw,86px)}h1 .sub{margin-top:14px;font-size:22px}.van{margin-top:10px;font-size:12.5px;letter-spacing:.03em}.cta{margin-top:16px;gap:8px;flex-wrap:nowrap}.cta .btn{padding:0 14px;font-size:16px}.art{max-width:298px}}
+
+.proof{background:var(--black);color:var(--white)}
+.proof ul{list-style:none;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding-top:34px;padding-bottom:34px}
+.proof b{display:block;font:800 clamp(22px,2.4vw,32px)/1.15 var(--d);color:var(--green)}
+.proof span{color:var(--soft)}
+@media(max-width:760px){.proof ul{grid-template-columns:minmax(0,1fr);gap:18px}}
+
+.sec{padding-top:104px;padding-bottom:84px}
+h2{font-size:clamp(38px,6vw,76px)}
+.lead{margin-top:14px;font-size:20px;color:var(--ink-soft);max-width:34em}
+.make{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:44px;margin-top:40px;align-items:start}
+@media(max-width:1023px){.make{grid-template-columns:minmax(0,1fr)}}
+.board{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(44px,8vw,120px)}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{font:800 17px/1.2 var(--d);padding:0;margin-bottom:12px}
+.term{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;margin-bottom:10px;padding:10px 14px;background:var(--paper);border:2px solid #c9d3d5;border-radius:14px;font:700 17px/1.2 var(--b);color:var(--black);cursor:pointer;text-align:left}
+.term:hover{border-color:var(--teal)}
+.term i{flex:none;width:18px;height:18px;border-radius:50%;border:3px solid var(--teal);background:var(--paper)}
+.where .term{min-height:52px}
+.term[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:var(--white)}
+.term[aria-pressed=true] i{border-color:var(--green);background:var(--green)}
+.what .term{justify-content:space-between}
+.what .term i{order:2}
+#link{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+#link path{fill:none;stroke:var(--green);stroke-width:5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}
+#link path.go{animation:draw .6s ease-out}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@media(max-width:600px){.term{padding:8px 10px;gap:8px;font-size:16px}.board{column-gap:38px}}
+.script{background:var(--black);color:var(--white);border-radius:24px;padding:28px}
+.shead{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.script h3{font-size:28px}
+#bulb{width:64px;height:80px;flex:none;fill:none;stroke:#6b868d;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+#bulb .glass{transition:fill .35s,stroke .35s}
+#bulb .rays{opacity:0;stroke:var(--green)}
+#bulb.lit{stroke:var(--green)}
+#bulb.lit .glass{fill:var(--white)}
+#bulb.lit .rays{opacity:1}
+#say{margin-top:14px;font-size:22px;line-height:1.55;min-height:6.2em}
+#say.empty{color:var(--soft);font-size:19px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn:disabled{opacity:1;background:transparent;border-color:#56767d;color:var(--soft);cursor:not-allowed;filter:none}
+.script .btn.line{color:var(--white);border-color:var(--green)}
+.script .btn.line:disabled{color:var(--soft);border-color:#56767d}
+.house{margin-top:24px;padding-top:20px;border-top:2px solid #2d4a52}
+.house label{display:block;font-weight:700;margin-bottom:8px}
+.house input{width:160px;max-width:100%;min-height:52px;border-radius:12px;border:2px solid #7d979d;background:var(--white);color:var(--black);font:700 20px var(--b);padding:0 14px}
+#age{margin-top:10px;color:var(--green);min-height:1.55em}
+.safe{margin-top:20px;border-left:6px solid var(--green);padding:6px 0 6px 14px;font-weight:700}
+
+.vansec{background:var(--paper)}
+.vgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.vgrid svg{width:100%;height:auto;display:block}
+@media(max-width:900px){.vgrid{grid-template-columns:minmax(0,1fr)}}
+
+.contactsec{background:var(--teal);color:var(--white);padding-top:96px;padding-bottom:72px}
+.card{background:var(--black);border-radius:28px;padding:clamp(24px,5vw,56px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center}
+.phone{display:inline-flex;align-items:center;min-height:56px;font:800 clamp(32px,4.8vw,62px)/1.1 var(--d);color:var(--green);text-decoration:none;margin-top:18px;white-space:nowrap}
+address{font-style:normal;margin-top:10px;font-size:20px}
+.plate{position:relative;width:170px;height:290px}
+.plate svg{display:block;overflow:visible}
+@media(max-width:760px){.card{grid-template-columns:minmax(0,1fr)}.plate{justify-self:end}.card{padding:28px 20px}.phone{font-size:clamp(21px,6vw,40px)}}
+.closer{text-align:center;margin-top:40px;font:700 22px/1.3 var(--d)}
+footer{background:var(--black);color:var(--soft);padding-top:30px;padding-bottom:30px;font-size:16px}
+.flinks{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:10px}
+.flinks a{display:inline-flex;align-items:center;min-height:48px;min-width:48px;color:var(--white)}
+.callbar{display:none}
+@media(max-width:600px){
+body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+.callbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--black);padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:2px solid var(--teal)}
+.callbar .btn{padding:0 8px;font-size:16px}
+.callbar .btn.line{color:var(--white)}
+.sec{padding-top:88px;padding-bottom:60px}.script{padding:22px 18px}.actions .btn{flex:1 1 100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <span class="stub" aria-hidden="true"></span>
+    <a class="brand" href="#top">Electric Guy</a>
+    <nav id="nav" aria-label="Main">
+      <a href="https://www.facebook.com/p/Electric-Guy-100057696345408/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Electric+Guy+W128+Allen+Rd+Concord+WI" target="_blank" rel="noopener">Map</a>
+    </nav>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <a class="btn" href="tel:+12625677891" aria-label="Call (262) 567-7891">Call<span class="num"> (262) 567-7891</span></a>
+  </div>
+</header>
+
+<div id="page">
+<svg id="wire" aria-hidden="true"><path id="wp"/></svg>
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hgrid">
+    <div class="copy">
+      <h1><span class="mark"><span>Electric</span> <span>Guy</span></span> <span class="sub">Serving the Oconomowoc area since 1988.</span></h1>
+      <p class="van">Complete Electric Service</p>
+      <div class="cta">
+        <a class="btn" href="tel:+12625677891">Call (262) 567-7891</a>
+        <a class="btn line" href="#connect">Plan your call</a>
+      </div>
+    </div>
+    <div class="art" data-hero-art role="img" aria-label="A cheerful figure drawn from one green wire, holding up a lit light bulb"><span class="glow"></span></div>
+  </div>
+</section>
+
+<section class="proof" aria-label="At a glance">
+  <ul class="wrap">
+    <li><b>Since 1988</b><span>Serving the Oconomowoc area</span></li>
+    <li><b>Electrician</b><span>Complete Electric Service</span></li>
+    <li><b>Concord, WI</b><span>W128 Allen Rd</span></li>
+  </ul>
+</section>
+
+<section class="sec light" id="connect">
+  <div class="wrap">
+    <h2>Make the connection</h2>
+    <p class="lead">Pick one on each side. We'll wire them together and hand you the words for your call.</p>
+    <div class="make">
+      <div class="board" id="board">
+        <fieldset class="what"><legend>What's going on</legend>
+          <button type="button" class="term" data-g="what" data-k="broke" aria-pressed="false">Something quit working<i></i></button>
+          <button type="button" class="term" data-g="what" data-k="flicker" aria-pressed="false">Lights flicker or dim<i></i></button>
+          <button type="button" class="term" data-g="what" data-k="breaker" aria-pressed="false">A breaker keeps tripping<i></i></button>
+          <button type="button" class="term" data-g="what" data-k="add" aria-pressed="false">I want to add something<i></i></button>
+          <button type="button" class="term" data-g="what" data-k="unsure" aria-pressed="false">Not sure, need a look<i></i></button>
+        </fieldset>
+        <fieldset class="where"><legend>Where</legend>
+          <button type="button" class="term" data-g="where" data-k="kitchen" aria-pressed="false"><i></i>Kitchen</button>
+          <button type="button" class="term" data-g="where" data-k="bathroom" aria-pressed="false"><i></i>Bathroom</button>
+          <button type="button" class="term" data-g="where" data-k="basement" aria-pressed="false"><i></i>Basement</button>
+          <button type="button" class="term" data-g="where" data-k="garage" aria-pressed="false"><i></i>Garage</button>
+          <button type="button" class="term" data-g="where" data-k="outside" aria-pressed="false"><i></i>Outside</button>
+          <button type="button" class="term" data-g="where" data-k="shed" aria-pressed="false"><i></i>Shed or barn</button>
+          <button type="button" class="term" data-g="where" data-k="whole" aria-pressed="false"><i></i>Whole house</button>
+        </fieldset>
+        <svg id="link" aria-hidden="true"><path pathLength="1"/></svg>
+      </div>
+      <div class="script">
+        <div class="shead">
+          <h3>Your call script</h3>
+          <svg id="bulb" viewBox="0 0 64 80" aria-hidden="true">
+            <path class="glass" d="M24 56c0-9-12-14-12-27a20 20 0 0 1 40 0c0 13-12 18-12 27z"/>
+            <path d="M27 56l-2-22 7 7 7-7-2 22M24 63h16M25 69h14M29 75h6"/>
+            <path class="rays" d="M3 29h4M57 29h4M10 8l4 4M54 8l-4 4M32 1v3"/>
+          </svg>
+        </div>
+        <p id="say" class="empty" aria-live="polite">Choose what's going on and where. Your script shows up here.</p>
+        <div class="actions">
+          <button type="button" class="btn line" id="copy" disabled>Copy script</button>
+          <a class="btn" href="tel:+12625677891">Call (262) 567-7891</a>
+        </div>
+        <div class="house">
+          <label for="year">When was your house built?</label>
+          <input id="year" type="number" inputmode="numeric" min="1850" max="2027" step="1" placeholder="Year" autocomplete="off">
+          <p id="age" aria-live="polite"></p>
+        </div>
+        <p class="safe">Smoke, sparks or a burning smell? Get out and call 911 first.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec vansec light">
+  <div class="wrap vgrid">
+    <div>
+      <h2>Look for the van.</h2>
+      <p class="lead">It says what we do: Complete Electric Service. Electric Guy is on Allen Rd in Concord and serves the Oconomowoc area.</p>
+      <div class="cta">
+        <a class="btn line" href="https://www.facebook.com/p/Electric-Guy-100057696345408/" target="_blank" rel="noopener">Find us on Facebook</a>
+      </div>
+    </div>
+    <svg viewBox="0 0 640 330" role="img" aria-label="Line drawing of a work van lettered Complete Electric Service">
+      <g fill="none" stroke="#1c3f46" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M98 262H48q-16 0-16-16V72q0-22 22-22h366q16 0 26 12l78 94 66 18q24 7 24 30v40q0 18-18 18h-42M188 262h254"/>
+        <circle cx="143" cy="264" r="42"/><circle cx="143" cy="264" r="13"/>
+        <circle cx="487" cy="264" r="42"/><circle cx="487" cy="264" r="13"/>
+        <path d="M425 82h8l62 76h-70zM404 52v206M590 206h18M70 34h330M104 34v16M362 34v16"/>
+      </g>
+      <g fill="#1c3f46" font-family="Syne,sans-serif" font-weight="800" text-anchor="middle" font-size="44">
+        <text x="218" y="106" textLength="270" lengthAdjust="spacingAndGlyphs">COMPLETE</text>
+        <text x="218" y="152" textLength="270" lengthAdjust="spacingAndGlyphs">ELECTRIC</text>
+        <text x="218" y="198" textLength="270" lengthAdjust="spacingAndGlyphs">SERVICE</text>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<section class="contactsec" id="contact">
+  <div class="wrap">
+    <div class="card">
+      <div>
+        <h2>Give the Guy a call.</h2>
+        <a class="phone" href="tel:+12625677891">(262) 567-7891</a>
+        <address>Electric Guy<br>W128 Allen Rd<br>Concord, WI 53066</address>
+        <div class="cta">
+          <a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=Electric+Guy+W128+Allen+Rd+Concord+WI" target="_blank" rel="noopener">Open the map</a>
+          <a class="btn line" href="https://www.facebook.com/p/Electric-Guy-100057696345408/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+      <div class="plate" id="plate">
+        <svg width="170" height="290" viewBox="0 0 170 290" role="img" aria-label="Wall outlet with a plug in it">
+          <rect x="17" y="4" width="136" height="216" rx="16" fill="#f1f1f4"/>
+          <g fill="none" stroke="#1c3f46" stroke-width="4" stroke-linecap="round">
+            <rect x="41" y="26" width="88" height="76" rx="30"/>
+            <path d="M68 46v20M102 48v16"/>
+          </g>
+          <circle cx="85" cy="82" r="7" fill="#1c3f46"/><circle cx="85" cy="112" r="4" fill="#1c3f46"/>
+          <rect x="41" y="122" width="88" height="76" rx="30" fill="#4fbf9f"/>
+          <path d="M66 190h38l-9 42H75z" fill="#4fbf9f"/>
+          <path d="M66 148h38M66 164h38" stroke="#101c22" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+    <p class="closer">A first look at your new site</p>
+  </div>
+</section>
+</main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="tel:+12625677891">(262) 567-7891</a>
+      <a href="https://www.facebook.com/p/Electric-Guy-100057696345408/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Electric+Guy+W128+Allen+Rd+Concord+WI" target="_blank" rel="noopener">Map</a>
+    </div>
+    <p>Website by Cream City Post · Independent website concept, not the official Electric Guy site. Business details from the Electric Guy Facebook page and Google listing.</p>
+  </div>
+</footer>
+<div class="callbar">
+  <a class="btn" href="tel:+12625677891">Call (262) 567-7891</a>
+  <a class="btn line" href="#connect">Call script</a>
+</div>
+
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)};
+var menu=$('.menu'),nav=$('#nav');
+function setMenu(o){nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o)}
+menu.addEventListener('click',function(){setMenu(!nav.classList.contains('open'))});
+nav.addEventListener('click',function(){setMenu(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);menu.focus()}});
+
+/* one wire: header -> hero figure -> down the page -> plug */
+/* figure in a 400x520 box, ground at y=500 */
+var MAN='L112 500 C92 500 94 478 118 478 C136 477 150 482 156 490 C172 450 188 400 200 350 L200 318 '+
+'C178 314 150 298 128 280 C150 262 176 240 200 226 L200 208 '+
+'C168 206 145 182 145 150 C145 144 145 138 147 132 L112 136 C100 137 100 124 114 122 L149 120 C158 95 178 84 200 84 C232 84 255 108 255 134 L147 132 '+
+'L182 132 L182 146 C170 146 170 164 182 164 C194 164 194 146 182 146 L182 132 L218 132 L218 146 C206 146 206 164 218 164 C230 164 230 146 218 146 L218 132 L255 134 '+
+'C256 142 255 146 255 150 C250 152 240 174 220 178 C206 184 194 184 180 178 C194 184 206 184 220 178 C240 174 250 152 255 150 C252 184 230 206 200 208 L200 228 '+
+'C224 244 252 252 278 250 C300 230 318 200 326 172 '+
+'L312 162 L340 152 L312 144 L340 134 L314 126 '+
+'C314 104 310 92 314 78 C318 64 326 92 326 76 C330 60 336 72 338 82 C340 98 338 110 338 126 '+
+'C340 108 374 96 374 62 C374 34 352 16 326 16 C300 16 278 34 278 62 C278 96 312 108 314 126 '+
+'L340 134 L312 144 L340 152 L312 162 L326 172 C318 200 300 230 278 250 C252 252 224 244 200 228 L200 350 C214 400 232 450 250 490 C256 482 270 477 286 478 C310 478 312 500 292 500 L400 500 ';
+function draw(){
+  var page=$('#page'),p0=page.getBoundingClientRect(),W=p0.width;
+  function box(el){var r=el.getBoundingClientRect();return{l:r.left-p0.left,t:r.top-p0.top,r:r.right-p0.left,b:r.bottom-p0.top,w:r.width,h:r.height}}
+  var wrap=$('.hgrid'),pad=parseFloat(getComputedStyle(wrap).paddingLeft),L=box(wrap).l+pad/2,R=W-L;
+  var a=box($('.art')),s=a.w/400,gy=a.t+500*s;
+  var man=MAN.replace(/([\d.]+) ([\d.]+)/g,function(m,x,y){return (a.l+x*s).toFixed(1)+' '+(a.t+y*s).toFixed(1)});
+  var r=Math.max(8,Math.min(28,pad/2));
+  var d='M'+L+' 0 V'+(gy-r)+' Q'+L+' '+gy+' '+(L+r)+' '+gy+' '+man+
+    'L'+(R-r)+' '+gy+' Q'+R+' '+gy+' '+R+' '+(gy+r);
+  var x=R;
+  function cross(y,to){var k=to<x?-1:1;d+=' V'+(y-r)+' Q'+x+' '+y+' '+(x+k*r)+' '+y+' H'+(to-k*r)+' Q'+to+' '+y+' '+to+' '+(y+r);x=to}
+  cross(box($('#connect')).t+44,L);
+  cross(box($('.vansec')).t+44,R);
+  var pl=box($('#plate')),px=pl.l+85,py=pl.t+231,by=pl.b-14,c=Math.min(24,(R-px)/2);
+  d+=' V'+(by-c)+' Q'+R+' '+by+' '+(R-c)+' '+by+' H'+(px+c)+' Q'+px+' '+by+' '+px+' '+(by-c)+' V'+py;
+  var svg=$('#wire');svg.style.height=box($('#contact')).b+'px';
+  $('#wp').setAttribute('d',d);
+}
+
+/* make the connection */
+var where={kitchen:'in my kitchen',bathroom:'in my bathroom',basement:'in my basement',garage:'in my garage',outside:'outside my house',shed:'in my shed or barn',whole:'all through my house'};
+function sentence(w,k){
+  var at=where[k];
+  if(w==='broke')return k==='whole'?'Things have quit working all through my house.':'Something quit working '+at+'.';
+  if(w==='flicker')return 'The lights '+at+' flicker or dim.';
+  if(w==='breaker'){
+    if(k==='whole')return 'A breaker keeps tripping, and it seems to affect my whole house.';
+    if(k==='outside')return 'A breaker for something outside my house keeps tripping.';
+    return 'A breaker keeps tripping '+at+'.';
+  }
+  if(w==='add')return k==='whole'?'I want to add something that involves my whole house.':'I want to add something '+at+'.';
+  return k==='whole'?"I'm not sure what's wrong, but it seems to involve my whole house, so I'd like someone to check it.":"I'm not sure what's wrong "+at+", so I'd like someone to check it.";
+}
+var pick={what:null,where:null},year=null,say=$('#say'),copy=$('#copy'),bulb=$('#bulb'),link=$('#link path');
+function script(){return "Hi, this is ___. I'm in ___. "+sentence(pick.what,pick.where)+(year?' My house was built in '+year+'.':'')+' When could you take a look?'}
+function wireUp(anim){
+  if(!pick.what||!pick.where){link.setAttribute('d','');return}
+  var b=$('#board').getBoundingClientRect();
+  function pt(g){var e=$('.term[data-g='+g+'][aria-pressed=true] i').getBoundingClientRect();return[e.left+e.width/2-b.left,e.top+e.height/2-b.top]}
+  var a=pt('what'),z=pt('where'),e1=$('.what').getBoundingClientRect().right-b.left,s2=$('.where').getBoundingClientRect().left-b.left,m=(e1+s2)/2;
+  link.setAttribute('d','M'+a[0]+' '+a[1]+' H'+e1+' C'+m+' '+a[1]+' '+m+' '+z[1]+' '+s2+' '+z[1]+' H'+z[0]);
+  if(anim){link.classList.remove('go');void link.getBoundingClientRect();link.classList.add('go')}
+}
+function render(){
+  var ok=pick.what&&pick.where;
+  say.classList.toggle('empty',!ok);
+  say.textContent=ok?script():pick.what?'Now pick where it is.':pick.where?"Now pick what's going on.":"Choose what's going on and where. Your script shows up here.";
+  copy.disabled=!ok;copy.textContent='Copy script';bulb.classList.toggle('lit',!!ok);
+}
+document.querySelectorAll('.term').forEach(function(t){t.addEventListener('click',function(){
+  var g=t.dataset.g;pick[g]=t.dataset.k;
+  document.querySelectorAll('.term[data-g='+g+']').forEach(function(o){o.setAttribute('aria-pressed',o===t)});
+  render();wireUp(true);
+})});
+$('#year').addEventListener('input',function(){
+  var v=this.value.trim(),n=Number(v),out=$('#age');year=null;
+  function yrs(k){return k+(k===1?' year':' years')}
+  if(/^\d{4}$/.test(v)&&n>=1850&&n<=2027){
+    year=n;
+    out.textContent=n<1988?'Your house was '+yrs(1988-n)+" old when Electric Guy started.":n===1988?"Same age as Electric Guy's first year in the Oconomowoc area.":'Electric Guy had been at it '+yrs(n-1988)+' when your house went up.';
+  }else out.textContent=v.length>=4?'Enter a year from 1850 to 2027.':'';
+  if(pick.what&&pick.where)render();
+});
+function fallback(t){
+  var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;opacity:0;top:0';
+  document.body.appendChild(a);a.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}
+  a.remove();copy.focus();return ok;
+}
+copy.addEventListener('click',function(){
+  var t=script();
+  function done(ok){
+    if(ok){copy.textContent='Copied';setTimeout(function(){copy.textContent='Copy script'},2500)}
+    else{var r=document.createRange();r.selectNodeContents(say);var s=getSelection();s.removeAllRanges();s.addRange(r);copy.textContent='Selected, press copy'}
+  }
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){done(true)},function(){done(fallback(t))});
+  else done(fallback(t));
+});
+window.scriptFor=sentence;
+
+var q;function later(){cancelAnimationFrame(q);q=requestAnimationFrame(function(){draw();wireUp(false)})}
+draw();
+new ResizeObserver(later).observe($('#page'));
+addEventListener('resize',later);
+if(document.fonts)document.fonts.ready.then(later);
+})();
+</script>
+</body>
+</html>
