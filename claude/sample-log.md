@@ -13,6 +13,9 @@
 - Dec 31 scheduled run (~2 PM CT): CCP-426, 427, 428 and 429 v1 shipped, 0 credits (Sonnet helpers; logos and photos hotlinked unseen; live pages confirmed with WebFetch). Queue empty; CCP-219/228/264 v2 still blocked.
 
 ## Open items
+in progress — CCP-431 (Jan 1, 7:05 AM CT, scheduled run)
+in progress — CCP-432 (Jan 1, 7:05 AM CT, scheduled run)
+in progress — CCP-433 (Jan 1, 7:05 AM CT, scheduled run)
 in progress — CCP-430 (Jan 1, 7:05 AM CT, scheduled run)
 done — CCP-426 v1 (Dec 31 ~2 PM CT scheduled run; 0 credits; ready1a2cdbf06a967ee1 SENT to Tyler only; river-ribbon hero, "Lake to septic" 11-stop cutaway home to call note; no email; insured vs registered wording to confirm; logo and 3 photos i0.wp.com unseen)
 done — CCP-427 v1 (Dec 31 ~2 PM CT scheduled run; 0 credits; ready1a2cdbf09489bbca SENT to Tyler only; night garage-door hero, "The meter" emergency labor slider + standard/emergency hours line; photo-free; $135 rate and $70 spring to confirm; standard-hours prices unread (image); logo hotlinked unseen)
