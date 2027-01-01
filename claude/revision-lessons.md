@@ -184,3 +184,4 @@ Approved as final so far: CCP-005 v3, CCP-007 v3, CCP-008 v3, CCP-009 v3, CCP-01
 
 - **Dec 31 (CCP-427, 428):** when a prospect's site names no services, let the visitor mark what they want looked at and never print a service list. When prices are posted as readable text, an interactive that does the owner's own arithmetic works well; if standard prices exist only as an image, say "call" and flag it.
 - **Jan 1 (CCP-431):** a dark peeking head with pointed ears read as a cat, an animal the company doesn't handle. Check that any drawn mascot is clearly one of the company's own listed animals or services.
+- **Jan 1 (CCP-433 v2):** when the lead list's name differs from the name the company uses on its own site, put the site's name in the header, title and footer, and keep the lead-list name only for the ID and email subject. Don't hotlink Google Sites images (lh7-us.googleusercontent.com); they return 403, so draw a scene instead.
